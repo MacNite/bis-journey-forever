@@ -5,7 +5,27 @@
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §4
     Milestone: M5
-    STATUS: STUB – not implemented yet.
+    STATUS: placeholder view until M5.
 ]]
 local _, ns = ...
-ns:NewModule("LootBrowserView")
+local L = ns.L
+local Theme = ns.Theme
+
+local View = {}
+
+function View:Create(parent)
+    local fs = Theme.FontString(parent, "GameFontDisableLarge")
+    fs:SetPoint("CENTER")
+    fs:SetText(L["VIEW_COMING_SOON"])
+    self.text = fs
+end
+
+function View:GetDefaultFocus()
+    return nil
+end
+
+function View:GetHints()
+    return {}
+end
+
+ns.UI:RegisterView("LOOT", View)

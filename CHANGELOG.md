@@ -6,6 +6,14 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M2 – UI shell:** main window (header with build/phase selectors and progress bar, tab bar, hint bar,
+  movable, scale 70–140 %, ESC/B close, remembered tab/position), widgets (ItemButton, Selector + own popup
+  list, Toggle, TabBar, ScrollList, ScrollPanel, ProgressBar, HintBar, confirmation dialog), FocusManager
+  core (contexts, spatial navigation, explicit neighbours, scroll integration, keyboard navigation setting),
+  Settings tab (all sections of SPEC_UI §14 incl. data stats, invalid item IDs, reset/stale characters) and a
+  Blizzard settings category, minimap button (built-in fallback; LDB/LibDBIcon when present), `/bis settings`,
+  `/bis instance`, locale completeness test. *In game:* `/bis`, the minimap button, the compartment entry and
+  the key binding open the window; tabs switch by click (or Tab / LB/RB); settings survive `/reload`.
 - **M1 – data tooling & core:** `tools/import_bundle.py` (validate research bundle, merge into a temp copy of
   `data/`, re-validate, apply + regenerate, Markdown report, `--dry-run`, `--prefer-bundle`) with pytest
   coverage; complete `Core/Compat.lua` (items, equipment slots, containers, talents in both API shapes,

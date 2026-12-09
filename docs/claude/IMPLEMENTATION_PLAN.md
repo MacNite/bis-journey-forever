@@ -143,12 +143,14 @@ Acceptance: addon listed as up to date; `/bis` prints the status line; findings 
 Acceptance: `busted tests/spec` green; importing `data/inbox/example.json` (create a small fake bundle in `tests/fixtures/`) works in a temp copy; DataAPI answers all functions for the seed data.
 
 ### M2 – Libraries, UI shell, widgets, focus core, minimap, settings
-- [ ] Vendor LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0 into `BisJourney/Libs/` (check licenses, fill `Libs/README.md`, enable `embeds.xml`). If downloads are blocked in your environment, ask the maintainer to add them and continue with the built-in fallback button.
-- [ ] `UI/Theme.lua`, widgets (ItemButton, TabBar, ScrollList, Selector, ProgressBar, HintBar skeleton).
-- [ ] `Input/FocusManager.lua` core (registration, context stack, spatial `PickNeighbor` with busted tests) and keyboard arrow support for testing without a pad.
-- [ ] `UI/MainFrame.lua` shell with tabs (empty placeholder views), ESC/B close, position/scale persistence.
-- [ ] `UI/Minimap.lua` (LDB + LibDBIcon + fallback button), Addon Compartment opens the window.
-- [ ] `UI/Views/Settings.lua` (sections from SPEC_UI §14, wired to `ns.db.global`) + Blizzard Settings category.
+*Done 2026-12-09.* Libraries not vendored (see `Libs/README.md`, QUESTIONNAIRE B53) – built-in minimap
+button + runtime LDB/LibDBIcon. ScrollList is an own pooled list (no ScrollBox/Faux templates).
+- [x] Vendor LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0 into `BisJourney/Libs/` (check licenses, fill `Libs/README.md`, enable `embeds.xml`). If downloads are blocked in your environment, ask the maintainer to add them and continue with the built-in fallback button.
+- [x] `UI/Theme.lua`, widgets (ItemButton, TabBar, ScrollList, Selector, ProgressBar, HintBar skeleton).
+- [x] `Input/FocusManager.lua` core (registration, context stack, spatial `PickNeighbor` with busted tests) and keyboard arrow support for testing without a pad.
+- [x] `UI/MainFrame.lua` shell with tabs (empty placeholder views), ESC/B close, position/scale persistence.
+- [x] `UI/Minimap.lua` (LDB + LibDBIcon + fallback button), Addon Compartment opens the window.
+- [x] `UI/Views/Settings.lua` (sections from SPEC_UI §14, wired to `ns.db.global`) + Blizzard Settings category.
 Acceptance: minimap button / compartment / `/bis` / key binding open the window; tabs switch with mouse and LB/RB (or arrow keys in dev mode); settings persist across `/reload`.
 
 ### M3 – Builds & onboarding

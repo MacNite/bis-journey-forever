@@ -221,3 +221,18 @@ Additional fixed requirements from the original brief:
     Answer:
 50. Achievement-like "journey milestones" with Legacy-point hints. Default: No.
     Answer:
+
+### B10 Added during implementation (Claude Code, 2026-12-09)
+
+51. **Rank / status symbols** – Blizzard fonts may not contain ★ ◇ ⚑ ✓ ●. How to show them?
+    Default: ranks as coloured short labels ("BiS" gold, "Alt" silver, "Easy" green); statuses as
+    ready-check textures (✓ equipped, ● owned); setting "Status symbols: Icons / Text".
+    Answer:
+52. **Keyboard navigation** – Should arrow keys / Enter navigate the window like a controller?
+    Default: Off (setting "Keyboard navigation"); keys are only captured while the window is open and
+    out of combat, all other keys pass through to the game.
+    Answer:
+53. **Libraries** – LibDataBroker/LibDBIcon could not be vendored automatically (license file missing
+    upstream / source not reachable). Default: built-in minimap button; LDB/LibDBIcon are used when another
+    addon provides them. Vendor them later?
+    Answer:

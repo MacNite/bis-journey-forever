@@ -30,7 +30,22 @@ SlashCmdList.BISJOURNEY("debug")
 SlashCmdList.BISJOURNEY("help")
 check(BisJourneyDB.global.debug == true, "/bis debug did not toggle")
 BisJourney_OnAddonCompartmentClick()
+WoWMock.RunTimers()
 check(#WoWMock.errors == 0, "errors in commands: " .. table.concat(WoWMock.errors, " | "))
+
+-- UI walk-through with the real data library: every tab, controller buttons, settings.
+ns.char.onboarded = true
+ns.UI:Show()
+for _ = 1, #ns.UI.TABS do
+    ns.FocusManager:HandleButton("PADRSHOULDER")
+    WoWMock.Advance(0.2)
+end
+SlashCmdList.BISJOURNEY("settings")
+SlashCmdList.BISJOURNEY("next")
+SlashCmdList.BISJOURNEY("instance")
+WoWMock.Advance(1)
+ns.UI:Hide()
+check(#WoWMock.errors == 0, "errors in UI: " .. table.concat(WoWMock.errors, " | "))
 
 print(("OK: %d files loaded, %d modules"):format(#loaded, #ns.moduleOrder))
 io.write(WoWMock.printed[#WoWMock.printed], "\n")

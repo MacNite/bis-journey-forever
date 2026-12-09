@@ -92,7 +92,11 @@ local FrameMeta = {
         if m then
             return m
         end
-        return function() return nil end
+        -- Unknown widget API methods (capitalised) are no-ops; data fields stay nil.
+        if type(key) == "string" and key:match("^%u") then
+            return function() return nil end
+        end
+        return nil
     end,
 }
 

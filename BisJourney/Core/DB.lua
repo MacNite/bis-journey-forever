@@ -22,7 +22,16 @@ local SCHEMA_VERSION = 1
 local GLOBAL_DEFAULTS = {
     debug = false,
     minimap = { hide = false, minimapPos = 210 }, -- LibDBIcon storage format
-    ui = { scale = 1.0, point = nil, lastTab = "PAPERDOLL", showModel = true },
+    ui = {
+        scale = 1.0,
+        point = nil,
+        lastTab = "PAPERDOLL",
+        showModel = true,
+        showPending = true,
+        showUnverified = true,
+        symbolStyle = "ICONS", -- ICONS | TEXT
+        hideOtherFaction = true,
+    },
     popups = {
         mode = "TOAST", -- TOAST | MODAL | CHAT | OFF
         onInstanceEnter = true,
@@ -31,6 +40,8 @@ local GLOBAL_DEFAULTS = {
         sound = true,
         duration = 12, -- seconds; 0 = stay until dismissed
         point = nil,
+        showAllBosses = false,
+        nothingHere = true,
     },
     tooltip = { enabled = true, showAlts = true, showRank = true },
     loot = { highlight = true, chatAlert = true, minRank = "ALT" }, -- BIS | ALT | EASY
@@ -39,9 +50,10 @@ local GLOBAL_DEFAULTS = {
         glyphs = "AUTO", -- AUTO | XBOX | PLAYSTATION | TEXT
         hints = true,
         vibration = false,
+        keyboardNav = false, -- arrow keys / Enter navigate the window (testing without a pad)
     },
     waypoints = { provider = "AUTO" }, -- AUTO | TOMTOM | BLIZZARD
-    planner = { maxPinned = 5, showEasyFirst = false },
+    planner = { maxPinned = 5, showEasyFirst = false, otherWeight = 0.6 },
 }
 
 local CHAR_DEFAULTS = {
@@ -60,12 +72,15 @@ local CHAR_DEFAULTS = {
     routeDone = {}, -- [routeStepKey] = true (manual TASK steps)
     weekly = { resetAt = 0, done = {} },
     professions = {}, -- [PROFESSION] = skill (snapshot)
+    reputations = {}, -- [factionKey] = { standing, value } (snapshot for alt views)
     instanceRun = nil, -- current/last run state (InstanceTracker)
 }
 
 local MIGRATIONS = {
     -- [2] = function(sv) ... end,
 }
+
+local STALE_SECONDS = 180 * 86400
 
 local function charKey()
     local name = UnitName("player")
@@ -101,8 +116,67 @@ function DB:OnEnable()
     char.faction = UnitFactionGroup("player")
     char.level = UnitLevel("player")
     char.lastSeen = time()
+    char.stale = nil
     ns.charKey = key
     ns.char = char
+    self:MarkStale()
+end
+
+--- Characters not seen for > 180 days are only marked (never deleted silently).
+function DB:MarkStale()
+    local now = time()
+    for key, c in pairs(ns.db.chars) do
+        if key ~= ns.charKey and type(c) == "table" and (c.lastSeen or 0) > 0 and now - c.lastSeen > STALE_SECONDS then
+            c.stale = true
+        end
+    end
+end
+
+function DB:CountStale()
+    local n = 0
+    for _, c in pairs(ns.db.chars) do
+        if type(c) == "table" and c.stale then
+            n = n + 1
+        end
+    end
+    return n
+end
+
+--- Remove characters marked stale (Settings → Data, after confirmation). Returns the count.
+function DB:RemoveStale()
+    local n = 0
+    for key, c in pairs(ns.db.chars) do
+        if key ~= ns.charKey and type(c) == "table" and c.stale then
+            ns.db.chars[key] = nil
+            n = n + 1
+        end
+    end
+    return n
+end
+
+--- Reset the current character to defaults (keeps class/faction/level).
+function DB:ResetCurrentChar()
+    local key = ns.charKey
+    local char = Util.ApplyDefaults({}, CHAR_DEFAULTS)
+    local old = ns.db.chars[key] or {}
+    char.class, char.faction, char.level, char.lastSeen = old.class, old.faction, old.level, time()
+    ns.db.chars[key] = char
+    ns.char = char
+    ns:Fire("BJ_CHAR_RESET")
+    ns:Fire("BJ_BUILDS_CHANGED")
+    ns:Fire("BJ_INVENTORY_CHANGED", {})
+end
+
+--- Characters (key, table) for alt views: every known char except stale ones.
+function DB:GetChars(includeStale)
+    local list = {}
+    for key, c in pairs(ns.db.chars) do
+        if type(c) == "table" and (includeStale or not c.stale) then
+            list[#list + 1] = key
+        end
+    end
+    table.sort(list)
+    return list
 end
 
 DB.GLOBAL_DEFAULTS = GLOBAL_DEFAULTS
