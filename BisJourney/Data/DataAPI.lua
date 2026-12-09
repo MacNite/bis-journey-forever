@@ -444,6 +444,11 @@ local function normalizeSource(self, src, item)
     return n
 end
 
+--- Normalize one raw source table (e.g. a recipe source).
+function DataAPI:NormalizeSource(src, item)
+    return normalizeSource(self, src, item)
+end
+
 --- Normalized sources of an item (cached).
 function DataAPI:GetSources(itemId)
     local cache = I().sources

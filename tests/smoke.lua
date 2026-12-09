@@ -40,6 +40,23 @@ for _ = 1, #ns.UI.TABS do
     ns.FocusManager:HandleButton("PADRSHOULDER")
     WoWMock.Advance(0.2)
 end
+-- Every build of the real library on the paperdoll, every item in the detail panel
+for key in pairs(ns.DataAPI:GetAllBuilds()) do
+    ns.Builds:SetSelected(key, true)
+    ns.Builds:SetActive(key)
+    ns.UI:Show("PAPERDOLL")
+    WoWMock.Advance(0.2)
+end
+local detailCount = 0
+for id in pairs(ns.DataAPI:GetAllItems()) do
+    ns.UI:OpenDetail(id)
+    detailCount = detailCount + 1
+end
+for _, slot in ipairs(ns.Compat.SLOT_ORDER) do
+    ns.UI:OpenSlotPanel(slot)
+end
+ns.UI:CloseDetail(true)
+check(detailCount > 800, "item detail rendered for all items")
 SlashCmdList.BISJOURNEY("settings")
 SlashCmdList.BISJOURNEY("next")
 SlashCmdList.BISJOURNEY("instance")

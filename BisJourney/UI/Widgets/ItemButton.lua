@@ -46,6 +46,7 @@ function ItemButtonMixin:SetItem(itemId, info)
     self.unverified:SetShown(info.verified == false and showUnverified and not info.pending)
     self.effort:SetText(info.effort and Theme.EffortPips(info.effort) or "")
     self.next:SetShown(info.isNext == true)
+    self.badge:SetText(info.badge or "")
     if self.nameText then
         local name = info.name or (itemId and cache():GetName(itemId)) or ""
         if info.pending then
@@ -189,6 +190,8 @@ function Widgets.CreateItemButton(parent, opts)
     b.next:SetPoint("BOTTOM", border, "TOP", 0, 0)
     b.next:SetText(Theme.Color(L["NEXT_MARKER"], "FOCUS"))
     b.next:Hide()
+    b.badge = Theme.FontString(b, "GameFontNormalSmall")
+    b.badge:SetPoint("RIGHT", border, "RIGHT", -1, 0)
 
     if opts.list then
         b.nameText = Theme.FontString(b, "GameFontHighlight")

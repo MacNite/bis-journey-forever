@@ -67,6 +67,7 @@ local CHAR_DEFAULTS = {
     phase = "PRERAID",
     talentGroupBuilds = {}, -- [talentGroupIndex] = buildKey (dual spec link)
     owned = {}, -- [itemId] = "EQUIPPED" | "BAGS" | "BANK" (last scan)
+    equipped = {}, -- [inventorySlotId] = itemId (last scan, for alt views)
     manual = {}, -- [itemId] = true (marked obtained) | false (marked not obtained)
     pinned = {}, -- ordered list of goal ids (see Planner)
     routeDone = {}, -- [routeStepKey] = true (manual TASK steps)

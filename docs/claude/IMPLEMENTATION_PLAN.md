@@ -161,10 +161,11 @@ Acceptance: minimap button / compartment / `/bis` / key binding open the window;
 Acceptance: fresh character → onboarding appears (not in combat/instance), defaults correct, selections persist; dual-spec swap switches the active build.
 
 ### M4 – Inventory, progress, paperdoll, item detail
-- [ ] `Logic/Inventory.lua`, `Logic/Professions.lua`, `Logic/Reputation.lua`, `Logic/Currency.lua` + specs.
-- [ ] `Logic/Progress.lua` (paired slots, covered, value-weighted percent, WhoNeeds) + specs.
-- [ ] `UI/Views/Paperdoll.lua` (slot rows, statuses, pending entries, model toggle, slot panel).
-- [ ] `UI/Views/ItemDetail.lua` (sources, requirements, effort placeholder until M6, actions: mark obtained, link, dressing room).
+*Done 2026-12-09.* Bank contents persist between visits; manual marks win over scans; slots without list entries do not count; the slot panel and the item detail share one overlay (context DETAIL).
+- [x] `Logic/Inventory.lua`, `Logic/Professions.lua`, `Logic/Reputation.lua`, `Logic/Currency.lua` + specs.
+- [x] `Logic/Progress.lua` (paired slots, covered, value-weighted percent, WhoNeeds) + specs.
+- [x] `UI/Views/Paperdoll.lua` (slot rows, statuses, pending entries, model toggle, slot panel).
+- [x] `UI/Views/ItemDetail.lua` (sources, requirements, effort placeholder until M6, actions: mark obtained, link, dressing room).
 Acceptance: equipping/bagging/banking a list item updates statuses within 1 s; manual toggle works and wins over scans; percent matches spec examples in tests.
 
 ### M5 – Loot browser

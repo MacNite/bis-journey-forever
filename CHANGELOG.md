@@ -6,6 +6,17 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M4 – inventory, progress, paperdoll, item detail:** `Logic/Inventory.lua` (equipped/bags/bank scan,
+  bank remembered between visits, manual obtained marks that win over scans, combat-queued and throttled
+  scans, counts for reagents, "where else" across characters), `Logic/Professions.lua`,
+  `Logic/Reputation.lua`, `Logic/Currency.lua`, `Logic/Progress.lua` (paired FINGER/TRINKET targets,
+  "covered" by a later-phase item, two-hander fills OFF_HAND, value-weighted percent, WhoNeeds across
+  characters) with specs; `UI/Format.lua` (source, cost, requirement texts); Paperdoll view (slot rows with
+  equipped item → entries in rank order, status overlays, "next" marker, "n builds" badge, pending entries
+  greyed and hideable, model with "BiS list / my gear" toggle, header "BiS x/y · % · n pending"); item
+  detail overlay (used by, sources with requirement status, reagents have/need, actions: pin, mark
+  obtained, link, dressing room, waypoint/loot browser/custom list when available) and slot panel.
+  *In game:* equipping or bagging a list item updates its tick within ~1 s; right-click toggles obtained.
 - **M3 – builds & onboarding:** `Logic/Builds.lua` (extends resolution, rank sorting, default values
   BIS 100 / ALT 90-85-… / EASY 75-70-…, selection per character, active build, phase, default detection by
   spec id → talent tab → none, dual-spec auto switch, usage index) with specs; onboarding wizard (welcome,
