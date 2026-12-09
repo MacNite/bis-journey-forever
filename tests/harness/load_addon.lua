@@ -30,7 +30,12 @@ local function loadLua(path, addonName, ns, loaded)
     loaded[#loaded + 1] = path
 end
 
+local skipFn
+
 local function loadEntry(path, addonName, ns, loaded)
+    if skipFn and skipFn(path) then
+        return
+    end
     if path:match("%.lua$") then
         loadLua(path, addonName, ns, loaded)
     elseif path:match("%.xml$") then
@@ -49,7 +54,9 @@ function loadXml(path, addonName, ns, loaded)
     end
 end
 
-function LoadAddon(folder, addonName)
+--- opts.skip(path) → true to skip a file (e.g. generated data when tests swap in fixtures).
+function LoadAddon(folder, addonName, opts)
+    skipFn = opts and opts.skip or nil
     local ns = {}
     local loaded = {}
     local toc = readFile(folder .. "/" .. addonName .. ".toc")

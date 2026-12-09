@@ -119,18 +119,21 @@ class Library:
     build_files: dict[str, str] = field(default_factory=dict)  # build key -> data-relative path
 
 
-def collect_files() -> list[Path]:
+def collect_files(data_dir: Path | None = None) -> list[Path]:
+    data_dir = DATA if data_dir is None else data_dir
     patterns = ["meta/*.json", "world/*.json", "items/*.json", "routes/*.json", "builds/*/*.json"]
     out: list[Path] = []
     for pat in patterns:
-        out.extend(sorted(DATA.glob(pat)))
+        out.extend(sorted(data_dir.glob(pat)))
     return out
 
 
-def load_library(diag: Diagnostics) -> Library:
+def load_library(diag: Diagnostics, data_dir: Path | None = None) -> Library:
+    """Load every data file. ``data_dir`` defaults to ``DATA`` (used by import_bundle.py for temp copies)."""
+    data_dir = DATA if data_dir is None else data_dir
     lib = Library()
-    for path in collect_files():
-        key = str(path.relative_to(DATA)).replace("\\", "/")
+    for path in collect_files(data_dir):
+        key = str(path.relative_to(data_dir)).replace("\\", "/")
         doc = load_json(path, diag)
         if doc is not None:
             lib.files[key] = doc
@@ -178,7 +181,7 @@ def index_records(lib: Library, diag: Diagnostics) -> None:
 # --------------------------------------------------------------------------- #
 # Schema validation
 # --------------------------------------------------------------------------- #
-def schema_validate(lib: Library, diag: Diagnostics, strict: bool) -> None:
+def schema_validate(lib: Library, diag: Diagnostics, strict: bool, schema_dir: Path | None = None) -> None:
     try:
         from jsonschema import Draft202012Validator
         from referencing import Registry, Resource
@@ -193,7 +196,7 @@ def schema_validate(lib: Library, diag: Diagnostics, strict: bool) -> None:
 
     resources = []
     schemas: dict[str, Any] = {}
-    for path in sorted(SCHEMA_DIR.glob("*.schema.json")):
+    for path in sorted((SCHEMA_DIR if schema_dir is None else schema_dir).glob("*.schema.json")):
         with path.open(encoding="utf-8") as fh:
             schema = json.load(fh)
         schemas[path.name] = schema

@@ -1,0 +1,87 @@
+{
+  "$schema": "../../data/schema/bundle.schema.json",
+  "bundleVersion": 1,
+  "scope": { "kind": "BUILDS", "class": "SHAMAN", "phases": ["PRERAID"] },
+  "generatedAt": "2026-12-09",
+  "generator": "TEST FIXTURE – all IDs (900001+) and keys (FAKE_*) are fake, never import into the real library",
+  "builds": [
+    {
+      "key": "SHAMAN_FAKE_TOTEMIC",
+      "class": "SHAMAN",
+      "name": { "enUS": "Fake Totemic", "deDE": "Falscher Totemiker" },
+      "role": "HEALER",
+      "status": "DRAFT",
+      "talentTab": null,
+      "statPriority": ["HEALING_POWER", "MP5"],
+      "phases": {
+        "PRERAID": {
+          "slots": {
+            "HEAD": [ { "item": 900001, "rank": "BIS" } ],
+            "FINGER": [ { "item": 900003, "rank": "BIS" } ],
+            "RANGED": [ { "item": 900002, "rank": "BIS", "listedBy": ["fake-guide"] } ]
+          },
+          "pending": [
+            { "slot": "HANDS", "rank": "BIS", "name": { "enUS": "Fake Gloves of Testing" },
+              "sourceText": { "enUS": "FAKE_INSTANCE – Fake Boss" } }
+          ]
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 900001,
+      "name": { "enUS": "Fake Helm of Testing", "deDE": "Falscher Helm des Testens" },
+      "equipLoc": "INVTYPE_HEAD",
+      "quality": "RARE",
+      "armorType": "MAIL",
+      "sources": [ { "type": "drop", "instance": "FAKE_INSTANCE", "boss": "FAKE_BOSS" } ],
+      "verified": false
+    },
+    {
+      "id": 900002,
+      "name": { "enUS": "Fake Totem of Testing" },
+      "equipLoc": "INVTYPE_RELIC",
+      "classes": ["SHAMAN"],
+      "sources": [ { "type": "vendor", "npc": "FAKE_VENDOR", "cost": [ { "currency": "FAKE_TOKEN", "amount": 5 } ] } ],
+      "verified": false
+    },
+    {
+      "id": 900003,
+      "name": { "enUS": "Fake Band of Testing" },
+      "equipLoc": "INVTYPE_FINGER",
+      "sources": [ { "type": "quest", "quest": "FAKE_QUEST" } ],
+      "verified": false
+    }
+  ],
+  "quests": [
+    { "key": "FAKE_QUEST", "questId": null, "name": { "enUS": "Fake Quest" }, "giver": "FAKE_VENDOR", "verified": false }
+  ],
+  "npcs": [
+    { "key": "FAKE_VENDOR", "npcId": null, "name": { "enUS": "Fake Vendor" }, "kind": "VENDOR", "verified": false }
+  ],
+  "instances": [
+    {
+      "key": "FAKE_INSTANCE",
+      "instanceId": null,
+      "type": "DUNGEON",
+      "size": 5,
+      "name": { "enUS": "Fake Instance" },
+      "bosses": [ { "key": "FAKE_BOSS", "name": { "enUS": "Fake Boss" }, "order": 10, "encounterId": null } ]
+    }
+  ],
+  "factions": [
+    { "key": "FAKE_FACTION", "factionId": null, "name": { "enUS": "Fake Faction" }, "verified": false }
+  ],
+  "currencies": [
+    { "key": "FAKE_TOKEN", "kind": "ITEM", "currencyId": null, "itemId": null, "name": { "enUS": "Fake Token" }, "verified": false }
+  ],
+  "unresolved": [
+    { "kind": "ITEM", "name": { "enUS": "Fake Gloves of Testing" }, "context": "SHAMAN_FAKE_TOTEMIC / PRERAID / HANDS / BIS",
+      "reason": "Fixture: no item ID on purpose." }
+  ],
+  "conflicts": [
+    { "context": "SHAMAN_FAKE_TOTEMIC / PRERAID / HEAD", "options": ["Fake Helm of Testing", "Fake Hood"],
+      "chosen": "Fake Helm of Testing", "reason": "Fixture conflict." }
+  ]
+}

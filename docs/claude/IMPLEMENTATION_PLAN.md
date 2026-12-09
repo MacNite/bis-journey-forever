@@ -130,12 +130,16 @@ Acceptance: addon listed as up to date; `/bis` prints the status line; findings 
 *(M1–M2 can start before M0 is done; revisit Compat after M0.)*
 
 ### M1 – Data tooling, DataAPI, Compat, ItemCache
-- [ ] `tools/import_bundle.py` (see §5): validate a research bundle against `data/schema/bundle.schema.json`, merge into `data/`, write a review report, run the generator, roll back on failure. Pytest coverage.
-- [ ] `build_data.py`: keep as is, extend only if needed (e.g. emit `pending` per phase – already included).
-- [ ] `Data/DataAPI.lua` complete per `SPEC_LOGIC.md` §1 incl. indexes and `BJ_DATA_INDEXED`.
-- [ ] `Core/Compat.lua` complete per §2 with busted specs for both API shapes.
-- [ ] `Core/ItemCache.lua` per §14 incl. invalid-ID detection.
-- [ ] Set up busted: `tests/spec/helpers.lua` (loads mock + addon, swaps in fixtures), `tests/fixtures/data_small.lua`.
+*Done 2026-12-09.* Importer notes: conflicts keep the existing value (or the bundle's with
+`--prefer-bundle`), are listed in the report and do not abort; new items go to
+`data/items/<scope class>.json` (else `items.json`); `verified` is OR-ed; a bundle phase only replaces
+`slots` when it contains `slots`. `build_data.py` gained optional `data_dir`/`schema_dir` parameters.
+- [x] `tools/import_bundle.py` (see §5): validate a research bundle against `data/schema/bundle.schema.json`, merge into `data/`, write a review report, run the generator, roll back on failure. Pytest coverage.
+- [x] `build_data.py`: keep as is, extend only if needed (e.g. emit `pending` per phase – already included).
+- [x] `Data/DataAPI.lua` complete per `SPEC_LOGIC.md` §1 incl. indexes and `BJ_DATA_INDEXED`.
+- [x] `Core/Compat.lua` complete per §2 with busted specs for both API shapes.
+- [x] `Core/ItemCache.lua` per §14 incl. invalid-ID detection.
+- [x] Set up busted: `tests/spec/helpers.lua` (loads mock + addon, swaps in fixtures), `tests/fixtures/data_small.lua`.
 Acceptance: `busted tests/spec` green; importing `data/inbox/example.json` (create a small fake bundle in `tests/fixtures/`) works in a temp copy; DataAPI answers all functions for the seed data.
 
 ### M2 – Libraries, UI shell, widgets, focus core, minimap, settings

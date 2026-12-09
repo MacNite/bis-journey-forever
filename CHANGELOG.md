@@ -6,6 +6,15 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M1 – data tooling & core:** `tools/import_bundle.py` (validate research bundle, merge into a temp copy of
+  `data/`, re-validate, apply + regenerate, Markdown report, `--dry-run`, `--prefer-bundle`) with pytest
+  coverage; complete `Core/Compat.lua` (items, equipment slots, containers, talents in both API shapes,
+  professions, reputation, currency, quests, instances, saved instances, waypoints, weekly reset, tooltip
+  post-calls, settings, gamepad, timers – all secret-safe and tolerant of missing APIs); `Data/DataAPI.lua`
+  with all indexes and `BJ_DATA_INDEXED`; `Core/ItemCache.lua` (batched async loading, coalesced
+  `BJ_ITEMS_LOADED`, invalid item ID detection); busted setup with fixture library
+  (`tests/fixtures/data_small.lua`), richer WoW API mock (frames, timers, secret values) and specs.
+  *In game:* `/bis version` still prints the status line; no visible change yet.
 - Repository skeleton for the WoW Forever addon **BiS Journey** (interface 16001): TOC, key bindings,
   Addon Compartment entry points, `/bis` status command, module lifecycle, event/message bus,
   account-wide SavedVariables with migrations, enUS/deDE locales, documented stub modules for all features.
