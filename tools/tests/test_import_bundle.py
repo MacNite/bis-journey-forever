@@ -339,3 +339,27 @@ def test_generic_merge_never_mutates_inputs():
     out = ib.merge_value(old, new, "t", ib.MergeLog(), prefer=False)
     assert out == {"a": {"enUS": "x", "deDE": "y"}, "l": [1, 2], "verified": True}
     assert old == old_c and new == new_c
+
+
+def test_failure_while_writing_generated_lua_restores_both_trees(sandbox, tmp_path, monkeypatch, capsys):
+    assert ib.main([str(FIXTURE), "--report", str(tmp_path / "first.md")]) == 0
+    out = tmp_path / "out"
+    data_before, out_before = snapshot(sandbox), snapshot(out)
+    assert out_before
+
+    def failing_write(rendered):
+        # behave like write_outputs part-way: drop one existing file, rewrite another, add a new one, fail
+        files = sorted(p for p in out.rglob("*.lua"))
+        files[0].unlink()
+        files[1].write_text("-- half written", encoding="utf-8")
+        (out / "Extra").mkdir()
+        (out / "Extra" / "New.lua").write_text("-- new", encoding="utf-8")
+        raise OSError("disk full (injected)")
+
+    monkeypatch.setattr(bd, "write_outputs", failing_write)
+    item = {"id": 900041, "name": {"enUS": "Fake Second Item"}, "sources": [{"type": "other", "text": {"enUS": "Fake"}}]}
+    assert ib.main([str(write_bundle(tmp_path, bundle_of(items=[item]))), "--report", str(tmp_path / "r.md")]) == 1
+    assert "disk full (injected)" in capsys.readouterr().out
+    assert snapshot(sandbox) == data_before
+    assert snapshot(out) == out_before
+    assert not (out / "Extra").exists()
