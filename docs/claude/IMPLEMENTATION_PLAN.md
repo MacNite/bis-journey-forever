@@ -209,6 +209,26 @@ Acceptance: entering BRD/Strat/Scholo shows the instance summary once; after eac
 - [ ] README feature list + screenshots placeholder, CHANGELOG, version bump – **done**; tag `v1.0.0` – **open: maintainer tags after the in-game checks**.
 Acceptance: all Part A requirements demonstrably met; no Lua errors in a 1-hour play session (BugSack/BugGrabber); release zip installs by unzip only.
 
+### Audit follow-up (2026-12-09)
+Fixes for the code audit in `docs/code-audit.md` (regression specs in `tests/spec/audit_fixes_spec.lua`).
+- [x] Custom-list items are tracked by the inventory scan (rebuilt on every custom-list change / import).
+- [x] Effort picks only sources the character's faction can use; other-faction-only items are marked, tier 5.
+- [x] One physical item fills at most one progress target (ring in two phases no longer counts twice).
+- [x] Bank snapshot kept independently of bag copies; stack-count changes are inventory changes; Forever
+      character bank tabs via `C_Bank` / `Enum.BagIndex.CharacterBankTab_*`, reagent bag scanned.
+- [x] Release workflow: tag via environment variable + full format check; LICENSE in release and preview zip;
+      automatic minor release after a merged pull request (`auto-release.yml`).
+- [x] `PLAYER_LEVEL_UP` updates the level snapshot (weekly unlocks, effort, Journey); "Reach level 60" step.
+- [x] Popup settings honoured after kills and when a queued popup is delivered.
+- [x] Import: pins need their type's field, sections limited to the declared kind, broken saved pins dropped.
+- [x] Importer restores `data/` *and* `BisJourney/Data/Generated/` when writing the generated Lua fails.
+- [x] Client safety: `IsSecret` predicate first / failure = secret, `canaccesstable` guard in the tooltip
+      processor, unknown events skipped (`LEARNED_SPELL_IN_SKILL_LINE`), talent tabs via `C_SpecializationInfo`.
+- [x] EASY loot drops highlighted silently under the default cutoff; selector + popup-list focus targets 32 px.
+- [ ] *In game:* bank tabs, `C_SpecializationInfo` talent points, `LEARNED_SPELL_IN_SKILL_LINE` (checklist §5).
+- [ ] Other focus targets below 32 px (toast buttons 22–24 px, several 26–30 px buttons) – needs a layout pass in game.
+- [ ] Data gaps from the audit (raid-phase ranks, NPC / entrance coordinates, encounter IDs) – research, not code.
+
 ---
 
 ## 5. `tools/import_bundle.py` specification (M1)
@@ -246,10 +266,15 @@ python tools/import_bundle.py data/inbox/shaman.json [--dry-run] [--prefer-bundl
 ## 6. Releases
 
 * `CHANGELOG.md` → move "Unreleased" to the new version.
-* Tag `vX.Y.Z` (pre-release `vX.Y.Z-beta.N`) and push the tag: `.github/workflows/release.yml` validates,
-  stamps the version into the TOC and publishes `BisJourney-vX.Y.Z.zip` (single top folder `BisJourney/`).
+* **Automatic minor releases (maintainer decision 2026-12-09):** every pull request merged into `main`
+  triggers `.github/workflows/auto-release.yml`, which tags the merge commit with the next minor version
+  (first `v0.1.0`, then `v0.2.0`, …) and calls `release.yml`. Label a pull request `no-release` to skip it.
+  Move "Unreleased" in `CHANGELOG.md` to the new version as part of the pull request.
+* Manual releases (patch / major / pre-release): tag `vX.Y.Z` (pre-release `vX.Y.Z-beta.N`) and push the tag:
+  `.github/workflows/release.yml` validates the tag format, stamps the version into the TOC and publishes
+  `BisJourney-vX.Y.Z.zip` (single top folder `BisJourney/`, including the GPL-3.0 `LICENSE`).
 * Every push to `main` also builds a preview zip artifact in CI (`package-preview` job).
-* Only tag when the maintainer asks for a release.
+* Do not push tags by hand unless the maintainer asks for a release.
 
 ## 7. Definition of done (v1.0)
 

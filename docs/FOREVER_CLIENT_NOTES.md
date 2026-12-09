@@ -105,6 +105,9 @@ Run these in the WoW Forever client and record the results in this file (section
 /dump C_AddOns ~= nil, C_Item ~= nil, C_Container ~= nil, C_Reputation ~= nil, C_CurrencyInfo ~= nil
 /dump TooltipDataProcessor ~= nil, Settings ~= nil, MenuUtil ~= nil
 /dump GetTalentTabInfo ~= nil, GetSpecialization ~= nil, GetActiveTalentGroup ~= nil
+/dump C_SpecializationInfo.GetSpecializationInfo(1)   -- 7th value = points spent in tab 1
+/dump C_Bank.FetchPurchasedBankTabIDs(Enum.BankType.Character), Enum.BagIndex.CharacterBankTab_1
+                                                   -- at the bank: put a list item in the highest tab, close, /bis
 /dump GetProfessions ~= nil, GetSkillLineInfo ~= nil
 /dump INVSLOT_RANGED, GetInventoryItemID("player", 18)   -- relic/totem slot
 /dump GetInstanceInfo()                            -- inside BRD/Strat/...: note the 8th value (instanceID)
