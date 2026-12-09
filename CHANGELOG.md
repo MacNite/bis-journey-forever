@@ -6,6 +6,13 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M3 – builds & onboarding:** `Logic/Builds.lua` (extends resolution, rank sorting, default values
+  BIS 100 / ALT 90-85-… / EASY 75-70-…, selection per character, active build, phase, default detection by
+  spec id → talent tab → none, dual-spec auto switch, usage index) with specs; onboarding wizard (welcome,
+  builds with role and "matches your talents" badges, dual-spec links, phase, preferences, controller step
+  with `/bis` macro creation), shown ~5 s after first login and postponed in combat/instances; header
+  build/phase selectors. *In game:* a new character gets the wizard after login; finishing it opens the window
+  with the chosen build; switching talent groups switches the active build.
 - **M2 – UI shell:** main window (header with build/phase selectors and progress bar, tab bar, hint bar,
   movable, scale 70–140 %, ESC/B close, remembered tab/position), widgets (ItemButton, Selector + own popup
   list, Toggle, TabBar, ScrollList, ScrollPanel, ProgressBar, HintBar, confirmation dialog), FocusManager

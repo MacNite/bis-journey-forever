@@ -154,9 +154,10 @@ button + runtime LDB/LibDBIcon. ScrollList is an own pooled list (no ScrollBox/F
 Acceptance: minimap button / compartment / `/bis` / key binding open the window; tabs switch with mouse and LB/RB (or arrow keys in dev mode); settings persist across `/reload`.
 
 ### M3 – Builds & onboarding
-- [ ] `Logic/Builds.lua` (resolution, default values, selection, phase, default detection, dual-spec link) + specs.
-- [ ] `UI/Onboarding.lua` wizard per SPEC_UI §8 (class fixed to player class, builds pre-checked, multi-select, dual spec, phase, preferences, macro offer).
-- [ ] Header build/phase selectors in MainFrame.
+*Done 2026-12-09.* Active build after onboarding = build linked to the current talent group, else the detected one.
+- [x] `Logic/Builds.lua` (resolution, default values, selection, phase, default detection, dual-spec link) + specs.
+- [x] `UI/Onboarding.lua` wizard per SPEC_UI §8 (class fixed to player class, builds pre-checked, multi-select, dual spec, phase, preferences, macro offer).
+- [x] Header build/phase selectors in MainFrame.
 Acceptance: fresh character → onboarding appears (not in combat/instance), defaults correct, selections persist; dual-spec swap switches the active build.
 
 ### M4 – Inventory, progress, paperdoll, item detail

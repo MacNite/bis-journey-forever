@@ -34,7 +34,7 @@ describe("ItemCache", function()
         local ids = {}
         for i = 1, 120 do ids[i] = 900100 + i end
         IC:Request(ids)
-        WoWMock.timers[1].fn() -- first pump only
+        WoWMock.RunTimers(1) -- first pump only
         assert.equal(50, requested)
         WoWMock.RunTimers()
         assert.equal(120, requested)
