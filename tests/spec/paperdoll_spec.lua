@@ -33,7 +33,10 @@ describe("Paperdoll view and item detail", function()
 
     it("marks the recommended next entry and updates status after obtaining", function()
         local head = view().rows.HEAD
-        assert.is_true(head.entries[1].info.isNext)
+        -- best value per effort: ALT gold vendor hood (90 / tier 1) beats the BiS dungeon drop (100 / tier 3)
+        assert.equal(900004, head.entries[2].itemId)
+        assert.is_true(head.entries[2].info.isNext)
+        assert.is_false(head.entries[1].info.isNext)
         ns.Inventory:SetManual(900001, true)
         WoWMock.Advance(0.6)
         assert.equal("OWNED", head.entries[1].info.status)

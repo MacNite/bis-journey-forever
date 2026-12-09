@@ -6,6 +6,16 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M6 – effort, planner, routes, journey:** `Logic/Effort.lua` (hybrid model: base tier per source,
+  drop-chance / rare / summoned / reputation / prerequisite / level modifiers, curated override, reasons,
+  expected runs), `Logic/Planner.lua` (weighted candidates over all selected builds, activities per
+  instance wing / quest / zone / vendor / craft / reputation / AH, probability-weighted score, pinned goals
+  with limit and reordering, route tie-breaker, easy wins, broker text), `Logic/Routes.lua` (shared route
+  expansion with cycle protection, detection for level/quest/instance/reputation/profession/currency/item,
+  manual ticks both ways, progress) with specs; Journey tab (next-step card with pin / loot browser /
+  waypoint / mark done, up next, easy wins, pinned goals with up/down, preparation, progress per build, route
+  checklist with collapsible shared routes); `/bis next` prints the next step. *In game:* `/bis next` names
+  a dungeon or quest; obtaining its items changes the recommendation.
 - **M5 – loot browser:** three columns (Dungeons, Raids, Quests by zone, Crafting, Reputation, Vendors,
   World/AH, Custom → instances with wings and bosses in kill order, quests, professions with your skill,
   factions with your standing, vendors → items), "n for you · n for alts" counters, relevance subtitles

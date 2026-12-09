@@ -29,6 +29,12 @@ function ns:Toggle()
 end
 
 function ns:ShowNextStep()
+    local step = self.Planner and self.Planner:GetNextSteps(1)[1]
+    if step then
+        self:Print(L["NEXT_STEP_CHAT"]:format(step.title, step.subtitle or ""))
+    else
+        self:Print(L["NEXT_STEP_NONE"])
+    end
     self.UI:ShowNextStep()
 end
 

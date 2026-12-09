@@ -526,6 +526,22 @@ end
 -- Quests
 -- ---------------------------------------------------------------------------
 
+--- Is the spell (e.g. a craft spell) known by the player? nil when it cannot be determined.
+function Compat.IsSpellKnown(spellId)
+    if type(spellId) ~= "number" then
+        return nil
+    end
+    local fn = G.IsPlayerSpell or G.IsSpellKnown
+    if type(fn) ~= "function" then
+        return nil
+    end
+    local known = try(fn, spellId)
+    if known == nil then
+        return nil
+    end
+    return known == true
+end
+
 function Compat.IsQuestCompleted(questId)
     if type(questId) ~= "number" then
         return nil

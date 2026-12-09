@@ -174,11 +174,12 @@ Acceptance: equipping/bagging/banking a list item updates statuses within 1 s; m
 Acceptance: every source type of the seed data is browsable; relevance badges correct for active build and alts; fully controller-navigable.
 
 ### M6 – Effort, planner, routes, journey
-- [ ] `Logic/Effort.lua` (hybrid model, reasons, expected runs) + specs for every rule.
-- [ ] `Logic/Planner.lua` (candidates, activities, scoring, pinned, tie-breakers, easy wins, broker text) + specs.
-- [ ] `Logic/Routes.lua` (expansion, detection, manual ticks) + specs.
-- [ ] `UI/Views/Journey.lua` (next-step card, up next, easy wins, pinned goals, route checklist, preparation).
-- [ ] `/bis next`, key binding "Show next step", LDB text use the Planner.
+*Done 2026-12-09.* Unknown drop chance / standing / quest id never raises effort. Recipe known = craft spell known (if spellId) or recipe item owned; otherwise a recipe with drop/vendor sources counts with its own effort. Planner ≈1 ms warm, ≈9 ms cold (incl. progress/effort) for a 2-build character; `/bis next` prints the step and opens the Journey tab.
+- [x] `Logic/Effort.lua` (hybrid model, reasons, expected runs) + specs for every rule.
+- [x] `Logic/Planner.lua` (candidates, activities, scoring, pinned, tie-breakers, easy wins, broker text) + specs.
+- [x] `Logic/Routes.lua` (expansion, detection, manual ticks) + specs.
+- [x] `UI/Views/Journey.lua` (next-step card, up next, easy wins, pinned goals, route checklist, preparation).
+- [x] `/bis next`, key binding "Show next step", LDB text use the Planner.
 Acceptance: next step changes when an item is obtained; pinned goals come first; easy wins only effort ≤ 2; route steps auto-complete where detectable.
 
 ### M7 – Tracker & weekly

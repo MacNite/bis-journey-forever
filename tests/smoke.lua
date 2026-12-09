@@ -57,6 +57,22 @@ for _, slot in ipairs(ns.Compat.SLOT_ORDER) do
 end
 ns.UI:CloseDetail(true)
 check(detailCount > 800, "item detail rendered for all items")
+-- Planner, routes and journey for every build of the real library (timing: typical < 5 ms per plan)
+local worst = 0
+ns.UI:Show("JOURNEY")
+for key in pairs(ns.DataAPI:GetAllBuilds()) do
+    ns.Builds:SetActive(key)
+    ns.Planner:Invalidate()
+    local t0 = os.clock()
+    ns.Planner:GetNextSteps(6)
+    worst = math.max(worst, os.clock() - t0)
+    ns.Routes:GetProgress(key)
+    ns.Planner:GetBrokerText()
+    WoWMock.Advance(0.2)
+end
+io.write(("planner worst case: %.1f ms (all builds selected)\n"):format(worst * 1000))
+SlashCmdList.BISJOURNEY("next")
+
 -- Loot browser: every category and source with the real library, relevant and unfiltered
 local loot = ns.UI:GetView("LOOT")
 ns.UI:Show("LOOT")
