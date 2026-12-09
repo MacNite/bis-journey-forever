@@ -10,6 +10,7 @@ sources, better BiS picks) and in-game test reports.
 2. Use **Wowhead Forever** (`https://www.wowhead.com/forever/de` / `/forever`) as the reference for IDs and
    names; add the URL to `refs`. Set `"verified": true` only if you checked the record yourself.
 3. Never guess IDs – leave `null` or use the build's `pending` list.
+   `python tools/verify_wowhead.py report` shows what Wowhead Forever's tooltips confirm or contradict.
 4. Run `python tools/build_data.py` (requires `pip install jsonschema`) and commit the JSON **and** the
    regenerated `BisJourney/Data/Generated/` files.
 5. Open a pull request describing the source of the change. CI validates schema and references.

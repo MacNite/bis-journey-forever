@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/shaman/enhancement.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 37ee6eb4c547
+-- Data version: 2569c9f2204e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

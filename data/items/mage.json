@@ -5,7 +5,7 @@
       "id": 944,
       "name": {
         "enUS": "Elemental Mage Staff",
-        "deDE": "[Elemental Mage Staff]"
+        "deDE": "Stab des Elementarmagiers"
       },
       "verified": false,
       "refs": [
@@ -205,7 +205,7 @@
         "enUS": "Wildvine",
         "deDE": "Wildranke"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=8153/wildranke",
         "https://nether.wowhead.com/forever/de/tooltip/item/8153",
@@ -379,7 +379,7 @@
         "enUS": "Heart of the Wild",
         "deDE": "Herz der Wildnis"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=10286/herz-der-wildnis",
         "https://nether.wowhead.com/forever/de/tooltip/item/10286",
@@ -397,9 +397,9 @@
       "id": 11748,
       "name": {
         "enUS": "Pyric Caduceus",
-        "deDE": "[Pyric Caduceus]"
+        "deDE": "Pyrischer Merkurstab"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11748/pyric-caduceus",
         "https://www.wowhead.com/forever/de/item=11748/pyric-caduceus",
@@ -427,9 +427,9 @@
       "id": 11782,
       "name": {
         "enUS": "Boreal Mantle",
-        "deDE": "[Boreal Mantle]"
+        "deDE": "Borealis-Mantel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11782/boreal-mantle",
         "https://www.wowhead.com/forever/de/item=11782/boreal-mantle",
@@ -457,7 +457,7 @@
       "id": 11962,
       "name": {
         "enUS": "Manacle Cuffs",
-        "deDE": "[Manacle Cuffs]"
+        "deDE": "Handfessel-Manschetten"
       },
       "verified": false,
       "refs": [
@@ -982,9 +982,9 @@
       "id": 13314,
       "name": {
         "enUS": "Alanna's Embrace",
-        "deDE": "[Alanna's Embrace]"
+        "deDE": "Alannas Umarmung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13314/alannas-embrace",
         "https://www.wowhead.com/forever/de/item=13314/alannas-embrace",
@@ -1012,7 +1012,7 @@
       "id": 13369,
       "name": {
         "enUS": "Fire Striders",
-        "deDE": "[Fire Striders]"
+        "deDE": "Feuerschreiter"
       },
       "verified": false,
       "refs": [
@@ -1336,7 +1336,7 @@
       "id": 15421,
       "name": {
         "enUS": "Shroud of the Exile",
-        "deDE": "[Shroud of the Exile]"
+        "deDE": "Tuch der Verbannung"
       },
       "verified": false,
       "refs": [
@@ -1395,9 +1395,9 @@
       "id": 18307,
       "name": {
         "enUS": "Riptide Shoes",
-        "deDE": "[Riptide Shoes]"
+        "deDE": "Springflut-Schuhe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18307/riptide-shoes",
         "https://www.wowhead.com/forever/de/item=18307/riptide-shoes",
@@ -1497,7 +1497,7 @@
       "id": 18468,
       "name": {
         "enUS": "Royal Seal of Eldre'Thalas",
-        "deDE": "[Royal Seal of Eldre'Thalas]"
+        "deDE": "Königliches Siegel von Eldre'Thalas"
       },
       "verified": false,
       "refs": [
@@ -1529,7 +1529,7 @@
       "id": 18681,
       "name": {
         "enUS": "Burial Shawl",
-        "deDE": "[Burial Shawl]"
+        "deDE": "Begräbnisschal"
       },
       "verified": false,
       "refs": [
@@ -1759,7 +1759,7 @@
       "id": 20036,
       "name": {
         "enUS": "Fire Ruby",
-        "deDE": "[Fire Ruby]"
+        "deDE": "Feuerrubin"
       },
       "verified": false,
       "refs": [
@@ -1791,7 +1791,7 @@
       "id": 20037,
       "name": {
         "enUS": "Arcane Crystal Pendant",
-        "deDE": "[Arcane Crystal Pendant]"
+        "deDE": "Arkankristallanhänger"
       },
       "verified": false,
       "refs": [
@@ -1820,9 +1820,9 @@
       "id": 22268,
       "name": {
         "enUS": "Draconic Infused Emblem",
-        "deDE": "[Draconic Infused Emblem]"
+        "deDE": "Emblem der drachischen Macht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22268/draconic-infused-emblem",
         "https://www.wowhead.com/forever/de/item=22268/draconic-infused-emblem",
@@ -1850,7 +1850,7 @@
       "id": 22329,
       "name": {
         "enUS": "Scepter of Interminable Focus",
-        "deDE": "[Scepter of Interminable Focus]"
+        "deDE": "Szepter der grenzenlosen Konzentration"
       },
       "verified": false,
       "refs": [

@@ -9,6 +9,13 @@ Feature-complete for **v1.0.0** (all milestones M1–M10). The version comes fro
 `v1.0.0` tag is set by the maintainer after the in-game checks (M0 checklist, 1-hour play session).
 
 ### Added
+- **Data verification against Wowhead Forever** (report:
+  `docs/research/reports/2026-12-09-wowhead-verification.md`): `tools/verify_wowhead.py` checks the item
+  catalog and the boss/NPC/quest IDs against Wowhead Forever tooltips (cached, re-runnable, tested in
+  `tools/tests/test_verify_wowhead.py`). Result: 278 more items `verified: true` (714 / 851), 266 German
+  item names filled (placeholders 309 → 43), 81 boss `npcId`s and 4 NPC IDs filled, classic-era German
+  boss names replaced by the names the WoW Forever client uses (e.g. *Baron Rivendare*), Tidal Totem's
+  missing fields, a missing craft skill, 12 drop chances and three missing drop sources added.
 - **M10 – custom lists, export/import, polish:** `Logic/CustomLists.lua` (per build / phase / slot
   overrides: add with equip-location check, re-rank, remove, move within a rank, reset slot / build,
   `custom` marker, REPLACE mode for imports; applied inside `Builds:Resolve` so planner, progress, tooltips

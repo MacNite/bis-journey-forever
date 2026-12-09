@@ -113,7 +113,7 @@
       "id": 12553,
       "name": {
         "enUS": "Swiftwalker Boots",
-        "deDE": "[Swiftwalker Boots]"
+        "deDE": "Hurtigwandler-Stiefel"
       },
       "verified": false,
       "refs": [
@@ -149,9 +149,9 @@
       "id": 12587,
       "name": {
         "enUS": "Eye of Rend",
-        "deDE": "[Eye of Rend]"
+        "deDE": "Auge von Rend"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12587/eye-of-rend",
         "https://www.wowhead.com/forever/de/item=12587/eye-of-rend",
@@ -179,9 +179,9 @@
       "id": 12709,
       "name": {
         "enUS": "Pip's Skinner",
-        "deDE": "[Pip's Skinner]"
+        "deDE": "Pips Kürschner"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12709/pips-skinner",
         "https://www.wowhead.com/forever/de/item=12709/pips-skinner",
@@ -304,9 +304,9 @@
       "id": 12939,
       "name": {
         "enUS": "Dal'Rend's Tribal Guardian",
-        "deDE": "[Dal'Rend's Tribal Guardian]"
+        "deDE": "Dal'Rends Stammeswächter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12939/dalrends-tribal-guardian",
         "https://www.wowhead.com/forever/de/item=12939/dalrends-tribal-guardian",
@@ -634,9 +634,9 @@
       "id": 13368,
       "name": {
         "enUS": "Bonescraper",
-        "deDE": "[Bonescraper]"
+        "deDE": "Knochenkratzer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13368/bonescraper",
         "https://www.wowhead.com/forever/de/item=13368/bonescraper",
@@ -664,7 +664,7 @@
       "id": 14640,
       "name": {
         "enUS": "Cadaverous Gloves",
-        "deDE": "[Cadaverous Gloves]"
+        "deDE": "Leichenhafte Handschuhe"
       },
       "verified": false,
       "refs": [
@@ -1086,7 +1086,7 @@
       "id": 18680,
       "name": {
         "enUS": "Ancient Bone Bow",
-        "deDE": "[Ancient Bone Bow]"
+        "deDE": "Antiker Knochenbogen"
       },
       "verified": false,
       "refs": [
@@ -1146,7 +1146,7 @@
       "id": 18701,
       "name": {
         "enUS": "Innervating Band",
-        "deDE": "[Innervating Band]"
+        "deDE": "Stimulierendes Band"
       },
       "verified": false,
       "refs": [
@@ -1440,7 +1440,7 @@
       "id": 19984,
       "name": {
         "enUS": "Ebon Mask",
-        "deDE": "[Ebon Mask]"
+        "deDE": "Ebenholzmaske"
       },
       "verified": false,
       "refs": [
@@ -1498,7 +1498,7 @@
       "id": 22255,
       "name": {
         "enUS": "Magma Forged Band",
-        "deDE": "[Magma Forged Band]"
+        "deDE": "Magmageschmiedetes Band"
       },
       "verified": false,
       "refs": [
@@ -2626,8 +2626,8 @@
         {
           "type": "other",
           "text": {
-            "enUS": "Creature drop recorded in WoW Forever. The creature is unidentified.",
-            "deDE": "Kreaturenbeute in WoW Forever. Die Kreatur ist noch nicht identifiziert."
+            "enUS": "Drops from Gortek the Apprentice.",
+            "deDE": "Beute von Gortek der Lehrling."
           }
         }
       ]

@@ -7,7 +7,7 @@
         "enUS": "Elemental Earth",
         "deDE": "Elementarerde"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7067/elementarerde",
         "https://nether.wowhead.com/forever/de/tooltip/item/7067",
@@ -787,7 +787,7 @@
         "enUS": "Star Wood",
         "deDE": "Sternenholz"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=11291/sternenholz",
         "https://nether.wowhead.com/forever/de/tooltip/item/11291",
@@ -805,9 +805,9 @@
       "id": 11821,
       "name": {
         "enUS": "Warstrife Leggings",
-        "deDE": "[Warstrife Leggings]"
+        "deDE": "Kriegszwist-Gamaschen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11821/warstrife-leggings",
         "https://www.wowhead.com/forever/de/item=11821/warstrife-leggings",
@@ -835,9 +835,9 @@
       "id": 11823,
       "name": {
         "enUS": "Luminary Kilt",
-        "deDE": "[Luminary Kilt]"
+        "deDE": "Lumineszierender Kilt"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11823/luminary-kilt",
         "https://www.wowhead.com/forever/de/item=11823/luminary-kilt",
@@ -865,9 +865,9 @@
       "id": 11841,
       "name": {
         "enUS": "Senior Designer's Pantaloons",
-        "deDE": "[Senior Designer's Pantaloons]"
+        "deDE": "Pantalons des leitenden Designers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11841/senior-designers-pantaloons",
         "https://www.wowhead.com/forever/de/item=11841/senior-designers-pantaloons",
@@ -895,7 +895,7 @@
       "id": 12544,
       "name": {
         "enUS": "Thrall's Resolve",
-        "deDE": "[Thrall's Resolve]"
+        "deDE": "Thralls Entschlossenheit"
       },
       "verified": false,
       "refs": [
@@ -924,9 +924,9 @@
       "id": 13252,
       "name": {
         "enUS": "Cloudrunner Girdle",
-        "deDE": "[Cloudrunner Girdle]"
+        "deDE": "Wolkenläufer-Gurt"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13252/cloudrunner-girdle",
         "https://www.wowhead.com/forever/de/item=13252/cloudrunner-girdle",
@@ -954,7 +954,7 @@
       "id": 13358,
       "name": {
         "enUS": "Wyrmtongue Shoulders",
-        "deDE": "[Wyrmtongue Shoulders]"
+        "deDE": "Schulterstücke der Wyrmzunge"
       },
       "verified": false,
       "refs": [
@@ -997,9 +997,9 @@
       "id": 13378,
       "name": {
         "enUS": "Songbird Blouse",
-        "deDE": "[Songbird Blouse]"
+        "deDE": "Singvogelbluse"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13378/songbird-blouse",
         "https://www.wowhead.com/forever/de/item=13378/songbird-blouse",
@@ -1029,7 +1029,7 @@
         "enUS": "Runecloth",
         "deDE": "Runenstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14047/runenstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/14047",
@@ -1047,9 +1047,9 @@
       "id": 14539,
       "name": {
         "enUS": "Bone Ring Helm",
-        "deDE": "[Bone Ring Helm]"
+        "deDE": "Knochenringhelm"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=14539/bone-ring-helm",
         "https://www.wowhead.com/forever/de/item=14539/bone-ring-helm",
@@ -1077,7 +1077,7 @@
       "id": 14641,
       "name": {
         "enUS": "Cadaverous Walkers",
-        "deDE": "[Cadaverous Walkers]"
+        "deDE": "Leichenhafte Gänger"
       },
       "verified": false,
       "refs": [
@@ -1540,9 +1540,9 @@
       "id": 18315,
       "name": {
         "enUS": "Ring of Demonic Potency",
-        "deDE": "[Ring of Demonic Potency]"
+        "deDE": "Ring der dämonischen Kraft"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18315/ring-of-demonic-potency",
         "https://www.wowhead.com/forever/de/item=18315/ring-of-demonic-potency",
@@ -1570,9 +1570,9 @@
       "id": 18377,
       "name": {
         "enUS": "Quickdraw Gloves",
-        "deDE": "[Quickdraw Gloves]"
+        "deDE": "Schnellziehhandschuhe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18377/quickdraw-gloves",
         "https://www.wowhead.com/forever/de/item=18377/quickdraw-gloves",
@@ -1672,7 +1672,7 @@
       "id": 18420,
       "name": {
         "enUS": "Bonecrusher",
-        "deDE": "[Bonecrusher]"
+        "deDE": "Knochenzermalmer"
       },
       "verified": false,
       "refs": [
@@ -1778,9 +1778,9 @@
       "id": 18531,
       "name": {
         "enUS": "Unyielding Maul",
-        "deDE": "[Unyielding Maul]"
+        "deDE": "Unerschütterlicher Schlägel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18531/unyielding-maul",
         "https://www.wowhead.com/forever/de/item=18531/unyielding-maul",
@@ -1808,7 +1808,7 @@
       "id": 18700,
       "name": {
         "enUS": "Malefic Bracers",
-        "deDE": "[Malefic Bracers]"
+        "deDE": "Bösartige Armschienen"
       },
       "verified": false,
       "refs": [
@@ -1942,9 +1942,9 @@
       "id": 18716,
       "name": {
         "enUS": "Ash Covered Boots",
-        "deDE": "[Ash Covered Boots]"
+        "deDE": "Aschebedeckte Stiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18716/ash-covered-boots",
         "https://www.wowhead.com/forever/de/item=18716/ash-covered-boots",
@@ -1972,9 +1972,9 @@
       "id": 18726,
       "name": {
         "enUS": "Magistrate's Cuffs",
-        "deDE": "[Magistrate's Cuffs]"
+        "deDE": "Handschellen des Magistrats"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18726/magistrates-cuffs",
         "https://www.wowhead.com/forever/de/item=18726/magistrates-cuffs",
@@ -2111,9 +2111,9 @@
       "id": 22397,
       "name": {
         "enUS": "Idol of Ferocity",
-        "deDE": "[Idol of Ferocity]"
+        "deDE": "Götze der Wildheit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22397/idol-of-ferocity",
         "https://www.wowhead.com/forever/de/item=22397/idol-of-ferocity",
@@ -2144,9 +2144,9 @@
       "id": 22398,
       "name": {
         "enUS": "Idol of Rejuvenation",
-        "deDE": "[Idol of Rejuvenation]"
+        "deDE": "Götze der Verjüngung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22398/idol-of-rejuvenation",
         "https://www.wowhead.com/forever/de/item=22398/idol-of-rejuvenation",
@@ -2512,9 +2512,9 @@
       "id": 23198,
       "name": {
         "enUS": "Idol of Brutality",
-        "deDE": "[Idol of Brutality]"
+        "deDE": "Götze der Unmenschlichkeit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=23198/idol-of-brutality",
         "https://www.wowhead.com/forever/de/item=23198/idol-of-brutality",
@@ -6693,7 +6693,7 @@
         "enUS": "Queen Guard's Royal Seal",
         "deDE": "Königliches Siegel der Königinnengarde"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=284282/k-nigliches-siegel-der-k-niginnengarde",
         "https://nether.wowhead.com/forever/de/tooltip/item/284282",

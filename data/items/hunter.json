@@ -73,7 +73,7 @@
       "id": 9533,
       "name": {
         "enUS": "Masons Fraternity Ring",
-        "deDE": "[Masons Fraternity Ring]"
+        "deDE": "Masons Bruderschaftsring"
       },
       "verified": false,
       "refs": [
@@ -102,7 +102,7 @@
       "id": 10455,
       "name": {
         "enUS": "Chained Essence of Eranikus",
-        "deDE": "[Chained Essence of Eranikus]"
+        "deDE": "Angekettete Essenz des Eranikus"
       },
       "verified": false,
       "refs": [
@@ -133,7 +133,7 @@
         "enUS": "Black Diamond",
         "deDE": "Schwarzer Diamant"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=11754/schwarzer-diamant",
         "https://nether.wowhead.com/forever/de/tooltip/item/11754",
@@ -151,9 +151,9 @@
       "id": 12653,
       "name": {
         "enUS": "Riphook",
-        "deDE": "[Riphook]"
+        "deDE": "Zerfetzhaken"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12653/riphook",
         "https://www.wowhead.com/forever/de/item=12653/riphook",
@@ -697,9 +697,9 @@
       "id": 13213,
       "name": {
         "enUS": "Smolderweb's Eye",
-        "deDE": "[Smolderweb's Eye]"
+        "deDE": "Glimmernetz' Auge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13213/smolderwebs-eye",
         "https://www.wowhead.com/forever/de/item=13213/smolderwebs-eye",
@@ -727,7 +727,7 @@
       "id": 13963,
       "name": {
         "enUS": "Voone's Vice Grips",
-        "deDE": "[Voone's Vice Grips]"
+        "deDE": "Voones Zwingenhandschutz"
       },
       "verified": false,
       "refs": [
@@ -763,7 +763,7 @@
         "enUS": "Black Dragonscale",
         "deDE": "Schwarze Drachenschuppe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=15416/schwarze-drachenschuppe",
         "https://nether.wowhead.com/forever/de/tooltip/item/15416",
@@ -783,7 +783,7 @@
         "enUS": "Thorium Tube",
         "deDE": "Thoriumröhre"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=16000/thoriumr-hre",
         "https://nether.wowhead.com/forever/de/tooltip/item/16000",
@@ -978,9 +978,9 @@
       "id": 17754,
       "name": {
         "enUS": "Infernal Trickster Leggings",
-        "deDE": "[Infernal Trickster Leggings]"
+        "deDE": "Höllische Schwindlergamaschen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=17754/infernal-trickster-leggings",
         "https://www.wowhead.com/forever/de/item=17754/infernal-trickster-leggings",
@@ -1008,7 +1008,7 @@
       "id": 18296,
       "name": {
         "enUS": "Marksman Bands",
-        "deDE": "[Marksman Bands]"
+        "deDE": "Schützenbänder"
       },
       "verified": false,
       "refs": [
@@ -1080,9 +1080,9 @@
       "id": 18349,
       "name": {
         "enUS": "Gauntlets of Accuracy",
-        "deDE": "[Gauntlets of Accuracy]"
+        "deDE": "Stulpen der Zielgenauigkeit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18349/gauntlets-of-accuracy",
         "https://www.wowhead.com/forever/de/item=18349/gauntlets-of-accuracy",
@@ -1110,7 +1110,7 @@
       "id": 18368,
       "name": {
         "enUS": "Gordok's Gloves",
-        "deDE": "[Gordok's Gloves]"
+        "deDE": "Gordoks Handschuhe"
       },
       "verified": false,
       "refs": [
@@ -1144,9 +1144,9 @@
       "id": 18375,
       "name": {
         "enUS": "Bracers of the Eclipse",
-        "deDE": "[Bracers of the Eclipse]"
+        "deDE": "Armschienen der Sonnenfinsternis"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18375/bracers-of-the-eclipse",
         "https://www.wowhead.com/forever/de/item=18375/bracers-of-the-eclipse",
@@ -1174,9 +1174,9 @@
       "id": 18381,
       "name": {
         "enUS": "Evil Eye Pendant",
-        "deDE": "[Evil Eye Pendant]"
+        "deDE": "Anhänger des Bösen Blicks"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18381/evil-eye-pendant",
         "https://www.wowhead.com/forever/de/item=18381/evil-eye-pendant",
@@ -1204,9 +1204,9 @@
       "id": 18392,
       "name": {
         "enUS": "Distracting Dagger",
-        "deDE": "[Distracting Dagger]"
+        "deDE": "Ablenkender Dolch"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18392/distracting-dagger",
         "https://www.wowhead.com/forever/de/item=18392/distracting-dagger",
@@ -1234,9 +1234,9 @@
       "id": 18393,
       "name": {
         "enUS": "Warpwood Binding",
-        "deDE": "[Warpwood Binding]"
+        "deDE": "Wucherborkenbindungen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18393/warpwood-binding",
         "https://www.wowhead.com/forever/de/item=18393/warpwood-binding",
@@ -1264,7 +1264,7 @@
       "id": 18421,
       "name": {
         "enUS": "Backwood Helm",
-        "deDE": "[Backwood Helm]"
+        "deDE": "Hinterwaldhelm"
       },
       "verified": false,
       "refs": [
@@ -1378,9 +1378,9 @@
       "id": 18520,
       "name": {
         "enUS": "Barbarous Blade",
-        "deDE": "[Barbarous Blade]"
+        "deDE": "Barbarische Klinge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18520/barbarous-blade",
         "https://www.wowhead.com/forever/de/item=18520/barbarous-blade",
@@ -1408,9 +1408,9 @@
       "id": 18524,
       "name": {
         "enUS": "Leggings of Destruction",
-        "deDE": "[Leggings of Destruction]"
+        "deDE": "Beinlinge der Zerstörung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18524/leggings-of-destruction",
         "https://www.wowhead.com/forever/de/item=18524/leggings-of-destruction",
@@ -1438,9 +1438,9 @@
       "id": 18530,
       "name": {
         "enUS": "Ogre Forged Hauberk",
-        "deDE": "[Ogre Forged Hauberk]"
+        "deDE": "Ogergeschmiedete Halsberge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18530/ogre-forged-hauberk",
         "https://www.wowhead.com/forever/de/item=18530/ogre-forged-hauberk",
@@ -1468,9 +1468,9 @@
       "id": 18686,
       "name": {
         "enUS": "Bone Golem Shoulders",
-        "deDE": "[Bone Golem Shoulders]"
+        "deDE": "Knochige Golemschultern"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18686/bone-golem-shoulders",
         "https://www.wowhead.com/forever/de/item=18686/bone-golem-shoulders",
@@ -1498,9 +1498,9 @@
       "id": 18725,
       "name": {
         "enUS": "Peacemaker",
-        "deDE": "[Peacemaker]"
+        "deDE": "Friedensstifter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18725/peacemaker",
         "https://www.wowhead.com/forever/de/item=18725/peacemaker",
@@ -1528,7 +1528,7 @@
       "id": 18736,
       "name": {
         "enUS": "Plaguehound Leggings",
-        "deDE": "[Plaguehound Leggings]"
+        "deDE": "Seuchenhundbeinlinge"
       },
       "verified": false,
       "refs": [
@@ -1622,7 +1622,7 @@
       "id": 18742,
       "name": {
         "enUS": "Stratholme Militia Shoulderguard",
-        "deDE": "[Stratholme Militia Shoulderguard]"
+        "deDE": "Schulterschutz der Stratholmemiliz"
       },
       "verified": false,
       "refs": [
@@ -1864,7 +1864,7 @@
         "enUS": "Primal Bat Leather",
         "deDE": "Urzeitliches Fledermausleder"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=19767/urzeitliches-fledermausleder",
         "https://nether.wowhead.com/forever/de/tooltip/item/19767",
@@ -1882,9 +1882,9 @@
       "id": 22207,
       "name": {
         "enUS": "Sash of the Grand Hunt",
-        "deDE": "[Sash of the Grand Hunt]"
+        "deDE": "Schärpe der großen Jagd"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22207/sash-of-the-grand-hunt",
         "https://www.wowhead.com/forever/de/item=22207/sash-of-the-grand-hunt",
@@ -1912,9 +1912,9 @@
       "id": 22232,
       "name": {
         "enUS": "Marksman's Girdle",
-        "deDE": "[Marksman's Girdle]"
+        "deDE": "Schützengurt"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22232/marksmans-girdle",
         "https://www.wowhead.com/forever/de/item=22232/marksmans-girdle",
@@ -2479,7 +2479,7 @@
         "enUS": "Torbernite",
         "deDE": "Tobernit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=248820/tobernit",
         "https://nether.wowhead.com/forever/de/tooltip/item/248820",
@@ -2499,7 +2499,7 @@
         "enUS": "Death Lotus",
         "deDE": "Todeslotus"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=248822/todeslotus",
         "https://nether.wowhead.com/forever/de/tooltip/item/248822",

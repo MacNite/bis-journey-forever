@@ -170,7 +170,13 @@
       "refs": [
         "https://foreverdb.net/de/item/272431-tidal-totem",
         "https://www.wowhead.com/forever/de/item=272431"
-      ]
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "bind": "BOP",
+      "unique": false,
+      "requiredLevel": 60,
+      "armorType": "NONE"
     }
   ]
 }
