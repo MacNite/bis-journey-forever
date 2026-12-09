@@ -72,7 +72,9 @@ welcome – see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 * Requirements: Python 3.10+ (`pip install jsonschema pytest`), Lua 5.1 + luarocks (`luacheck`, `busted`).
 * Checks: `python tools/build_data.py --check`, `python -m pytest -q tools/tests`, `luacheck BisJourney tests`,
   `lua5.1 tests/smoke.lua`, `busted tests/spec`.
-* Release: push a tag `vX.Y.Z` → GitHub Actions builds and publishes `BisJourney-vX.Y.Z.zip`.
+* Release: every merged pull request publishes the next minor version automatically (`v0.1.0`, `v0.2.0`, …;
+  label `no-release` skips it). Patch / pre-releases: push a tag `vX.Y.Z` → GitHub Actions builds and
+  publishes `BisJourney-vX.Y.Z.zip`.
 * Implementation is driven by Claude Code using [`CLAUDE.md`](CLAUDE.md) and [`docs/claude/`](docs/claude/);
   product decisions are in [`docs/QUESTIONNAIRE.md`](docs/QUESTIONNAIRE.md).
 

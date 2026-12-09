@@ -62,8 +62,10 @@ jobs:
           echo "VERSION=${VERSION}" >> "$GITHUB_ENV"
       - name: Zip addon folder
         run: |
+          cp LICENSE BisJourney/LICENSE
           mkdir -p dist
           zip -r -q "dist/BisJourney-${VERSION}.zip" BisJourney -x '*/.gitkeep'
+          unzip -l "dist/BisJourney-${VERSION}.zip" | grep -q ' BisJourney/LICENSE$' || { echo "::error::LICENSE missing"; exit 1; }
       - uses: actions/upload-artifact@v4
         with:
           name: BisJourney-${{ env.VERSION }}

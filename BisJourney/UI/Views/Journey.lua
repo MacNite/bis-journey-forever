@@ -172,6 +172,9 @@ local function pinFor(step)
     if step.pin then
         return step.pin
     end
+    if step.kind == "LEVEL" then
+        return nil -- "Reach level 60" is shown automatically below 60 and cannot be pinned
+    end
     if step.kind == "ITEM" then
         return { type = "ITEM", id = step.items[1] }
     elseif step.kind == "STEP" then
@@ -224,9 +227,12 @@ function View:RenderCard(b, step)
     if step.waypoint and ns.Waypoints then
         action(L["BTN_WAYPOINT"], function() setWaypoint(step) end)
     end
-    local pinned = ns.Planner:IsPinned(pinFor(step))
-    action(pinned and L["BTN_UNPIN"] or L["BTN_PIN"], function() ns.Planner:TogglePin(pinFor(step)) end)
-    if step.kind ~= "STEP" then
+    local pin = pinFor(step)
+    if pin then
+        local pinned = ns.Planner:IsPinned(pin)
+        action(pinned and L["BTN_UNPIN"] or L["BTN_PIN"], function() ns.Planner:TogglePin(pin) end)
+    end
+    if step.kind ~= "STEP" and step.kind ~= "LEVEL" then
         action(L["BTN_LOOT_BROWSER"], function() showInLoot(step) end)
     end
     if step.kind == "STEP" and step.routeStepKey then
@@ -252,7 +258,10 @@ function View:RenderLeft()
         local s = steps[i]
         local btn = b:Row(("%s%s  %s"):format(s.pinned and "* " or "", s.title, Theme.Color(s.subtitle or "", "DIM")),
             function() View:FocusStep(s) end)
-        btn.bjPin = function() ns.Planner:TogglePin(pinFor(s)) end
+        local pin = pinFor(s)
+        if pin then
+            btn.bjPin = function() ns.Planner:TogglePin(pin) end
+        end
     end
 
     b:Header(L["JOURNEY_EASY"])
@@ -376,7 +385,7 @@ end
 function View:FocusStep(step)
     if step.kind == "ITEM" and step.items[1] then
         ns.UI:OpenDetail(step.items[1])
-    elseif step.kind == "STEP" then
+    elseif step.kind == "STEP" or step.kind == "LEVEL" then
         return
     else
         showInLoot(step)

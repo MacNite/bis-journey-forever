@@ -25,12 +25,30 @@ local G = _G
 -- ---------------------------------------------------------------------------
 
 --- true if `value` is a Midnight/Forever secret value that must not be compared, stored or concatenated.
+--- The predicate runs before any other operation on `value` (no comparison, not even with nil); a
+--- failing predicate counts as secret (unknown is never treated as safe).
 function Compat.IsSecret(value)
     local issecretvalue = G.issecretvalue
-    if issecretvalue == nil or value == nil then
+    if type(issecretvalue) ~= "function" then
         return false
     end
     local ok, result = pcall(issecretvalue, value)
+    if not ok then
+        return true
+    end
+    return result == true
+end
+
+--- true if the table's fields may be read (Forever `canaccesstable`); missing predicate → true.
+function Compat.CanAccessTable(t)
+    if type(t) ~= "table" then
+        return false
+    end
+    local canaccesstable = G.canaccesstable
+    if type(canaccesstable) ~= "function" then
+        return true
+    end
+    local ok, result = pcall(canaccesstable, t)
     return ok and result == true
 end
 
@@ -283,6 +301,21 @@ function Compat.GetContainerItemID(bag, slot)
     return try(api("C_Container", "GetContainerItemID", "GetContainerItemID"), bag, slot)
 end
 
+--- Stack size of a container slot (1 if the client does not report one).
+function Compat.GetContainerItemCount(bag, slot)
+    local fn = api("C_Container", "GetContainerItemInfo")
+    if fn then
+        local info = try(fn, bag, slot)
+        if type(info) == "table" and Compat.CanAccessTable(info) then
+            local n = Safe(info.stackCount)
+            return type(n) == "number" and n or 1
+        end
+        return 1
+    end
+    local _, n = try(G.GetContainerItemInfo, bag, slot)
+    return type(n) == "number" and n or 1
+end
+
 --- Backpack + equipped bags.
 function Compat.GetBagIds()
     local ids = {}
@@ -295,13 +328,66 @@ function Compat.GetBagIds()
     for bag = first, first + numBags do
         ids[#ids + 1] = bag
     end
+    -- reagent bag (Forever: Enum.BagIndex.ReagentBag = 5) holds tracked reagents
+    if type(BagIndex) == "table" and type(BagIndex.ReagentBag) == "number" and BagIndex.ReagentBag > first + numBags then
+        ids[#ids + 1] = BagIndex.ReagentBag
+    end
     return ids
 end
 
---- Bank container + bank bags (only meaningful while the bank is open).
+--- Purchased character bank tabs (Forever / tab-based bank), or nil on clients without tabs.
+--- C_Bank.FetchPurchasedBankTabIDs(Enum.BankType.Character) first, else every
+--- Enum.BagIndex.CharacterBankTab_<n> constant (unpurchased tabs simply report 0 slots).
+function Compat.GetCharacterBankTabIds()
+    local Enum_ = G.Enum
+    local BagIndex = Enum_ and Enum_.BagIndex
+    local fetch = api("C_Bank", "FetchPurchasedBankTabIDs")
+    local bankType = Enum_ and Enum_.BankType and Enum_.BankType.Character
+    if fetch and bankType ~= nil then
+        local list = try(fetch, bankType)
+        if type(list) == "table" and Compat.CanAccessTable(list) then
+            local ids = {}
+            for _, id in ipairs(list) do
+                id = Safe(id)
+                if type(id) == "number" then
+                    ids[#ids + 1] = id
+                end
+            end
+            if #ids > 0 then
+                return ids
+            end
+        end
+    end
+    if type(BagIndex) == "table" and type(BagIndex.CharacterBankTab_1) == "number" then
+        local ids = {}
+        local i = 1
+        while type(BagIndex["CharacterBankTab_" .. i]) == "number" do
+            ids[#ids + 1] = BagIndex["CharacterBankTab_" .. i]
+            i = i + 1
+        end
+        return ids
+    end
+    return nil
+end
+
+--- Bank container + bank bags / character bank tabs (only meaningful while the bank is open).
+--- Account (warband) bank tabs are deliberately not included: ownership is per character.
 function Compat.GetBankBagIds()
     local ids = {}
     local BagIndex = G.Enum and G.Enum.BagIndex
+    local tabs = Compat.GetCharacterBankTabIds()
+    if tabs then
+        -- Forever 1.60: the bank consists of tabs only; -1 is the keyring there, not the bank.
+        if type(BagIndex) == "table" and type(BagIndex.Bank) == "number" then
+            ids[1] = BagIndex.Bank
+        end
+        for _, id in ipairs(tabs) do
+            if id ~= ids[1] then
+                ids[#ids + 1] = id
+            end
+        end
+        return ids
+    end
     local bank = (type(BagIndex) == "table" and BagIndex.Bank) or G.BANK_CONTAINER or -1
     ids[1] = bank
     local numBags = G.NUM_BAG_SLOTS or 4
@@ -359,10 +445,38 @@ end
 --- { [tab] = pointsSpent }. GetTalentTabInfo's return shape differs between clients
 --- (classic: name, icon, pointsSpent, background; retail-like: id, name, desc, icon, pointsSpent, …):
 --- prefer the classic position, else the first small non-negative integer after the name/icon.
+--- Forever 1.60 (namespaced only): C_SpecializationInfo.GetSpecializationInfo(tab) returns
+--- specId, name, description, icon, role, primaryStat, pointsSpent, … per talent tab.
+local function namespacedTabPoints()
+    local fn = api("C_SpecializationInfo", "GetSpecializationInfo")
+    if not fn then
+        return nil
+    end
+    local numTabs = try(G.GetNumTalentTabs)
+    if type(numTabs) ~= "number" or numTabs < 1 then
+        local _, _, classId = try(G.UnitClass, "player")
+        numTabs = type(classId) == "number" and try(api("C_SpecializationInfo", "GetNumSpecializationsForClassID"), classId) or nil
+    end
+    if type(numTabs) ~= "number" or numTabs < 1 then
+        numTabs = 3
+    end
+    local points, any = {}, false
+    for tab = 1, numTabs do
+        local spent = select(7, try(fn, tab))
+        if type(spent) == "number" and spent >= 0 then
+            points[tab] = spent
+            any = true
+        else
+            points[tab] = 0
+        end
+    end
+    return any and points or nil
+end
+
 function Compat.GetTalentTabPoints()
     local GetTalentTabInfo = G.GetTalentTabInfo
     if type(GetTalentTabInfo) ~= "function" then
-        return nil
+        return namespacedTabPoints()
     end
     local numTabs = try(G.GetNumTalentTabs) or 3
     if type(numTabs) ~= "number" or numTabs < 1 then
@@ -397,12 +511,12 @@ end
 
 --- Specialization id if the client exposes one (retail GetSpecialization/GetSpecializationInfo), else nil.
 function Compat.GetSpecializationId()
-    local index = try(G.GetSpecialization)
+    local index = try(api("C_SpecializationInfo", "GetSpecialization", "GetSpecialization"))
     if type(index) ~= "number" then
         return nil
     end
-    local id = try(G.GetSpecializationInfo, index)
-    return type(id) == "number" and id or nil
+    local id = try(api("C_SpecializationInfo", "GetSpecializationInfo", "GetSpecializationInfo"), index)
+    return (type(id) == "number" and id > 0) and id or nil
 end
 
 -- ---------------------------------------------------------------------------
@@ -740,7 +854,11 @@ function Compat.AddItemTooltipPostCall(fn)
             if tooltip and tooltip.IsForbidden and tooltip:IsForbidden() then
                 return
             end
-            local id = data and Safe(data.id)
+            local id
+            if type(data) == "table" and Compat.CanAccessTable(data) then
+                local ok, v = pcall(function() return data.id end)
+                id = ok and Safe(v) or nil
+            end
             if type(id) ~= "number" and tooltip and tooltip.GetItem then
                 local _, link = tooltip:GetItem()
                 id = Compat.ItemIdFromLink(link)

@@ -28,15 +28,20 @@ frame:SetScript("OnEvent", function(_, event, ...)
 end)
 
 --- Register `fn(owner, event, ...)` for a WoW event. One handler per owner and event.
+--- Returns false (without raising) if the running client does not know the event.
 function ns:RegisterEvent(event, owner, fn)
     assert(type(fn) == "function", "RegisterEvent: handler must be a function")
     local handlers = eventHandlers[event]
     if not handlers then
+        local ok = pcall(frame.RegisterEvent, frame, event)
+        if not ok then
+            return false
+        end
         handlers = {}
         eventHandlers[event] = handlers
-        frame:RegisterEvent(event)
     end
     handlers[owner] = fn
+    return true
 end
 
 function ns:UnregisterEvent(event, owner)

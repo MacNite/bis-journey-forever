@@ -18,7 +18,8 @@ recommendations and in-dungeon loot popups. Mouse + keyboard and native gamepad.
 * `BisJourney/` – the addon (zipped as-is). TOC order = module init order. `Data/Generated/` is generated.
 * `data/` – JSON source of truth + `schema/`. `tools/build_data.py` → Lua. `tools/import_bundle.py` (M1).
 * `tests/` – WoW API mock, TOC loader harness, `smoke.lua`, busted specs in `tests/spec/`.
-* `.github/workflows/` – CI (data, lint, smoke, busted, preview zip) and tag-based release zip.
+* `.github/workflows/` – CI (data, lint, smoke, busted, preview zip), tag-based release zip and
+  `auto-release.yml` (merged pull request → next minor version tag + release).
 
 ## Commands (run all before committing)
 
@@ -41,4 +42,5 @@ busted tests/spec          # once specs exist
 * Lua 5.1 only. Every UI string in `Locales/enUS.lua` **and** `Locales/deDE.lua`.
 * Logic modules create no frames and are covered by busted specs; keep the smoke test green.
 * One milestone at a time; update `CHANGELOG.md` and the milestone checklist; commit per milestone.
-* Push to the branch your session instructions name; tag releases only when the maintainer asks.
+* Push to the branch your session instructions name; never push tags by hand unless the maintainer asks
+  (merged pull requests are released automatically as the next minor version).

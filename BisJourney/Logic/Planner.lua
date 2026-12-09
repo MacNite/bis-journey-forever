@@ -297,12 +297,32 @@ local function pinKey(pin)
 end
 Planner.PinKey = pinKey
 
+--- A pin is usable only with the field its type needs: ITEM → positive integer id, ACTIVITY / STEP → key.
+function Planner.IsValidPin(pin)
+    if type(pin) ~= "table" then
+        return false
+    end
+    if pin.type == "ITEM" then
+        local id = pin.id
+        return type(id) == "number" and id > 0 and id < 10000000 and id == math.floor(id)
+    elseif pin.type == "ACTIVITY" or pin.type == "STEP" then
+        return type(pin.key) == "string" and pin.key ~= "" and #pin.key <= 200
+    end
+    return false
+end
+
 function Planner:GetPinned()
     local c = ns.char
     if not c then
         return {}
     end
-    c.pinned = c.pinned or {}
+    c.pinned = type(c.pinned) == "table" and c.pinned or {}
+    -- drop broken saved pins (older imports / hand-edited SavedVariables) instead of erroring later
+    for i = #c.pinned, 1, -1 do
+        if not Planner.IsValidPin(c.pinned[i]) then
+            table.remove(c.pinned, i)
+        end
+    end
     return c.pinned
 end
 
@@ -420,9 +440,27 @@ end
 -- Output
 -- ---------------------------------------------------------------------------
 
+Planner.TARGET_LEVEL = 60
+
+--- "Reach level 60" step while the character is below 60 (questionnaire B2), else nil.
+function Planner:GetLevelStep()
+    local level = (ns.char and ns.char.level) or Compat.GetPlayerLevel()
+    if type(level) ~= "number" or level >= Planner.TARGET_LEVEL then
+        return nil
+    end
+    return {
+        key = "LEVEL:" .. Planner.TARGET_LEVEL, kind = "LEVEL", title = L["ROUTE_LEVEL"]:format(Planner.TARGET_LEVEL),
+        subtitle = L["STEP_LEVEL_CURRENT"]:format(level), items = {}, effort = 1, score = math.huge, done = false,
+    }
+end
+
 function Planner:GetNextSteps(n)
     n = n or 5
     local out, seen = {}, {}
+    local levelStep = self:GetLevelStep()
+    if levelStep then
+        out[1] = levelStep
+    end
     for _, pin in ipairs(self:GetPinned()) do
         local step = self:StepForPin(pin)
         if step and not step.done then
@@ -482,7 +520,7 @@ function Planner:OnInitialize()
         Planner:Invalidate()
         ns:Fire("BJ_PLAN_CHANGED")
     end
-    for _, msg in ipairs({ "BJ_PROGRESS_CHANGED", "BJ_EFFORT_CHANGED", "BJ_ROUTE_CHANGED", "BJ_ACTIVE_BUILD_CHANGED" }) do
+    for _, msg in ipairs({ "BJ_PROGRESS_CHANGED", "BJ_EFFORT_CHANGED", "BJ_ROUTE_CHANGED", "BJ_ACTIVE_BUILD_CHANGED", "BJ_LEVEL_CHANGED" }) do
         ns:On(msg, self, invalidate)
     end
     ns:On("BJ_SETTINGS_CHANGED", self, function(_, _, path)

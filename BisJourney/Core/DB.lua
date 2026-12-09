@@ -69,6 +69,7 @@ local CHAR_DEFAULTS = {
     talentGroupBuilds = {}, -- [talentGroupIndex] = buildKey (dual spec link)
     owned = {}, -- [itemId] = "EQUIPPED" | "BAGS" | "BANK" (last scan)
     equipped = {}, -- [inventorySlotId] = itemId (last scan, for alt views)
+    -- bank / counts are created by Inventory:Scan (no default, so older saves are migrated there)
     manual = {}, -- [itemId] = true (marked obtained) | false (marked not obtained)
     pinned = {}, -- ordered list of goal ids (see Planner)
     routeDone = {}, -- [routeStepKey] = true (manual TASK steps)
@@ -122,6 +123,29 @@ function DB:OnEnable()
     ns.charKey = key
     ns.char = char
     self:MarkStale()
+    -- keep the level snapshot current (weekly unlocks at 60, "Reach level 60" step, level-locked items)
+    ns:RegisterEvent("PLAYER_LEVEL_UP", self, function(_, _, newLevel)
+        DB:UpdateLevel(newLevel)
+    end)
+end
+
+--- Store the character's level (event argument first: UnitLevel can still report the old level while
+--- PLAYER_LEVEL_UP is dispatched) and notify listeners if it changed.
+function DB:UpdateLevel(newLevel)
+    local c = ns.char
+    if not c then
+        return
+    end
+    local level = ns.Compat.Safe(newLevel)
+    if type(level) ~= "number" then
+        level = ns.Compat.GetPlayerLevel()
+    end
+    if type(level) ~= "number" or level == c.level then
+        return
+    end
+    c.level = level
+    ns:Fire("BJ_LEVEL_CHANGED", level)
+    ns:Fire("BJ_WEEKLY_CHANGED", "LEVEL")
 end
 
 --- Characters not seen for > 180 days are only marked (never deleted silently).

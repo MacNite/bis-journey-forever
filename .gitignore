@@ -28,3 +28,6 @@ data/inbox/*.md
 
 # Wowhead tooltip cache of tools/verify_wowhead.py
 .wowhead-cache/
+
+# copied into the addon folder at packaging time
+BisJourney/LICENSE

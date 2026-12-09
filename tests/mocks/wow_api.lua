@@ -18,11 +18,14 @@ for _, name in ipairs({
     "GetFactionInfoByID", "GetCurrencyInfo", "IsQuestFlaggedCompleted", "GetQuestsCompleted", "InterfaceOptions_AddCategory",
     "IsAddOnLoaded", "GetSpecialization", "GetSpecializationInfo", "GetNumSkillLines", "GetSkillLineInfo",
     "INVSLOT_HEAD", "TomTom", "ConsolePort", "LibStub", "BisJourneyDB", "BisJourney", "C_SpecializationInfo",
+    "C_Bank", "canaccesstable",
 }) do
     _G[name] = nil
 end
 
-WoWMock = { frames = {}, printed = {}, locale = "enUS", errors = {}, timers = {}, now = 1000 }
+-- unknownEvents: events this mocked client rejects (LEARNED_SPELL_IN_TAB is absent from Forever 1.60).
+WoWMock = { frames = {}, printed = {}, locale = "enUS", errors = {}, timers = {}, now = 1000,
+            unknownEvents = { LEARNED_SPELL_IN_TAB = true } }
 
 local function defaultState()
     return {
@@ -37,6 +40,7 @@ local function defaultState()
         equipped = {}, -- [slotId] = itemId
         bags = {}, -- [bagId] = { [slot] = itemId }
         bagSize = 16,
+        stacks = {}, -- [bagId] = { [slot] = stackCount } (default 1)
         itemCounts = {}, -- [itemId] = { bags = n, bank = n }
         itemInfo = {}, -- [itemId] = { name, quality, equipLoc, icon, ilvl } (cached on the "client")
         invalidItems = {}, -- [itemId] = true → DoesItemExistByID false / load fails
@@ -115,7 +119,13 @@ local function newObject(objType, name, parent)
     return o
 end
 
-function FrameMethods:RegisterEvent(event) self.events[event] = true end
+-- Like the client, registering an event the client does not know raises an error.
+function FrameMethods:RegisterEvent(event)
+    if WoWMock.unknownEvents[event] then
+        error("Attempt to register unknown event \"" .. tostring(event) .. "\"")
+    end
+    self.events[event] = true
+end
 function FrameMethods:UnregisterEvent(event) self.events[event] = nil end
 function FrameMethods:UnregisterAllEvents() self.events = {} end
 function FrameMethods:IsEventRegistered(event) return self.events[event] == true end
@@ -464,6 +474,14 @@ function GetInventoryItemLink(_, slot) local id = S().equipped[slot]; return id 
 C_Container = {}
 function C_Container.GetContainerNumSlots(bag) return S().bags[bag] and S().bagSize or 0 end
 function C_Container.GetContainerItemID(bag, slot) return S().bags[bag] and S().bags[bag][slot] or nil end
+function C_Container.GetContainerItemInfo(bag, slot)
+    local id = S().bags[bag] and S().bags[bag][slot]
+    if not id then
+        return nil
+    end
+    local n = S().stacks[bag] and S().stacks[bag][slot] or 1
+    return { itemID = id, stackCount = n }
+end
 Enum = { BagIndex = { Backpack = 0, Bank = -1 }, TooltipDataType = { Item = 0 } }
 
 -- Talents / professions -------------------------------------------------------------

@@ -5,8 +5,45 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
-Feature-complete for **v1.0.0** (all milestones M1–M10). The version comes from the git tag; the
-`v1.0.0` tag is set by the maintainer after the in-game checks (M0 checklist, 1-hour play session).
+## [0.1.0] – 2026-12-09
+
+First release. All milestones M1–M10 are implemented; `v1.0.0` follows after the in-game checks (M0
+checklist, 1-hour play session). From now on every merged pull request is released automatically as the
+next minor version.
+
+### Fixed (code audit `docs/code-audit.md`)
+- **Custom items count as owned:** items that are only on a custom list are now part of the inventory scan;
+  the tracked set is rebuilt and a rescan runs after every custom-list change, import or reset.
+- **No wrong-faction vendors:** the easiest source is chosen among sources the character's faction can use
+  (e.g. a Horde shaman is sent to the Horde vendor). Items available only to the other faction stay
+  browsable, are marked "only from the other faction" and ranked as the hardest tier.
+- **One ring, one target:** an item listed in the current and a later phase is credited once, so an empty
+  second ring / trinket slot no longer hides real upgrades. Two equipped copies still count twice.
+- **Bank:** the last bank visit is remembered separately from bag copies (removing the bag copy no longer
+  loses the bank copy); WoW Forever's character bank tabs are scanned via `C_Bank` (the keyring is no
+  longer mistaken for the bank) and the reagent bag is included; a changed stack size (reagents) now
+  refreshes the shopping list.
+- **Level-up:** the level snapshot updates on `PLAYER_LEVEL_UP`, so level-60 weekly entries, effort and
+  Journey update without a relog; below 60 Journey starts with "Reach level 60".
+- **Popups:** "Show the next boss and its loot" also controls the popup after a kill, and a popup queued in
+  combat is dropped if popups were turned off meanwhile (manual stepping always shows).
+- **Import:** item pins need an item ID, activity / step pins a key; an import only applies the sections of
+  its declared kind (a build-selection string can no longer change custom lists or pins); broken pins in
+  SavedVariables are skipped instead of causing Lua errors.
+- **Data importer:** a failure while writing the generated Lua restores both `data/` and
+  `BisJourney/Data/Generated/`.
+- **Client safety:** `Compat.IsSecret` calls the client predicate before touching the value and treats a
+  failing check as secret; the tooltip processor checks `canaccesstable`; events unknown to the client are
+  skipped instead of raising (`LEARNED_SPELL_IN_SKILL_LINE` on Forever); talent points and spec ID also via
+  the namespaced `C_SpecializationInfo` API.
+- **Loot:** EASY entries are highlighted silently under the default BIS + ALT alert cutoff (questionnaire B31).
+- **Controller:** selector arrows, value buttons and popup-list rows are 32 px focus targets.
+
+### Changed
+- Release workflow: the tag is passed through an environment variable and validated against the full
+  `vX.Y.Z[-pre]` format; release and preview zips contain the GPL-3.0 `LICENSE`.
+- New `auto-release.yml`: a pull request merged into `main` tags the next minor version and publishes it
+  (label `no-release` skips this).
 
 ### Added
 - **Data verification against Wowhead Forever** (report:

@@ -48,6 +48,22 @@ local function charLevel(charKey)
     return Compat.GetPlayerLevel()
 end
 
+--- "ALLIANCE" | "HORDE" | nil of the given character (live for the current one).
+local function charSide(charKey)
+    if charKey and charKey ~= ns.charKey then
+        local c = ns.db.chars[charKey]
+        local f = c and c.faction
+        return (f == "Alliance" and "ALLIANCE") or (f == "Horde" and "HORDE") or nil
+    end
+    return Compat.GetPlayerSide()
+end
+
+--- false only if the source is known to belong to the other faction.
+function Effort.SourceAvailable(src, charKey)
+    local side = charSide(charKey)
+    return not (side and src and src.side and src.side ~= "BOTH" and src.side ~= side)
+end
+
 local REP_PENALTY = { HONORED = 1, REVERED = 2, EXALTED = 3 }
 
 --- Base tier and reason of a recipe/vendor/etc source (without modifiers).
@@ -211,18 +227,39 @@ function Effort:ForItem(itemId, charKey)
     end
     local item = ns.DataAPI:GetItem(itemId)
     local sources = ns.DataAPI:GetSources(itemId)
+    -- Only sources the character's faction can use compete; if none is usable, the easiest other-faction
+    -- source is kept (still browsable) but marked and ranked as the hardest tier.
     local best, bestIndex
     for i, src in ipairs(sources) do
-        local e = self:ForSource(src, itemId, charKey)
-        if not best or e.tier < best.tier then
-            best, bestIndex = e, i
+        if self.SourceAvailable(src, charKey) then
+            local e = self:ForSource(src, itemId, charKey)
+            if not best or e.tier < best.tier then
+                best, bestIndex = e, i
+            end
+        end
+    end
+    local otherFaction = false
+    if not best then
+        for i, src in ipairs(sources) do
+            local e = self:ForSource(src, itemId, charKey)
+            if not best or e.tier < best.tier then
+                best, bestIndex = e, i
+            end
+        end
+        if best then
+            otherFaction = true
+            best.tier = 5
+            best.label = Effort.Label(5)
+            best.score = 5
+            table.insert(best.reasons, 1, L["REASON_OTHER_FACTION"])
+            best.otherFaction = true
         end
     end
     if item and item.effortOverride then
         r = {
             tier = clamp(item.effortOverride), reasons = { L["REASON_CURATED"] },
             expectedRuns = best and best.expectedRuns, levelLocked = best and best.levelLocked,
-            sourceIndex = bestIndex, source = bestIndex and sources[bestIndex],
+            sourceIndex = bestIndex, source = bestIndex and sources[bestIndex], otherFaction = otherFaction or nil,
         }
         r.label = Effort.Label(r.tier)
         r.score = r.tier
@@ -254,5 +291,8 @@ function Effort:OnEnable()
     end)
     ns:RegisterEvent("PLAYER_LEVEL_UP", self, deb)
     ns:RegisterEvent("QUEST_TURNED_IN", self, deb)
+    -- recipe learned: LEARNED_SPELL_IN_SKILL_LINE on Forever, LEARNED_SPELL_IN_TAB on older clients
+    -- (unknown events are skipped by ns:RegisterEvent)
+    ns:RegisterEvent("LEARNED_SPELL_IN_SKILL_LINE", self, deb)
     ns:RegisterEvent("LEARNED_SPELL_IN_TAB", self, deb)
 end

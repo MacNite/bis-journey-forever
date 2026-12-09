@@ -574,6 +574,11 @@ def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_p
             return 0
 
         backups: dict[Path, bytes | None] = {}
+        # Snapshot the generated Lua tree too: write_outputs() removes stale files and writes the new ones
+        # one by one, so a failure part-way through must restore both trees (data/ + Generated/).
+        out_dir = bd.OUT_DIR
+        out_existed = out_dir.exists()
+        out_backup = ({p: p.read_bytes() for p in out_dir.rglob("*") if p.is_file()} if out_existed else {})
         try:
             for rel_name in changed:
                 target = data_dir / rel_name
@@ -584,13 +589,14 @@ def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_p
             if final_diag.errors:
                 raise RuntimeError("; ".join(final_diag.errors[:5]))
             generated = bd.write_outputs(bd.render(final_lib))
-        except Exception as exc:  # restore data/ exactly as it was
+        except Exception as exc:  # restore data/ and the generated Lua exactly as they were
             for target, content in backups.items():
                 if content is None:
                     target.unlink(missing_ok=True)
                 else:
                     target.write_bytes(content)
-            print(f"FAILED: could not apply import ({exc}) – data/ restored")
+            _restore_tree(out_dir, out_backup, out_existed)
+            print(f"FAILED: could not apply import ({exc}) – data/ and generated Lua restored")
             return 1
 
     for line in log.conflicts:
@@ -609,6 +615,22 @@ def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_p
 def _write_report(path: Path, report: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(report, encoding="utf-8", newline="\n")
+
+
+def _restore_tree(root: Path, backup: dict[Path, bytes], existed: bool) -> None:
+    """Put a directory tree back to a snapshot taken with {path: bytes}."""
+    if root.exists():
+        for path in sorted(root.rglob("*"), reverse=True):
+            if path.is_file() and path not in backup:
+                path.unlink()
+            elif path.is_dir() and not any(path.iterdir()) and not any(p.is_relative_to(path) for p in backup):
+                path.rmdir()
+    for path, content in backup.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if not path.exists() or path.read_bytes() != content:
+            path.write_bytes(content)
+    if not existed and root.exists() and not any(root.iterdir()):
+        root.rmdir()
 
 
 def main(argv: list[str] | None = None) -> int:
