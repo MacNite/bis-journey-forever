@@ -83,6 +83,7 @@ local function computeSlot(buildKey, phase, slot, charKey)
     local entries = {}
     local targets = targetsFor(slot)
     local obtainedValues = {}
+    local credit = {} -- [itemId] = value credited for this slot
     local bisCount, bisObtained = 0, 0
     for _, e in ipairs(ns.Builds:GetSlotEntries(buildKey, phase, slot)) do
         local status = Inv:GetStatus(e.item, charKey)
@@ -96,15 +97,34 @@ local function computeSlot(buildKey, phase, slot, charKey)
             end
         end
         if obtained then
-            obtainedValues[#obtainedValues + 1] = e.value
+            -- one credit per item id: the best value it reaches in this list
+            credit[e.item] = math.max(credit[e.item] or 0, e.value)
         end
     end
     local equipped = Inv:GetEquippedInSlot(slot, charKey)
     local covered = coveredItems(buildKey, phase, slot, equipped)
+    local copies = {}
+    for _, id in ipairs(equipped) do
+        copies[id] = (copies[id] or 0) + 1
+    end
+    -- An equipped item listed in a later phase covers this target with 100 – but it is the same physical
+    -- item as a matching entry above, so it replaces that credit instead of adding a second one.
     local coveredCount = 0
-    for _ in pairs(covered) do
-        coveredCount = coveredCount + 1
-        obtainedValues[#obtainedValues + 1] = 100
+    for id in pairs(covered) do
+        credit[id] = 100
+        coveredCount = coveredCount + (copies[id] or 1)
+    end
+    -- Each physical copy fills at most one target: equipped copies count individually (two identical
+    -- non-unique rings), an owned but unequipped item counts once.
+    local ids = {}
+    for id in pairs(credit) do
+        ids[#ids + 1] = id
+    end
+    table.sort(ids)
+    for _, id in ipairs(ids) do
+        for _ = 1, math.max(1, copies[id] or 0) do
+            obtainedValues[#obtainedValues + 1] = credit[id]
+        end
     end
     local twoHand
     if slot == "OFF_HAND" then

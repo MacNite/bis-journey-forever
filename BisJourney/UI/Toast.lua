@@ -237,10 +237,29 @@ local function blocked()
     return Compat.InCombat() or inEncounter
 end
 
+--- Do the current settings still allow this automatic request? (Checked again when a queued request is
+--- delivered, so a setting changed in between wins.) Manual requests (reason "manual") are explicit.
+function Toast:Allows(req)
+    if req.reason == "manual" then
+        return true
+    end
+    local s = settings()
+    if (s.mode or "TOAST") == "OFF" then
+        return false
+    end
+    if req.kind == "BOSS" then
+        return s.beforeBoss ~= false
+    elseif req.kind == "SUMMARY" then
+        return s.onInstanceEnter ~= false
+    elseif req.kind == "NOTHING" then
+        return s.nothingHere ~= false
+    end
+    return true
+end
+
 --- Show or queue a popup request { kind = "SUMMARY"|"BOSS"|"NOTHING", instanceKey, bossKey, reason }.
 function Toast:Request(req)
-    local mode = settings().mode or "TOAST"
-    if mode == "OFF" then
+    if not self:Allows(req) then
         return false
     end
     if blocked() then
@@ -331,9 +350,13 @@ function Toast:Flush()
     for i = #queue, 1, -1 do
         queue[i] = nil
     end
-    -- the newest boss popup wins over an older summary
-    local last = pending[#pending]
-    self:Present(last)
+    -- the newest boss popup wins over an older summary; requests the settings no longer allow are dropped
+    for i = #pending, 1, -1 do
+        if self:Allows(pending[i]) then
+            self:Present(pending[i])
+            return
+        end
+    end
 end
 
 function Toast:ShowSummary(instanceKey)
@@ -426,7 +449,8 @@ function Toast:OnEnable()
         end
     end)
     ns:On("BJ_NEXT_BOSS", self, function(_, _, bossKey, reason)
-        if reason == "subzone" and not settings().beforeBoss then
+        -- "Show the next boss and its loot" covers both the approach (subzone) and the after-kill popup
+        if reason ~= "manual" and not settings().beforeBoss then
             return
         end
         if reason == "manual" then

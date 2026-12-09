@@ -21,7 +21,12 @@ ns.ExportImport = EI
 EI.KINDS = { CUSTOMLISTS = true, SELECTION = true, PROFILE = true }
 
 local MAX_ADD, MAX_ORDER, MAX_PINS = 40, 60, 20
-local PIN_TYPES = { ITEM = true, ACTIVITY = true, STEP = true }
+-- Sections each export kind may carry; anything else in an import is ignored (and reported).
+EI.SECTIONS = {
+    CUSTOMLISTS = { customLists = true },
+    SELECTION = { builds = true, active = true, phase = true },
+    PROFILE = { customLists = true, builds = true, active = true, phase = true, pinned = true },
+}
 
 local function isItemId(v)
     return type(v) == "number" and v > 0 and v < 10000000 and v == math.floor(v)
@@ -127,8 +132,14 @@ function EI:Sanitize(payload)
     local skipped, counts = {}, { builds = 0, slots = 0, entries = 0, selection = 0, pins = 0 }
     local clean = { v = 1, kind = payload.kind, addon = shortString(payload.addon, 40),
                     data = shortString(payload.data, 40) }
+    local allowed = EI.SECTIONS[payload.kind] or {}
+    for _, section in ipairs({ "customLists", "builds", "active", "phase", "pinned" }) do
+        if payload[section] ~= nil and not allowed[section] then
+            skipped[#skipped + 1] = section
+        end
+    end
 
-    if type(payload.customLists) == "table" then
+    if allowed.customLists and type(payload.customLists) == "table" then
         clean.customLists = {}
         for build, phases in pairs(payload.customLists) do
             if type(build) ~= "string" or not ns.DataAPI:GetBuild(build) then
@@ -166,7 +177,7 @@ function EI:Sanitize(payload)
         end
     end
 
-    if type(payload.builds) == "table" then
+    if allowed.builds and type(payload.builds) == "table" then
         clean.builds = {}
         for _, key in ipairs(payload.builds) do
             if type(key) == "string" and ns.DataAPI:GetBuild(key) then
@@ -184,15 +195,23 @@ function EI:Sanitize(payload)
         end
     end
 
-    if type(payload.pinned) == "table" then
+    if allowed.pinned and type(payload.pinned) == "table" then
         clean.pinned = {}
         for i, pin in ipairs(payload.pinned) do
             if i > MAX_PINS then
                 break
             end
-            if type(pin) == "table" and PIN_TYPES[pin.type] and (isItemId(pin.id) or shortString(pin.key)) then
-                clean.pinned[#clean.pinned + 1] = { type = pin.type, id = isItemId(pin.id) and pin.id or nil,
-                                                    key = shortString(pin.key) }
+            -- each pin type keeps exactly the field it needs (ITEM → id, ACTIVITY / STEP → key)
+            local p
+            if type(pin) == "table" and pin.type == "ITEM" and isItemId(pin.id) then
+                p = { type = "ITEM", id = pin.id }
+            elseif type(pin) == "table" and (pin.type == "ACTIVITY" or pin.type == "STEP") and shortString(pin.key) then
+                p = { type = pin.type, key = shortString(pin.key) }
+            end
+            if p and ns.Planner.IsValidPin(p) then
+                clean.pinned[#clean.pinned + 1] = p
+            else
+                skipped[#skipped + 1] = "pin #" .. i
             end
         end
         counts.pins = #clean.pinned

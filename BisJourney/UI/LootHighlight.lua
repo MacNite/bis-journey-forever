@@ -1,8 +1,10 @@
 --[[
     BiS Journey – UI/LootHighlight.lua
-    Loot window and group loot rolls: items on any character's list (rank ≥ loot.minRank) get a glow on the
-    loot button (frames found defensively – classic LootButtonN or the retail ScrollBox), a chat line with the
-    link and who needs it, a sound for BIS and an optional gamepad rumble. Never rolls automatically.
+    Loot window and group loot rolls: every item on any character's list gets a glow on the loot button
+    (frames found defensively – classic LootButtonN or the retail ScrollBox); items with rank ≥ loot.minRank
+    (default BIS + ALT) additionally get a chat line with the link and who needs it, a sound for BIS and an
+    optional gamepad rumble – below the cutoff (default: EASY) the highlight stays silent (questionnaire
+    B31). Never rolls automatically.
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §12
 ]]
@@ -18,18 +20,31 @@ local RANK_ORDER = { BIS = 1, ALT = 2, EASY = 3 }
 local announced = {} -- per loot window / roll: [key] = true
 local glows = {}
 
---- Relevant needs (rank threshold applied), current character first.
-function LH:Needs(itemId)
+--- Needs that trigger an alert (rank threshold applied), current character first.
+--- `all` (optional) = WhoNeeds result to filter.
+function LH:Needs(itemId, all)
     local s = ns.db.global.loot
     local limit = RANK_ORDER[s.minRank or "ALT"] or 2
     local out = {}
-    for _, need in ipairs(ns.Progress:WhoNeeds(itemId)) do
+    for _, need in ipairs(all or ns.Progress:WhoNeeds(itemId)) do
         if (RANK_ORDER[need.rank] or 9) <= limit then
             out[#out + 1] = need
         end
     end
     return out
 end
+
+--- Rank shown by the highlight: the best rank any character needs the item at (nil = not on a list).
+local function bestRank(all)
+    local best
+    for _, need in ipairs(all) do
+        if RANK_ORDER[need.rank] and (not best or RANK_ORDER[need.rank] < RANK_ORDER[best]) then
+            best = need.rank
+        end
+    end
+    return best
+end
+LH.BestRank = bestRank
 
 local function whoText(needs)
     local parts, seen = {}, {}
@@ -129,11 +144,15 @@ function LH:OnLootOpened()
         local link = Compat.GetLootSlotLink(slot)
         local id = link and Compat.ItemIdFromLink(link)
         if id then
-            local needs = self:Needs(id)
-            if #needs > 0 then
+            local all = ns.Progress:WhoNeeds(id)
+            local rank = bestRank(all)
+            if rank then
                 count = count + 1
-                glowOn(lootButton(slot), needs[1].rank)
-                alert(link, needs, "loot:" .. id)
+                glowOn(lootButton(slot), rank)
+                local needs = self:Needs(id, all)
+                if #needs > 0 then
+                    alert(link, needs, "loot:" .. id)
+                end
             end
         end
     end
@@ -160,12 +179,16 @@ function LH:OnLootRoll(rollId)
     if not id then
         return false
     end
-    local needs = self:Needs(id)
-    if #needs == 0 then
+    local all = ns.Progress:WhoNeeds(id)
+    local rank = bestRank(all)
+    if not rank then
         return false
     end
-    glowOn(rollFrame(rollId), needs[1].rank)
-    alert(link, needs, "roll:" .. tostring(rollId))
+    glowOn(rollFrame(rollId), rank)
+    local needs = self:Needs(id, all)
+    if #needs > 0 then
+        alert(link, needs, "roll:" .. tostring(rollId))
+    end
     return true
 end
 

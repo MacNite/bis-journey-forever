@@ -17,6 +17,8 @@ local Theme = ns.Theme
 ns.Widgets = ns.Widgets or {}
 local Widgets = ns.Widgets
 
+-- focus targets are at least 32 px (SPEC_UI_AND_INPUT, accessibility)
+local FOCUS_SIZE = 32
 local popup -- shared popup list frame
 
 local function getValues(sel)
@@ -97,15 +99,15 @@ function Widgets.CreateSelector(parent, opts)
         f.label:SetWidth(labelWidth - 6)
         f.label:SetText(opts.label)
     end
-    f:SetSize(width + labelWidth, 32)
+    f:SetSize(width + labelWidth, FOCUS_SIZE)
 
-    local left = Theme.CreateButton(f, "<", 26, 26)
+    local left = Theme.CreateButton(f, "<", FOCUS_SIZE, FOCUS_SIZE)
     left:SetPoint("LEFT", f, "LEFT", labelWidth, 0)
     left:SetScript("OnClick", function() f:Cycle(-1) end)
-    local right = Theme.CreateButton(f, ">", 26, 26)
+    local right = Theme.CreateButton(f, ">", FOCUS_SIZE, FOCUS_SIZE)
     right:SetPoint("RIGHT", f, "RIGHT", 0, 0)
     right:SetScript("OnClick", function() f:Cycle(1) end)
-    local value = Theme.CreateButton(f, "", width - 56, 26)
+    local value = Theme.CreateButton(f, "", width - 2 * FOCUS_SIZE - 4, FOCUS_SIZE)
     value:SetPoint("LEFT", left, "RIGHT", 2, 0)
     value:SetPoint("RIGHT", right, "LEFT", -2, 0)
     value:SetScript("OnClick", function() f:OpenList() end)
@@ -187,7 +189,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
     popup.onPick = onPick
     local width = math.max(anchor:GetWidth() or 160, 160)
     local count = math.min(#values, MAX_ROWS)
-    popup:SetSize(width, count * 26 + 10)
+    popup:SetSize(width, count * FOCUS_SIZE + 10)
     popup:ClearAllPoints()
     popup:SetPoint("TOPLEFT", anchor, "BOTTOMLEFT", 0, -2)
     popup.offset = 0
@@ -217,11 +219,11 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
     for i = 1, MAX_ROWS do
         local row = popup.rows[i]
         if not row then
-            row = Theme.CreateButton(popup, "", width - 10, 26)
+            row = Theme.CreateButton(popup, "", width - 10, FOCUS_SIZE)
             row.label:SetJustifyH("LEFT")
             row.label:ClearAllPoints()
             row.label:SetPoint("LEFT", row, "LEFT", 6, 0)
-            row:SetPoint("TOPLEFT", popup, "TOPLEFT", 5, -5 - (i - 1) * 26)
+            row:SetPoint("TOPLEFT", popup, "TOPLEFT", 5, -5 - (i - 1) * FOCUS_SIZE)
             row:SetScript("OnClick", function(self)
                 local pick = popup.onPick
                 local value = self.entry and self.entry.value
