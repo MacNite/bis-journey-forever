@@ -236,3 +236,16 @@ Additional fixed requirements from the original brief:
     upstream / source not reachable). Default: built-in minimap button; LDB/LibDBIcon are used when another
     addon provides them. Vendor them later?
     Answer:
+54. **Next marker** – which entry of a slot gets the paperdoll "next" marker? Default: best
+    (value gain / effort tier), so an easy ALT can be marked before a hard BIS.
+    Answer:
+55. **Recipe known?** – the client cannot always tell if a recipe is learned. Default: known if the
+    craft spell is known (when `spellId` is in the data) or the recipe item is in your bags; otherwise a
+    recipe that drops / is sold counts with its own effort.
+    Answer:
+56. **Shopping list scope** – include reagents of crafted items whose profession you do not have (mats you
+    would hand to a crafter)? Default: yes, whenever crafting is the item's easiest source.
+    Answer:
+57. **Planner effort of unknown data** – unknown drop chance, unknown standing or a quest without ID never
+    raises effort (and unknown drop chance counts as 15 % for scoring). OK?
+    Answer:

@@ -183,7 +183,8 @@ Acceptance: every source type of the seed data is browsable; relevance badges co
 Acceptance: next step changes when an item is obtained; pinned goals come first; easy wins only effort ≤ 2; route steps auto-complete where detectable.
 
 ### M7 – Tracker & weekly
-- [ ] `Logic/Weekly.lua` + specs; `UI/Views/Tracker.lua` (shopping list, reputation bars, currencies, weekly checklist with countdown).
+*Done 2026-12-09.* Raid lockouts snapshot per character (alts show their last state until the reset); the shopping list covers items whose easiest source is crafting (Part B #56).
+- [x] `Logic/Weekly.lua` + specs; `UI/Views/Tracker.lua` (shopping list, reputation bars, currencies, weekly checklist with countdown).
 Acceptance: reagent counts include bank; weekly items reset at the weekly reset; raid lockout progress shows "x/y".
 
 ### M8 – Full controller support

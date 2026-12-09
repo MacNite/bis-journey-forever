@@ -56,6 +56,71 @@ function Professions:Has(prof, skill, charKey)
     return s ~= nil and (skill == nil or s >= skill)
 end
 
+--- Missing list items of the selected builds (current phase) plus pinned items, without duplicates.
+function Professions.MissingTargets(onlyPinned, charKey)
+    local ids, seen = {}, {}
+    local function add(id)
+        if id and not seen[id] and not ns.Inventory:IsObtained(id, charKey) then
+            seen[id] = true
+            ids[#ids + 1] = id
+        end
+    end
+    if ns.Planner and ns.Planner.GetPinned then
+        for _, pin in ipairs(ns.Planner:GetPinned()) do
+            if pin.type == "ITEM" then
+                add(pin.id)
+            end
+        end
+    end
+    if not onlyPinned then
+        local phase = ns.Builds:GetPhase(charKey)
+        for _, build in ipairs(ns.Builds:GetSelected(charKey)) do
+            local r = ns.Builds:Resolve(build)
+            local p = r and r.phases[phase]
+            for _, slot in ipairs(Compat.SLOT_ORDER) do
+                for _, e in ipairs(p and p.slots[slot] or {}) do
+                    add(e.item)
+                end
+            end
+        end
+    end
+    return ids
+end
+
+--- Shopping list: reagents of missing items whose easiest source is crafting.
+--- → { {item, need, have, missing, users = {itemIds}, source = normalized source or nil} } sorted by missing.
+function Professions:GetShoppingList(onlyPinned, charKey)
+    local byReagent, list = {}, {}
+    for _, id in ipairs(Professions.MissingTargets(onlyPinned, charKey)) do
+        local eff = ns.Effort and ns.Effort:ForItem(id, charKey)
+        local src = eff and eff.source
+        if src and src.type == "craft" then
+            for _, r in ipairs(src.raw.reagents or {}) do
+                local e = byReagent[r.item]
+                if not e then
+                    e = { item = r.item, need = 0, users = {}, name = r.name }
+                    byReagent[r.item] = e
+                    list[#list + 1] = e
+                end
+                e.need = e.need + r.count
+                e.users[#e.users + 1] = id
+            end
+        end
+    end
+    for _, e in ipairs(list) do
+        e.have = ns.Inventory:GetCount(e.item)
+        e.missing = math.max(0, e.need - e.have)
+        e.source = ns.DataAPI:GetSources(e.item)[1]
+    end
+    table.sort(list, function(a, b)
+        if a.missing ~= b.missing then
+            return a.missing > b.missing
+        end
+        return a.item < b.item
+    end)
+    return list
+end
+
 function Professions:OnEnable()
     local throttled = Compat.Debounce(0.5, function() Professions:Update() end)
     ns:RegisterEvent("SKILL_LINES_CHANGED", self, throttled)

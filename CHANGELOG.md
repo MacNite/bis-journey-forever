@@ -6,6 +6,13 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M7 – tracker & weekly:** `Logic/Weekly.lua` (reset time from the server, manual ticks cleared at the
+  reset, raid lockouts "x/y bosses" from saved instances by instance ID or name, weekly quests open /
+  active / done, manual tasks), shopping list (`Professions:GetShoppingList`, reagents of missing crafted
+  items incl. bank, only-pinned mode) and relevant reputations (`Reputation:GetRelevant`) with specs;
+  Tracker tab (shopping list with reagent sources, currencies have/need incl. gold, reputation bars with
+  how-to-farm and repeatables, weekly checklist with reset countdown). *In game:* after a raid boss kill the
+  weekly line shows "1/x bosses"; ticks clear at the weekly reset.
 - **M6 – effort, planner, routes, journey:** `Logic/Effort.lua` (hybrid model: base tier per source,
   drop-chance / rare / summoned / reputation / prerequisite / level modifiers, curated override, reasons,
   expected runs), `Logic/Planner.lua` (weighted candidates over all selected builds, activities per

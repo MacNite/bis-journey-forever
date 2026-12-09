@@ -57,6 +57,39 @@ function Reputation:Snapshot()
     end
 end
 
+--- Factions required by missing list items (selected builds / pinned):
+--- { {faction, target (standing key), targetIndex, current = {standing,...}|nil, met, items = {ids}} }
+function Reputation:GetRelevant(charKey)
+    local byFaction, list = {}, {}
+    local missing = ns.Professions.MissingTargets(false, charKey)
+    for _, id in ipairs(missing) do
+        for _, src in ipairs(ns.DataAPI:GetSources(id)) do
+            local r = src.requires and src.requires.reputation
+            if r then
+                local e = byFaction[r.faction]
+                if not e then
+                    e = { faction = r.faction, targetIndex = 0, items = {} }
+                    byFaction[r.faction] = e
+                    list[#list + 1] = e
+                end
+                local idx = Compat.STANDING_INDEX[r.standing] or 0
+                if idx > e.targetIndex then
+                    e.targetIndex, e.target = idx, r.standing
+                end
+                e.items[#e.items + 1] = id
+            end
+        end
+    end
+    for _, e in ipairs(list) do
+        e.current = self:Get(e.faction, charKey)
+        if e.current then
+            e.met = e.current.standing >= e.targetIndex
+        end
+    end
+    table.sort(list, function(a, b) return a.faction < b.faction end)
+    return list
+end
+
 function Reputation:OnEnable()
     ns:RegisterEvent("UPDATE_FACTION", self, Compat.Debounce(1, function() Reputation:Snapshot() end))
     Compat.After(3, function() Reputation:Snapshot() end)
