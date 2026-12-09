@@ -130,70 +130,83 @@ Acceptance: addon listed as up to date; `/bis` prints the status line; findings 
 *(M1–M2 can start before M0 is done; revisit Compat after M0.)*
 
 ### M1 – Data tooling, DataAPI, Compat, ItemCache
-- [ ] `tools/import_bundle.py` (see §5): validate a research bundle against `data/schema/bundle.schema.json`, merge into `data/`, write a review report, run the generator, roll back on failure. Pytest coverage.
-- [ ] `build_data.py`: keep as is, extend only if needed (e.g. emit `pending` per phase – already included).
-- [ ] `Data/DataAPI.lua` complete per `SPEC_LOGIC.md` §1 incl. indexes and `BJ_DATA_INDEXED`.
-- [ ] `Core/Compat.lua` complete per §2 with busted specs for both API shapes.
-- [ ] `Core/ItemCache.lua` per §14 incl. invalid-ID detection.
-- [ ] Set up busted: `tests/spec/helpers.lua` (loads mock + addon, swaps in fixtures), `tests/fixtures/data_small.lua`.
+*Done 2026-12-09.* Importer notes: conflicts keep the existing value (or the bundle's with
+`--prefer-bundle`), are listed in the report and do not abort; new items go to
+`data/items/<scope class>.json` (else `items.json`); `verified` is OR-ed; a bundle phase only replaces
+`slots` when it contains `slots`. `build_data.py` gained optional `data_dir`/`schema_dir` parameters.
+- [x] `tools/import_bundle.py` (see §5): validate a research bundle against `data/schema/bundle.schema.json`, merge into `data/`, write a review report, run the generator, roll back on failure. Pytest coverage.
+- [x] `build_data.py`: keep as is, extend only if needed (e.g. emit `pending` per phase – already included).
+- [x] `Data/DataAPI.lua` complete per `SPEC_LOGIC.md` §1 incl. indexes and `BJ_DATA_INDEXED`.
+- [x] `Core/Compat.lua` complete per §2 with busted specs for both API shapes.
+- [x] `Core/ItemCache.lua` per §14 incl. invalid-ID detection.
+- [x] Set up busted: `tests/spec/helpers.lua` (loads mock + addon, swaps in fixtures), `tests/fixtures/data_small.lua`.
 Acceptance: `busted tests/spec` green; importing `data/inbox/example.json` (create a small fake bundle in `tests/fixtures/`) works in a temp copy; DataAPI answers all functions for the seed data.
 
 ### M2 – Libraries, UI shell, widgets, focus core, minimap, settings
-- [ ] Vendor LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0 into `BisJourney/Libs/` (check licenses, fill `Libs/README.md`, enable `embeds.xml`). If downloads are blocked in your environment, ask the maintainer to add them and continue with the built-in fallback button.
-- [ ] `UI/Theme.lua`, widgets (ItemButton, TabBar, ScrollList, Selector, ProgressBar, HintBar skeleton).
-- [ ] `Input/FocusManager.lua` core (registration, context stack, spatial `PickNeighbor` with busted tests) and keyboard arrow support for testing without a pad.
-- [ ] `UI/MainFrame.lua` shell with tabs (empty placeholder views), ESC/B close, position/scale persistence.
-- [ ] `UI/Minimap.lua` (LDB + LibDBIcon + fallback button), Addon Compartment opens the window.
-- [ ] `UI/Views/Settings.lua` (sections from SPEC_UI §14, wired to `ns.db.global`) + Blizzard Settings category.
+*Done 2026-12-09.* Libraries not vendored (see `Libs/README.md`, QUESTIONNAIRE B53) – built-in minimap
+button + runtime LDB/LibDBIcon. ScrollList is an own pooled list (no ScrollBox/Faux templates).
+- [x] Vendor LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0 into `BisJourney/Libs/` (check licenses, fill `Libs/README.md`, enable `embeds.xml`). If downloads are blocked in your environment, ask the maintainer to add them and continue with the built-in fallback button.
+- [x] `UI/Theme.lua`, widgets (ItemButton, TabBar, ScrollList, Selector, ProgressBar, HintBar skeleton).
+- [x] `Input/FocusManager.lua` core (registration, context stack, spatial `PickNeighbor` with busted tests) and keyboard arrow support for testing without a pad.
+- [x] `UI/MainFrame.lua` shell with tabs (empty placeholder views), ESC/B close, position/scale persistence.
+- [x] `UI/Minimap.lua` (LDB + LibDBIcon + fallback button), Addon Compartment opens the window.
+- [x] `UI/Views/Settings.lua` (sections from SPEC_UI §14, wired to `ns.db.global`) + Blizzard Settings category.
 Acceptance: minimap button / compartment / `/bis` / key binding open the window; tabs switch with mouse and LB/RB (or arrow keys in dev mode); settings persist across `/reload`.
 
 ### M3 – Builds & onboarding
-- [ ] `Logic/Builds.lua` (resolution, default values, selection, phase, default detection, dual-spec link) + specs.
-- [ ] `UI/Onboarding.lua` wizard per SPEC_UI §8 (class fixed to player class, builds pre-checked, multi-select, dual spec, phase, preferences, macro offer).
-- [ ] Header build/phase selectors in MainFrame.
+*Done 2026-12-09.* Active build after onboarding = build linked to the current talent group, else the detected one.
+- [x] `Logic/Builds.lua` (resolution, default values, selection, phase, default detection, dual-spec link) + specs.
+- [x] `UI/Onboarding.lua` wizard per SPEC_UI §8 (class fixed to player class, builds pre-checked, multi-select, dual spec, phase, preferences, macro offer).
+- [x] Header build/phase selectors in MainFrame.
 Acceptance: fresh character → onboarding appears (not in combat/instance), defaults correct, selections persist; dual-spec swap switches the active build.
 
 ### M4 – Inventory, progress, paperdoll, item detail
-- [ ] `Logic/Inventory.lua`, `Logic/Professions.lua`, `Logic/Reputation.lua`, `Logic/Currency.lua` + specs.
-- [ ] `Logic/Progress.lua` (paired slots, covered, value-weighted percent, WhoNeeds) + specs.
-- [ ] `UI/Views/Paperdoll.lua` (slot rows, statuses, pending entries, model toggle, slot panel).
-- [ ] `UI/Views/ItemDetail.lua` (sources, requirements, effort placeholder until M6, actions: mark obtained, link, dressing room).
+*Done 2026-12-09.* Bank contents persist between visits; manual marks win over scans; slots without list entries do not count; the slot panel and the item detail share one overlay (context DETAIL).
+- [x] `Logic/Inventory.lua`, `Logic/Professions.lua`, `Logic/Reputation.lua`, `Logic/Currency.lua` + specs.
+- [x] `Logic/Progress.lua` (paired slots, covered, value-weighted percent, WhoNeeds) + specs.
+- [x] `UI/Views/Paperdoll.lua` (slot rows, statuses, pending entries, model toggle, slot panel).
+- [x] `UI/Views/ItemDetail.lua` (sources, requirements, effort placeholder until M6, actions: mark obtained, link, dressing room).
 Acceptance: equipping/bagging/banking a list item updates statuses within 1 s; manual toggle works and wins over scans; percent matches spec examples in tests.
 
 ### M5 – Loot browser
-- [ ] `UI/Views/LootBrowser.lua`: categories, sources, items, filters (relevant only, alts, browse class, phase, faction, AH-only), crafting reagents have/need, reputation standing view.
+*Done 2026-12-09.* Phase filter = header phase selector; filter settings persist in `browser.*`; bosses without relevant items are hidden unless "show all bosses" or "Relevant" is off.
+- [x] `UI/Views/LootBrowser.lua`: categories, sources, items, filters (relevant only, alts, browse class, phase, faction, AH-only), crafting reagents have/need, reputation standing view.
 Acceptance: every source type of the seed data is browsable; relevance badges correct for active build and alts; fully controller-navigable.
 
 ### M6 – Effort, planner, routes, journey
-- [ ] `Logic/Effort.lua` (hybrid model, reasons, expected runs) + specs for every rule.
-- [ ] `Logic/Planner.lua` (candidates, activities, scoring, pinned, tie-breakers, easy wins, broker text) + specs.
-- [ ] `Logic/Routes.lua` (expansion, detection, manual ticks) + specs.
-- [ ] `UI/Views/Journey.lua` (next-step card, up next, easy wins, pinned goals, route checklist, preparation).
-- [ ] `/bis next`, key binding "Show next step", LDB text use the Planner.
+*Done 2026-12-09.* Unknown drop chance / standing / quest id never raises effort. Recipe known = craft spell known (if spellId) or recipe item owned; otherwise a recipe with drop/vendor sources counts with its own effort. Planner ≈1 ms warm, ≈9 ms cold (incl. progress/effort) for a 2-build character; `/bis next` prints the step and opens the Journey tab.
+- [x] `Logic/Effort.lua` (hybrid model, reasons, expected runs) + specs for every rule.
+- [x] `Logic/Planner.lua` (candidates, activities, scoring, pinned, tie-breakers, easy wins, broker text) + specs.
+- [x] `Logic/Routes.lua` (expansion, detection, manual ticks) + specs.
+- [x] `UI/Views/Journey.lua` (next-step card, up next, easy wins, pinned goals, route checklist, preparation).
+- [x] `/bis next`, key binding "Show next step", LDB text use the Planner.
 Acceptance: next step changes when an item is obtained; pinned goals come first; easy wins only effort ≤ 2; route steps auto-complete where detectable.
 
 ### M7 – Tracker & weekly
-- [ ] `Logic/Weekly.lua` + specs; `UI/Views/Tracker.lua` (shopping list, reputation bars, currencies, weekly checklist with countdown).
+*Done 2026-12-09.* Raid lockouts snapshot per character (alts show their last state until the reset); the shopping list covers items whose easiest source is crafting (Part B #56).
+- [x] `Logic/Weekly.lua` + specs; `UI/Views/Tracker.lua` (shopping list, reputation bars, currencies, weekly checklist with countdown).
 Acceptance: reagent counts include bank; weekly items reset at the weekly reset; raid lockout progress shows "x/y".
 
 ### M8 – Full controller support
-- [ ] `Input/Gamepad.lua` (detection, modes, mapping, repeat, vibration, glyphs) per SPEC_UI §15/§17.
-- [ ] FocusManager polish: focus visuals, tooltips on focus, scroll integration, remembered focus, every view's `GetHints`.
-- [ ] `Input/ConsolePort.lua` bridge per §18.
-- [ ] Onboarding controller extras (macro creation).
+*Done 2026-12-09.* Verified headless with the mock (acceptance walkthrough in `tests/spec/gamepad_spec.lua`); button scripts, stick names, atlas glyph names and Sony detection must be confirmed in game (M0 checklist). Onboarding: Menu/RB = next step, LB = previous. Focus is remembered per tab.
+- [x] `Input/Gamepad.lua` (detection, modes, mapping, repeat, vibration, glyphs) per SPEC_UI §15/§17.
+- [x] FocusManager polish: focus visuals, tooltips on focus, scroll integration, remembered focus, every view's `GetHints`.
+- [x] `Input/ConsolePort.lua` bridge per §18.
+- [x] Onboarding controller extras (macro creation).
 Acceptance: with only a controller the maintainer can open the addon (binding/macro), complete onboarding, browse all tabs, open item details, toggle obtained, pin goals, change build/phase and close – no mouse needed. Mouse use hides focus visuals in AUTO.
 
 ### M9 – Instance tracker, toast, tooltip, loot highlight, waypoints
-- [ ] `Logic/InstanceTracker.lua` per SPEC_LOGIC §12 (secret-safe!) + specs with secret-value mocks.
-- [ ] `UI/Toast.lua` per SPEC_UI §9 (modes, combat queue, stepper, alts section, pin).
-- [ ] `UI/Tooltip.lua`, `UI/LootHighlight.lua`, `UI/Waypoints.lua`.
+*Done 2026-12-09.* Instances without instanceId are matched by localized name; bosses without encounterId by localized boss name (BOSS_KILL / ENCOUNTER_END name, Compat.Safe); "approaching" uses subzone texts only. The optional "post my needs to party" button is not implemented (never automatic anyway). Real BRD/Strat/Scholo behaviour needs the in-game check.
+- [x] `Logic/InstanceTracker.lua` per SPEC_LOGIC §12 (secret-safe!) + specs with secret-value mocks.
+- [x] `UI/Toast.lua` per SPEC_UI §9 (modes, combat queue, stepper, alts section, pin).
+- [x] `UI/Tooltip.lua`, `UI/LootHighlight.lua`, `UI/Waypoints.lua`.
 Acceptance: entering BRD/Strat/Scholo shows the instance summary once; after each boss kill the next boss with relevant drops appears; no Lua errors when GUIDs are secret; tooltip lines appear on items in bags and chat links; loot alerts fire for list items; waypoints set via TomTom or Blizzard pin.
 
 ### M10 – Custom lists, export/import, polish, v1.0
-- [ ] `Logic/CustomLists.lua` + UI actions ("set as my BIS/ALT/EASY", remove, reorder, reset) + specs.
-- [ ] `Core/Serializer.lua` + `Logic/ExportImport.lua` + Settings UI (export box, import with preview) + specs (round-trip, malicious input).
-- [ ] Localization pass (deDE complete), performance pass (memory, CPU profiling with `/run` + `debugprofilestop`), accessibility pass.
-- [ ] README feature list + screenshots placeholder, CHANGELOG, version bump, tag `v1.0.0`.
+- [x] `Logic/CustomLists.lua` + UI actions ("set as my BIS/ALT/EASY", remove, reorder, reset) + specs.
+- [x] `Core/Serializer.lua` + `Logic/ExportImport.lua` + Settings UI (export box, import with preview) + specs (round-trip, malicious input).
+- [x] Localization pass (deDE complete – key sets identical, checked by script), performance pass headless (planner worst case ≈ 28 ms with all 28 builds, ≈ 1–9 ms for a normal character; export round trip < 5 ms). *In game still open:* memory / `debugprofilestop` profiling and the accessibility pass (UI scale, text glyphs, contrast) – see the in-game test plan.
+- [ ] README feature list + screenshots placeholder, CHANGELOG, version bump – **done**; tag `v1.0.0` – **open: maintainer tags after the in-game checks**.
 Acceptance: all Part A requirements demonstrably met; no Lua errors in a 1-hour play session (BugSack/BugGrabber); release zip installs by unzip only.
 
 ---

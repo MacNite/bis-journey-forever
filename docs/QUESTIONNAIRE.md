@@ -221,3 +221,42 @@ Additional fixed requirements from the original brief:
     Answer:
 50. Achievement-like "journey milestones" with Legacy-point hints. Default: No.
     Answer:
+
+### B10 Added during implementation (Claude Code, 2026-12-09)
+
+51. **Rank / status symbols** – Blizzard fonts may not contain ★ ◇ ⚑ ✓ ●. How to show them?
+    Default: ranks as coloured short labels ("BiS" gold, "Alt" silver, "Easy" green); statuses as
+    ready-check textures (✓ equipped, ● owned); setting "Status symbols: Icons / Text".
+    Answer:
+52. **Keyboard navigation** – Should arrow keys / Enter navigate the window like a controller?
+    Default: Off (setting "Keyboard navigation"); keys are only captured while the window is open and
+    out of combat, all other keys pass through to the game.
+    Answer:
+53. **Libraries** – LibDataBroker/LibDBIcon could not be vendored automatically (license file missing
+    upstream / source not reachable). Default: built-in minimap button; LDB/LibDBIcon are used when another
+    addon provides them. Vendor them later?
+    Answer:
+54. **Next marker** – which entry of a slot gets the paperdoll "next" marker? Default: best
+    (value gain / effort tier), so an easy ALT can be marked before a hard BIS.
+    Answer:
+55. **Recipe known?** – the client cannot always tell if a recipe is learned. Default: known if the
+    craft spell is known (when `spellId` is in the data) or the recipe item is in your bags; otherwise a
+    recipe that drops / is sold counts with its own effort.
+    Answer:
+56. **Shopping list scope** – include reagents of crafted items whose profession you do not have (mats you
+    would hand to a crafter)? Default: yes, whenever crafting is the item's easiest source.
+    Answer:
+57. **Planner effort of unknown data** – unknown drop chance, unknown standing or a quest without ID never
+    raises effort (and unknown drop chance counts as 15 % for scoring). OK?
+    Answer:
+58. **Import scope** – importing custom lists replaces your lists *for the builds contained in the string*
+    and keeps your lists for other builds; selection and pins are replaced as a whole. Default as described
+    (the preview says what will be replaced). OK?
+    Answer:
+59. **Custom items the client does not know yet** – an item ID unknown to the data library and not yet
+    cached by the client cannot be slot-checked. Default: allowed (shown as "custom item – no source
+    data"); a known item that does not fit the slot is refused. OK?
+    Answer:
+60. **Export content** – exports contain custom lists, build selection, phase and pinned goals, never
+    owned items, alts or character names. OK, or should progress be exportable too?
+    Answer:

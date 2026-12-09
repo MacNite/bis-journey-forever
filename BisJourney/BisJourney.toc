@@ -53,6 +53,7 @@ Input\ConsolePort.lua
 
 # UI
 UI\Theme.lua
+UI\Format.lua
 UI\Widgets\ItemButton.lua
 UI\Widgets\TabBar.lua
 UI\Widgets\ScrollList.lua
@@ -72,6 +73,7 @@ UI\Minimap.lua
 UI\Tooltip.lua
 UI\LootHighlight.lua
 UI\Waypoints.lua
+UI\ExportDialog.lua
 
 # Entry points (slash commands, key bindings, addon compartment) – load last
 Core\Commands.lua

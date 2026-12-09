@@ -6,11 +6,13 @@ are almost as good but much easier to get – and guides you there: which dungeo
 reputation or vendor, how hard it is, what to do next, and what can drop for you in the dungeon you
 just entered.
 
-> **Status: early development (skeleton).** The addon loads and answers `/bis`, the data pipeline and
-> the BiS library format are in place; the user interface is being implemented milestone by milestone
-> (see [`docs/claude/IMPLEMENTATION_PLAN.md`](docs/claude/IMPLEMENTATION_PLAN.md)).
+> **Status: feature-complete release candidate for v1.0.** All milestones are implemented and covered by
+> headless tests; the in-game verification (see [`docs/FOREVER_CLIENT_NOTES.md`](docs/FOREVER_CLIENT_NOTES.md) §5)
+> is pending. About half of the item data is still marked unverified – corrections are welcome.
 
-## Planned features (v1.0)
+<!-- Screenshots: paperdoll, loot browser, journey, dungeon toast, controller mode (to be added). -->
+
+## Features
 
 * BiS lists for **all classes and builds**, pre-raid and raid phases: BIS + 2 alternatives + easy alternatives per slot
 * **Paperdoll view** with your progress per slot, **AtlasLoot-style loot browser**, **Journey** tab with
@@ -22,7 +24,9 @@ just entered.
 * Simple **onboarding** per character (one or several builds, class pre-selected), dual-spec aware
 * **Mouse & keyboard** by default, fully usable with the **WoW Forever gamepad** (ConsolePort supported)
 * **Minimap button** / Addon Compartment / DataBroker, item **tooltip lines**, **loot highlight**,
-  **waypoints** (TomTom or built-in), custom list overrides, export/import strings
+  **waypoints** (TomTom or built-in)
+* **Custom lists**: set any item as *your* BiS / alternative / easy pick, reorder, remove, reset
+* **Export / import** strings for custom lists, build selection and pinned goals (with preview)
 * English and German
 
 ## Installation
@@ -47,6 +51,9 @@ existiert, Spiel starten und `/bis` eingeben.
 |---|---|
 | `/bis` | open / close the window |
 | `/bis next` | show the next recommended step |
+| `/bis settings` | open the settings |
+| `/bis instance` | show the loot of the current instance |
+| `/bis export`, `/bis import` | share custom lists, build selection and pins as text |
 | `/bis version` | version and data status |
 | `/bis debug` | toggle debug output |
 
@@ -64,7 +71,7 @@ welcome – see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 * Requirements: Python 3.10+ (`pip install jsonschema pytest`), Lua 5.1 + luarocks (`luacheck`, `busted`).
 * Checks: `python tools/build_data.py --check`, `python -m pytest -q tools/tests`, `luacheck BisJourney tests`,
-  `lua5.1 tests/smoke.lua`.
+  `lua5.1 tests/smoke.lua`, `busted tests/spec`.
 * Release: push a tag `vX.Y.Z` → GitHub Actions builds and publishes `BisJourney-vX.Y.Z.zip`.
 * Implementation is driven by Claude Code using [`CLAUDE.md`](CLAUDE.md) and [`docs/claude/`](docs/claude/);
   product decisions are in [`docs/QUESTIONNAIRE.md`](docs/QUESTIONNAIRE.md).

@@ -17,41 +17,42 @@ local function printHelp()
     ns:Print(L["HELP_HEADER"])
     print("  " .. L["HELP_TOGGLE"])
     print("  " .. L["HELP_NEXT"])
+    print("  " .. L["HELP_SETTINGS"])
+    print("  " .. L["HELP_INSTANCE"])
+    print("  " .. L["HELP_EXPORT"])
     print("  " .. L["HELP_VERSION"])
     print("  " .. L["HELP_DEBUG"])
 end
 
---- Open/close the main window (falls back to a status line while the UI is not implemented).
+--- Open/close the main window.
 function ns:Toggle()
-    if self.UI and self.UI.Toggle then
-        self.UI:Toggle()
-    else
-        printStatus()
-        self:Print(L["SKELETON_NOTICE"])
-    end
+    self.UI:Toggle()
 end
 
 function ns:ShowNextStep()
-    if self.UI and self.UI.ShowNextStep then
-        self.UI:ShowNextStep()
+    local step = self.Planner and self.Planner:GetNextSteps(1)[1]
+    if step then
+        self:Print(L["NEXT_STEP_CHAT"]:format(step.title, step.subtitle or ""))
     else
-        self:Print(L["SKELETON_NOTICE"])
+        self:Print(L["NEXT_STEP_NONE"])
     end
+    self.UI:ShowNextStep()
 end
 
 function ns:ShowInstanceLoot()
-    if self.UI and self.UI.ShowInstanceLoot then
-        self.UI:ShowInstanceLoot()
-    else
-        self:Print(L["SKELETON_NOTICE"])
-    end
+    self.UI:ShowInstanceLoot()
 end
 
 local commands = {
     [""] = function() ns:Toggle() end,
     next = function() ns:ShowNextStep() end,
     version = printStatus,
+    settings = function() ns.UI:OpenSettings() end,
+    config = function() ns.UI:OpenSettings() end,
+    instance = function() ns:ShowInstanceLoot() end,
     help = printHelp,
+    export = function() if ns.ExportUI then ns.ExportUI:ShowExport() end end,
+    import = function() if ns.ExportUI then ns.ExportUI:ShowImport() end end,
     debug = function()
         ns.db.global.debug = not ns.db.global.debug
         ns:Print(ns.db.global.debug and L["DEBUG_ON"] or L["DEBUG_OFF"])
