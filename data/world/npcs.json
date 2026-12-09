@@ -420,6 +420,19 @@
       "refs": [
         "https://www.wowhead.com/forever/npc=13699/selendra"
       ]
+    },
+    {
+      "key": "LINKEN",
+      "npcId": 8737,
+      "name": {
+        "enUS": "Linken",
+        "deDE": "Linken"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8737/linken"
+      ]
     }
   ]
 }

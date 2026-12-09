@@ -845,6 +845,65 @@
       "side": "HORDE",
       "minLevel": 58,
       "level": 60
+    },
+    {
+      "key": "ITS_DANGEROUS_TO_GO_ALONE",
+      "questId": 3962,
+      "name": {
+        "enUS": "It's Dangerous to Go Alone",
+        "deDE": "Allein ist es gefährlich"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone"
+      ],
+      "side": "BOTH",
+      "minLevel": 47,
+      "level": 56
+    },
+    {
+      "key": "THE_PRINCESS_SAVED",
+      "questId": 4004,
+      "name": {
+        "enUS": "The Princess Saved?",
+        "deDE": "Ist die Prinzessin gerettet?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4004/the-princess-saved"
+      ],
+      "minLevel": 48,
+      "level": 60
+    },
+    {
+      "key": "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
+      "questId": 7504,
+      "name": {
+        "enUS": "Holy Bologna: What the Light Won't Tell You",
+        "deDE": "Heiliger Fleischklops: Was das Licht Dir nicht erzählt"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7504/holy-bologna-what-the-light-wont-tell-you"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "BLOOD_OF_MORPHAZ",
+      "questId": 8257,
+      "name": {
+        "enUS": "Blood of Morphaz",
+        "deDE": "Morphaz' Blut"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8257/blood-of-morphaz"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
     }
   ]
 }

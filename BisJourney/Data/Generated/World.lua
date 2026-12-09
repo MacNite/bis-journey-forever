@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 76ec33564ae0
+-- Data version: b5dfefd76bec
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -46,7 +46,18 @@ D.Instances = {
     verified = false,
   },
   BLACKMAW_HOLD = {
-    bosses = {},
+    bosses = {
+      {
+        key = "IMPAAN_THE_IMPRISONER",
+        kind = "BOSS",
+        name = { deDE = "Impaan der Kerkermeister", enUS = "Impaan the Imprisoner" },
+        npcId = 247206,
+        order = 20,
+        subzones = {
+          enUS = { "Blackmaw Grove" },
+        },
+      },
+    },
     key = "BLACKMAW_HOLD",
     name = { enUS = "Blackmaw Hold" },
     note = { enUS = "New WoW Forever dungeon – bosses to research." },
@@ -75,6 +86,12 @@ D.Instances = {
         kind = "BOSS",
         name = { deDE = "Gorosh der Derwisch", enUS = "Gorosh the Dervish" },
         note = { deDE = "Ring des Gesetzes (zufällig).", enUS = "Ring of Law (random)." },
+        order = 30,
+      },
+      {
+        key = "HOUNDMASTER_GREBMAR",
+        kind = "BOSS",
+        name = { deDE = "Hundemeister Grebmar", enUS = "Houndmaster Grebmar" },
         order = 30,
       },
       {
@@ -150,6 +167,13 @@ D.Instances = {
         name = { enUS = "Secret Safe" },
         order = 240,
       },
+      {
+        key = "OKTHOR_THE_BREAKER",
+        kind = "BOSS",
+        name = { deDE = "Ok'thor der Zerstörer", enUS = "Ok'thor the Breaker" },
+        npcId = 9030,
+        order = 240,
+      },
     },
     instanceId = 230,
     key = "BLACKROCK_DEPTHS",
@@ -176,6 +200,13 @@ D.Instances = {
         kind = "RARE",
         name = { deDE = "Kampflord der Felsspitzoger", enUS = "Spirestone Battle Lord" },
         npcId = 9218,
+        order = 120,
+      },
+      {
+        key = "JED_RUNEWATCHER",
+        kind = "RARE",
+        name = { deDE = "Jed Runenblick", enUS = "Jed Runewatcher" },
+        npcId = 10509,
         order = 120,
       },
       {
@@ -369,6 +400,13 @@ D.Instances = {
         wing = "EAST",
       },
       {
+        key = "GUARD_MOLDAR",
+        kind = "BOSS",
+        name = { deDE = "Wache Mol'dar", enUS = "Guard Mol'dar" },
+        order = 10,
+        wing = "NORTH",
+      },
+      {
         key = "KNOT_THIMBLEJACKS_CACHE",
         kind = "CHEST",
         name = { deDE = "Knot Zwingschraubs Behälter", enUS = "Knot Thimblejack's Cache" },
@@ -386,6 +424,13 @@ D.Instances = {
         key = "CHORUSH_THE_OBSERVER",
         kind = "BOSS",
         name = { deDE = "Cho'Rush der Beobachter", enUS = "Cho'Rush the Observer" },
+        order = 40,
+        wing = "NORTH",
+      },
+      {
+        key = "GUARD_SLIPKIK",
+        kind = "BOSS",
+        name = { deDE = "Wache Slip'kik", enUS = "Guard Slip'kik" },
         order = 40,
         wing = "NORTH",
       },
@@ -749,6 +794,13 @@ D.Instances = {
         order = 20,
       },
       {
+        key = "SKUL",
+        kind = "RARE",
+        name = { deDE = "Skul", enUS = "Skul" },
+        optional = true,
+        order = 30,
+      },
+      {
         key = "STONESPINE",
         kind = "RARE",
         name = { deDE = "Steinbuckel", enUS = "Stonespine" },
@@ -779,6 +831,13 @@ D.Instances = {
         key = "BALNAZZAR",
         kind = "BOSS",
         name = { deDE = "Balnazzar (Großkreuzzügler Dathrohan)", enUS = "Balnazzar (Grand Crusader Dathrohan)" },
+        order = 50,
+        wing = "LIVING",
+      },
+      {
+        key = "ARCHIVIST_GALFORD",
+        kind = "BOSS",
+        name = { deDE = "Archivar Galford", enUS = "Archivist Galford" },
         order = 50,
         wing = "LIVING",
       },
@@ -815,6 +874,13 @@ D.Instances = {
         key = "RAMSTEIN_THE_GORGER",
         kind = "BOSS",
         name = { deDE = "Ramstein der Verschlinger", enUS = "Ramstein the Gorger" },
+        order = 40,
+        wing = "UNDEAD",
+      },
+      {
+        key = "MALEKI_THE_PALLID",
+        kind = "BOSS",
+        name = { deDE = "Maleki der Leichenblasse", enUS = "Maleki the Pallid" },
         order = 40,
         wing = "UNDEAD",
       },
@@ -940,6 +1006,16 @@ D.Quests = {
     name = { deDE = "Blinde Rache", enUS = "Blind Vengeance" },
     questId = 97010,
     refs = { "https://www.wowhead.com/forever/quest=97010/blind-vengeance" },
+    side = "BOTH",
+    verified = false,
+  },
+  BLOOD_OF_MORPHAZ = {
+    key = "BLOOD_OF_MORPHAZ",
+    level = 52,
+    minLevel = 50,
+    name = { deDE = "Morphaz' Blut", enUS = "Blood of Morphaz" },
+    questId = 8257,
+    refs = { "https://www.wowhead.com/forever/quest=8257/blood-of-morphaz" },
     side = "BOTH",
     verified = false,
   },
@@ -1102,6 +1178,19 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU = {
+    key = "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
+    level = 60,
+    minLevel = 54,
+    name = {
+      deDE = "Heiliger Fleischklops: Was das Licht Dir nicht erzählt",
+      enUS = "Holy Bologna: What the Light Won't Tell You",
+    },
+    questId = 7504,
+    refs = { "https://www.wowhead.com/forever/quest=7504/holy-bologna-what-the-light-wont-tell-you" },
+    side = "BOTH",
+    verified = false,
+  },
   IN_DREAMS = {
     giver = "TAELAN_FORDRING",
     groupSize = 5,
@@ -1114,6 +1203,16 @@ D.Quests = {
     refs = { "https://www.wowhead.com/forever/quest=5944" },
     verified = false,
     zone = { deDE = "Westliche Pestländer", enUS = "Western Plaguelands" },
+  },
+  ITS_DANGEROUS_TO_GO_ALONE = {
+    key = "ITS_DANGEROUS_TO_GO_ALONE",
+    level = 56,
+    minLevel = 47,
+    name = { deDE = "Allein ist es gefährlich", enUS = "It's Dangerous to Go Alone" },
+    questId = 3962,
+    refs = { "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone" },
+    side = "BOTH",
+    verified = false,
   },
   JOB_OPENING_GUARD_CAPTAIN_OF_REVANTUSK_VILLAGE = {
     key = "JOB_OPENING_GUARD_CAPTAIN_OF_REVANTUSK_VILLAGE",
@@ -1389,6 +1488,15 @@ D.Quests = {
     refs = { "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak" },
     verified = false,
   },
+  THE_PRINCESS_SAVED = {
+    key = "THE_PRINCESS_SAVED",
+    level = 60,
+    minLevel = 48,
+    name = { deDE = "Ist die Prinzessin gerettet?", enUS = "The Princess Saved?" },
+    questId = 4004,
+    refs = { "https://www.wowhead.com/forever/quest=4004/the-princess-saved" },
+    verified = false,
+  },
   THE_TREASURE_OF_THE_SHENDRALAR = {
     key = "THE_TREASURE_OF_THE_SHENDRALAR",
     level = 60,
@@ -1597,6 +1705,14 @@ D.Npcs = {
       enUS = "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending.",
     },
     refs = { "https://www.wowhead.com/forever/quest=7488" },
+    verified = false,
+  },
+  LINKEN = {
+    key = "LINKEN",
+    kind = "VENDOR",
+    name = { deDE = "Linken", enUS = "Linken" },
+    npcId = 8737,
+    refs = { "https://www.wowhead.com/forever/npc=8737/linken" },
     verified = false,
   },
   MOKVAR = {

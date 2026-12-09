@@ -176,6 +176,27 @@
           },
           "order": 240,
           "kind": "CHEST"
+        },
+        {
+          "key": "HOUNDMASTER_GREBMAR",
+          "name": {
+            "enUS": "Houndmaster Grebmar",
+            "deDE": "Hundemeister Grebmar"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "OKTHOR_THE_BREAKER",
+          "name": {
+            "enUS": "Ok'thor the Breaker",
+            "deDE": "Ok'thor der Zerstörer"
+          },
+          "order": 240,
+          "kind": "BOSS",
+          "npcId": 9030
         }
       ],
       "verified": false,
@@ -371,6 +392,42 @@
           },
           "kind": "EVENT",
           "order": 70,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "SKUL",
+          "name": {
+            "enUS": "Skul",
+            "deDE": "Skul"
+          },
+          "kind": "RARE",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "optional": true
+        },
+        {
+          "key": "MALEKI_THE_PALLID",
+          "name": {
+            "enUS": "Maleki the Pallid",
+            "deDE": "Maleki der Leichenblasse"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "ARCHIVIST_GALFORD",
+          "name": {
+            "enUS": "Archivist Galford",
+            "deDE": "Archivar Galford"
+          },
+          "kind": "BOSS",
+          "order": 50,
           "npcId": null,
           "encounterId": null,
           "wing": "LIVING"
@@ -791,6 +848,30 @@
           "npcId": null,
           "encounterId": null,
           "wing": "WEST"
+        },
+        {
+          "key": "GUARD_SLIPKIK",
+          "name": {
+            "enUS": "Guard Slip'kik",
+            "deDE": "Wache Slip'kik"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "GUARD_MOLDAR",
+          "name": {
+            "enUS": "Guard Mol'dar",
+            "deDE": "Wache Mol'dar"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
         }
       ],
       "verified": false,
@@ -1041,6 +1122,16 @@
           "npcId": null,
           "encounterId": null,
           "wing": "LOWER"
+        },
+        {
+          "key": "JED_RUNEWATCHER",
+          "name": {
+            "enUS": "Jed Runewatcher",
+            "deDE": "Jed Runenblick"
+          },
+          "order": 120,
+          "kind": "RARE",
+          "npcId": 10509
         }
       ],
       "verified": false,
@@ -1192,7 +1283,24 @@
       "note": {
         "enUS": "New WoW Forever dungeon – bosses to research."
       },
-      "bosses": [],
+      "bosses": [
+        {
+          "key": "IMPAAN_THE_IMPRISONER",
+          "name": {
+            "enUS": "Impaan the Imprisoner",
+            "deDE": "Impaan der Kerkermeister"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": 247206,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Blackmaw Grove"
+            ]
+          }
+        }
+      ],
       "verified": false,
       "refs": []
     },
