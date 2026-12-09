@@ -18,12 +18,8 @@
     "MP5",
     "SPIRIT"
   ],
-  "summary": {
-    "enUS": "Seed list from the maintainer's personal planning notes (docs/source/WoW_Forever_Resto_Endgame.md). Only three items have verified IDs; everything else is in 'pending' until researched.",
-    "deDE": "Startliste aus den persönlichen Planungsnotizen (docs/source/WoW_Forever_Resto_Endgame.md). Nur drei Gegenstände haben IDs; alles andere steht unter 'pending' bis zur Recherche."
-  },
   "meta": {
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "authors": [
       "MacNite"
     ],
@@ -33,11 +29,42 @@
         "accessed": "2026-12-08"
       },
       {
-        "name": "foreverbis.net",
-        "url": "https://foreverbis.net/shaman/restoration/alliance/"
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/shaman/restoration/alliance/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/shaman/restoration/horde/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Jessirocks",
+        "url": "https://jessirocks.tv/guide/wow-forever-wiederherstellung-schamane-bis/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Mobalytics",
+        "url": "https://mobalytics.gg/wow-forever/bis-lists/restoration-shaman",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Icy Veins",
+        "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-gear-best-in-slot",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "LootGuard",
+        "url": "https://www.lootguard.de/forever/bis/shaman/restoration",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "WoW Forever Builds",
+        "url": "https://wowforeverbuilds.com/bis/restoration-shaman",
+        "accessed": "2026-12-09"
       }
     ],
-    "notes": "Personal BiS favourites: ★ = BIS, ◇ = ALT. Not re-verified against ForeverDB/Wowhead."
+    "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
   },
   "phases": {
     "PRERAID": {
@@ -46,623 +73,751 @@
           {
             "item": 252561,
             "rank": "BIS",
-            "note": {
-              "enUS": "Crafted (Leatherworking 300).",
-              "deDE": "Hergestellt (Lederverarbeitung 300)."
-            }
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
           },
           {
             "item": 260212,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227013,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 10833,
             "rank": "EASY",
+            "listedBy": [
+              "jessirocks"
+            ],
             "note": {
-              "enUS": "Quest reward 'Deadliest Catch', Azshara.",
-              "deDE": "Questbelohnung „Deadliest Catch“, Azshara."
+              "enUS": "Repeatable dungeon drop in Sunken Temple with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Versunkener Tempel."
+            }
+          }
+        ],
+        "NECK": [
+          {
+            "item": 18723,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13141,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          },
+          {
+            "item": 22327,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "SHOULDER": [
+          {
+            "item": 227011,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22234,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14139,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227003,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          },
+          {
+            "item": 16669,
+            "rank": "EASY",
+            "listedBy": [
+              "jessirocks"
+            ],
+            "note": {
+              "enUS": "Repeatable dungeon drop in Blackrock Spire with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Schwarzfelsspitze."
+            }
+          }
+        ],
+        "BACK": [
+          {
+            "item": 18510,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272413,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18743,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "CHEST": [
+          {
+            "item": 13346,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227016,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12462,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227004,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          },
+          {
+            "item": 14138,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "WRIST": [
+          {
+            "item": 13969,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227009,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13208,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "HANDS": [
+          {
+            "item": 12554,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227014,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18527,
+            "rank": "ALT",
+            "listedBy": [
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227006,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          },
+          {
+            "item": 18409,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "WAIST": [
+          {
+            "item": 14553,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227010,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18327,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19047,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          },
+          {
+            "item": 11783,
+            "rank": "EASY",
+            "listedBy": [
+              "jessirocks"
+            ],
+            "note": {
+              "enUS": "Repeatable dungeon drop in Blackrock Depths with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Blackrocktiefen."
+            }
+          }
+        ],
+        "LEGS": [
+          {
+            "item": 18386,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12945,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 227012,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "FEET": [
+          {
+            "item": 227015,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13282,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 274217,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "jessirocks"
+            ]
+          },
+          {
+            "item": 227007,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          },
+          {
+            "item": 227023,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          }
+        ],
+        "FINGER": [
+          {
+            "item": 22334,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 16058,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272407,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13178,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18395,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 275738,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "TRINKET": [
+          {
+            "item": 11819,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272439,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18371,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 1713,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 11832,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          },
+          {
+            "item": 11302,
+            "rank": "ALT",
+            "listedBy": [
+              "mobalytics"
+            ]
+          }
+        ],
+        "MAIN_HAND": [
+          {
+            "item": 13360,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18491,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22315,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "OFF_HAND": [
+          {
+            "item": 15805,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19312,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 11928,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "RANGED": [
+          {
+            "item": 249398,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 23200,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "jessirocks"
+            ]
+          },
+          {
+            "item": 23199,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ]
+      }
+    },
+    "RAID_P1": {
+      "slots": {
+        "HEAD": [
+          {
+            "item": 252561,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "NECK": [
+          {
+            "item": 18723,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "SHOULDER": [
+          {
+            "item": 279255,
+            "rank": "BIS"
+          },
+          {
+            "item": 273938,
+            "rank": "ALT"
+          },
+          {
+            "item": 14139,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "BACK": [
+          {
+            "item": 18510,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "CHEST": [
+          {
+            "item": 279266,
+            "rank": "BIS"
+          },
+          {
+            "item": 13346,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "WRIST": [
+          {
+            "item": 279256,
+            "rank": "BIS"
+          },
+          {
+            "item": 13969,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "HANDS": [
+          {
+            "item": 279257,
+            "rank": "BIS"
+          },
+          {
+            "item": 273937,
+            "rank": "ALT"
+          },
+          {
+            "item": 18409,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "WAIST": [
+          {
+            "item": 279252,
+            "rank": "BIS"
+          }
+        ],
+        "LEGS": [
+          {
+            "item": 279254,
+            "rank": "BIS"
+          },
+          {
+            "item": 273936,
+            "rank": "ALT"
+          },
+          {
+            "item": 18386,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "FEET": [
+          {
+            "item": 273939,
+            "rank": "BIS"
+          }
+        ],
+        "FINGER": [
+          {
+            "item": 18403,
+            "rank": "BIS",
+            "note": {
+              "enUS": "One reward per Head of Onyxia quest turn-in.",
+              "deDE": "Eine Belohnung pro Abgabe des Kopfs von Onyxia."
+            }
+          },
+          {
+            "item": 18395,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "TRINKET": [
+          {
+            "item": 249473,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
             }
           }
         ],
         "RANGED": [
           {
-            "item": 272431,
-            "rank": "BIS",
-            "note": {
-              "enUS": "50 Reals at Pix Xizzix – buy first.",
-              "deDE": "50 Reals bei Pix Xizzix – zuerst kaufen."
-            }
+            "item": 279249,
+            "rank": "BIS"
           }
         ]
       },
-      "pending": [
-        {
-          "slot": "HEAD",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Black Guard Skullcap"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Black Guard Swordsmith",
-            "deDE": "Stratholme – Black Guard Swordsmith"
-          }
-        },
-        {
-          "slot": "HEAD",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Insightful Hood"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul North – Cho'Rush the Observer",
-            "deDE": "Düsterbruch Nord – Cho'Rush der Beobachter"
-          }
-        },
-        {
-          "slot": "NECK",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Animated Chain Necklace",
-            "deDE": "Animierte Kettenhalskette"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Ramstein the Gorger",
-            "deDE": "Stratholme – Ramstein der Verschlinger"
-          }
-        },
-        {
-          "slot": "NECK",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Heart of the Fiend",
-            "deDE": "Herz des Unholds"
-          },
-          "sourceText": {
-            "enUS": "Scholomance – Kirtonos the Herald",
-            "deDE": "Scholomance – Kirtonos der Herold"
-          }
-        },
-        {
-          "slot": "NECK",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Tooth of Gnarr",
-            "deDE": "Zahn von Gnarr"
-          },
-          "sourceText": {
-            "enUS": "UBRS – General Drakkisath",
-            "deDE": "UBRS – General Drakkisath"
-          }
-        },
-        {
-          "slot": "NECK",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Dragon's Eye",
-            "deDE": "Drachenauge"
-          },
-          "sourceText": {
-            "enUS": "Sunken Temple – Shade of Eranikus",
-            "deDE": "Versunkener Tempel – Schemen von Eranikus"
-          }
-        },
-        {
-          "slot": "NECK",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Orb of the Darkmoon",
-            "deDE": "Kugel des Dunkelmonds"
-          },
-          "sourceText": {
-            "enUS": "Darkmoon Faire – 1,200 tickets",
-            "deDE": "Dunkelmond-Jahrmarkt – 1.200 Lose"
-          }
-        },
-        {
-          "slot": "SHOULDER",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Living Shoulders",
-            "deDE": "Lebendige Schultern"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking 270 (Classic reference) – pattern vendor in Feralas",
-            "deDE": "Lederverarbeitung 270 (Classic-Referenz) – Musterhändler Feralas"
-          }
-        },
-        {
-          "slot": "SHOULDER",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Mantle of Lost Hope",
-            "deDE": "Mantel der verlorenen Hoffnung"
-          },
-          "sourceText": {
-            "enUS": "BRD – Lord Roccor",
-            "deDE": "BRD – Lord Roccor"
-          }
-        },
-        {
-          "slot": "SHOULDER",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Royal Cap Spaulders"
-          },
-          "sourceText": {
-            "enUS": "Scholomance – Jandice Barov",
-            "deDE": "Scholomance – Jandice Barov"
-          }
-        },
-        {
-          "slot": "SHOULDER",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Ironfeather Shoulders"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking 245 (alternatives: Eternity Pauldrons, Spiritcaller Epaulets)",
-            "deDE": "Lederverarbeitung 245 (Alternativen: Eternity Pauldrons, Spiritcaller Epaulets)"
-          }
-        },
-        {
-          "slot": "BACK",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Hide of the Wild",
-            "deDE": "Balg der Wildnis"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking 300 – pattern from Knot Thimblejack's Cache, Dire Maul North",
-            "deDE": "Lederverarbeitung 300 – Muster aus Knot Zwingschraubs Behälter, Düsterbruch Nord"
-          }
-        },
-        {
-          "slot": "BACK",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Cloak of the Cosmos",
-            "deDE": "Umhang des Kosmos"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul West – Immol'thar",
-            "deDE": "Dire Maul West – Immol'thar"
-          }
-        },
-        {
-          "slot": "BACK",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Cloak of Recovery (verify English name)",
-            "deDE": "Umhang der Erholung"
-          },
-          "sourceText": {
-            "enUS": "Pix Xizzix – 75 Reals (skip if Hide of the Wild)",
-            "deDE": "Pix Xizzix – 75 Reals (überspringen bei Balg der Wildnis)"
-          }
-        },
-        {
-          "slot": "BACK",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Chimaera Wing Cape"
-          },
-          "sourceText": {
-            "enUS": "Quest 'Bait the Beast', Mount Hyjal",
-            "deDE": "Quest „Bait the Beast“, Hyjal"
-          }
-        },
-        {
-          "slot": "CHEST",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Robes of the Exalted",
-            "deDE": "Roben des Erhabenen"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Baron Rivendare",
-            "deDE": "Stratholme – Baron Totenschwur"
-          }
-        },
-        {
-          "slot": "CHEST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Tunic of the Crescent Moon"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Baron Rivendare",
-            "deDE": "Stratholme – Baron Totenschwur"
-          }
-        },
-        {
-          "slot": "CHEST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Greenroot Mail"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul East – Pusillin",
-            "deDE": "Düsterbruch Ost – Pusillin"
-          }
-        },
-        {
-          "slot": "CHEST",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Gahz'rilla Scale Armor"
-          },
-          "sourceText": {
-            "enUS": "Zul'Farrak – Gahz'rilla",
-            "deDE": "Zul'Farrak – Gahz'rilla"
-          }
-        },
-        {
-          "slot": "WRIST",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Loomguard Armbraces"
-          },
-          "sourceText": {
-            "enUS": "Scholomance – Kirtonos the Herald",
-            "deDE": "Scholomance – Kirtonos der Herold"
-          }
-        },
-        {
-          "slot": "WRIST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Bracers of Prosperity"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul North – King Gordok",
-            "deDE": "Düsterbruch Nord – König Gordok"
-          }
-        },
-        {
-          "slot": "WRIST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Bleak Howler Armguards"
-          },
-          "sourceText": {
-            "enUS": "LBRS – Gizrul the Slavener",
-            "deDE": "LBRS – Gizrul der Geifernde"
-          }
-        },
-        {
-          "slot": "WRIST",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Mender's Mail Bracers"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking",
-            "deDE": "Lederverarbeitung"
-          }
-        },
-        {
-          "slot": "HANDS",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Hands of the Exalted Herald",
-            "deDE": "Hände des erhabenen Herolds"
-          },
-          "sourceText": {
-            "enUS": "BRD – Princess Moira Bronzebeard",
-            "deDE": "BRD – Prinzessin Moira Bronzebart"
-          }
-        },
-        {
-          "slot": "HANDS",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Harmonious Gauntlets"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul North – King Gordok",
-            "deDE": "Düsterbruch Nord – König Gordok"
-          }
-        },
-        {
-          "slot": "HANDS",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Gloves of Restoration (verify English name)",
-            "deDE": "Handschuhe der Wiederherstellung"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul East – Alzzin the Wildshaper",
-            "deDE": "Düsterbruch Ost – Alzzin der Wildformer"
-          }
-        },
-        {
-          "slot": "HANDS",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Mender's Mail Gauntlets"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking 250, BoP (alternative: Green Dragonscale Gauntlets)",
-            "deDE": "Lederverarbeitung 250, BoP (Alternative: Green Dragonscale Gauntlets)"
-          }
-        },
-        {
-          "slot": "WAIST",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Wisdom of the Timbermaw",
-            "deDE": "Weisheit der Holzschlundfeste"
-          },
-          "sourceText": {
-            "enUS": "Tailoring 300, Timbermaw Hold reputation recipe",
-            "deDE": "Schneiderei 300, Rufrezept Holzschlundfeste"
-          }
-        },
-        {
-          "slot": "WAIST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Eyestalk Cord (verify English name)",
-            "deDE": "Augenstielkordel"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul West – Immol'thar",
-            "deDE": "Dire Maul West – Immol'thar"
-          }
-        },
-        {
-          "slot": "WAIST",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Sash of Grace (verify English name)",
-            "deDE": "Schärpe der Gnade"
-          },
-          "sourceText": {
-            "enUS": "World drop / auction house",
-            "deDE": "Weltdrop / Auktionshaus"
-          }
-        },
-        {
-          "slot": "WAIST",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Mender's Mail Belt"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking (alternative: Elderwild Waistcord)",
-            "deDE": "Lederverarbeitung (Alternative: Elderwild Waistcord)"
-          }
-        },
-        {
-          "slot": "LEGS",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Padre's Trousers",
-            "deDE": "Padres Hose"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul West – Illyanna Ravenoak",
-            "deDE": "Düsterbruch West – Illyanna Rabeneiche"
-          }
-        },
-        {
-          "slot": "LEGS",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Legplates of the Chromatic Defier"
-          },
-          "sourceText": {
-            "enUS": "Quest of the same name, Western Plaguelands (?)",
-            "deDE": "Gleichnamige Quest, Westliche Pestländer (?)"
-          }
-        },
-        {
-          "slot": "LEGS",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Ironfeather Leggings"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking (alternative: Elderwild Pants)",
-            "deDE": "Lederverarbeitung (Alternative: Elderwild Pants)"
-          }
-        },
-        {
-          "slot": "FEET",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Ogreseer Tower Boots"
-          },
-          "sourceText": {
-            "enUS": "LBRS – Spirestone Lord Magus (rare)",
-            "deDE": "LBRS – Felsspitz-Lordmagus (Rare)"
-          }
-        },
-        {
-          "slot": "FEET",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Boots of the Full Moon",
-            "deDE": "Stiefel des Vollmonds"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul North – Captain Kromcrush",
-            "deDE": "Düsterbruch Nord – Hauptmann Krombruch"
-          }
-        },
-        {
-          "slot": "FEET",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Spiritcaller Greaves"
-          },
-          "sourceText": {
-            "enUS": "Leatherworking (alternative: Mender's Mail Sabatons)",
-            "deDE": "Lederverarbeitung (Alternative: Mender's Mail Sabatons)"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Fordring's Seal (verify English name)",
-            "deDE": "Fordrings Siegel"
-          },
-          "sourceText": {
-            "enUS": "Quest 'In Dreams', Western Plaguelands",
-            "deDE": "Quest „In Träumen“, Westliche Pestländer"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Band of Mending"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Balnazzar (living side)",
-            "deDE": "Stratholme – Balnazzar (lebende Seite)"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Emerald Flame Ring"
-          },
-          "sourceText": {
-            "enUS": "Dire Maul West – Prince Tortheldrin",
-            "deDE": "Düsterbruch West – Prinz Tortheldrin"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Don Mauricio's Band of Domination"
-          },
-          "sourceText": {
-            "enUS": "Scholomance – Darkmaster Gandling",
-            "deDE": "Scholomance – Dunkelmeister Gandling"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Jereman's Bauble"
-          },
-          "sourceText": {
-            "enUS": "Quest 'Return to Jereman', Mount Hyjal",
-            "deDE": "Quest „Return to Jereman“, Hyjal"
-          }
-        },
-        {
-          "slot": "FINGER",
-          "rank": "EASY",
-          "name": {
-            "enUS": "Ring of Nature's Cycles"
-          },
-          "sourceText": {
-            "enUS": "Quest 'Work Well Done', Mount Hyjal (?)",
-            "deDE": "Quest „Work Well Done“, Hyjal (?)"
-          }
-        },
-        {
-          "slot": "TRINKET",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Second Wind",
-            "deDE": "Zweiter Wind"
-          },
-          "sourceText": {
-            "enUS": "BRD – Golem Lord Argelmach",
-            "deDE": "BRD – Golemlord Argelmach"
-          }
-        },
-        {
-          "slot": "TRINKET",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Field of Tranquility (verify English name)",
-            "deDE": "Feld der Beschaulichkeit"
-          },
-          "sourceText": {
-            "enUS": "Pix Xizzix – 125 Reals",
-            "deDE": "Pix Xizzix – 125 Reals"
-          }
-        },
-        {
-          "slot": "TRINKET",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Burst of Knowledge",
-            "deDE": "Wissensschub"
-          },
-          "sourceText": {
-            "enUS": "BRD – Ambassador Flamelash",
-            "deDE": "BRD – Botschafter Flammenschlag"
-          }
-        },
-        {
-          "slot": "TRINKET",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Zarla's Snack Pouch"
-          },
-          "sourceText": {
-            "enUS": "Alcaz Prison – Blazeroar",
-            "deDE": "Alcaz-Gefängnis – Blazeroar"
-          }
-        },
-        {
-          "slot": "MAIN_HAND",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Gift of the Elven Magi"
-          },
-          "sourceText": {
-            "enUS": "Stratholme – Balnazzar (living side)",
-            "deDE": "Stratholme – Balnazzar (lebende Seite)"
-          }
-        },
-        {
-          "slot": "MAIN_HAND",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Lorespinner"
-          },
-          "sourceText": {
-            "enUS": "Quest 'Lethtendris's Web', Dire Maul East",
-            "deDE": "Quest „Lethtendris’ Netz“, Düsterbruch Ost"
-          }
-        },
-        {
-          "slot": "OFF_HAND",
-          "rank": "BIS",
-          "name": {
-            "enUS": "Penelope's Rose"
-          },
-          "sourceText": {
-            "enUS": "Scholomance – Kirtonos quest",
-            "deDE": "Scholomance – Kirtonos-Quest"
-          }
-        },
-        {
-          "slot": "OFF_HAND",
-          "rank": "ALT",
-          "name": {
-            "enUS": "Thaurissan's Royal Scepter",
-            "deDE": "Thaurissans königliches Szepter"
-          },
-          "sourceText": {
-            "enUS": "BRD – Emperor Dagran Thaurissan",
-            "deDE": "BRD – Imperator Dagran Thaurissan"
-          }
-        }
-      ]
-    },
-    "RAID_P1": {
-      "slots": {},
       "note": {
-        "enUS": "To be researched once raid loot tables are known.",
-        "deDE": "Wird recherchiert, sobald Raid-Beute bekannt ist."
+        "enUS": "Launch preview. Barrow Deeps and Hyjal Summit boss drops are pending confirmation.",
+        "deDE": "Vorschau zum Start. Bossbeute aus den Tiefengrabhügeln und dem Gipfel des Hyjal muss noch bestätigt werden."
       }
     }
   },

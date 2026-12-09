@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/feral_cat.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b5dfefd76bec
+-- Data version: 02bbaf6c09c4
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

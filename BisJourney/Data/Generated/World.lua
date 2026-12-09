@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b5dfefd76bec
+-- Data version: 02bbaf6c09c4
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -276,6 +276,13 @@ D.Instances = {
         wing = "LOWER",
       },
       {
+        key = "HALYCON",
+        kind = "BOSS",
+        name = { deDE = "Halycon", enUS = "Halycon" },
+        order = 90,
+        wing = "LOWER",
+      },
+      {
         key = "OVERLORD_WYRMTHALAK",
         kind = "BOSS",
         name = { deDE = "Oberanführer Wyrmthalak", enUS = "Overlord Wyrmthalak" },
@@ -417,6 +424,13 @@ D.Instances = {
         key = "CAPTAIN_KROMCRUSH",
         kind = "BOSS",
         name = { deDE = "Hauptmann Krombruch", enUS = "Captain Kromcrush" },
+        order = 30,
+        wing = "NORTH",
+      },
+      {
+        key = "GUARD_FENGUS",
+        kind = "BOSS",
+        name = { deDE = "Wache Fengus", enUS = "Guard Fengus" },
         order = 30,
         wing = "NORTH",
       },
@@ -977,10 +991,28 @@ D.Quests = {
     name = { enUS = "An Earnest Proposition" },
     verified = false,
   },
+  AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE = {
+    key = "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
+    name = { enUS = "An Earnest Proposition" },
+    note = { enUS = "Shaman variant; full class/faction matrix pending." },
+    questId = 97447,
+    refs = { "https://www.wowhead.com/forever/quest=97447" },
+    side = "ALLIANCE",
+    verified = false,
+  },
   BAIT_THE_BEAST = {
+    giver = "FAYRAN_ELTHAS",
     groupSize = 1,
     key = "BAIT_THE_BEAST",
+    level = 60,
+    minLevel = 56,
     name = { enUS = "Bait the Beast" },
+    note = {
+      enUS = "Elite quest. Rewards Ghansurok Hide Tunic or Chimaera Wing Cape; prerequisite chain is not settled in the comments.",
+    },
+    questId = 93444,
+    refs = { "https://www.wowhead.com/forever/quest=93444" },
+    side = "BOTH",
     verified = false,
     zone = { deDE = "Hyjal", enUS = "Mount Hyjal" },
   },
@@ -1146,6 +1178,16 @@ D.Quests = {
     questId = 7491,
     refs = { "https://www.wowhead.com/forever/quest=7491/for-all-to-see" },
     side = "HORDE",
+    verified = false,
+  },
+  FROST_SHOCK_AND_YOU = {
+    key = "FROST_SHOCK_AND_YOU",
+    level = 60,
+    minLevel = 54,
+    name = { deDE = "Frostschock und Du", enUS = "Frost Shock and You" },
+    questId = 7505,
+    refs = { "https://www.wowhead.com/forever/quest=7505/frost-shock-and-you" },
+    side = "BOTH",
     verified = false,
   },
   GENERAL_DRAKKISATHS_DEMISE = {
@@ -1420,6 +1462,16 @@ D.Quests = {
     side = "BOTH",
     verified = false,
   },
+  QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON = {
+    key = "QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON",
+    level = 60,
+    minLevel = 55,
+    name = { deDE = "1200 Lose - Kugel des Dunkelmonds", enUS = "1200 Tickets - Orb of the Darkmoon" },
+    questId = 7940,
+    refs = { "https://www.wowhead.com/forever/quest=7940/1200-tickets-orb-of-the-darkmoon" },
+    side = "BOTH",
+    verified = false,
+  },
   RETURN_TO_JEREMAN = {
     giver = "TIALA_WHITEMANE",
     groupSize = 1,
@@ -1457,6 +1509,26 @@ D.Quests = {
     questId = 8236,
     refs = { "https://www.wowhead.com/forever/quest=8236/the-azure-key" },
     side = "BOTH",
+    verified = false,
+  },
+  THE_DARKREAVER_MENACE = {
+    key = "THE_DARKREAVER_MENACE",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "Die Bedrohung durch Schattensichel", enUS = "The Darkreaver Menace" },
+    questId = 8258,
+    refs = { "https://www.wowhead.com/forever/quest=8258/the-darkreaver-menace" },
+    side = "HORDE",
+    verified = false,
+  },
+  THE_DARKREAVER_MENACE_ALLIANCE = {
+    key = "THE_DARKREAVER_MENACE_ALLIANCE",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "Die Bedrohung durch Schattensichel", enUS = "The Darkreaver Menace" },
+    questId = 97169,
+    refs = { "https://www.wowhead.com/forever/quest=97169/the-darkreaver-menace" },
+    side = "ALLIANCE",
     verified = false,
   },
   THE_DARK_CRYSTAL = {
@@ -1607,6 +1679,19 @@ D.Npcs = {
     name = { deDE = "Deliana", enUS = "Deliana" },
     npcId = 230319,
     refs = { "https://www.wowhead.com/forever/npc=230319/deliana" },
+    verified = false,
+  },
+  FAYRAN_ELTHAS = {
+    key = "FAYRAN_ELTHAS",
+    kind = "QUEST_GIVER",
+    location = {
+      zone = { deDE = "Hyjal", enUS = "Mount Hyjal" },
+    },
+    name = { enUS = "Fayran Elthas" },
+    note = {
+      enUS = "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending.",
+    },
+    refs = { "https://www.wowhead.com/forever/quest=93444" },
     verified = false,
   },
   GAELDEN_HAMMERSMITH = {

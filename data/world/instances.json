@@ -872,6 +872,18 @@
           "npcId": null,
           "encounterId": null,
           "wing": "NORTH"
+        },
+        {
+          "key": "GUARD_FENGUS",
+          "name": {
+            "enUS": "Guard Fengus",
+            "deDE": "Wache Fengus"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
         }
       ],
       "verified": false,
@@ -1132,6 +1144,18 @@
           "order": 120,
           "kind": "RARE",
           "npcId": 10509
+        },
+        {
+          "key": "HALYCON",
+          "name": {
+            "enUS": "Halycon",
+            "deDE": "Halycon"
+          },
+          "kind": "BOSS",
+          "order": 90,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
         }
       ],
       "verified": false,

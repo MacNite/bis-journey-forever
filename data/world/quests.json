@@ -82,7 +82,7 @@
     },
     {
       "key": "BAIT_THE_BEAST",
-      "questId": null,
+      "questId": 93444,
       "name": {
         "enUS": "Bait the Beast"
       },
@@ -91,7 +91,17 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93444"
+      ],
+      "giver": "FAYRAN_ELTHAS",
+      "level": 60,
+      "minLevel": 56,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Elite quest. Rewards Ghansurok Hide Tunic or Chimaera Wing Cape; prerequisite chain is not settled in the comments."
+      }
     },
     {
       "key": "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
@@ -904,6 +914,81 @@
       "side": "BOTH",
       "minLevel": 50,
       "level": 52
+    },
+    {
+      "key": "FROST_SHOCK_AND_YOU",
+      "questId": 7505,
+      "name": {
+        "enUS": "Frost Shock and You",
+        "deDE": "Frostschock und Du"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7505/frost-shock-and-you"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON",
+      "questId": 7940,
+      "name": {
+        "enUS": "1200 Tickets - Orb of the Darkmoon",
+        "deDE": "1200 Lose - Kugel des Dunkelmonds"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7940/1200-tickets-orb-of-the-darkmoon"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "THE_DARKREAVER_MENACE",
+      "questId": 8258,
+      "name": {
+        "enUS": "The Darkreaver Menace",
+        "deDE": "Die Bedrohung durch Schattensichel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8258/the-darkreaver-menace"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "THE_DARKREAVER_MENACE_ALLIANCE",
+      "questId": 97169,
+      "name": {
+        "enUS": "The Darkreaver Menace",
+        "deDE": "Die Bedrohung durch Schattensichel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97169/the-darkreaver-menace"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
+      "questId": 97447,
+      "name": {
+        "enUS": "An Earnest Proposition"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97447"
+      ],
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Shaman variant; full class/faction matrix pending."
+      }
     }
   ]
 }

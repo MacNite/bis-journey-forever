@@ -433,6 +433,30 @@
       "refs": [
         "https://www.wowhead.com/forever/npc=8737/linken"
       ]
+    },
+    {
+      "key": "FAYRAN_ELTHAS",
+      "npcId": null,
+      "name": {
+        "enUS": "Fayran Elthas"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93444"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
     }
   ]
 }
