@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/feral_bear.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 36ba98a53910
+-- Data version: eaff951d98c1
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

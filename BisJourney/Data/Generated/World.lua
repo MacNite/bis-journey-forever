@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 36ba98a53910
+-- Data version: eaff951d98c1
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -1223,6 +1223,16 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  HARNESSING_SHADOWS = {
+    key = "HARNESSING_SHADOWS",
+    level = 60,
+    minLevel = 54,
+    name = { deDE = "Schatten einspannen", enUS = "Harnessing Shadows" },
+    questId = 7502,
+    refs = { "https://www.wowhead.com/forever/quest=7502/harnessing-shadows" },
+    side = "BOTH",
+    verified = false,
+  },
   HERO_OF_THE_FROSTWOLF = {
     key = "HERO_OF_THE_FROSTWOLF",
     level = 60,
@@ -1322,6 +1332,16 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  JUST_COMPENSATION_ALLIANCE_84169 = {
+    key = "JUST_COMPENSATION_ALLIANCE_84169",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84169,
+    refs = { "https://www.wowhead.com/forever/quest=84169/just-compensation" },
+    side = "ALLIANCE",
+    verified = false,
+  },
   JUST_COMPENSATION_HORDE = {
     key = "JUST_COMPENSATION_HORDE",
     level = 60,
@@ -1349,6 +1369,16 @@ D.Quests = {
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
     questId = 84175,
     refs = { "https://www.wowhead.com/forever/quest=84175/just-compensation" },
+    side = "HORDE",
+    verified = false,
+  },
+  JUST_COMPENSATION_HORDE_84177 = {
+    key = "JUST_COMPENSATION_HORDE_84177",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84177,
+    refs = { "https://www.wowhead.com/forever/quest=84177/just-compensation" },
     side = "HORDE",
     verified = false,
   },
@@ -1544,6 +1574,16 @@ D.Quests = {
     name = { enUS = "Saving the Best for Last" },
     verified = false,
   },
+  SOLDIERS_SOLACE = {
+    key = "SOLDIERS_SOLACE",
+    level = 60,
+    minLevel = 56,
+    name = { deDE = "Des Soldaten Trost", enUS = "Soldier's Solace" },
+    questId = 96558,
+    refs = { "https://www.wowhead.com/forever/quest=96558/soldiers-solace" },
+    side = "BOTH",
+    verified = false,
+  },
   THE_ARCANISTS_COOKBOOK = {
     key = "THE_ARCANISTS_COOKBOOK",
     level = 60,
@@ -1651,6 +1691,16 @@ D.Quests = {
     side = "BOTH",
     verified = false,
   },
+  TROLLS_OF_A_FEATHER = {
+    key = "TROLLS_OF_A_FEATHER",
+    level = 52,
+    minLevel = 50,
+    name = { deDE = "Federn von Trollen", enUS = "Trolls of a Feather" },
+    questId = 8422,
+    refs = { "https://www.wowhead.com/forever/quest=8422/trolls-of-a-feather" },
+    side = "BOTH",
+    verified = false,
+  },
   UNFINISHED_GORDOK_BUSINESS = {
     key = "UNFINISHED_GORDOK_BUSINESS",
     level = 60,
@@ -1690,6 +1740,16 @@ D.Quests = {
       deDE = "+1.500 Ruf bei den Behütern laut Planung.",
       enUS = "+1,500 reputation with The Watchers according to planning notes.",
     },
+    verified = false,
+  },
+  WINTERFALL_ACTIVITY = {
+    key = "WINTERFALL_ACTIVITY",
+    level = 58,
+    minLevel = 45,
+    name = { deDE = "Aktivität der Winterfelle", enUS = "Winterfall Activity" },
+    questId = 8464,
+    refs = { "https://www.wowhead.com/forever/quest=8464/winterfall-activity" },
+    side = "BOTH",
     verified = false,
   },
   WORK_WELL_DONE = {

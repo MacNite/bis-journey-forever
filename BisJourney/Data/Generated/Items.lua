@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/items/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 36ba98a53910
+-- Data version: eaff951d98c1
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -1179,6 +1179,18 @@ D.Items = {
     unique = false,
     verified = false,
   },
+  [7077] = {
+    armorType = "NONE",
+    bind = "NONE",
+    isReagent = true,
+    itemLevel = 45,
+    name = { deDE = "Herz des Feuers", enUS = "Heart of Fire" },
+    quality = "COMMON",
+    refs = { "https://www.wowhead.com/forever/de/item=7077/herz-des-feuers", "https://nether.wowhead.com/forever/de/tooltip/item/7077", "https://foreverdb.net/de/item/7077-heart-of-fire" },
+    side = "BOTH",
+    unique = false,
+    verified = false,
+  },
   [7078] = {
     armorType = "NONE",
     bind = "NONE",
@@ -1223,6 +1235,18 @@ D.Items = {
     name = { deDE = "Essenz der Luft", enUS = "Essence of Air" },
     quality = "UNCOMMON",
     refs = { "https://www.wowhead.com/forever/de/item=7082/essenz-der-luft", "https://nether.wowhead.com/forever/de/tooltip/item/7082", "https://foreverdb.net/de/item/7082-essence-of-air" },
+    side = "BOTH",
+    unique = false,
+    verified = false,
+  },
+  [7909] = {
+    armorType = "NONE",
+    bind = "NONE",
+    isReagent = true,
+    itemLevel = 45,
+    name = { deDE = "Aquamarin", enUS = "Aquamarine" },
+    quality = "UNCOMMON",
+    refs = { "https://www.wowhead.com/forever/de/item=7909/aquamarin", "https://nether.wowhead.com/forever/de/tooltip/item/7909", "https://foreverdb.net/de/item/7909-aquamarine" },
     side = "BOTH",
     unique = false,
     verified = false,
@@ -1580,6 +1604,47 @@ D.Items = {
     unique = false,
     verified = true,
   },
+  [10042] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    equipLoc = "INVTYPE_ROBE",
+    itemLevel = 45,
+    name = { deDE = "Aschenstoffrobe", enUS = "Cindercloth Robe" },
+    quality = "UNCOMMON",
+    refs = { "https://www.wowhead.com/forever/item=10042/cindercloth-robe", "https://www.wowhead.com/forever/de/item=10042/aschenstoffrobe", "https://nether.wowhead.com/forever/de/tooltip/item/10042", "https://foreverdb.net/de/item/10042-cindercloth-robe" },
+    requiredLevel = 40,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 5,
+            item = 4339,
+            name = { deDE = "Magiestoffballen", enUS = "Bolt of Mageweave" },
+          },
+          {
+            count = 2,
+            item = 7077,
+            name = { deDE = "Herz des Feuers", enUS = "Heart of Fire" },
+          },
+          {
+            count = 2,
+            item = 8343,
+            name = { deDE = "Schwerer Seidenfaden", enUS = "Heavy Silken Thread" },
+          },
+        },
+        recipe = {
+          name = { enUS = "Cindercloth Robe" },
+          spellId = 12069,
+        },
+        skill = 190,
+        type = "craft",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
   [10285] = {
     armorType = "NONE",
     bind = "NONE",
@@ -1619,6 +1684,57 @@ D.Items = {
     },
     unique = true,
     verified = false,
+  },
+  [10504] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    equipLoc = "INVTYPE_HEAD",
+    itemLevel = 49,
+    name = { deDE = "Grüne Linse", enUS = "Green Lens" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=10504/green-lens", "https://www.wowhead.com/forever/de/item=10504/gr-ne-linse", "https://nether.wowhead.com/forever/de/tooltip/item/10504", "https://foreverdb.net/de/item/10504-green-lens" },
+    requiredLevel = 10,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "ENGINEERING",
+        reagents = {
+          {
+            count = 8,
+            item = 4304,
+            name = { deDE = "Dickes Leder", enUS = "Thick Leather" },
+          },
+          {
+            count = 3,
+            item = 1529,
+            name = { deDE = "Jade", enUS = "Jade" },
+          },
+          {
+            count = 3,
+            item = 7909,
+            name = { deDE = "Aquamarin", enUS = "Aquamarine" },
+          },
+          {
+            count = 2,
+            item = 10286,
+            name = { deDE = "Herz der Wildnis", enUS = "Heart of the Wild" },
+          },
+          {
+            count = 2,
+            item = 8153,
+            name = { deDE = "Wildranke", enUS = "Wildvine" },
+          },
+        },
+        recipe = {
+          name = { enUS = "Green Lens" },
+          spellId = 12622,
+        },
+        skill = 245,
+        type = "craft",
+      },
+    },
+    unique = false,
+    verified = true,
   },
   [10829] = {
     armorType = "NONE",
@@ -5112,6 +5228,22 @@ D.Items = {
     unique = false,
     verified = false,
   },
+  [13382] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_TRINKET",
+    itemLevel = 61,
+    name = { deDE = "[Cannonball Runner]", enUS = "Cannonball Runner" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=13382/cannonball-runner", "https://www.wowhead.com/forever/de/item=13382/cannonball-runner", "https://nether.wowhead.com/forever/de/tooltip/item/13382", "https://foreverdb.net/item/13382-cannonball-runner" },
+    requiredLevel = 56,
+    side = "BOTH",
+    sources = {
+      { boss = "CANNON_MASTER_WILLEY", dropChance = 19.34, instance = "STRATHOLME", type = "drop" },
+    },
+    unique = true,
+    verified = false,
+  },
   [13393] = {
     armorType = "NONE",
     bind = "BOP",
@@ -8474,6 +8606,22 @@ D.Items = {
     unique = false,
     verified = false,
   },
+  [18350] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    equipLoc = "INVTYPE_CLOAK",
+    itemLevel = 61,
+    name = { deDE = "[Amplifying Cloak]", enUS = "Amplifying Cloak" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=18350/amplifying-cloak", "https://www.wowhead.com/forever/de/item=18350/amplifying-cloak", "https://nether.wowhead.com/forever/de/tooltip/item/18350", "https://foreverdb.net/item/18350-amplifying-cloak" },
+    requiredLevel = 56,
+    side = "BOTH",
+    sources = {
+      { boss = "MAGISTER_KALENDRIS", dropChance = 18.88, instance = "DIRE_MAUL", type = "drop" },
+    },
+    unique = false,
+    verified = false,
+  },
   [18368] = {
     armorType = "LEATHER",
     bind = "BOP",
@@ -9017,6 +9165,23 @@ D.Items = {
     unique = true,
     verified = false,
   },
+  [18467] = {
+    armorType = "NONE",
+    bind = "BOP",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_TRINKET",
+    itemLevel = 62,
+    name = { deDE = "[Royal Seal of Eldre'Thalas]", enUS = "Royal Seal of Eldre'Thalas" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=18467/royal-seal-of-eldrethalas", "https://www.wowhead.com/forever/de/item=18467/royal-seal-of-eldrethalas", "https://nether.wowhead.com/forever/de/tooltip/item/18467", "https://foreverdb.net/item/18467-royal-seal-of-eldrethalas" },
+    requiredLevel = 54,
+    side = "BOTH",
+    sources = {
+      { choice = false, quest = "HARNESSING_SHADOWS", type = "quest" },
+    },
+    unique = true,
+    verified = false,
+  },
   [18468] = {
     armorType = "NONE",
     bind = "BOP",
@@ -9470,6 +9635,22 @@ D.Items = {
     side = "BOTH",
     sources = {
       { boss = "GORDOK_TRIBUTE", dropChance = 12.51, instance = "DIRE_MAUL", type = "drop" },
+    },
+    unique = false,
+    verified = false,
+  },
+  [18534] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_2HWEAPON",
+    itemLevel = 63,
+    name = { deDE = "[Rod of the Ogre Magi]", enUS = "Rod of the Ogre Magi" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=18534/rod-of-the-ogre-magi", "https://www.wowhead.com/forever/de/item=18534/rod-of-the-ogre-magi", "https://nether.wowhead.com/forever/de/tooltip/item/18534", "https://foreverdb.net/item/18534-rod-of-the-ogre-magi" },
+    requiredLevel = 58,
+    side = "BOTH",
+    sources = {
+      { boss = "GORDOK_TRIBUTE", dropChance = 11.3, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -11387,6 +11568,23 @@ D.Items = {
     unique = false,
     verified = false,
   },
+  [20534] = {
+    armorType = "NONE",
+    bind = "BOP",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_TRINKET",
+    itemLevel = 52,
+    name = { deDE = "[Abyss Shard]", enUS = "Abyss Shard" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=20534/abyss-shard", "https://www.wowhead.com/forever/de/item=20534/abyss-shard", "https://nether.wowhead.com/forever/de/tooltip/item/20534", "https://foreverdb.net/item/20534-abyss-shard" },
+    requiredLevel = 50,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "TROLLS_OF_A_FEATHER", type = "quest" },
+    },
+    unique = true,
+    verified = false,
+  },
   [20725] = {
     armorType = "NONE",
     bind = "NONE",
@@ -11447,6 +11645,22 @@ D.Items = {
         skill = 290,
         type = "craft",
       },
+    },
+    unique = false,
+    verified = true,
+  },
+  [21318] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    equipLoc = "INVTYPE_HAND",
+    itemLevel = 58,
+    name = { deDE = "Handschuhe des Erdenwächters", enUS = "Earth Warder's Gloves" },
+    quality = "UNCOMMON",
+    refs = { "https://www.wowhead.com/forever/item=21318/earth-warders-gloves", "https://www.wowhead.com/forever/de/item=21318/handschuhe-des-erdenw-chters", "https://nether.wowhead.com/forever/de/tooltip/item/21318", "https://foreverdb.net/de/item/21318-earth-warders-gloves" },
+    requiredLevel = 45,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "WINTERFALL_ACTIVITY", type = "quest" },
     },
     unique = false,
     verified = true,
@@ -14027,6 +14241,145 @@ D.Items = {
       {
         cost = {
           { amount = 25, currency = "GOLD" },
+        },
+        npc = "KORKRON_ELITE",
+        type = "vendor",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
+  [226909] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_HEAD",
+    itemLevel = 60,
+    name = { deDE = "Maske des Todesnebels", enUS = "Deathmist Mask" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=226909/deathmist-mask", "https://www.wowhead.com/forever/de/item=226909/maske-des-todesnebels", "https://nether.wowhead.com/forever/de/tooltip/item/226909", "https://foreverdb.net/item/226909-deathmist-mask" },
+    requiredLevel = 58,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "SAVING_THE_BEST_FOR_LAST", type = "quest" },
+      {
+        cost = {
+          { amount = 10.3756, currency = "GOLD" },
+        },
+        npc = "MOKVAR",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 88.8888, currency = "GOLD" },
+        },
+        npc = "DELIANA",
+        requires = { side = "ALLIANCE" },
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 100, currency = "GOLD" },
+        },
+        npc = "IRONFORGE_GUARD",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 100, currency = "GOLD" },
+        },
+        npc = "KORKRON_ELITE",
+        type = "vendor",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
+  [226910] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_LEGS",
+    itemLevel = 66,
+    name = { deDE = "Gamaschen des Todesnebels", enUS = "Deathmist Leggings" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=226910/deathmist-leggings", "https://www.wowhead.com/forever/de/item=226910/gamaschen-des-todesnebels", "https://nether.wowhead.com/forever/de/tooltip/item/226910", "https://foreverdb.net/item/226910-deathmist-leggings" },
+    requiredLevel = 58,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "ANTHIONS_PARTING_WORDS", type = "quest" },
+      {
+        cost = {
+          { amount = 13.9565, currency = "GOLD" },
+        },
+        npc = "MOKVAR",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 50, currency = "GOLD" },
+        },
+        npc = "DELIANA",
+        requires = { side = "ALLIANCE" },
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 50, currency = "GOLD" },
+        },
+        npc = "IRONFORGE_GUARD",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 50, currency = "GOLD" },
+        },
+        npc = "KORKRON_ELITE",
+        type = "vendor",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
+  [226911] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_HAND",
+    itemLevel = 55,
+    name = { deDE = "Wickeltücher des Todesnebels", enUS = "Deathmist Wraps" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=226911/deathmist-wraps", "https://www.wowhead.com/forever/de/item=226911/wickelt-cher-des-todesnebels", "https://nether.wowhead.com/forever/de/tooltip/item/226911", "https://foreverdb.net/item/226911-deathmist-wraps" },
+    requiredLevel = 58,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "JUST_COMPENSATION_ALLIANCE_84169", type = "quest" },
+      { choice = true, quest = "JUST_COMPENSATION_HORDE_84177", type = "quest" },
+      {
+        cost = {
+          { amount = 5.3068, currency = "GOLD" },
+        },
+        npc = "MOKVAR",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 5.012, currency = "GOLD" },
+        },
+        npc = "DELIANA",
+        requires = { side = "ALLIANCE" },
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 50, currency = "GOLD" },
+        },
+        npc = "IRONFORGE_GUARD",
+        type = "vendor",
+      },
+      {
+        cost = {
+          { amount = 50, currency = "GOLD" },
         },
         npc = "KORKRON_ELITE",
         type = "vendor",
@@ -17065,6 +17418,28 @@ D.Items = {
     unique = false,
     verified = true,
   },
+  [237815] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    equipLoc = "INVTYPE_LEGS",
+    itemLevel = 78,
+    name = { deDE = "Seidene Gamaschen der Schildwache", enUS = "Sentinel's Silk Leggings" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=237815/sentinels-silk-leggings", "https://www.wowhead.com/forever/de/item=237815/seidene-gamaschen-der-schildwache", "https://nether.wowhead.com/forever/de/tooltip/item/237815", "https://foreverdb.net/item/237815-sentinels-silk-leggings" },
+    requiredLevel = 60,
+    side = "BOTH",
+    sources = {
+      {
+        cost = {
+          { amount = 13.6598, currency = "GOLD" },
+        },
+        npc = "ILLIYANA_MOONBLAZE",
+        type = "vendor",
+      },
+    },
+    unique = true,
+    verified = true,
+  },
   [237819] = {
     armorType = "MAIL",
     bind = "BOP",
@@ -18470,6 +18845,59 @@ D.Items = {
     unique = false,
     verified = true,
   },
+  [254065] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    equipLoc = "INVTYPE_WRIST",
+    itemLevel = 50,
+    name = { deDE = "Netherflammenmanschetten", enUS = "Netherflame Cuffs" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=254065/netherflame-cuffs", "https://www.wowhead.com/forever/de/item=254065/netherflammenmanschetten", "https://nether.wowhead.com/forever/de/tooltip/item/254065", "https://foreverdb.net/de/item/254065-netherflame-cuffs" },
+    requiredLevel = 45,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 10,
+            item = 4339,
+            name = { deDE = "Magiestoffballen", enUS = "Bolt of Mageweave" },
+          },
+          {
+            count = 3,
+            item = 8343,
+            name = { deDE = "Schwerer Seidenfaden", enUS = "Heavy Silken Thread" },
+          },
+          {
+            count = 4,
+            item = 249430,
+            name = { deDE = "Magentafarbener Farbstoff", enUS = "Magenta Dye" },
+          },
+          {
+            count = 2,
+            item = 249409,
+            name = { deDE = "Himmelblauer Farbstoff", enUS = "Cerulean Dye" },
+          },
+          {
+            count = 6,
+            item = 7077,
+            name = { deDE = "Herz des Feuers", enUS = "Heart of Fire" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 254066,
+          name = { deDE = "Muster: Netherflammenmanschetten", enUS = "Pattern: Netherflame Cuffs" },
+          spellId = 1257458,
+        },
+        skill = 205,
+        type = "craft",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
   [254067] = {
     armorType = "CLOTH",
     bind = "BOP",
@@ -18557,6 +18985,59 @@ D.Items = {
           itemId = 254078,
           name = { deDE = "Muster: Irdene Stoffkordel", enUS = "Pattern: Earthenweave Cord" },
           spellId = 1257464,
+        },
+        skill = 215,
+        type = "craft",
+      },
+    },
+    unique = false,
+    verified = true,
+  },
+  [254087] = {
+    armorType = "CLOTH",
+    bind = "BOP",
+    equipLoc = "INVTYPE_WAIST",
+    itemLevel = 52,
+    name = { deDE = "Schwarzer Hüftgürtel", enUS = "Black Waistcord" },
+    quality = "RARE",
+    refs = { "https://www.wowhead.com/forever/item=254087/black-waistcord", "https://www.wowhead.com/forever/de/item=254087/schwarzer-h-ftg-rtel", "https://nether.wowhead.com/forever/de/tooltip/item/254087", "https://foreverdb.net/de/item/254087-black-waistcord" },
+    requiredLevel = 47,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 4,
+            item = 14048,
+            name = { deDE = "Runenstoffballen", enUS = "Bolt of Runecloth" },
+          },
+          {
+            count = 4,
+            item = 8343,
+            name = { deDE = "Schwerer Seidenfaden", enUS = "Heavy Silken Thread" },
+          },
+          {
+            count = 4,
+            item = 249430,
+            name = { deDE = "Magentafarbener Farbstoff", enUS = "Magenta Dye" },
+          },
+          {
+            count = 4,
+            item = 249409,
+            name = { deDE = "Himmelblauer Farbstoff", enUS = "Cerulean Dye" },
+          },
+          {
+            count = 6,
+            item = 7971,
+            name = { deDE = "Schwarze Perle", enUS = "Black Pearl" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 254088,
+          name = { deDE = "Muster: Schwarzer Hüftgürtel", enUS = "Pattern: Black Waistcord" },
+          spellId = 1257469,
         },
         skill = 215,
         type = "craft",
@@ -21361,6 +21842,202 @@ D.Items = {
     unique = true,
     verified = true,
   },
+  [273940] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_LEGS",
+    itemLevel = 60,
+    name = { deDE = "Dämonenherzgamaschen", enUS = "Demonheart Leggings" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=273940/demonheart-leggings", "https://www.wowhead.com/forever/de/item=273940/d-monenherzgamaschen", "https://nether.wowhead.com/forever/de/tooltip/item/273940", "https://foreverdb.net/item/273940-demonheart-leggings" },
+    requiredLevel = 60,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 5,
+            item = 274030,
+            name = { deDE = "Formbare Essenz der Natur", enUS = "Malleable Essence of Nature" },
+          },
+          {
+            count = 3,
+            item = 14342,
+            name = { deDE = "Mondstoff", enUS = "Mooncloth" },
+          },
+          {
+            count = 22,
+            item = 14048,
+            name = { deDE = "Runenstoffballen", enUS = "Bolt of Runecloth" },
+          },
+          {
+            count = 8,
+            item = 14341,
+            name = { deDE = "Runenfaden", enUS = "Rune Thread" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 274008,
+          name = { deDE = "Muster: Dämonenherzgamaschen", enUS = "Pattern: Demonheart Leggings" },
+          spellId = 1292977,
+        },
+        skill = 300,
+        type = "craft",
+      },
+    },
+    unique = true,
+    verified = true,
+  },
+  [273941] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_HAND",
+    itemLevel = 60,
+    name = { deDE = "Dämonenherzhandschuhe", enUS = "Demonheart Gloves" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=273941/demonheart-gloves", "https://www.wowhead.com/forever/de/item=273941/d-monenherzhandschuhe", "https://nether.wowhead.com/forever/de/tooltip/item/273941", "https://foreverdb.net/item/273941-demonheart-gloves" },
+    requiredLevel = 60,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 3,
+            item = 274030,
+            name = { deDE = "Formbare Essenz der Natur", enUS = "Malleable Essence of Nature" },
+          },
+          {
+            count = 2,
+            item = 14342,
+            name = { deDE = "Mondstoff", enUS = "Mooncloth" },
+          },
+          {
+            count = 16,
+            item = 14048,
+            name = { deDE = "Runenstoffballen", enUS = "Bolt of Runecloth" },
+          },
+          {
+            count = 8,
+            item = 14341,
+            name = { deDE = "Runenfaden", enUS = "Rune Thread" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 274009,
+          name = { deDE = "Muster: Dämonenherzhandschuhe", enUS = "Pattern: Demonheart Gloves" },
+          spellId = 1292978,
+        },
+        skill = 300,
+        type = "craft",
+      },
+    },
+    unique = true,
+    verified = true,
+  },
+  [273942] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_SHOULDER",
+    itemLevel = 60,
+    name = { deDE = "Dämonenherzschiftung", enUS = "Demonheart Spaulders" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=273942/demonheart-spaulders", "https://www.wowhead.com/forever/de/item=273942/d-monenherzschiftung", "https://nether.wowhead.com/forever/de/tooltip/item/273942", "https://foreverdb.net/item/273942-demonheart-spaulders" },
+    requiredLevel = 60,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 3,
+            item = 274030,
+            name = { deDE = "Formbare Essenz der Natur", enUS = "Malleable Essence of Nature" },
+          },
+          {
+            count = 2,
+            item = 14342,
+            name = { deDE = "Mondstoff", enUS = "Mooncloth" },
+          },
+          {
+            count = 16,
+            item = 14048,
+            name = { deDE = "Runenstoffballen", enUS = "Bolt of Runecloth" },
+          },
+          {
+            count = 8,
+            item = 14341,
+            name = { deDE = "Runenfaden", enUS = "Rune Thread" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 274010,
+          name = { deDE = "Muster: Dämonenherzschiftung", enUS = "Pattern: Demonheart Spaulders" },
+          spellId = 1292979,
+        },
+        skill = 300,
+        type = "craft",
+      },
+    },
+    unique = true,
+    verified = true,
+  },
+  [273943] = {
+    armorType = "CLOTH",
+    bind = "BOE",
+    classes = { "WARLOCK" },
+    equipLoc = "INVTYPE_FEET",
+    itemLevel = 60,
+    name = { deDE = "Dämonenherzstiefel", enUS = "Demonheart Boots" },
+    quality = "EPIC",
+    refs = { "https://www.wowhead.com/forever/item=273943/demonheart-boots", "https://www.wowhead.com/forever/de/item=273943/d-monenherzstiefel", "https://nether.wowhead.com/forever/de/tooltip/item/273943", "https://foreverdb.net/item/273943-demonheart-boots" },
+    requiredLevel = 60,
+    side = "BOTH",
+    sources = {
+      {
+        profession = "TAILORING",
+        reagents = {
+          {
+            count = 3,
+            item = 274030,
+            name = { deDE = "Formbare Essenz der Natur", enUS = "Malleable Essence of Nature" },
+          },
+          {
+            count = 2,
+            item = 14342,
+            name = { deDE = "Mondstoff", enUS = "Mooncloth" },
+          },
+          {
+            count = 16,
+            item = 14048,
+            name = { deDE = "Runenstoffballen", enUS = "Bolt of Runecloth" },
+          },
+          {
+            count = 8,
+            item = 14341,
+            name = { deDE = "Runenfaden", enUS = "Rune Thread" },
+          },
+        },
+        recipe = {
+          bind = "BOP",
+          itemId = 274011,
+          name = { deDE = "Muster: Dämonenherzstiefel", enUS = "Pattern: Demonheart Boots" },
+          spellId = 1292980,
+        },
+        skill = 300,
+        type = "craft",
+      },
+    },
+    unique = true,
+    verified = true,
+  },
   [273944] = {
     armorType = "PLATE",
     bind = "BOE",
@@ -21792,6 +22469,22 @@ D.Items = {
     },
     unique = false,
     verified = false,
+  },
+  [274384] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_NECK",
+    itemLevel = 58,
+    name = { deDE = "Unleserliche Marken", enUS = "Illegible Dogtags" },
+    quality = "UNCOMMON",
+    refs = { "https://www.wowhead.com/forever/item=274384/illegible-dogtags", "https://www.wowhead.com/forever/de/item=274384/unleserliche-marken", "https://nether.wowhead.com/forever/de/tooltip/item/274384", "https://foreverdb.net/de/item/274384-illegible-dogtags" },
+    requiredLevel = 56,
+    side = "BOTH",
+    sources = {
+      { choice = true, quest = "SOLDIERS_SOLACE", type = "quest" },
+    },
+    unique = false,
+    verified = true,
   },
   [275606] = {
     armorType = "CLOTH",

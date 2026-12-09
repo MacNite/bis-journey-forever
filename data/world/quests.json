@@ -1064,6 +1064,96 @@
       "side": "HORDE",
       "minLevel": 58,
       "level": 60
+    },
+    {
+      "key": "HARNESSING_SHADOWS",
+      "questId": 7502,
+      "name": {
+        "enUS": "Harnessing Shadows",
+        "deDE": "Schatten einspannen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7502/harnessing-shadows"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "TROLLS_OF_A_FEATHER",
+      "questId": 8422,
+      "name": {
+        "enUS": "Trolls of a Feather",
+        "deDE": "Federn von Trollen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8422/trolls-of-a-feather"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "WINTERFALL_ACTIVITY",
+      "questId": 8464,
+      "name": {
+        "enUS": "Winterfall Activity",
+        "deDE": "Aktivität der Winterfelle"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8464/winterfall-activity"
+      ],
+      "side": "BOTH",
+      "minLevel": 45,
+      "level": 58
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE_84169",
+      "questId": 84169,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84169/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84177",
+      "questId": 84177,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84177/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "SOLDIERS_SOLACE",
+      "questId": 96558,
+      "name": {
+        "enUS": "Soldier's Solace",
+        "deDE": "Des Soldaten Trost"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=96558/soldiers-solace"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 60
     }
   ]
 }
