@@ -57,6 +57,21 @@ for _, slot in ipairs(ns.Compat.SLOT_ORDER) do
 end
 ns.UI:CloseDetail(true)
 check(detailCount > 800, "item detail rendered for all items")
+-- Loot browser: every category and source with the real library, relevant and unfiltered
+local loot = ns.UI:GetView("LOOT")
+ns.UI:Show("LOOT")
+for _, relevant in ipairs({ true, false }) do
+    ns.db.global.browser.relevantOnly = relevant
+    for _, cat in ipairs(loot.CATEGORIES) do
+        loot:SelectCategory(cat)
+        for _, src in ipairs(loot.sources) do
+            if src.kind ~= "header" then
+                loot:SelectSource(src)
+            end
+        end
+    end
+end
+ns.db.global.browser.relevantOnly = true
 SlashCmdList.BISJOURNEY("settings")
 SlashCmdList.BISJOURNEY("next")
 SlashCmdList.BISJOURNEY("instance")

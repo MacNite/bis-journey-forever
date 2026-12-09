@@ -54,6 +54,7 @@ local GLOBAL_DEFAULTS = {
     },
     waypoints = { provider = "AUTO" }, -- AUTO | TOMTOM | BLIZZARD
     planner = { maxPinned = 5, showEasyFirst = false, otherWeight = 0.6 },
+    browser = { relevantOnly = true, includeAlts = true, browseClass = "MINE", hideAH = false, category = "DUNGEONS" },
 }
 
 local CHAR_DEFAULTS = {

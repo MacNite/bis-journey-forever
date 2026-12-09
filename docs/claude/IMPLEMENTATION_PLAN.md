@@ -169,7 +169,8 @@ Acceptance: fresh character → onboarding appears (not in combat/instance), def
 Acceptance: equipping/bagging/banking a list item updates statuses within 1 s; manual toggle works and wins over scans; percent matches spec examples in tests.
 
 ### M5 – Loot browser
-- [ ] `UI/Views/LootBrowser.lua`: categories, sources, items, filters (relevant only, alts, browse class, phase, faction, AH-only), crafting reagents have/need, reputation standing view.
+*Done 2026-12-09.* Phase filter = header phase selector; filter settings persist in `browser.*`; bosses without relevant items are hidden unless "show all bosses" or "Relevant" is off.
+- [x] `UI/Views/LootBrowser.lua`: categories, sources, items, filters (relevant only, alts, browse class, phase, faction, AH-only), crafting reagents have/need, reputation standing view.
 Acceptance: every source type of the seed data is browsable; relevance badges correct for active build and alts; fully controller-navigable.
 
 ### M6 – Effort, planner, routes, journey

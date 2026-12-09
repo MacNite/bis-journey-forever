@@ -6,6 +6,13 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M5 – loot browser:** three columns (Dungeons, Raids, Quests by zone, Crafting, Reputation, Vendors,
+  World/AH, Custom → instances with wings and bosses in kill order, quests, professions with your skill,
+  factions with your standing, vendors → items), "n for you · n for alts" counters, relevance subtitles
+  (rank + build + slot, alts), drop chance / boss / reagents ready / standing requirement / vendor cost per
+  item, filters (relevant only, include alts, own faction, hide AH-only, browse another class),
+  "open in loot browser" from the item detail, current-instance jump. *In game:* the Loot tab lists your
+  BiS drops per boss; turning "Relevant" off shows the whole library.
 - **M4 – inventory, progress, paperdoll, item detail:** `Logic/Inventory.lua` (equipped/bags/bank scan,
   bank remembered between visits, manual obtained marks that win over scans, combat-queued and throttled
   scans, counts for reagents, "where else" across characters), `Logic/Professions.lua`,
