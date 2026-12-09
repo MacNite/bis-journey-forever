@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/balance.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 9eca7898423f
+-- Data version: 76ec33564ae0
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

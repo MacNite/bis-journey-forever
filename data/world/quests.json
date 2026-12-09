@@ -755,6 +755,96 @@
       "side": "HORDE",
       "minLevel": 55,
       "level": 60
+    },
+    {
+      "key": "CORRUPTION_OF_EARTH_AND_SEED",
+      "questId": 7064,
+      "name": {
+        "enUS": "Corruption of Earth and Seed",
+        "deDE": "Verderbnis von Erde und Samenkorn"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7064/corruption-of-earth-and-seed"
+      ],
+      "side": "HORDE",
+      "minLevel": 45,
+      "level": 51
+    },
+    {
+      "key": "CORRUPTION_OF_EARTH_AND_SEED_ALLIANCE",
+      "questId": 7065,
+      "name": {
+        "enUS": "Corruption of Earth and Seed",
+        "deDE": "Verderbnis von Erde und Samenkorn"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7065/corruption-of-earth-and-seed"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 45,
+      "level": 51
+    },
+    {
+      "key": "THE_AZURE_KEY",
+      "questId": 8236,
+      "name": {
+        "enUS": "The Azure Key",
+        "deDE": "Der azurblaue Schlüssel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8236/the-azure-key"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "FALRINS_VENDETTA",
+      "questId": 8949,
+      "name": {
+        "enUS": "Falrin's Vendetta",
+        "deDE": "Falrins Rachefeldzug"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8949/falrins-vendetta"
+      ],
+      "side": "BOTH",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE",
+      "questId": 84168,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84168/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84175",
+      "questId": 84175,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84175/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
     }
   ]
 }

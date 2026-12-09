@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 9eca7898423f
+-- Data version: 76ec33564ae0
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -144,6 +144,12 @@ D.Instances = {
         npcId = 8923,
         order = 240,
       },
+      {
+        key = "SECRET_SAFE",
+        kind = "CHEST",
+        name = { enUS = "Secret Safe" },
+        order = 240,
+      },
     },
     instanceId = 230,
     key = "BLACKROCK_DEPTHS",
@@ -229,6 +235,13 @@ D.Instances = {
         kind = "EVENT",
         name = { deDE = "Urok Schreckensbote", enUS = "Urok Doomhowl" },
         order = 70,
+        wing = "LOWER",
+      },
+      {
+        key = "QUARTERMASTER_ZIGRIS",
+        kind = "BOSS",
+        name = { deDE = "Rüstmeister Zigris", enUS = "Quartermaster Zigris" },
+        order = 80,
         wing = "LOWER",
       },
       {
@@ -963,6 +976,26 @@ D.Quests = {
     side = "BOTH",
     verified = false,
   },
+  CORRUPTION_OF_EARTH_AND_SEED = {
+    key = "CORRUPTION_OF_EARTH_AND_SEED",
+    level = 51,
+    minLevel = 45,
+    name = { deDE = "Verderbnis von Erde und Samenkorn", enUS = "Corruption of Earth and Seed" },
+    questId = 7064,
+    refs = { "https://www.wowhead.com/forever/quest=7064/corruption-of-earth-and-seed" },
+    side = "HORDE",
+    verified = false,
+  },
+  CORRUPTION_OF_EARTH_AND_SEED_ALLIANCE = {
+    key = "CORRUPTION_OF_EARTH_AND_SEED_ALLIANCE",
+    level = 51,
+    minLevel = 45,
+    name = { deDE = "Verderbnis von Erde und Samenkorn", enUS = "Corruption of Earth and Seed" },
+    questId = 7065,
+    refs = { "https://www.wowhead.com/forever/quest=7065/corruption-of-earth-and-seed" },
+    side = "ALLIANCE",
+    verified = false,
+  },
   DALARAN_ACCESS = {
     groupSize = 1,
     key = "DALARAN_ACCESS",
@@ -1016,6 +1049,16 @@ D.Quests = {
     name = { deDE = "Wünschel-mato-Rute", enUS = "Divino-matic Rod" },
     questId = 2768,
     refs = { "https://www.wowhead.com/forever/quest=2768/divino-matic-rod" },
+    side = "BOTH",
+    verified = false,
+  },
+  FALRINS_VENDETTA = {
+    key = "FALRINS_VENDETTA",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "Falrins Rachefeldzug", enUS = "Falrin's Vendetta" },
+    questId = 8949,
+    refs = { "https://www.wowhead.com/forever/quest=8949/falrins-vendetta" },
     side = "BOTH",
     verified = false,
   },
@@ -1095,6 +1138,16 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  JUST_COMPENSATION_ALLIANCE = {
+    key = "JUST_COMPENSATION_ALLIANCE",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84168,
+    refs = { "https://www.wowhead.com/forever/quest=84168/just-compensation" },
+    side = "ALLIANCE",
+    verified = false,
+  },
   JUST_COMPENSATION_HORDE = {
     key = "JUST_COMPENSATION_HORDE",
     level = 60,
@@ -1102,6 +1155,16 @@ D.Quests = {
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
     questId = 84172,
     refs = { "https://www.wowhead.com/forever/quest=84172/just-compensation" },
+    side = "HORDE",
+    verified = false,
+  },
+  JUST_COMPENSATION_HORDE_84175 = {
+    key = "JUST_COMPENSATION_HORDE_84175",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84175,
+    refs = { "https://www.wowhead.com/forever/quest=84175/just-compensation" },
     side = "HORDE",
     verified = false,
   },
@@ -1285,6 +1348,16 @@ D.Quests = {
     groupSize = 10,
     key = "SAVING_THE_BEST_FOR_LAST",
     name = { enUS = "Saving the Best for Last" },
+    verified = false,
+  },
+  THE_AZURE_KEY = {
+    key = "THE_AZURE_KEY",
+    level = 52,
+    minLevel = 50,
+    name = { deDE = "Der azurblaue Schlüssel", enUS = "The Azure Key" },
+    questId = 8236,
+    refs = { "https://www.wowhead.com/forever/quest=8236/the-azure-key" },
+    side = "BOTH",
     verified = false,
   },
   THE_DARK_CRYSTAL = {
@@ -1489,6 +1562,14 @@ D.Npcs = {
     refs = { "https://www.wowhead.com/forever/npc=13219/jekyll-flandring" },
     verified = false,
   },
+  KEEPER_MARANDIS = {
+    key = "KEEPER_MARANDIS",
+    kind = "VENDOR",
+    name = { deDE = "Bewahrer Marandis", enUS = "Keeper Marandis" },
+    npcId = 13698,
+    refs = { "https://www.wowhead.com/forever/npc=13698/keeper-marandis" },
+    verified = false,
+  },
   KELM_HARGUNTH = {
     key = "KELM_HARGUNTH",
     kind = "VENDOR",
@@ -1547,6 +1628,14 @@ D.Npcs = {
     name = { deDE = "Primal Torntusk", enUS = "Primal Torntusk" },
     npcId = 14736,
     refs = { "https://www.wowhead.com/forever/npc=14736/primal-torntusk" },
+    verified = false,
+  },
+  SELENDRA = {
+    key = "SELENDRA",
+    kind = "VENDOR",
+    name = { deDE = "Selendra", enUS = "Selendra" },
+    npcId = 13699,
+    refs = { "https://www.wowhead.com/forever/npc=13699/selendra" },
     verified = false,
   },
   TAELAN_FORDRING = {

@@ -168,6 +168,14 @@
           "order": 120,
           "npcId": 9033,
           "encounterId": null
+        },
+        {
+          "key": "SECRET_SAFE",
+          "name": {
+            "enUS": "Secret Safe"
+          },
+          "order": 240,
+          "kind": "CHEST"
         }
       ],
       "verified": false,
@@ -1018,6 +1026,18 @@
           },
           "kind": "BOSS",
           "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "QUARTERMASTER_ZIGRIS",
+          "name": {
+            "enUS": "Quartermaster Zigris",
+            "deDE": "Rüstmeister Zigris"
+          },
+          "kind": "BOSS",
+          "order": 80,
           "npcId": null,
           "encounterId": null,
           "wing": "LOWER"

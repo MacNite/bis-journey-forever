@@ -394,6 +394,32 @@
       "note": {
         "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
       }
+    },
+    {
+      "key": "KEEPER_MARANDIS",
+      "npcId": 13698,
+      "name": {
+        "enUS": "Keeper Marandis",
+        "deDE": "Bewahrer Marandis"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13698/keeper-marandis"
+      ]
+    },
+    {
+      "key": "SELENDRA",
+      "npcId": 13699,
+      "name": {
+        "enUS": "Selendra",
+        "deDE": "Selendra"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13699/selendra"
+      ]
     }
   ]
 }
