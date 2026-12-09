@@ -8,21 +8,581 @@
   },
   "role": "TANK",
   "side": "BOTH",
-  "status": "STUB",
+  "status": "DRAFT",
   "talentTab": 2,
-  "statPriority": [],
+  "statPriority": [
+    "ARMOR",
+    "STAMINA",
+    "AGILITY",
+    "DEFENSE",
+    "HIT"
+  ],
   "meta": {
     "updated": "2026-12-09",
     "authors": [],
-    "sources": [],
-    "notes": "Stub – fill via docs/research/CHATGPT_RESEARCH_PROMPTS.md (Prompt A) and tools/import_bundle.py."
+    "sources": [
+      {
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/druid/feral-bear/alliance/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/druid/feral-bear/horde/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Jessirocks",
+        "url": "https://jessirocks.tv/guide/wow-forever-wilder-kampf-druide-bis/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Mobalytics",
+        "url": "https://mobalytics.gg/wow-forever/bis-lists/feral-druid-tank",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Icy Veins",
+        "url": "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "LootGuard",
+        "url": "https://www.lootguard.de/forever/bis/druid/feral-tank",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "WoW Forever Builds",
+        "url": "https://wowforeverbuilds.com/bis/feral-combat-druid",
+        "accessed": "2026-12-09"
+      }
+    ],
+    "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
   },
   "phases": {
     "PRERAID": {
-      "slots": {}
+      "slots": {
+        "HEAD": [
+          {
+            "item": 226801,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14539,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 252485,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13404,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Repeatable dungeon drop in Stratholme with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Stratholme."
+            }
+          }
+        ],
+        "NECK": [
+          {
+            "item": 275736,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13177,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          },
+          {
+            "item": 11755,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "SHOULDER": [
+          {
+            "item": 226798,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19058,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13358,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "BACK": [
+          {
+            "item": 272415,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13397,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18413,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "CHEST": [
+          {
+            "item": 226804,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13378,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 15064,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "WRIST": [
+          {
+            "item": 18726,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 226796,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18700,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12966,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "jessirocks"
+            ],
+            "note": {
+              "enUS": "Repeatable dungeon drop in Blackrock Spire with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Schwarzfelsspitze."
+            }
+          }
+        ],
+        "HANDS": [
+          {
+            "item": 226802,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18377,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 252549,
+            "rank": "ALT",
+            "listedBy": [
+              "jessirocks",
+              "mobalytics"
+            ]
+          }
+        ],
+        "WAIST": [
+          {
+            "item": 287040,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 226797,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272396,
+            "rank": "ALT",
+            "listedBy": [
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19044,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "LEGS": [
+          {
+            "item": 11821,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 226799,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 270115,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 15065,
+            "rank": "EASY",
+            "listedBy": [
+              "jessirocks",
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "FEET": [
+          {
+            "item": 226803,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14641,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18716,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19052,
+            "rank": "EASY",
+            "listedBy": [
+              "foreverbis"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "FINGER": [
+          {
+            "item": 260216,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 15855,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 11669,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13373,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12544,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18315,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "TRINKET": [
+          {
+            "item": 14557,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272437,
+            "rank": "BIS",
+            "listedBy": [
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 10418,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13966,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13965,
+            "rank": "ALT",
+            "listedBy": [
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 277559,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "MAIN_HAND": [
+          {
+            "item": 18531,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 280059,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 274432,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          },
+          {
+            "item": 19323,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Available from a vendor for gold.",
+              "deDE": "Bei einem Händler für Gold erhältlich."
+            }
+          }
+        ],
+        "RANGED": [
+          {
+            "item": 23198,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22397,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          },
+          {
+            "item": 22398,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ]
+      }
     },
     "RAID_P1": {
-      "slots": {}
+      "slots": {
+        "NECK": [
+          {
+            "item": 18404,
+            "rank": "BIS",
+            "note": {
+              "enUS": "One reward per Head of Onyxia quest turn-in.",
+              "deDE": "Eine Belohnung pro Abgabe des Kopfs von Onyxia."
+            }
+          }
+        ]
+      },
+      "note": {
+        "enUS": "Launch preview. Barrow Deeps and Hyjal Summit boss drops are pending confirmation.",
+        "deDE": "Vorschau zum Start. Bossbeute aus den Tiefengrabhügeln und dem Gipfel des Hyjal muss noch bestätigt werden."
+      }
     }
   }
 }

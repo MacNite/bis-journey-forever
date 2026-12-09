@@ -208,6 +208,25 @@
           "order": 70,
           "npcId": null,
           "encounterId": null
+        },
+        {
+          "key": "DARK_COFFER",
+          "name": {
+            "enUS": "Dark Coffer"
+          },
+          "order": 240,
+          "kind": "CHEST"
+        },
+        {
+          "key": "FINEOUS_DARKVIRE",
+          "name": {
+            "enUS": "Fineous Darkvire",
+            "deDE": "Fineous Dunkelader"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -442,6 +461,19 @@
           "npcId": null,
           "encounterId": null,
           "wing": "LIVING"
+        },
+        {
+          "key": "HEARTHSINGER_FORRESTEN",
+          "name": {
+            "enUS": "Hearthsinger Forresten",
+            "deDE": "Herdsinger Forresten"
+          },
+          "kind": "RARE",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING",
+          "optional": true
         }
       ],
       "verified": false,
@@ -1177,6 +1209,14 @@
           "npcId": null,
           "encounterId": null,
           "wing": "LOWER"
+        },
+        {
+          "key": "LARGE_MITHRIL_BOUND_CHEST",
+          "name": {
+            "enUS": "Large Mithril Bound Chest"
+          },
+          "order": 120,
+          "kind": "CHEST"
         }
       ],
       "verified": false,
@@ -1342,6 +1382,22 @@
           "subzones": {
             "enUS": [
               "Blackmaw Grove"
+            ]
+          }
+        },
+        {
+          "key": "BONESNOUT_THE_UNBROKEN",
+          "name": {
+            "enUS": "Bonesnout the Unbroken",
+            "deDE": "Knochenschnauze der Ungebrochene"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 247198,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Bonesnout's Thicket"
             ]
           }
         }

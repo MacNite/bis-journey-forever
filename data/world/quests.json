@@ -1154,6 +1154,66 @@
       "side": "BOTH",
       "minLevel": 56,
       "level": 60
+    },
+    {
+      "key": "DID_YOU_LOSE_THIS",
+      "questId": 3321,
+      "name": {
+        "enUS": "Did You Lose This?",
+        "deDE": "Habt Ihr das verloren?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3321/did-you-lose-this"
+      ],
+      "side": "BOTH",
+      "minLevel": 40,
+      "level": 50
+    },
+    {
+      "key": "HIDDEN_TREASURES",
+      "questId": 5942,
+      "name": {
+        "enUS": "Hidden Treasures",
+        "deDE": "Versteckte Schätze"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5942/hidden-treasures"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 60
+    },
+    {
+      "key": "DARKMOON_BEAST_DECK",
+      "questId": 7907,
+      "name": {
+        "enUS": "Darkmoon Beast Deck",
+        "deDE": "Bestienkartenset des Dunkelmond-Jahrmarkts"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7907/darkmoon-beast-deck"
+      ],
+      "side": "BOTH",
+      "minLevel": 1,
+      "level": 55
+    },
+    {
+      "key": "JAMMALAN_THE_PROPHET",
+      "questId": 1446,
+      "name": {
+        "enUS": "Jammal'an the Prophet",
+        "deDE": "Jammal'an der Prophet"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=1446/jammalan-the-prophet"
+      ],
+      "side": "BOTH",
+      "minLevel": 38,
+      "level": 53
     }
   ]
 }

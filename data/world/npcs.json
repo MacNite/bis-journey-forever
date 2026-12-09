@@ -457,6 +457,19 @@
       "note": {
         "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
       }
+    },
+    {
+      "key": "RIX_XIZZIX",
+      "npcId": 214954,
+      "name": {
+        "enUS": "Rix Xizzix",
+        "deDE": "Rix Xizzix"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=214954/rix-xizzix"
+      ]
     }
   ]
 }

@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/paladin/retribution.json
 -- Regenerate with: python tools/build_data.py
--- Data version: eaff951d98c1
+-- Data version: 37ee6eb4c547
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

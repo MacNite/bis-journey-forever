@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: eaff951d98c1
+-- Data version: 37ee6eb4c547
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -55,6 +55,16 @@ D.Instances = {
         order = 20,
         subzones = {
           enUS = { "Blackmaw Grove" },
+        },
+      },
+      {
+        key = "BONESNOUT_THE_UNBROKEN",
+        kind = "BOSS",
+        name = { deDE = "Knochenschnauze der Ungebrochene", enUS = "Bonesnout the Unbroken" },
+        npcId = 247198,
+        order = 30,
+        subzones = {
+          enUS = { "Bonesnout's Thicket" },
         },
       },
     },
@@ -125,6 +135,12 @@ D.Instances = {
         order = 100,
       },
       {
+        key = "FINEOUS_DARKVIRE",
+        kind = "BOSS",
+        name = { deDE = "Fineous Dunkelader", enUS = "Fineous Darkvire" },
+        order = 100,
+      },
+      {
         key = "PRINCESS_MOIRA_BRONZEBEARD",
         kind = "BOSS",
         name = { deDE = "Prinzessin Moira Bronzebart", enUS = "Princess Moira Bronzebeard" },
@@ -180,6 +196,12 @@ D.Instances = {
         npcId = 9030,
         order = 240,
       },
+      {
+        key = "DARK_COFFER",
+        kind = "CHEST",
+        name = { enUS = "Dark Coffer" },
+        order = 240,
+      },
     },
     instanceId = 230,
     key = "BLACKROCK_DEPTHS",
@@ -213,6 +235,12 @@ D.Instances = {
         kind = "RARE",
         name = { deDE = "Jed Runenblick", enUS = "Jed Runewatcher" },
         npcId = 10509,
+        order = 120,
+      },
+      {
+        key = "LARGE_MITHRIL_BOUND_CHEST",
+        kind = "CHEST",
+        name = { enUS = "Large Mithril Bound Chest" },
         order = 120,
       },
       {
@@ -841,6 +869,14 @@ D.Instances = {
         order = 90,
       },
       {
+        key = "HEARTHSINGER_FORRESTEN",
+        kind = "RARE",
+        name = { deDE = "Herdsinger Forresten", enUS = "Hearthsinger Forresten" },
+        optional = true,
+        order = 10,
+        wing = "LIVING",
+      },
+      {
         key = "TIMMY_THE_CRUEL",
         kind = "BOSS",
         name = { deDE = "Timmy der Grausame", enUS = "Timmy the Cruel" },
@@ -1123,6 +1159,16 @@ D.Quests = {
     name = { deDE = "Dalaran-Zugangsquest (Name prüfen)", enUS = "Dalaran access questline (name TODO)" },
     verified = false,
   },
+  DARKMOON_BEAST_DECK = {
+    key = "DARKMOON_BEAST_DECK",
+    level = 55,
+    minLevel = 1,
+    name = { deDE = "Bestienkartenset des Dunkelmond-Jahrmarkts", enUS = "Darkmoon Beast Deck" },
+    questId = 7907,
+    refs = { "https://www.wowhead.com/forever/quest=7907/darkmoon-beast-deck" },
+    side = "BOTH",
+    verified = false,
+  },
   DARKMOON_ELEMENTALS_DECK = {
     key = "DARKMOON_ELEMENTALS_DECK",
     level = 55,
@@ -1170,6 +1216,16 @@ D.Quests = {
     name = { deDE = "Vernichtet Morphaz", enUS = "Destroy Morphaz" },
     questId = 8253,
     refs = { "https://www.wowhead.com/forever/quest=8253/destroy-morphaz" },
+    side = "BOTH",
+    verified = false,
+  },
+  DID_YOU_LOSE_THIS = {
+    key = "DID_YOU_LOSE_THIS",
+    level = 50,
+    minLevel = 40,
+    name = { deDE = "Habt Ihr das verloren?", enUS = "Did You Lose This?" },
+    questId = 3321,
+    refs = { "https://www.wowhead.com/forever/quest=3321/did-you-lose-this" },
     side = "BOTH",
     verified = false,
   },
@@ -1253,6 +1309,16 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  HIDDEN_TREASURES = {
+    key = "HIDDEN_TREASURES",
+    level = 60,
+    minLevel = 50,
+    name = { deDE = "Versteckte Schätze", enUS = "Hidden Treasures" },
+    questId = 5942,
+    refs = { "https://www.wowhead.com/forever/quest=5942/hidden-treasures" },
+    side = "BOTH",
+    verified = false,
+  },
   HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU = {
     key = "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
     level = 60,
@@ -1286,6 +1352,16 @@ D.Quests = {
     name = { deDE = "Allein ist es gefährlich", enUS = "It's Dangerous to Go Alone" },
     questId = 3962,
     refs = { "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone" },
+    side = "BOTH",
+    verified = false,
+  },
+  JAMMALAN_THE_PROPHET = {
+    key = "JAMMALAN_THE_PROPHET",
+    level = 53,
+    minLevel = 38,
+    name = { deDE = "Jammal'an der Prophet", enUS = "Jammal'an the Prophet" },
+    questId = 1446,
+    refs = { "https://www.wowhead.com/forever/quest=1446/jammalan-the-prophet" },
     side = "BOTH",
     verified = false,
   },
@@ -1952,6 +2028,14 @@ D.Npcs = {
     name = { deDE = "Primal Torntusk", enUS = "Primal Torntusk" },
     npcId = 14736,
     refs = { "https://www.wowhead.com/forever/npc=14736/primal-torntusk" },
+    verified = false,
+  },
+  RIX_XIZZIX = {
+    key = "RIX_XIZZIX",
+    kind = "VENDOR",
+    name = { deDE = "Rix Xizzix", enUS = "Rix Xizzix" },
+    npcId = 214954,
+    refs = { "https://www.wowhead.com/forever/npc=214954/rix-xizzix" },
     verified = false,
   },
   SELENDRA = {
