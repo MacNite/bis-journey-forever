@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/mage/frost.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b5d28b78d6a6
+-- Data version: 77d49435145d
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

@@ -62,7 +62,7 @@
     },
     {
       "key": "RETURN_TO_JEREMAN",
-      "questId": null,
+      "questId": 99670,
       "name": {
         "enUS": "Return to Jereman"
       },
@@ -71,7 +71,14 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=99670"
+      ],
+      "giver": "TIALA_WHITEMANE",
+      "level": 60,
+      "minLevel": 54,
+      "side": "BOTH"
     },
     {
       "key": "BAIT_THE_BEAST",
@@ -88,7 +95,7 @@
     },
     {
       "key": "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
-      "questId": null,
+      "questId": 5167,
       "name": {
         "enUS": "Legplates of the Chromatic Defier"
       },
@@ -97,7 +104,16 @@
         "deDE": "Westliche Pestländer"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5167"
+      ],
+      "level": 60,
+      "minLevel": 57,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Starts from a catalogue/object rather than a quest-giver NPC; exact Forever group recommendation and turn-in location pending."
+      }
     },
     {
       "key": "LETHTENDRIS_WEB",
@@ -515,6 +531,43 @@
       ],
       "minLevel": 55,
       "level": 60
+    },
+    {
+      "key": "DEADLIEST_CATCH_ALLIANCE",
+      "questId": 89015,
+      "name": {
+        "enUS": "Deadliest Catch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=89015"
+      ],
+      "giver": "BERDUN_CLIFFBREW",
+      "level": 56,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
+    },
+    {
+      "key": "DEADLIEST_CATCH_HORDE",
+      "questId": 91611,
+      "name": {
+        "enUS": "Deadliest Catch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=91611"
+      ],
+      "level": 56,
+      "minLevel": 50,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
     }
   ]
 }

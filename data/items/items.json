@@ -3,54 +3,174 @@
   "items": [
     {
       "id": 252561,
-      "name": { "enUS": "Living Crown", "deDE": "Lebendige Krone" },
-      "equipLoc": "INVTYPE_HEAD",
+      "name": {
+        "enUS": "Living Crown",
+        "deDE": "Lebendige Krone"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=252561/living-crown",
+        "https://www.wowhead.com/forever/de/item=252561/lebendige-krone",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252561",
+        "https://foreverdb.net/de/item/252561-living-crown",
+        "https://www.wowhead.com/forever/item=252891/pattern-living-crown",
+        "https://www.wowhead.com/forever/npc=11462/warpwood-treant"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 61,
       "requiredLevel": 56,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
       "sources": [
         {
           "type": "craft",
           "profession": "LEATHERWORKING",
           "skill": 300,
           "recipe": {
-            "name": { "enUS": "Pattern: Living Crown", "deDE": "Muster: Lebendige Krone" },
+            "spellId": 1255016,
+            "name": {
+              "enUS": "Pattern: Living Crown",
+              "deDE": "Muster: Lebendige Krone"
+            },
+            "itemId": 252891,
             "sources": [
               {
                 "type": "drop",
                 "instance": "DIRE_MAUL",
                 "boss": null,
-                "note": { "enUS": "Warpwood Treants (trash) – wing to verify.", "deDE": "Warpwood-Treants (Trash) – Flügel prüfen." }
+                "dropChance": 5.42,
+                "note": {
+                  "enUS": "Warpwood Treant trash.",
+                  "deDE": "Krummholztreants (Trash)."
+                }
               }
             ]
           },
-          "note": {
-            "enUS": "Planning notes (unverified): 20 Rugged Leather, 20 Living Essence, 20 Essence of Water, 10 Pristine Scale, 4 Cured Rugged Hide, 10 Rune Thread, 20 Fel Leather.",
-            "deDE": "Bisherige Angaben (unbestätigt): 20 Unverwüstliches Leder, 20 Lebendige Essenz, 20 Essenz des Wassers, 10 Pristine Scale, 4 Geschmeidiger unverwüstlicher Balg, 10 Runenfaden, 20 Fel Leather."
-          }
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 20,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 12803,
+              "count": 20,
+              "name": {
+                "enUS": "Living Essence",
+                "deDE": "Essenz des Lebens"
+              }
+            },
+            {
+              "item": 7080,
+              "count": 20,
+              "name": {
+                "enUS": "Essence of Water",
+                "deDE": "Essenz des Wassers"
+              }
+            },
+            {
+              "item": 249429,
+              "count": 10,
+              "name": {
+                "enUS": "Pristine Scale",
+                "deDE": "Makellose Schuppe"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 4,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 10,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 20,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            }
+          ]
         }
-      ],
-      "verified": false,
-      "refs": ["https://foreverdb.net/de/item/252561-living-crown", "https://www.wowhead.com/forever/de/item=252561"]
+      ]
     },
     {
       "id": 260212,
-      "name": { "enUS": "Bad Hat", "deDE": "Böser Hut" },
-      "equipLoc": "INVTYPE_HEAD",
-      "sources": [
-        { "type": "quest", "quest": "DEADLIEST_CATCH" }
+      "name": {
+        "enUS": "Bad Hat",
+        "deDE": "Böser Hut"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=260212/bad-hat",
+        "https://www.wowhead.com/forever/de/item=260212/b-ser-hut",
+        "https://nether.wowhead.com/forever/de/tooltip/item/260212",
+        "https://foreverdb.net/de/item/260212-bad-hat"
       ],
-      "verified": false,
-      "refs": ["https://foreverdb.net/de/item/260212-bad-hat", "https://www.wowhead.com/forever/de/item=260212"]
+      "quality": "RARE",
+      "itemLevel": 56,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "DEADLIEST_CATCH_ALLIANCE",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "DEADLIEST_CATCH_HORDE",
+          "choice": true
+        }
+      ]
     },
     {
       "id": 272431,
-      "name": { "enUS": "Tidal Totem", "deDE": "Totem der Gezeiten" },
+      "name": {
+        "enUS": "Tidal Totem",
+        "deDE": "Totem der Gezeiten"
+      },
       "equipLoc": "INVTYPE_RELIC",
-      "classes": ["SHAMAN"],
+      "classes": [
+        "SHAMAN"
+      ],
       "sources": [
-        { "type": "vendor", "npc": "PIX_XIZZIX", "cost": [{ "currency": "REALS", "amount": 50 }] }
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 50
+            }
+          ]
+        }
       ],
       "verified": false,
-      "refs": ["https://foreverdb.net/de/item/272431-tidal-totem", "https://www.wowhead.com/forever/de/item=272431"]
+      "refs": [
+        "https://foreverdb.net/de/item/272431-tidal-totem",
+        "https://www.wowhead.com/forever/de/item=272431"
+      ]
     }
   ]
 }

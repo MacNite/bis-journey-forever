@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b5d28b78d6a6
+-- Data version: 77d49435145d
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -14,6 +14,13 @@ D.Instances = {
         kind = "BOSS",
         name = { enUS = "Blazeroar" },
         order = 10,
+      },
+      {
+        key = "THE_QUESTIONER",
+        kind = "BOSS",
+        name = { deDE = "Der Verhörer", enUS = "The Questioner" },
+        npcId = 256236,
+        order = 30,
       },
     },
     key = "ALCAZ_PRISON",
@@ -105,6 +112,13 @@ D.Instances = {
         order = 101,
       },
       {
+        key = "GENERAL_ANGERFORGE",
+        kind = "BOSS",
+        name = { deDE = "General Zornesschmied", enUS = "General Angerforge" },
+        npcId = 9033,
+        order = 120,
+      },
+      {
         key = "HURLEY_BLACKBREATH",
         kind = "BOSS",
         name = { deDE = "Hurley Pestatem", enUS = "Hurley Blackbreath" },
@@ -152,6 +166,21 @@ D.Instances = {
         order = 120,
       },
       {
+        key = "SPIRESTONE_BATTLE_LORD",
+        kind = "RARE",
+        name = { deDE = "Kampflord der Felsspitzoger", enUS = "Spirestone Battle Lord" },
+        npcId = 9218,
+        order = 120,
+      },
+      {
+        key = "HIGHLORD_OMOKK",
+        kind = "BOSS",
+        name = { deDE = "Hochlord Omokk", enUS = "Highlord Omokk" },
+        npcId = 9196,
+        order = 10,
+        wing = "LOWER",
+      },
+      {
         key = "SPIRESTONE_LORD_MAGUS",
         kind = "RARE",
         name = { deDE = "Felsspitz-Lordmagus", enUS = "Spirestone Lord Magus" },
@@ -186,6 +215,13 @@ D.Instances = {
         name = { deDE = "Mor Grayhoof", enUS = "Mor Grayhoof" },
         optional = true,
         order = 50,
+        wing = "LOWER",
+      },
+      {
+        key = "UROK_DOOMHOWL",
+        kind = "EVENT",
+        name = { deDE = "Urok Schreckensbote", enUS = "Urok Doomhowl" },
+        order = 70,
         wing = "LOWER",
       },
       {
@@ -291,10 +327,25 @@ D.Instances = {
         wing = "EAST",
       },
       {
+        key = "HYDROSPAWN",
+        kind = "BOSS",
+        name = { deDE = "Hydrobrut", enUS = "Hydrospawn" },
+        order = 30,
+        wing = "EAST",
+      },
+      {
         key = "ALZZIN_THE_WILDSHAPER",
         kind = "BOSS",
         name = { deDE = "Alzzin der Wildformer", enUS = "Alzzin the Wildshaper" },
         order = 50,
+        wing = "EAST",
+      },
+      {
+        key = "ISALIEN",
+        kind = "QUEST",
+        name = { deDE = "Isalien", enUS = "Isalien" },
+        optional = true,
+        order = 60,
         wing = "EAST",
       },
       {
@@ -330,6 +381,13 @@ D.Instances = {
         kind = "BOSS",
         name = { deDE = "Illyanna Rabeneiche", enUS = "Illyanna Ravenoak" },
         order = 20,
+        wing = "WEST",
+      },
+      {
+        key = "MAGISTER_KALENDRIS",
+        kind = "BOSS",
+        name = { deDE = "Magister Kalendris", enUS = "Magister Kalendris" },
+        order = 30,
         wing = "WEST",
       },
       {
@@ -469,6 +527,12 @@ D.Instances = {
         order = 40,
       },
       {
+        key = "MARDUK_BLACKPOOL",
+        kind = "BOSS",
+        name = { deDE = "Marduk Schwarzborn", enUS = "Marduk Blackpool" },
+        order = 40,
+      },
+      {
         key = "KORMOK",
         kind = "QUEST",
         name = { deDE = "Kormok", enUS = "Kormok" },
@@ -523,6 +587,12 @@ D.Instances = {
         name = { deDE = "Lady Illucia Barov", enUS = "Lady Illucia Barov" },
         order = 130,
       },
+      {
+        key = "OLD_TREASURE_CHEST",
+        kind = "CHEST",
+        name = { enUS = "Old Treasure Chest" },
+        order = 150,
+      },
     },
     instanceId = 289,
     key = "SCHOLOMANCE",
@@ -547,11 +617,50 @@ D.Instances = {
         },
       },
       {
+        key = "SNOWTALON",
+        kind = "BOSS",
+        name = { enUS = "Snowtalon" },
+        note = {
+          enUS = "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order.",
+        },
+        npcId = 262297,
+        order = 20,
+        subzones = {
+          enUS = { "Path of the Shaper" },
+        },
+      },
+      {
+        key = "CINDER",
+        kind = "BOSS",
+        name = { enUS = "Cinder" },
+        note = {
+          enUS = "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order.",
+        },
+        npcId = 261974,
+        order = 30,
+        subzones = {
+          enUS = { "Path of the Shaper" },
+        },
+      },
+      {
         key = "THUNDERHOOF",
         kind = "BOSS",
         name = { enUS = "Thunderhoof" },
         npcId = 261812,
         order = 60,
+      },
+      {
+        key = "VITRIX",
+        kind = "BOSS",
+        name = { enUS = "Vitrix" },
+        note = {
+          enUS = "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order.",
+        },
+        npcId = 272561,
+        order = 70,
+        subzones = {
+          enUS = { "Regrowth Vestibule" },
+        },
       },
       {
         key = "DIREHORN_MATRIARCH",
@@ -579,11 +688,29 @@ D.Instances = {
   STRATHOLME = {
     bosses = {
       {
+        key = "EZRA_GRIMM",
+        kind = "BOSS",
+        name = { deDE = "Ezra Grimm", enUS = "Ezra Grimm" },
+        order = 10,
+      },
+      {
+        key = "POSTMASTER_MALOWN",
+        kind = "EVENT",
+        name = { deDE = "Postmeister Malown", enUS = "Postmaster Malown" },
+        order = 20,
+      },
+      {
         key = "STONESPINE",
         kind = "RARE",
         name = { deDE = "Steinbuckel", enUS = "Stonespine" },
         optional = true,
         order = 40,
+      },
+      {
+        key = "SOTHOS_AND_JARIENS_HEIRLOOMS",
+        kind = "CHEST",
+        name = { enUS = "Sothos and Jarien's Heirlooms" },
+        order = 90,
       },
       {
         key = "TIMMY_THE_CRUEL",
@@ -604,6 +731,13 @@ D.Instances = {
         kind = "BOSS",
         name = { deDE = "Balnazzar (Großkreuzzügler Dathrohan)", enUS = "Balnazzar (Grand Crusader Dathrohan)" },
         order = 50,
+        wing = "LIVING",
+      },
+      {
+        key = "CRIMSON_HAMMERSMITH",
+        kind = "EVENT",
+        name = { deDE = "Purpurroter Hammerschmied", enUS = "Crimson Hammersmith" },
+        order = 70,
         wing = "LIVING",
       },
       {
@@ -691,6 +825,12 @@ D.Instances = {
   },
   ZULFARRAK = {
     bosses = {
+      {
+        key = "ANTUSUL",
+        kind = "BOSS",
+        name = { deDE = "Antu'sul", enUS = "Antu'sul" },
+        order = 10,
+      },
       {
         key = "GAHZRILLA",
         kind = "QUEST",
@@ -810,6 +950,29 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Azshara", enUS = "Azshara" },
   },
+  DEADLIEST_CATCH_ALLIANCE = {
+    giver = "BERDUN_CLIFFBREW",
+    key = "DEADLIEST_CATCH_ALLIANCE",
+    level = 56,
+    minLevel = 50,
+    name = { enUS = "Deadliest Catch" },
+    questId = 89015,
+    refs = { "https://www.wowhead.com/forever/quest=89015" },
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Azshara", enUS = "Azshara" },
+  },
+  DEADLIEST_CATCH_HORDE = {
+    key = "DEADLIEST_CATCH_HORDE",
+    level = 56,
+    minLevel = 50,
+    name = { enUS = "Deadliest Catch" },
+    questId = 91611,
+    refs = { "https://www.wowhead.com/forever/quest=91611" },
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Azshara", enUS = "Azshara" },
+  },
   FOR_ALL_TO_SEE = {
     key = "FOR_ALL_TO_SEE",
     level = 60,
@@ -898,7 +1061,15 @@ D.Quests = {
   LEGPLATES_OF_THE_CHROMATIC_DEFIER = {
     groupSize = 1,
     key = "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
+    level = 60,
+    minLevel = 57,
     name = { enUS = "Legplates of the Chromatic Defier" },
+    note = {
+      enUS = "Starts from a catalogue/object rather than a quest-giver NPC; exact Forever group recommendation and turn-in location pending.",
+    },
+    questId = 5167,
+    refs = { "https://www.wowhead.com/forever/quest=5167" },
+    side = "BOTH",
     verified = false,
     zone = { deDE = "Westliche Pestländer", enUS = "Western Plaguelands" },
   },
@@ -986,9 +1157,15 @@ D.Quests = {
     verified = false,
   },
   RETURN_TO_JEREMAN = {
+    giver = "TIALA_WHITEMANE",
     groupSize = 1,
     key = "RETURN_TO_JEREMAN",
+    level = 60,
+    minLevel = 54,
     name = { enUS = "Return to Jereman" },
+    questId = 99670,
+    refs = { "https://www.wowhead.com/forever/quest=99670" },
+    side = "BOTH",
     verified = false,
     zone = { deDE = "Hyjal", enUS = "Mount Hyjal" },
   },
@@ -1056,6 +1233,34 @@ D.Quests = {
   },
 }
 D.Npcs = {
+  BERDUN_CLIFFBREW = {
+    key = "BERDUN_CLIFFBREW",
+    kind = "QUEST_GIVER",
+    location = {
+      zone = { deDE = "Azshara", enUS = "Azshara" },
+    },
+    name = { enUS = "Berdun Cliffbrew" },
+    npcId = 240482,
+    refs = { "https://www.wowhead.com/forever/npc=240482", "https://www.wowhead.com/forever/quest=89015" },
+    side = "ALLIANCE",
+    verified = false,
+  },
+  BLAZIK_FIRECLAW = {
+    key = "BLAZIK_FIRECLAW",
+    kind = "VENDOR",
+    name = { deDE = "Blazik Feuerklaue", enUS = "Blazik Fireclaw" },
+    npcId = 30885,
+    refs = { "https://www.wowhead.com/forever/npc=30885/blazik-fireclaw" },
+    verified = false,
+  },
+  CAPTAIN_DIRGEHAMMER = {
+    key = "CAPTAIN_DIRGEHAMMER",
+    kind = "VENDOR",
+    name = { deDE = "Captain Dirgehammer", enUS = "Captain Dirgehammer" },
+    npcId = 12777,
+    refs = { "https://www.wowhead.com/forever/npc=12777/captain-dirgehammer" },
+    verified = false,
+  },
   DELIANA = {
     key = "DELIANA",
     kind = "VENDOR",

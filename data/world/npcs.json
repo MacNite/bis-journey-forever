@@ -297,6 +297,55 @@
       "note": {
         "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
       }
+    },
+    {
+      "key": "BERDUN_CLIFFBREW",
+      "npcId": 240482,
+      "name": {
+        "enUS": "Berdun Cliffbrew"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=240482",
+        "https://www.wowhead.com/forever/quest=89015"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        }
+      },
+      "side": "ALLIANCE"
+    },
+    {
+      "key": "CAPTAIN_DIRGEHAMMER",
+      "npcId": 12777,
+      "name": {
+        "enUS": "Captain Dirgehammer",
+        "deDE": "Captain Dirgehammer"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=12777/captain-dirgehammer"
+      ]
+    },
+    {
+      "key": "BLAZIK_FIRECLAW",
+      "npcId": 30885,
+      "name": {
+        "enUS": "Blazik Fireclaw",
+        "deDE": "Blazik Feuerklaue"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=30885/blazik-fireclaw"
+      ]
     }
   ]
 }

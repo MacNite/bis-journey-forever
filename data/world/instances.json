@@ -157,6 +157,17 @@
           "order": 90,
           "npcId": null,
           "encounterId": null
+        },
+        {
+          "key": "GENERAL_ANGERFORGE",
+          "name": {
+            "enUS": "General Angerforge",
+            "deDE": "General Zornesschmied"
+          },
+          "kind": "BOSS",
+          "order": 120,
+          "npcId": 9033,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -310,6 +321,48 @@
           },
           "kind": "BOSS",
           "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "POSTMASTER_MALOWN",
+          "name": {
+            "enUS": "Postmaster Malown",
+            "deDE": "Postmeister Malown"
+          },
+          "kind": "EVENT",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "SOTHOS_AND_JARIENS_HEIRLOOMS",
+          "name": {
+            "enUS": "Sothos and Jarien's Heirlooms"
+          },
+          "order": 90,
+          "kind": "CHEST"
+        },
+        {
+          "key": "EZRA_GRIMM",
+          "name": {
+            "enUS": "Ezra Grimm",
+            "deDE": "Ezra Grimm"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "CRIMSON_HAMMERSMITH",
+          "name": {
+            "enUS": "Crimson Hammersmith",
+            "deDE": "Purpurroter Hammerschmied"
+          },
+          "kind": "EVENT",
+          "order": 70,
           "npcId": null,
           "encounterId": null,
           "wing": "LIVING"
@@ -469,6 +522,25 @@
           "npcId": null,
           "encounterId": null,
           "optional": true
+        },
+        {
+          "key": "MARDUK_BLACKPOOL",
+          "name": {
+            "enUS": "Marduk Blackpool",
+            "deDE": "Marduk Schwarzborn"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "OLD_TREASURE_CHEST",
+          "name": {
+            "enUS": "Old Treasure Chest"
+          },
+          "order": 150,
+          "kind": "CHEST"
         }
       ],
       "verified": false,
@@ -651,6 +723,43 @@
           },
           "order": 90,
           "kind": "CHEST"
+        },
+        {
+          "key": "HYDROSPAWN",
+          "name": {
+            "enUS": "Hydrospawn",
+            "deDE": "Hydrobrut"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "MAGISTER_KALENDRIS",
+          "name": {
+            "enUS": "Magister Kalendris",
+            "deDE": "Magister Kalendris"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        },
+        {
+          "key": "ISALIEN",
+          "name": {
+            "enUS": "Isalien",
+            "deDE": "Isalien"
+          },
+          "kind": "QUEST",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST",
+          "optional": true
         }
       ],
       "verified": false,
@@ -843,6 +952,40 @@
           "encounterId": null,
           "wing": "UPPER",
           "optional": true
+        },
+        {
+          "key": "HIGHLORD_OMOKK",
+          "name": {
+            "enUS": "Highlord Omokk",
+            "deDE": "Hochlord Omokk"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": 9196,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "UROK_DOOMHOWL",
+          "name": {
+            "enUS": "Urok Doomhowl",
+            "deDE": "Urok Schreckensbote"
+          },
+          "kind": "EVENT",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "SPIRESTONE_BATTLE_LORD",
+          "name": {
+            "enUS": "Spirestone Battle Lord",
+            "deDE": "Kampflord der Felsspitzoger"
+          },
+          "order": 120,
+          "kind": "RARE",
+          "npcId": 9218
         }
       ],
       "verified": false,
@@ -903,6 +1046,17 @@
           "order": 30,
           "npcId": null,
           "encounterId": null
+        },
+        {
+          "key": "ANTUSUL",
+          "name": {
+            "enUS": "Antu'sul",
+            "deDE": "Antu'sul"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -929,6 +1083,17 @@
           "kind": "BOSS",
           "order": 10,
           "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "THE_QUESTIONER",
+          "name": {
+            "enUS": "The Questioner",
+            "deDE": "Der Verhörer"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 256236,
           "encounterId": null
         }
       ],
@@ -1032,6 +1197,60 @@
           "order": 100,
           "npcId": 261809,
           "encounterId": null
+        },
+        {
+          "key": "SNOWTALON",
+          "name": {
+            "enUS": "Snowtalon"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": 262297,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Path of the Shaper"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        },
+        {
+          "key": "VITRIX",
+          "name": {
+            "enUS": "Vitrix"
+          },
+          "kind": "BOSS",
+          "order": 70,
+          "npcId": 272561,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Regrowth Vestibule"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        },
+        {
+          "key": "CINDER",
+          "name": {
+            "enUS": "Cinder"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 261974,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Path of the Shaper"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
         }
       ],
       "verified": false,
