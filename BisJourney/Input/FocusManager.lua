@@ -440,16 +440,16 @@ function FocusManager:HandleButton(button)
     if not c then
         return false
     end
+    local handlers = c.opts.buttons
+    if handlers and handlers[button] then
+        handlers[button]()
+        return true
+    end
     if not current and button ~= "PAD2" and BUTTON_ACTIONS[button] then
         self:FocusDefault()
         if button:find("^PADD") then
             return true
         end
-    end
-    local handlers = c.opts.buttons
-    if handlers and handlers[button] then
-        handlers[button]()
-        return true
     end
     local action = BUTTON_ACTIONS[button]
     if action then

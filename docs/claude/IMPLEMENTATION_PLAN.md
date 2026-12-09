@@ -196,9 +196,10 @@ Acceptance: reagent counts include bank; weekly items reset at the weekly reset;
 Acceptance: with only a controller the maintainer can open the addon (binding/macro), complete onboarding, browse all tabs, open item details, toggle obtained, pin goals, change build/phase and close – no mouse needed. Mouse use hides focus visuals in AUTO.
 
 ### M9 – Instance tracker, toast, tooltip, loot highlight, waypoints
-- [ ] `Logic/InstanceTracker.lua` per SPEC_LOGIC §12 (secret-safe!) + specs with secret-value mocks.
-- [ ] `UI/Toast.lua` per SPEC_UI §9 (modes, combat queue, stepper, alts section, pin).
-- [ ] `UI/Tooltip.lua`, `UI/LootHighlight.lua`, `UI/Waypoints.lua`.
+*Done 2026-12-09.* Instances without instanceId are matched by localized name; bosses without encounterId by localized boss name (BOSS_KILL / ENCOUNTER_END name, Compat.Safe); "approaching" uses subzone texts only. The optional "post my needs to party" button is not implemented (never automatic anyway). Real BRD/Strat/Scholo behaviour needs the in-game check.
+- [x] `Logic/InstanceTracker.lua` per SPEC_LOGIC §12 (secret-safe!) + specs with secret-value mocks.
+- [x] `UI/Toast.lua` per SPEC_UI §9 (modes, combat queue, stepper, alts section, pin).
+- [x] `UI/Tooltip.lua`, `UI/LootHighlight.lua`, `UI/Waypoints.lua`.
 Acceptance: entering BRD/Strat/Scholo shows the instance summary once; after each boss kill the next boss with relevant drops appears; no Lua errors when GUIDs are secret; tooltip lines appear on items in bags and chat links; loot alerts fire for list items; waypoints set via TomTom or Blizzard pin.
 
 ### M10 – Custom lists, export/import, polish, v1.0

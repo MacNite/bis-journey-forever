@@ -6,6 +6,15 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M9 – in-instance features:** `Logic/InstanceTracker.lua` (secret-safe: instance by ID or localized
+  name, runs with 30-minute continuation, raid kills restored from saved instances, kills via
+  ENCOUNTER_END / BOSS_KILL by encounter ID or boss name, wing and "approaching" via subzone, relevance
+  filter, manual stepper) with secret-value specs; toast popups (instance summary, next boss, "nothing
+  here", modes toast / modal / chat / off, combat and encounter queue, auto-hide unless pinned / hovered /
+  focused, binding focuses it for D-pad stepping); item tooltip lines (this character + alts, settings);
+  loot window and group-roll alerts with glow, chat line, BIS sound and rumble (never rolls); waypoints
+  via TomTom, Blizzard pin or chat coordinates. *In game:* entering a dungeon on your list shows the summary
+  toast; after each boss the next boss with your drops appears; item tooltips show the BiS Journey block.
 - **M8 – controller support:** `Input/Gamepad.lua` (modes AUTO / NATIVE / CONSOLEPORT / OFF, gamepad
   input capture for our windows with combat-safe deferral, D-pad and left-stick repeat 0.35 s / 0.08 s,
   right stick scrolls lists, Xbox / PlayStation / text glyphs with validated atlases, vibration, mouse use

@@ -666,6 +666,22 @@ function Compat.GetSavedInstances()
     return list
 end
 
+-- Loot window / group loot (secret-safe: non-string links are treated as unknown)
+function Compat.GetNumLootItems()
+    local n = try(G.GetNumLootItems)
+    return type(n) == "number" and n or 0
+end
+
+function Compat.GetLootSlotLink(slot)
+    local link = try(G.GetLootSlotLink, slot)
+    return type(link) == "string" and link or nil
+end
+
+function Compat.GetLootRollItemLink(rollId)
+    local link = try(G.GetLootRollItemLink, rollId)
+    return type(link) == "string" and link or nil
+end
+
 function Compat.CanSetUserWaypoint(uiMapId)
     if type(uiMapId) ~= "number" then
         return false

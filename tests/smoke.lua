@@ -88,6 +88,22 @@ for _, relevant in ipairs({ true, false }) do
     end
 end
 ns.db.global.browser.relevantOnly = true
+-- Instances of the real library: enter (by id or name), kill every boss, step, leave; tooltips for all items
+for key, inst in pairs(ns.DataAPI:GetAllInstances()) do
+    WoWMock.state.instance = { name = inst.name and inst.name.enUS or key, instanceId = inst.instanceId, type = inst.type == "RAID" and "raid" or "party" }
+    WoWMock.FireEvent("PLAYER_ENTERING_WORLD")
+    ns.InstanceTracker:Step(1)
+    for _, boss in ipairs(inst.bosses or {}) do
+        WoWMock.FireEvent("BOSS_KILL", boss.encounterId or 0, boss.name and boss.name.enUS)
+    end
+    BisJourney_ShowInstanceLoot()
+    ns.FocusManager:HandleButton("PAD2")
+    WoWMock.state.instance = nil
+    WoWMock.FireEvent("ZONE_CHANGED_NEW_AREA")
+end
+for id in pairs(ns.DataAPI:GetAllItems()) do
+    WoWMock.ShowItemTooltip(id)
+end
 SlashCmdList.BISJOURNEY("settings")
 SlashCmdList.BISJOURNEY("next")
 SlashCmdList.BISJOURNEY("instance")
