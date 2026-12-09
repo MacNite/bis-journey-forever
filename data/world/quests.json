@@ -568,6 +568,193 @@
         "enUS": "Azshara",
         "deDE": "Azshara"
       }
+    },
+    {
+      "key": "DIVINO_MATIC_ROD",
+      "questId": 2768,
+      "name": {
+        "enUS": "Divino-matic Rod",
+        "deDE": "Wünschel-mato-Rute"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2768/divino-matic-rod"
+      ],
+      "side": "BOTH",
+      "minLevel": 40,
+      "level": 47
+    },
+    {
+      "key": "THE_ESSENCE_OF_ERANIKUS",
+      "questId": 3373,
+      "name": {
+        "enUS": "The Essence of Eranikus",
+        "deDE": "Die Essenz des Eranikus"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3373/the-essence-of-eranikus"
+      ],
+      "side": "BOTH",
+      "minLevel": 48,
+      "level": 55
+    },
+    {
+      "key": "UNFINISHED_GORDOK_BUSINESS",
+      "questId": 1318,
+      "name": {
+        "enUS": "Unfinished Gordok Business",
+        "deDE": "Die offene Rechnung der Gordok"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=1318/unfinished-gordok-business"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "UNFINISHED_GORDOK_BUSINESS_7703",
+      "questId": 7703,
+      "name": {
+        "enUS": "Unfinished Gordok Business",
+        "deDE": "Die offene Rechnung der Gordok"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7703/unfinished-gordok-business"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "THE_TREASURE_OF_THE_SHENDRALAR",
+      "questId": 7462,
+      "name": {
+        "enUS": "The Treasure of the Shen'dralar",
+        "deDE": "Der Schatz der Shen'dralar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7462/the-treasure-of-the-shendralar"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "THE_TREASURE_OF_THE_SHENDRALAR_BOTH",
+      "questId": 7877,
+      "name": {
+        "enUS": "The Treasure of the Shen'dralar",
+        "deDE": "Der Schatz der Shen'dralar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7877/the-treasure-of-the-shendralar"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION",
+      "questId": 84164,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84164/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE",
+      "questId": 84172,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84172/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "LETHTENDRIS_WEB_ALLIANCE",
+      "questId": 7488,
+      "name": {
+        "enUS": "Lethtendris's Web"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7488"
+      ],
+      "giver": "LATRONICUS_MOONSPEAR",
+      "level": 57,
+      "minLevel": 54,
+      "groupSize": 5,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      }
+    },
+    {
+      "key": "LETHTENDRIS_WEB_HORDE",
+      "questId": 7489,
+      "name": {
+        "enUS": "Lethtendris's Web"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7489"
+      ],
+      "giver": "TALO_THORNHOOF",
+      "level": 57,
+      "minLevel": 54,
+      "groupSize": 5,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      }
+    },
+    {
+      "key": "MAPPING_THE_WAY_FORWARD",
+      "questId": 95925,
+      "name": {
+        "enUS": "Mapping the Way Forward",
+        "deDE": "Alles auf eine Karte"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=95925/mapping-the-way-forward"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "THE_DARK_CRYSTAL",
+      "questId": 95926,
+      "name": {
+        "enUS": "The Dark Crystal",
+        "deDE": "Der dunkle Kristall"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=95926/the-dark-crystal"
+      ],
+      "side": "HORDE",
+      "minLevel": 55,
+      "level": 60
     }
   ]
 }

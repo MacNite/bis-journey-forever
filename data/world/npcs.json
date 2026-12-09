@@ -346,6 +346,54 @@
       "refs": [
         "https://www.wowhead.com/forever/npc=30885/blazik-fireclaw"
       ]
+    },
+    {
+      "key": "LATRONICUS_MOONSPEAR",
+      "npcId": null,
+      "name": {
+        "enUS": "Latronicus Moonspear"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7488"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Feralas",
+          "deDE": "Feralas"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "TALO_THORNHOOF",
+      "npcId": null,
+      "name": {
+        "enUS": "Talo Thornhoof"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7489"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Feralas",
+          "deDE": "Feralas"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
     }
   ]
 }

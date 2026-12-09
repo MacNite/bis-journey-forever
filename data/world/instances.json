@@ -541,6 +541,17 @@
           },
           "order": 150,
           "kind": "CHEST"
+        },
+        {
+          "key": "RATTLEGORE",
+          "name": {
+            "enUS": "Rattlegore",
+            "deDE": "Blutrippe"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -760,6 +771,18 @@
           "encounterId": null,
           "wing": "EAST",
           "optional": true
+        },
+        {
+          "key": "TENDRIS_WARPWOOD",
+          "name": {
+            "enUS": "Tendris Warpwood",
+            "deDE": "Tendris Wucherborke"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
         }
       ],
       "verified": false,
@@ -986,6 +1009,18 @@
           "order": 120,
           "kind": "RARE",
           "npcId": 9218
+        },
+        {
+          "key": "MOTHER_SMOLDERWEB",
+          "name": {
+            "enUS": "Mother Smolderweb",
+            "deDE": "Mutter Glimmernetz"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
         }
       ],
       "verified": false,
@@ -1251,6 +1286,19 @@
           "note": {
             "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
           }
+        },
+        {
+          "key": "BOLT",
+          "name": {
+            "enUS": "Bolt"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": 262081,
+          "encounterId": null,
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
         }
       ],
       "verified": false,
@@ -1341,6 +1389,17 @@
           },
           "kind": "BOSS",
           "order": 80,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "LORD_VYLETONGUE",
+          "name": {
+            "enUS": "Lord Vyletongue",
+            "deDE": "Lord Schlangenzunge"
+          },
+          "kind": "BOSS",
+          "order": 40,
           "npcId": null,
           "encounterId": null
         }

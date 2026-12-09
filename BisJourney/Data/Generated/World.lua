@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 77d49435145d
+-- Data version: 9eca7898423f
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -218,6 +218,13 @@ D.Instances = {
         wing = "LOWER",
       },
       {
+        key = "MOTHER_SMOLDERWEB",
+        kind = "BOSS",
+        name = { deDE = "Mutter Glimmernetz", enUS = "Mother Smolderweb" },
+        order = 60,
+        wing = "LOWER",
+      },
+      {
         key = "UROK_DOOMHOWL",
         kind = "EVENT",
         name = { deDE = "Urok Schreckensbote", enUS = "Urok Doomhowl" },
@@ -377,6 +384,13 @@ D.Instances = {
         wing = "NORTH",
       },
       {
+        key = "TENDRIS_WARPWOOD",
+        kind = "BOSS",
+        name = { deDE = "Tendris Wucherborke", enUS = "Tendris Warpwood" },
+        order = 10,
+        wing = "WEST",
+      },
+      {
         key = "ILLYANNA_RAVENOAK",
         kind = "BOSS",
         name = { deDE = "Illyanna Rabeneiche", enUS = "Illyanna Ravenoak" },
@@ -463,6 +477,12 @@ D.Instances = {
   MARAUDON = {
     bosses = {
       {
+        key = "LORD_VYLETONGUE",
+        kind = "BOSS",
+        name = { deDE = "Lord Schlangenzunge", enUS = "Lord Vyletongue" },
+        order = 40,
+      },
+      {
         key = "PRINCESS_THERADRAS",
         kind = "BOSS",
         name = { deDE = "Prinzessin Theradras", enUS = "Princess Theradras" },
@@ -518,6 +538,12 @@ D.Instances = {
         key = "JANDICE_BAROV",
         kind = "BOSS",
         name = { deDE = "Jandice Barov", enUS = "Jandice Barov" },
+        order = 30,
+      },
+      {
+        key = "RATTLEGORE",
+        kind = "BOSS",
+        name = { deDE = "Blutrippe", enUS = "Rattlegore" },
         order = 30,
       },
       {
@@ -641,6 +667,16 @@ D.Instances = {
         subzones = {
           enUS = { "Path of the Shaper" },
         },
+      },
+      {
+        key = "BOLT",
+        kind = "BOSS",
+        name = { enUS = "Bolt" },
+        note = {
+          enUS = "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order.",
+        },
+        npcId = 262081,
+        order = 50,
       },
       {
         key = "THUNDERHOOF",
@@ -973,6 +1009,16 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Azshara", enUS = "Azshara" },
   },
+  DIVINO_MATIC_ROD = {
+    key = "DIVINO_MATIC_ROD",
+    level = 47,
+    minLevel = 40,
+    name = { deDE = "Wünschel-mato-Rute", enUS = "Divino-matic Rod" },
+    questId = 2768,
+    refs = { "https://www.wowhead.com/forever/quest=2768/divino-matic-rod" },
+    side = "BOTH",
+    verified = false,
+  },
   FOR_ALL_TO_SEE = {
     key = "FOR_ALL_TO_SEE",
     level = 60,
@@ -1039,6 +1085,26 @@ D.Quests = {
     side = "HORDE",
     verified = false,
   },
+  JUST_COMPENSATION = {
+    key = "JUST_COMPENSATION",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84164,
+    refs = { "https://www.wowhead.com/forever/quest=84164/just-compensation" },
+    side = "ALLIANCE",
+    verified = false,
+  },
+  JUST_COMPENSATION_HORDE = {
+    key = "JUST_COMPENSATION_HORDE",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84172,
+    refs = { "https://www.wowhead.com/forever/quest=84172/just-compensation" },
+    side = "HORDE",
+    verified = false,
+  },
   KIRTONOS_THE_HERALD = {
     key = "KIRTONOS_THE_HERALD",
     level = 60,
@@ -1079,6 +1145,42 @@ D.Quests = {
     name = { deDE = "Lethtendris' Netz", enUS = "Lethtendris's Web" },
     verified = false,
     zone = { deDE = "Feralas", enUS = "Feralas" },
+  },
+  LETHTENDRIS_WEB_ALLIANCE = {
+    giver = "LATRONICUS_MOONSPEAR",
+    groupSize = 5,
+    key = "LETHTENDRIS_WEB_ALLIANCE",
+    level = 57,
+    minLevel = 54,
+    name = { enUS = "Lethtendris's Web" },
+    questId = 7488,
+    refs = { "https://www.wowhead.com/forever/quest=7488" },
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Feralas", enUS = "Feralas" },
+  },
+  LETHTENDRIS_WEB_HORDE = {
+    giver = "TALO_THORNHOOF",
+    groupSize = 5,
+    key = "LETHTENDRIS_WEB_HORDE",
+    level = 57,
+    minLevel = 54,
+    name = { enUS = "Lethtendris's Web" },
+    questId = 7489,
+    refs = { "https://www.wowhead.com/forever/quest=7489" },
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Feralas", enUS = "Feralas" },
+  },
+  MAPPING_THE_WAY_FORWARD = {
+    key = "MAPPING_THE_WAY_FORWARD",
+    level = 60,
+    minLevel = 55,
+    name = { deDE = "Alles auf eine Karte", enUS = "Mapping the Way Forward" },
+    questId = 95925,
+    refs = { "https://www.wowhead.com/forever/quest=95925/mapping-the-way-forward" },
+    side = "ALLIANCE",
+    verified = false,
   },
   MAUL_OR_NOTHING = {
     key = "MAUL_OR_NOTHING",
@@ -1185,6 +1287,26 @@ D.Quests = {
     name = { enUS = "Saving the Best for Last" },
     verified = false,
   },
+  THE_DARK_CRYSTAL = {
+    key = "THE_DARK_CRYSTAL",
+    level = 60,
+    minLevel = 55,
+    name = { deDE = "Der dunkle Kristall", enUS = "The Dark Crystal" },
+    questId = 95926,
+    refs = { "https://www.wowhead.com/forever/quest=95926/the-dark-crystal" },
+    side = "HORDE",
+    verified = false,
+  },
+  THE_ESSENCE_OF_ERANIKUS = {
+    key = "THE_ESSENCE_OF_ERANIKUS",
+    level = 55,
+    minLevel = 48,
+    name = { deDE = "Die Essenz des Eranikus", enUS = "The Essence of Eranikus" },
+    questId = 3373,
+    refs = { "https://www.wowhead.com/forever/quest=3373/the-essence-of-eranikus" },
+    side = "BOTH",
+    verified = false,
+  },
   THE_LEGEND_OF_KORRAK = {
     key = "THE_LEGEND_OF_KORRAK",
     level = 60,
@@ -1192,6 +1314,43 @@ D.Quests = {
     name = { deDE = "Die Legende von Korrak", enUS = "The Legend of Korrak" },
     questId = 7181,
     refs = { "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak" },
+    verified = false,
+  },
+  THE_TREASURE_OF_THE_SHENDRALAR = {
+    key = "THE_TREASURE_OF_THE_SHENDRALAR",
+    level = 60,
+    minLevel = 56,
+    name = { deDE = "Der Schatz der Shen'dralar", enUS = "The Treasure of the Shen'dralar" },
+    questId = 7462,
+    refs = { "https://www.wowhead.com/forever/quest=7462/the-treasure-of-the-shendralar" },
+    verified = false,
+  },
+  THE_TREASURE_OF_THE_SHENDRALAR_BOTH = {
+    key = "THE_TREASURE_OF_THE_SHENDRALAR_BOTH",
+    level = 60,
+    minLevel = 56,
+    name = { deDE = "Der Schatz der Shen'dralar", enUS = "The Treasure of the Shen'dralar" },
+    questId = 7877,
+    refs = { "https://www.wowhead.com/forever/quest=7877/the-treasure-of-the-shendralar" },
+    side = "BOTH",
+    verified = false,
+  },
+  UNFINISHED_GORDOK_BUSINESS = {
+    key = "UNFINISHED_GORDOK_BUSINESS",
+    level = 60,
+    minLevel = 56,
+    name = { deDE = "Die offene Rechnung der Gordok", enUS = "Unfinished Gordok Business" },
+    questId = 1318,
+    refs = { "https://www.wowhead.com/forever/quest=1318/unfinished-gordok-business" },
+    verified = false,
+  },
+  UNFINISHED_GORDOK_BUSINESS_7703 = {
+    key = "UNFINISHED_GORDOK_BUSINESS_7703",
+    level = 60,
+    minLevel = 56,
+    name = { deDE = "Die offene Rechnung der Gordok", enUS = "Unfinished Gordok Business" },
+    questId = 7703,
+    refs = { "https://www.wowhead.com/forever/quest=7703/unfinished-gordok-business" },
     verified = false,
   },
   VOODOO_FEATHERS = {
@@ -1346,6 +1505,19 @@ D.Npcs = {
     refs = { "https://www.wowhead.com/forever/npc=230566/korkron-elite" },
     verified = false,
   },
+  LATRONICUS_MOONSPEAR = {
+    key = "LATRONICUS_MOONSPEAR",
+    kind = "QUEST_GIVER",
+    location = {
+      zone = { deDE = "Feralas", enUS = "Feralas" },
+    },
+    name = { enUS = "Latronicus Moonspear" },
+    note = {
+      enUS = "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending.",
+    },
+    refs = { "https://www.wowhead.com/forever/quest=7488" },
+    verified = false,
+  },
   MOKVAR = {
     key = "MOKVAR",
     kind = "VENDOR",
@@ -1388,6 +1560,19 @@ D.Npcs = {
       enUS = "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending.",
     },
     refs = { "https://www.wowhead.com/forever/quest=5944" },
+    verified = false,
+  },
+  TALO_THORNHOOF = {
+    key = "TALO_THORNHOOF",
+    kind = "QUEST_GIVER",
+    location = {
+      zone = { deDE = "Feralas", enUS = "Feralas" },
+    },
+    name = { enUS = "Talo Thornhoof" },
+    note = {
+      enUS = "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending.",
+    },
+    refs = { "https://www.wowhead.com/forever/quest=7489" },
     verified = false,
   },
   THANTHALDIS_SNOWGLEAM = {
