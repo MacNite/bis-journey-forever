@@ -197,6 +197,17 @@
           "order": 240,
           "kind": "BOSS",
           "npcId": 9030
+        },
+        {
+          "key": "PYROMANCER_LOREGRAIN",
+          "name": {
+            "enUS": "Pyromancer Loregrain",
+            "deDE": "Pyromant Weisenkorn"
+          },
+          "kind": "BOSS",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -884,6 +895,16 @@
           "npcId": null,
           "encounterId": null,
           "wing": "NORTH"
+        },
+        {
+          "key": "FERRA",
+          "name": {
+            "enUS": "Ferra",
+            "deDE": "Ferra"
+          },
+          "order": 90,
+          "kind": "BOSS",
+          "npcId": 14308
         }
       ],
       "verified": false,

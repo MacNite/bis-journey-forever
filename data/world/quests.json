@@ -989,6 +989,81 @@
       "note": {
         "enUS": "Shaman variant; full class/faction matrix pending."
       }
+    },
+    {
+      "key": "THE_LOVE_POTION",
+      "questId": 4201,
+      "name": {
+        "enUS": "The Love Potion",
+        "deDE": "Der Liebestrank"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4201/the-love-potion"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 54
+    },
+    {
+      "key": "THE_ARCANISTS_COOKBOOK",
+      "questId": 7500,
+      "name": {
+        "enUS": "The Arcanist's Cookbook",
+        "deDE": "Das Arkanistenkochbuch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7500/the-arcanists-cookbook"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "DESTROY_MORPHAZ",
+      "questId": 8253,
+      "name": {
+        "enUS": "Destroy Morphaz",
+        "deDE": "Vernichtet Morphaz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8253/destroy-morphaz"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE_84165",
+      "questId": 84165,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84165/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84173",
+      "questId": 84173,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84173/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
     }
   ]
 }

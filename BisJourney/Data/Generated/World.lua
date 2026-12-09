@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 02bbaf6c09c4
+-- Data version: 36ba98a53910
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -105,6 +105,12 @@ D.Instances = {
         kind = "BOSS",
         name = { deDE = "Botschafter Flammenschlag", enUS = "Ambassador Flamelash" },
         order = 60,
+      },
+      {
+        key = "PYROMANCER_LOREGRAIN",
+        kind = "BOSS",
+        name = { deDE = "Pyromant Weisenkorn", enUS = "Pyromancer Loregrain" },
+        order = 70,
       },
       {
         key = "WARDER_STILGISS",
@@ -361,6 +367,13 @@ D.Instances = {
         key = "GORDOK_TRIBUTE",
         kind = "CHEST",
         name = { enUS = "Gordok Tribute" },
+        order = 90,
+      },
+      {
+        key = "FERRA",
+        kind = "BOSS",
+        name = { deDE = "Ferra", enUS = "Ferra" },
+        npcId = 14308,
         order = 90,
       },
       {
@@ -1150,6 +1163,16 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Azshara", enUS = "Azshara" },
   },
+  DESTROY_MORPHAZ = {
+    key = "DESTROY_MORPHAZ",
+    level = 52,
+    minLevel = 50,
+    name = { deDE = "Vernichtet Morphaz", enUS = "Destroy Morphaz" },
+    questId = 8253,
+    refs = { "https://www.wowhead.com/forever/quest=8253/destroy-morphaz" },
+    side = "BOTH",
+    verified = false,
+  },
   DIVINO_MATIC_ROD = {
     key = "DIVINO_MATIC_ROD",
     level = 47,
@@ -1289,6 +1312,16 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  JUST_COMPENSATION_ALLIANCE_84165 = {
+    key = "JUST_COMPENSATION_ALLIANCE_84165",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84165,
+    refs = { "https://www.wowhead.com/forever/quest=84165/just-compensation" },
+    side = "ALLIANCE",
+    verified = false,
+  },
   JUST_COMPENSATION_HORDE = {
     key = "JUST_COMPENSATION_HORDE",
     level = 60,
@@ -1296,6 +1329,16 @@ D.Quests = {
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
     questId = 84172,
     refs = { "https://www.wowhead.com/forever/quest=84172/just-compensation" },
+    side = "HORDE",
+    verified = false,
+  },
+  JUST_COMPENSATION_HORDE_84173 = {
+    key = "JUST_COMPENSATION_HORDE_84173",
+    level = 60,
+    minLevel = 58,
+    name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    questId = 84173,
+    refs = { "https://www.wowhead.com/forever/quest=84173/just-compensation" },
     side = "HORDE",
     verified = false,
   },
@@ -1501,6 +1544,16 @@ D.Quests = {
     name = { enUS = "Saving the Best for Last" },
     verified = false,
   },
+  THE_ARCANISTS_COOKBOOK = {
+    key = "THE_ARCANISTS_COOKBOOK",
+    level = 60,
+    minLevel = 54,
+    name = { deDE = "Das Arkanistenkochbuch", enUS = "The Arcanist's Cookbook" },
+    questId = 7500,
+    refs = { "https://www.wowhead.com/forever/quest=7500/the-arcanists-cookbook" },
+    side = "BOTH",
+    verified = false,
+  },
   THE_AZURE_KEY = {
     key = "THE_AZURE_KEY",
     level = 52,
@@ -1558,6 +1611,16 @@ D.Quests = {
     name = { deDE = "Die Legende von Korrak", enUS = "The Legend of Korrak" },
     questId = 7181,
     refs = { "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak" },
+    verified = false,
+  },
+  THE_LOVE_POTION = {
+    key = "THE_LOVE_POTION",
+    level = 54,
+    minLevel = 50,
+    name = { deDE = "Der Liebestrank", enUS = "The Love Potion" },
+    questId = 4201,
+    refs = { "https://www.wowhead.com/forever/quest=4201/the-love-potion" },
+    side = "BOTH",
     verified = false,
   },
   THE_PRINCESS_SAVED = {
