@@ -3,7 +3,7 @@
   "quests": [
     {
       "key": "IN_DREAMS",
-      "questId": null,
+      "questId": 5944,
       "name": {
         "enUS": "In Dreams",
         "deDE": "In Träumen"
@@ -14,10 +14,15 @@
       },
       "groupSize": 5,
       "note": {
-        "enUS": "Rewards Fordring's Seal (ring) according to planning notes.",
-        "deDE": "Belohnung laut Planung: Fordrings Siegel (Ring)."
+        "enUS": "Elite escort; group size is a planning recommendation, not a requirement."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5944"
+      ],
+      "giver": "TAELAN_FORDRING",
+      "level": 60,
+      "minLevel": 52
     },
     {
       "key": "DEADLIEST_CATCH",
@@ -34,7 +39,7 @@
     },
     {
       "key": "WORK_WELL_DONE",
-      "questId": null,
+      "questId": 93848,
       "name": {
         "enUS": "Work Well Done"
       },
@@ -43,7 +48,17 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93848"
+      ],
+      "giver": "TIALA_WHITEMANE",
+      "level": 60,
+      "minLevel": 54,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Hyjal quest chain; exact prerequisites and reward variants require review."
+      }
     },
     {
       "key": "RETURN_TO_JEREMAN",
@@ -180,6 +195,326 @@
       "repeatable": true,
       "weekly": true,
       "verified": false
+    },
+    {
+      "key": "BREASTPLATE_OF_THE_CHROMATIC_FLIGHT",
+      "questId": 5166,
+      "name": {
+        "enUS": "Breastplate of the Chromatic Flight",
+        "deDE": "Brustplatte des Chromatischen Drachenschwarms"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5166/breastplate-of-the-chromatic-flight"
+      ],
+      "side": "BOTH",
+      "minLevel": 57,
+      "level": 60
+    },
+    {
+      "key": "ONYXIA_H_WARLORDS_COMMAND",
+      "name": {
+        "enUS": "Warlord's Command"
+      },
+      "questId": 4903,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4903",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "side": "HORDE",
+      "giver": "WARLORD_GORETOOTH",
+      "groupSize": 5,
+      "note": {
+        "enUS": "Horde attunement chain; guide may refer to initial step as Blood and Thunder / Warlord’s Command."
+      }
+    },
+    {
+      "key": "MAXWELLS_MISSION",
+      "questId": 5081,
+      "name": {
+        "enUS": "Maxwell's Mission",
+        "deDE": "Maxwells Mission"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5081/maxwells-mission"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "ONYXIA_H_FOR_THE_HORDE",
+      "name": {
+        "enUS": "For The Horde!"
+      },
+      "questId": 4974,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4974",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "side": "HORDE",
+      "giver": "THRALL",
+      "groupSize": 10
+    },
+    {
+      "key": "GENERAL_DRAKKISATHS_DEMISE",
+      "questId": 5102,
+      "name": {
+        "enUS": "General Drakkisath's Demise",
+        "deDE": "General Drakkisaths Niedergang"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5102/general-drakkisaths-demise"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "KIRTONOS_THE_HERALD",
+      "questId": 5384,
+      "name": {
+        "enUS": "Kirtonos the Herald",
+        "deDE": "Kirtonos der Herold"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5384/kirtonos-the-herald"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "FOR_ALL_TO_SEE",
+      "questId": 7491,
+      "name": {
+        "enUS": "For All To See",
+        "deDE": "Für alle sichtbar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7491/for-all-to-see"
+      ],
+      "side": "HORDE",
+      "minLevel": 60,
+      "level": 60
+    },
+    {
+      "key": "CELEBRATING_GOOD_TIMES",
+      "questId": 7496,
+      "name": {
+        "enUS": "Celebrating Good Times",
+        "deDE": "Gute Zeiten feiern"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7496/celebrating-good-times"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 60,
+      "level": 60
+    },
+    {
+      "key": "CODEX_OF_DEFENSE",
+      "questId": 7499,
+      "name": {
+        "enUS": "Codex of Defense",
+        "deDE": "Kodex der Verteidigung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7499/codex-of-defense"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "THE_LEGEND_OF_KORRAK",
+      "questId": 7181,
+      "name": {
+        "enUS": "The Legend of Korrak",
+        "deDE": "Die Legende von Korrak"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak"
+      ],
+      "minLevel": 51,
+      "level": 60
+    },
+    {
+      "key": "KORRAK_THE_BLOODRAGER",
+      "questId": 7202,
+      "name": {
+        "enUS": "Korrak the Bloodrager",
+        "deDE": "Korrak der Blutrünstige"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7202/korrak-the-bloodrager"
+      ],
+      "minLevel": 51,
+      "level": 60
+    },
+    {
+      "key": "HERO_OF_THE_STORMPIKE",
+      "questId": 8271,
+      "name": {
+        "enUS": "Hero of the Stormpike",
+        "deDE": "Held der Stormpike"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8271/hero-of-the-stormpike"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "HERO_OF_THE_FROSTWOLF",
+      "questId": 8272,
+      "name": {
+        "enUS": "Hero of the Frostwolf",
+        "deDE": "Held der Frostwolf"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JOB_OPENING_GUARD_CAPTAIN_OF_REVANTUSK_VILLAGE",
+      "questId": 7862,
+      "name": {
+        "enUS": "Job Opening: Guard Captain of Revantusk Village",
+        "deDE": "Offener Posten: Wachbefehlshaber von Revantusk"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7862/job-opening-guard-captain-of-revantusk-village"
+      ],
+      "side": "HORDE",
+      "minLevel": 46,
+      "level": 51
+    },
+    {
+      "key": "DARKMOON_ELEMENTALS_DECK",
+      "questId": 7929,
+      "name": {
+        "enUS": "Darkmoon Elementals Deck",
+        "deDE": "Elementarkartenset des Dunkelmond-Jahrmarkts"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7929/darkmoon-elementals-deck"
+      ],
+      "side": "BOTH",
+      "minLevel": 1,
+      "level": 55
+    },
+    {
+      "key": "QUEST_1200_TICKETS_AMULET_OF_THE_DARKMOON",
+      "questId": 7981,
+      "name": {
+        "enUS": "1200 Tickets - Amulet of the Darkmoon",
+        "deDE": "1200 Lose - Amulett des Dunkelmonds"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7981/1200-tickets-amulet-of-the-darkmoon"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "VOODOO_FEATHERS",
+      "questId": 8425,
+      "name": {
+        "enUS": "Voodoo Feathers",
+        "deDE": "Voodoofedern"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8425/voodoo-feathers"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "BLACKMAW_RECLAMATION",
+      "name": {
+        "enUS": "Blackmaw Reclamation"
+      },
+      "questId": 92065,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92065",
+        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+      ],
+      "side": "BOTH",
+      "giver": "GATEKEEPER_RAGEROAR",
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 47,
+      "note": {
+        "enUS": "Rewards one of four rings, including Ouroboros Ring and Malefactor’s End. Requires Timbermaw reputation and preceding quest chain; exact gating to be verified."
+      }
+    },
+    {
+      "key": "SAVING_SHARPBEAK",
+      "questId": 2994,
+      "name": {
+        "enUS": "Saving Sharpbeak",
+        "deDE": "Scharfschnabels Rettung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2994/saving-sharpbeak"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 40,
+      "level": 51
+    },
+    {
+      "key": "BLIND_VENGEANCE",
+      "questId": 97010,
+      "name": {
+        "enUS": "Blind Vengeance",
+        "deDE": "Blinde Rache"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97010/blind-vengeance"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 59
+    },
+    {
+      "key": "MAUL_OR_NOTHING",
+      "questId": 97271,
+      "name": {
+        "enUS": "Maul or Nothing!",
+        "deDE": "Mehr Blut! Mehr Spektakel!"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97271/maul-or-nothing"
+      ],
+      "minLevel": 55,
+      "level": 60
     }
   ]
 }

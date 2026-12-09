@@ -1,12 +1,12 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/meta/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b9b53d32c644
+-- Data version: b5d28b78d6a6
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
 
-D.version = "b9b53d32c644"
+D.version = "b5d28b78d6a6"
 D.Classes = {
   DRUID = {
     armor = "LEATHER",
