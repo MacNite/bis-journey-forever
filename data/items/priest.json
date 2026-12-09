@@ -1,0 +1,6610 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "id": 812,
+      "name": {
+        "enUS": "Glowing Brightwood Staff",
+        "deDE": "[Glowing Brightwood Staff]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=812/glowing-brightwood-staff",
+        "https://www.wowhead.com/forever/de/item=812/glowing-brightwood-staff",
+        "https://nether.wowhead.com/forever/de/tooltip/item/812",
+        "https://foreverdb.net/item/812-glowing-brightwood-staff"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 54,
+      "requiredLevel": 49,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Anvilrage Footman"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Anvilrage Medic"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Anvilrage Officer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Shadowforge Peasant"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Anvilrage Marshal"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Doomforge Dragoon"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Warbringer Construct"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Blazing Fireguard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Fireguard Destroyer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Twilight Emissary"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": null,
+          "note": {
+            "enUS": "Weapon Technician"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Scarshield Legionnaire"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Scarshield Spellbinder"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spirestone Enforcer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Smolderthorn Headhunter"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Scarshield Warlock"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Scarshield Worg"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Worg"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spire Spiderling"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Ravaged Cadaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Skeletal Guardian"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Skeletal Berserker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": null,
+          "note": {
+            "enUS": "Whip Lasher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": null,
+          "note": {
+            "enUS": "Fel Lash"
+          }
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 1443,
+      "name": {
+        "enUS": "Jeweled Amulet of Cainwyn",
+        "deDE": "[Jeweled Amulet of Cainwyn]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=1443/jeweled-amulet-of-cainwyn",
+        "https://www.wowhead.com/forever/de/item=1443/jeweled-amulet-of-cainwyn",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1443",
+        "https://foreverdb.net/item/1443-jeweled-amulet-of-cainwyn"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_NECK",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spirestone Warlord"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Smolderthorn Berserker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "PYROGUARD_EMBERSEER",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Dreadweaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Veteran"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Flamescale"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Elite"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Assassin"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Iron Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragon Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spire Spider"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Shadowcaster"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Plague Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Ghoul Ravener"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Rockwing Screecher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crypt Crawler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Bile Spewer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Guardsman"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Battle Mage"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Inquisitor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Whelp"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Adept"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Occultist"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Diseased Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Spectral Researcher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LADY_ILLUCIA_BAROV",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LORD_ALEXEI_BAROV",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 0.03
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rookery Hatcher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Monk"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Necrofiend"
+          }
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 1713,
+      "name": {
+        "enUS": "Ankh of Life",
+        "deDE": "Ankh des Lebens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=1713/ankh-of-life",
+        "https://www.wowhead.com/forever/de/item=1713/ankh-des-lebens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1713",
+        "https://foreverdb.net/item/1713-ankh-of-life"
+      ],
+      "quality": "RARE",
+      "itemLevel": 45,
+      "requiredLevel": 40,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Sandfury Shadowcaster"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Sandfury Blood Drinker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Sandfury Witch Doctor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Sandfury Shadowhunter"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Sandfury Soul Eater"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "ZULFARRAK",
+          "boss": null,
+          "note": {
+            "enUS": "Scarab"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SUNKEN_TEMPLE",
+          "boss": null,
+          "note": {
+            "enUS": "Slime Maggot"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SUNKEN_TEMPLE",
+          "boss": null,
+          "note": {
+            "enUS": "Atal'ai Slave"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Theradrim Guardian"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Deep Borer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Thessala Hydra"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Vile Larva"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Barbed Lasher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Constrictor Vine"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Creeping Sludge"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Cavern Lurker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Spirit of Maraudos"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Deeprot Stomper"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "MARAUDON",
+          "boss": null,
+          "note": {
+            "enUS": "Deeprot Tangler"
+          }
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 4339,
+      "name": {
+        "enUS": "Bolt of Mageweave",
+        "deDE": "Magiestoffballen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=4339/magiestoffballen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4339",
+        "https://foreverdb.net/de/item/4339-bolt-of-mageweave"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 45,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 7079,
+      "name": {
+        "enUS": "Globe of Water",
+        "deDE": "Kugel des Wassers"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=7079/kugel-des-wassers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7079",
+        "https://foreverdb.net/de/item/7079-globe-of-water"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 45,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 8343,
+      "name": {
+        "enUS": "Heavy Silken Thread",
+        "deDE": "Schwerer Seidenfaden"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=8343/schwerer-seidenfaden",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8343",
+        "https://foreverdb.net/de/item/8343-heavy-silken-thread"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 40,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 10020,
+      "name": {
+        "enUS": "Stormcloth Vest",
+        "deDE": "Sturmstoffweste"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=10020/stormcloth-vest",
+        "https://www.wowhead.com/forever/de/item=10020/sturmstoffweste",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10020",
+        "https://foreverdb.net/de/item/10020-stormcloth-vest"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 45,
+      "requiredLevel": 40,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "recipe": {
+            "spellId": 12068,
+            "name": {
+              "enUS": "Pattern: Stormcloth Vest",
+              "deDE": "Muster: Sturmstoffweste"
+            },
+            "itemId": 254683
+          },
+          "reagents": [
+            {
+              "item": 4339,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Mageweave",
+                "deDE": "Magiestoffballen"
+              }
+            },
+            {
+              "item": 7079,
+              "count": 3,
+              "name": {
+                "enUS": "Globe of Water",
+                "deDE": "Kugel des Wassers"
+              }
+            },
+            {
+              "item": 8343,
+              "count": 2,
+              "name": {
+                "enUS": "Heavy Silken Thread",
+                "deDE": "Schwerer Seidenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10025,
+      "name": {
+        "enUS": "Shadoweave Mask",
+        "deDE": "Schattenzwirnmaske"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=10025/shadoweave-mask",
+        "https://www.wowhead.com/forever/de/item=10025/schattenzwirnmaske",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10025",
+        "https://foreverdb.net/de/item/10025-shadoweave-mask"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 49,
+      "requiredLevel": 44,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 200,
+          "recipe": {
+            "spellId": 12086,
+            "name": {
+              "enUS": "Pattern: Shadoweave Mask",
+              "deDE": "Muster: Schattenzwirnmaske"
+            },
+            "itemId": 10463
+          },
+          "reagents": [
+            {
+              "item": 4339,
+              "count": 2,
+              "name": {
+                "enUS": "Bolt of Mageweave",
+                "deDE": "Magiestoffballen"
+              }
+            },
+            {
+              "item": 10285,
+              "count": 8,
+              "name": {
+                "enUS": "Shadow Silk",
+                "deDE": "Schattenseide"
+              }
+            },
+            {
+              "item": 8343,
+              "count": 2,
+              "name": {
+                "enUS": "Heavy Silken Thread",
+                "deDE": "Schwerer Seidenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10285,
+      "name": {
+        "enUS": "Shadow Silk",
+        "deDE": "Schattenseide"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=10285/schattenseide",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10285",
+        "https://foreverdb.net/de/item/10285-shadow-silk"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 40,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 11623,
+      "name": {
+        "enUS": "Spritecaster Cape",
+        "deDE": "[Spritecaster Cape]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11623/spritecaster-cape",
+        "https://www.wowhead.com/forever/de/item=11623/spritecaster-cape",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11623",
+        "https://foreverdb.net/item/11623-spritecaster-cape"
+      ],
+      "quality": "RARE",
+      "itemLevel": 52,
+      "requiredLevel": 47,
+      "equipLoc": "INVTYPE_CLOAK",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "HOUNDMASTER_GREBMAR",
+          "dropChance": 24.94
+        }
+      ]
+    },
+    {
+      "id": 11662,
+      "name": {
+        "enUS": "Ban'thok Sash",
+        "deDE": "[Ban'thok Sash]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11662/banthok-sash",
+        "https://www.wowhead.com/forever/de/item=11662/banthok-sash",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11662",
+        "https://foreverdb.net/item/11662-banthok-sash"
+      ],
+      "quality": "RARE",
+      "itemLevel": 54,
+      "requiredLevel": 49,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "OKTHOR_THE_BREAKER",
+          "dropChance": 25.23
+        }
+      ]
+    },
+    {
+      "id": 11822,
+      "name": {
+        "enUS": "Omnicast Boots",
+        "deDE": "[Omnicast Boots]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11822/omnicast-boots",
+        "https://www.wowhead.com/forever/de/item=11822/omnicast-boots",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11822",
+        "https://foreverdb.net/item/11822-omnicast-boots"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "dropChance": 20.99
+        }
+      ]
+    },
+    {
+      "id": 11904,
+      "name": {
+        "enUS": "Spirit of Aquementas",
+        "deDE": "Geist von Aquementas"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11904/spirit-of-aquementas",
+        "https://www.wowhead.com/forever/de/item=11904/geist-von-aquementas",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11904",
+        "https://foreverdb.net/item/11904-spirit-of-aquementas"
+      ],
+      "quality": "RARE",
+      "itemLevel": 56,
+      "requiredLevel": 47,
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "ITS_DANGEROUS_TO_GO_ALONE",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "LINKEN",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 8.0308
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11928,
+      "name": {
+        "enUS": "Thaurissan's Royal Scepter",
+        "deDE": "[Thaurissan's Royal Scepter]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11928/thaurissans-royal-scepter",
+        "https://www.wowhead.com/forever/de/item=11928/thaurissans-royal-scepter",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11928",
+        "https://foreverdb.net/item/11928-thaurissans-royal-scepter"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.13
+        }
+      ]
+    },
+    {
+      "id": 12103,
+      "name": {
+        "enUS": "Star of Mystaria",
+        "deDE": "[Star of Mystaria]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12103/star-of-mystaria",
+        "https://www.wowhead.com/forever/de/item=12103/star-of-mystaria",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12103",
+        "https://foreverdb.net/item/12103-star-of-mystaria"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_NECK",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Grand Crusader Dathrohan"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BALNAZZAR"
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BALNAZZAR",
+          "dropChance": 100.0
+        }
+      ]
+    },
+    {
+      "id": 12462,
+      "name": {
+        "enUS": "Embrace of the Wind Serpent",
+        "deDE": "[Embrace of the Wind Serpent]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12462/embrace-of-the-wind-serpent",
+        "https://www.wowhead.com/forever/de/item=12462/embrace-of-the-wind-serpent",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12462",
+        "https://foreverdb.net/item/12462-embrace-of-the-wind-serpent"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SUNKEN_TEMPLE",
+          "boss": null,
+          "note": {
+            "enUS": "Shade of Hakkar"
+          }
+        }
+      ]
+    },
+    {
+      "id": 12545,
+      "name": {
+        "enUS": "Eye of Orgrimmar",
+        "deDE": "[Eye of Orgrimmar]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12545/eye-of-orgrimmar",
+        "https://www.wowhead.com/forever/de/item=12545/eye-of-orgrimmar",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12545",
+        "https://foreverdb.net/item/12545-eye-of-orgrimmar"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 48,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "THE_PRINCESS_SAVED",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 12929,
+      "name": {
+        "enUS": "Emberfury Talisman",
+        "deDE": "[Emberfury Talisman]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12929/emberfury-talisman",
+        "https://www.wowhead.com/forever/de/item=12929/emberfury-talisman",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12929",
+        "https://foreverdb.net/item/12929-emberfury-talisman"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_NECK",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "PYROGUARD_EMBERSEER",
+          "dropChance": 19.67
+        }
+      ]
+    },
+    {
+      "id": 12930,
+      "name": {
+        "enUS": "Briarwood Reed",
+        "deDE": "[Briarwood Reed]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12930/briarwood-reed",
+        "https://www.wowhead.com/forever/de/item=12930/briarwood-reed",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12930",
+        "https://foreverdb.net/item/12930-briarwood-reed"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "JED_RUNEWATCHER",
+          "dropChance": 33.96
+        }
+      ]
+    },
+    {
+      "id": 13001,
+      "name": {
+        "enUS": "Maiden's Circle",
+        "deDE": "[Maiden's Circle]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13001/maidens-circle",
+        "https://www.wowhead.com/forever/de/item=13001/maidens-circle",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13001",
+        "https://foreverdb.net/item/13001-maidens-circle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Warmonger"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Dreadweaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Summoner"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Veteran"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Flamescale"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rookery Guardian"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Elite"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Assassin"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Iron Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragon Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Captain"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Guardsman"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Sorcerer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Priest"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Gallant"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Battle Mage"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Whelp"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Adept"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Occultist"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Splintered Skeleton"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Reanimated Corpse"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Warrior"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Protector"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Diseased Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Plagued Hatchling"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rookery Hatcher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Elite Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Goraluk Anvilcrack"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "RATTLEGORE",
+          "dropChance": 0.01
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 13170,
+      "name": {
+        "enUS": "Skyshroud Leggings",
+        "deDE": "[Skyshroud Leggings]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13170/skyshroud-leggings",
+        "https://www.wowhead.com/forever/de/item=13170/skyshroud-leggings",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13170",
+        "https://foreverdb.net/item/13170-skyshroud-leggings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "HIGHLORD_OMOKK",
+          "dropChance": 14.64
+        }
+      ]
+    },
+    {
+      "id": 13253,
+      "name": {
+        "enUS": "Hands of Power",
+        "deDE": "[Hands of Power]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13253/hands-of-power",
+        "https://www.wowhead.com/forever/de/item=13253/hands-of-power",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13253",
+        "https://foreverdb.net/item/13253-hands-of-power"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "QUARTERMASTER_ZIGRIS",
+          "dropChance": 10.43
+        }
+      ]
+    },
+    {
+      "id": 13282,
+      "name": {
+        "enUS": "Ogreseer Tower Boots",
+        "deDE": "[Ogreseer Tower Boots]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13282/ogreseer-tower-boots",
+        "https://www.wowhead.com/forever/de/item=13282/ogreseer-tower-boots",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13282",
+        "https://foreverdb.net/item/13282-ogreseer-tower-boots"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "SPIRESTONE_LORD_MAGUS",
+          "dropChance": 31.12
+        }
+      ]
+    },
+    {
+      "id": 13346,
+      "name": {
+        "enUS": "Robes of the Exalted",
+        "deDE": "[Robes of the Exalted]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13346/robes-of-the-exalted",
+        "https://www.wowhead.com/forever/de/item=13346/robes-of-the-exalted",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13346",
+        "https://foreverdb.net/item/13346-robes-of-the-exalted"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 13.71
+        }
+      ]
+    },
+    {
+      "id": 13349,
+      "name": {
+        "enUS": "Scepter of the Unholy",
+        "deDE": "[Scepter of the Unholy]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13349/scepter-of-the-unholy",
+        "https://www.wowhead.com/forever/de/item=13349/scepter-of-the-unholy",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13349",
+        "https://foreverdb.net/item/13349-scepter-of-the-unholy"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 13.61
+        }
+      ]
+    },
+    {
+      "id": 13353,
+      "name": {
+        "enUS": "Book of the Dead",
+        "deDE": "[Book of the Dead]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13353/book-of-the-dead",
+        "https://www.wowhead.com/forever/de/item=13353/book-of-the-dead",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13353",
+        "https://foreverdb.net/item/13353-book-of-the-dead"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Grand Crusader Dathrohan"
+          }
+        }
+      ]
+    },
+    {
+      "id": 13360,
+      "name": {
+        "enUS": "Gift of the Elven Magi",
+        "deDE": "[Gift of the Elven Magi]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13360/gift-of-the-elven-magi",
+        "https://www.wowhead.com/forever/de/item=13360/gift-of-the-elven-magi",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13360",
+        "https://foreverdb.net/item/13360-gift-of-the-elven-magi"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Grand Crusader Dathrohan"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BALNAZZAR"
+        }
+      ]
+    },
+    {
+      "id": 13396,
+      "name": {
+        "enUS": "Skul's Ghastly Touch",
+        "deDE": "[Skul's Ghastly Touch]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13396/skuls-ghastly-touch",
+        "https://www.wowhead.com/forever/de/item=13396/skuls-ghastly-touch",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13396",
+        "https://foreverdb.net/item/13396-skuls-ghastly-touch"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "SKUL",
+          "dropChance": 25.56
+        }
+      ]
+    },
+    {
+      "id": 13926,
+      "name": {
+        "enUS": "Golden Pearl",
+        "deDE": "Goldene Perle"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=13926/goldene-perle",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13926",
+        "https://foreverdb.net/de/item/13926-golden-pearl"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 40,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 13937,
+      "name": {
+        "enUS": "Headmaster's Charge",
+        "deDE": "[Headmaster's Charge]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13937/headmasters-charge",
+        "https://www.wowhead.com/forever/de/item=13937/headmasters-charge",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13937",
+        "https://foreverdb.net/item/13937-headmasters-charge"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 1.95
+        }
+      ]
+    },
+    {
+      "id": 13938,
+      "name": {
+        "enUS": "Bonecreeper Stylus",
+        "deDE": "[Bonecreeper Stylus]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13938/bonecreeper-stylus",
+        "https://www.wowhead.com/forever/de/item=13938/bonecreeper-stylus",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13938",
+        "https://foreverdb.net/item/13938-bonecreeper-stylus"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 12.81
+        }
+      ]
+    },
+    {
+      "id": 13958,
+      "name": {
+        "enUS": "Wyrmthalak's Shackles",
+        "deDE": "[Wyrmthalak's Shackles]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13958/wyrmthalaks-shackles",
+        "https://www.wowhead.com/forever/de/item=13958/wyrmthalaks-shackles",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13958",
+        "https://foreverdb.net/item/13958-wyrmthalaks-shackles"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "ONYXIA_H_WARLORDS_COMMAND",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "MAXWELLS_MISSION",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 13968,
+      "name": {
+        "enUS": "Eye of the Beast",
+        "deDE": "[Eye of the Beast]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13968/eye-of-the-beast",
+        "https://www.wowhead.com/forever/de/item=13968/eye-of-the-beast",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13968",
+        "https://foreverdb.net/item/13968-eye-of-the-beast"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "ONYXIA_H_FOR_THE_HORDE",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "GENERAL_DRAKKISATHS_DEMISE",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 14106,
+      "name": {
+        "enUS": "Felcloth Robe",
+        "deDE": "Teufelsstoffrobe"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14106/felcloth-robe",
+        "https://www.wowhead.com/forever/de/item=14106/teufelsstoffrobe",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14106",
+        "https://foreverdb.net/de/item/14106-felcloth-robe"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 260,
+          "recipe": {
+            "spellId": 18451,
+            "name": {
+              "enUS": "Pattern: Felcloth Robe",
+              "deDE": "Muster: Teufelsstoffrobe"
+            },
+            "itemId": 14506
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 8,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 8,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 12662,
+              "count": 4,
+              "name": {
+                "enUS": "Demonic Rune",
+                "deDE": "Dämonische Rune"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14107,
+      "name": {
+        "enUS": "Felcloth Pants",
+        "deDE": "Teufelsstoffhose"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14107/felcloth-pants",
+        "https://www.wowhead.com/forever/de/item=14107/teufelsstoffhose",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14107",
+        "https://foreverdb.net/de/item/14107-felcloth-pants"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 230,
+          "recipe": {
+            "spellId": 18419,
+            "name": {
+              "enUS": "Pattern: Felcloth Pants",
+              "deDE": "Muster: Teufelsstoffhose"
+            },
+            "itemId": 14483,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 4,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14111,
+      "name": {
+        "enUS": "Felcloth Hood",
+        "deDE": "Teufelsstoffkapuze"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14111/felcloth-hood",
+        "https://www.wowhead.com/forever/de/item=14111/teufelsstoffkapuze",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14111",
+        "https://foreverdb.net/de/item/14111-felcloth-hood"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 245,
+          "recipe": {
+            "spellId": 18442,
+            "name": {
+              "enUS": "Pattern: Felcloth Hood",
+              "deDE": "Muster: Teufelsstoffkapuze"
+            },
+            "itemId": 14496
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 4,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14112,
+      "name": {
+        "enUS": "Felcloth Shoulders",
+        "deDE": "Teufelsstoffschultern"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14112/felcloth-shoulders",
+        "https://www.wowhead.com/forever/de/item=14112/teufelsstoffschultern",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14112",
+        "https://foreverdb.net/de/item/14112-felcloth-shoulders"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 265,
+          "recipe": {
+            "spellId": 18453,
+            "name": {
+              "enUS": "Pattern: Felcloth Shoulders",
+              "deDE": "Muster: Teufelsstoffschultern"
+            },
+            "itemId": 14508
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 7,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 6,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 12662,
+              "count": 4,
+              "name": {
+                "enUS": "Demonic Rune",
+                "deDE": "Dämonische Rune"
+              }
+            },
+            {
+              "item": 8170,
+              "count": 4,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14136,
+      "name": {
+        "enUS": "Robe of Winter Night",
+        "deDE": "Robe der Winternacht"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14136/robe-of-winter-night",
+        "https://www.wowhead.com/forever/de/item=14136/robe-der-winternacht",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14136",
+        "https://foreverdb.net/de/item/14136-robe-of-winter-night"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 245,
+          "recipe": {
+            "spellId": 18436,
+            "name": {
+              "enUS": "Pattern: Robe of Winter Night",
+              "deDE": "Muster: Robe der Winternacht"
+            },
+            "itemId": 14493,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 10,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 12,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 12808,
+              "count": 4,
+              "name": {
+                "enUS": "Essence of Undeath",
+                "deDE": "Essenz des Untodes"
+              }
+            },
+            {
+              "item": 7080,
+              "count": 4,
+              "name": {
+                "enUS": "Essence of Water",
+                "deDE": "Essenz des Wassers"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14137,
+      "name": {
+        "enUS": "Mooncloth Leggings",
+        "deDE": "Mondstoffgamaschen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14137/mooncloth-leggings",
+        "https://www.wowhead.com/forever/de/item=14137/mondstoffgamaschen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14137",
+        "https://foreverdb.net/de/item/14137-mooncloth-leggings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 245,
+          "recipe": {
+            "spellId": 18440,
+            "name": {
+              "enUS": "Pattern: Mooncloth Leggings",
+              "deDE": "Muster: Mondstoffgamaschen"
+            },
+            "itemId": 14497
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 6,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 4,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14138,
+      "name": {
+        "enUS": "Mooncloth Vest",
+        "deDE": "Mondstoffweste"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14138/mooncloth-vest",
+        "https://www.wowhead.com/forever/de/item=14138/mondstoffweste",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14138",
+        "https://foreverdb.net/de/item/14138-mooncloth-vest"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 270,
+          "recipe": {
+            "spellId": 18447,
+            "name": {
+              "enUS": "Pattern: Mooncloth Vest",
+              "deDE": "Muster: Mondstoffweste"
+            },
+            "itemId": 14501
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 6,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 4,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14140,
+      "name": {
+        "enUS": "Mooncloth Circlet",
+        "deDE": "Mondstoffreif"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14140/mooncloth-circlet",
+        "https://www.wowhead.com/forever/de/item=14140/mondstoffreif",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14140",
+        "https://foreverdb.net/de/item/14140-mooncloth-circlet"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 280,
+          "recipe": {
+            "spellId": 18452,
+            "name": {
+              "enUS": "Pattern: Mooncloth Circlet",
+              "deDE": "Muster: Mondstoffreif"
+            },
+            "itemId": 14509
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 4,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 6,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 12800,
+              "count": 1,
+              "name": {
+                "enUS": "Azerothian Diamond",
+                "deDE": "Azerothianischer Diamant"
+              }
+            },
+            {
+              "item": 12810,
+              "count": 2,
+              "name": {
+                "enUS": "Enchanted Leather",
+                "deDE": "Verzaubertes Leder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14144,
+      "name": {
+        "enUS": "Ghostweave Pants",
+        "deDE": "Geisterzwirnhose"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14144/ghostweave-pants",
+        "https://www.wowhead.com/forever/de/item=14144/geisterzwirnhose",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14144",
+        "https://foreverdb.net/de/item/14144-ghostweave-pants"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 245,
+          "recipe": {
+            "spellId": 18441,
+            "name": {
+              "enUS": "Pattern: Ghostweave Pants",
+              "deDE": "Muster: Geisterzwirnhose"
+            },
+            "itemId": 14495
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 6,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 9210,
+              "count": 4,
+              "name": {
+                "enUS": "Ghost Dye",
+                "deDE": "Geisterfarbstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14146,
+      "name": {
+        "enUS": "Gloves of Spell Mastery",
+        "deDE": "Handschuhe der Zauberbeherrschung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14146/gloves-of-spell-mastery",
+        "https://www.wowhead.com/forever/de/item=14146/handschuhe-der-zauberbeherrschung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14146",
+        "https://foreverdb.net/de/item/14146-gloves-of-spell-mastery"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 295,
+          "recipe": {
+            "spellId": 18454,
+            "name": {
+              "enUS": "Pattern: Gloves of Spell Mastery",
+              "deDE": "Muster: Handschuhe der Zauberbeherrschung"
+            },
+            "itemId": 14511
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 10,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 8,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 9210,
+              "count": 8,
+              "name": {
+                "enUS": "Ghost Dye",
+                "deDE": "Geisterfarbstoff"
+              }
+            },
+            {
+              "item": 13926,
+              "count": 4,
+              "name": {
+                "enUS": "Golden Pearl",
+                "deDE": "Goldene Perle"
+              }
+            },
+            {
+              "item": 12364,
+              "count": 4,
+              "name": {
+                "enUS": "Huge Emerald",
+                "deDE": "Gewaltiger Smaragd"
+              }
+            },
+            {
+              "item": 12810,
+              "count": 6,
+              "name": {
+                "enUS": "Enchanted Leather",
+                "deDE": "Verzaubertes Leder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            },
+            {
+              "item": 249431,
+              "count": 10,
+              "name": {
+                "enUS": "Viridian Dye",
+                "deDE": "Viridiangrüner Farbstoff"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14154,
+      "name": {
+        "enUS": "Truefaith Vestments",
+        "deDE": "Trachten des wahren Glaubens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14154/truefaith-vestments",
+        "https://www.wowhead.com/forever/de/item=14154/trachten-des-wahren-glaubens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14154",
+        "https://foreverdb.net/de/item/14154-truefaith-vestments"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 295,
+          "recipe": {
+            "spellId": 18456,
+            "name": {
+              "enUS": "Pattern: Truefaith Vestments",
+              "deDE": "Muster: Trachten des wahren Glaubens"
+            },
+            "itemId": 14512
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 12,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 8,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 12811,
+              "count": 2,
+              "name": {
+                "enUS": "Righteous Orb",
+                "deDE": "Rechtschaffene Kugel"
+              }
+            },
+            {
+              "item": 13926,
+              "count": 2,
+              "name": {
+                "enUS": "Golden Pearl",
+                "deDE": "Goldene Perle"
+              }
+            },
+            {
+              "item": 9210,
+              "count": 8,
+              "name": {
+                "enUS": "Ghost Dye",
+                "deDE": "Geisterfarbstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            },
+            {
+              "item": 249431,
+              "count": 10,
+              "name": {
+                "enUS": "Viridian Dye",
+                "deDE": "Viridiangrüner Farbstoff"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 14256,
+      "name": {
+        "enUS": "Felcloth",
+        "deDE": "Teufelsstoff"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=14256/teufelsstoff",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14256",
+        "https://foreverdb.net/de/item/14256-felcloth"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 50,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 16202,
+      "name": {
+        "enUS": "Lesser Eternal Essence",
+        "deDE": "Geringe ewige Essenz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=16202/geringe-ewige-essenz",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16202",
+        "https://foreverdb.net/de/item/16202-lesser-eternal-essence"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 50,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 16691,
+      "name": {
+        "enUS": "Devout Sandals",
+        "deDE": "Sandalen des Gläubigen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16691/devout-sandals",
+        "https://www.wowhead.com/forever/de/item=16691/sandalen-des-gl-ubigen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16691",
+        "https://foreverdb.net/item/16691-devout-sandals"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 17.35
+        }
+      ]
+    },
+    {
+      "id": 16692,
+      "name": {
+        "enUS": "Devout Gloves",
+        "deDE": "Handschuhe des Gläubigen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16692/devout-gloves",
+        "https://www.wowhead.com/forever/de/item=16692/handschuhe-des-gl-ubigen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16692",
+        "https://foreverdb.net/item/16692-devout-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "ARCHIVIST_GALFORD",
+          "dropChance": 18.57
+        }
+      ]
+    },
+    {
+      "id": 16693,
+      "name": {
+        "enUS": "Devout Crown",
+        "deDE": "Krone des Gläubigen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16693/devout-crown",
+        "https://www.wowhead.com/forever/de/item=16693/krone-des-gl-ubigen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16693",
+        "https://foreverdb.net/item/16693-devout-crown"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.2
+        }
+      ]
+    },
+    {
+      "id": 16694,
+      "name": {
+        "enUS": "Devout Skirt",
+        "deDE": "Rock des Gläubigen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16694/devout-skirt",
+        "https://www.wowhead.com/forever/de/item=16694/rock-des-gl-ubigen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16694",
+        "https://foreverdb.net/item/16694-devout-skirt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.51
+        }
+      ]
+    },
+    {
+      "id": 16695,
+      "name": {
+        "enUS": "Devout Mantle",
+        "deDE": "Mantel des Gläubigen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16695/devout-mantle",
+        "https://www.wowhead.com/forever/de/item=16695/mantel-des-gl-ubigen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16695",
+        "https://foreverdb.net/item/16695-devout-mantle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Solakar Flamewreath"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18102,
+      "name": {
+        "enUS": "Dragonrider Boots",
+        "deDE": "[Dragonrider Boots]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18102/dragonrider-boots",
+        "https://www.wowhead.com/forever/de/item=18102/dragonrider-boots",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18102",
+        "https://foreverdb.net/item/18102-dragonrider-boots"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "WARCHIEF_REND_BLACKHAND",
+          "dropChance": 18.0
+        }
+      ]
+    },
+    {
+      "id": 18316,
+      "name": {
+        "enUS": "Obsidian Bauble",
+        "deDE": "[Obsidian Bauble]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18316/obsidian-bauble",
+        "https://www.wowhead.com/forever/de/item=18316/obsidian-bauble",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18316",
+        "https://foreverdb.net/item/18316-obsidian-bauble"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "PUSILLIN",
+          "dropChance": 20.75
+        }
+      ]
+    },
+    {
+      "id": 18372,
+      "name": {
+        "enUS": "Blade of the New Moon",
+        "deDE": "[Blade of the New Moon]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18372/blade-of-the-new-moon",
+        "https://www.wowhead.com/forever/de/item=18372/blade-of-the-new-moon",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18372",
+        "https://foreverdb.net/item/18372-blade-of-the-new-moon"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "IMMOLTHAR",
+          "dropChance": 18.57
+        }
+      ]
+    },
+    {
+      "id": 18407,
+      "name": {
+        "enUS": "Felcloth Gloves",
+        "deDE": "Teufelsstoffhandschuhe"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18407/felcloth-gloves",
+        "https://www.wowhead.com/forever/de/item=18407/teufelsstoffhandschuhe",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18407",
+        "https://foreverdb.net/de/item/18407-felcloth-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 280,
+          "recipe": {
+            "spellId": 22867,
+            "name": {
+              "enUS": "Pattern: Felcloth Gloves",
+              "deDE": "Muster: Teufelsstoffhandschuhe"
+            },
+            "itemId": 18415,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 12,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14256,
+              "count": 20,
+              "name": {
+                "enUS": "Felcloth",
+                "deDE": "Teufelsstoff"
+              }
+            },
+            {
+              "item": 12662,
+              "count": 6,
+              "name": {
+                "enUS": "Demonic Rune",
+                "deDE": "Dämonische Rune"
+              }
+            },
+            {
+              "item": 12808,
+              "count": 8,
+              "name": {
+                "enUS": "Essence of Undeath",
+                "deDE": "Essenz des Untodes"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18409,
+      "name": {
+        "enUS": "Mooncloth Gloves",
+        "deDE": "Mondstoffhandschuhe"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18409/mooncloth-gloves",
+        "https://www.wowhead.com/forever/de/item=18409/mondstoffhandschuhe",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18409",
+        "https://foreverdb.net/de/item/18409-mooncloth-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 280,
+          "recipe": {
+            "spellId": 22869,
+            "name": {
+              "enUS": "Pattern: Mooncloth Gloves",
+              "deDE": "Muster: Mondstoffhandschuhe"
+            },
+            "itemId": 18417,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 12,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 6,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 13926,
+              "count": 2,
+              "name": {
+                "enUS": "Golden Pearl",
+                "deDE": "Goldene Perle"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18469,
+      "name": {
+        "enUS": "Royal Seal of Eldre'Thalas",
+        "deDE": "[Royal Seal of Eldre'Thalas]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18469/royal-seal-of-eldrethalas",
+        "https://www.wowhead.com/forever/de/item=18469/royal-seal-of-eldrethalas",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18469",
+        "https://foreverdb.net/item/18469-royal-seal-of-eldrethalas"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
+          "choice": false
+        }
+      ]
+    },
+    {
+      "id": 18491,
+      "name": {
+        "enUS": "Lorespinner",
+        "deDE": "[Lorespinner]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18491/lorespinner",
+        "https://www.wowhead.com/forever/de/item=18491/lorespinner",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18491",
+        "https://foreverdb.net/item/18491-lorespinner"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "LETHTENDRIS_WEB_ALLIANCE",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "LETHTENDRIS_WEB_HORDE",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 18497,
+      "name": {
+        "enUS": "Sublime Wristguards",
+        "deDE": "[Sublime Wristguards]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18497/sublime-wristguards",
+        "https://www.wowhead.com/forever/de/item=18497/sublime-wristguards",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18497",
+        "https://foreverdb.net/item/18497-sublime-wristguards"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "GUARD_SLIPKIK",
+          "dropChance": 6.72
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "GUARD_MOLDAR",
+          "dropChance": 4.81
+        }
+      ]
+    },
+    {
+      "id": 18691,
+      "name": {
+        "enUS": "Dark Advisor's Pendant",
+        "deDE": "[Dark Advisor's Pendant]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18691/dark-advisors-pendant",
+        "https://www.wowhead.com/forever/de/item=18691/dark-advisors-pendant",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18691",
+        "https://foreverdb.net/item/18691-dark-advisors-pendant"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_NECK",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "VECTUS",
+          "dropChance": 3.18
+        }
+      ]
+    },
+    {
+      "id": 18727,
+      "name": {
+        "enUS": "Crimson Felt Hat",
+        "deDE": "[Crimson Felt Hat]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18727/crimson-felt-hat",
+        "https://www.wowhead.com/forever/de/item=18727/crimson-felt-hat",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18727",
+        "https://foreverdb.net/item/18727-crimson-felt-hat"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "MAGISTRATE_BARTHILAS",
+          "dropChance": 14.87
+        }
+      ]
+    },
+    {
+      "id": 18761,
+      "name": {
+        "enUS": "Oblivion's Touch",
+        "deDE": "[Oblivion's Touch]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18761/oblivions-touch",
+        "https://www.wowhead.com/forever/de/item=18761/oblivions-touch",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18761",
+        "https://foreverdb.net/item/18761-oblivions-touch"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Death Knight Darkreaver"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19090,
+      "name": {
+        "enUS": "Frostwolf Cloth Belt",
+        "deDE": "Stoffgürtel der Frostwolf"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=19090/frostwolf-cloth-belt",
+        "https://www.wowhead.com/forever/de/item=19090/stoffg-rtel-der-frostwolf",
+        "https://nether.wowhead.com/forever/de/tooltip/item/19090",
+        "https://foreverdb.net/de/item/19090-frostwolf-cloth-belt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "HORDE",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "GRUNNDA_WOLFHEART",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 4.8402
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "JEKYLL_FLANDRING",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 4.6285
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ]
+    },
+    {
+      "id": 19309,
+      "name": {
+        "enUS": "Tome of Shadow Force",
+        "deDE": "Foliant der Schattengewalt"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=19309/tome-of-shadow-force",
+        "https://www.wowhead.com/forever/de/item=19309/foliant-der-schattengewalt",
+        "https://nether.wowhead.com/forever/de/tooltip/item/19309",
+        "https://foreverdb.net/de/item/19309-tome-of-shadow-force"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "GAELDEN_HAMMERSMITH",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "THANTHALDIS_SNOWGLEAM",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 45.0
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "GRUNNDA_WOLFHEART",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "JEKYLL_FLANDRING",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 45.0
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ]
+    },
+    {
+      "id": 20082,
+      "name": {
+        "enUS": "Woestave",
+        "deDE": "[Woestave]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=20082/woestave",
+        "https://www.wowhead.com/forever/de/item=20082/woestave",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20082",
+        "https://foreverdb.net/item/20082-woestave"
+      ],
+      "quality": "RARE",
+      "itemLevel": 52,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "BLOOD_OF_MORPHAZ",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 21563,
+      "name": {
+        "enUS": "Don Rodrigo's Band",
+        "deDE": "Don Rodrigos Band"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=21563/don-rodrigos-band",
+        "https://www.wowhead.com/forever/de/item=21563/don-rodrigos-band",
+        "https://nether.wowhead.com/forever/de/tooltip/item/21563",
+        "https://foreverdb.net/de/item/21563-don-rodrigos-band"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "GAELDEN_HAMMERSMITH",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 75.5555
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "THANTHALDIS_SNOWGLEAM",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 76.0
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "GRUNNDA_WOLFHEART",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 75.5555
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "JEKYLL_FLANDRING",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 61.2
+            }
+          ],
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ]
+    },
+    {
+      "id": 22084,
+      "name": {
+        "enUS": "Virtuous Sandals",
+        "deDE": "Sandalen des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22084/virtuous-sandals",
+        "https://www.wowhead.com/forever/de/item=22084/sandalen-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22084",
+        "https://foreverdb.net/de/item/22084-virtuous-sandals"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "ANTHIONS_PARTING_WORDS",
+          "choice": false
+        }
+      ]
+    },
+    {
+      "id": 22254,
+      "name": {
+        "enUS": "Wand of Eternal Light",
+        "deDE": "[Wand of Eternal Light]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22254/wand-of-eternal-light",
+        "https://www.wowhead.com/forever/de/item=22254/wand-of-eternal-light",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22254",
+        "https://foreverdb.net/item/22254-wand-of-eternal-light"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "SECRET_SAFE",
+          "dropChance": 24.31
+        }
+      ]
+    },
+    {
+      "id": 22267,
+      "name": {
+        "enUS": "Spellweaver's Turban",
+        "deDE": "[Spellweaver's Turban]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22267/spellweavers-turban",
+        "https://www.wowhead.com/forever/de/item=22267/spellweavers-turban",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22267",
+        "https://foreverdb.net/item/22267-spellweavers-turban"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "GENERAL_DRAKKISATH",
+          "dropChance": 22.65
+        }
+      ]
+    },
+    {
+      "id": 22342,
+      "name": {
+        "enUS": "Leggings of Torment",
+        "deDE": "[Leggings of Torment]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22342/leggings-of-torment",
+        "https://www.wowhead.com/forever/de/item=22342/leggings-of-torment",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22342",
+        "https://foreverdb.net/item/22342-leggings-of-torment"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "LORD_VALTHALAK",
+          "dropChance": 22.75
+        }
+      ]
+    },
+    {
+      "id": 22405,
+      "name": {
+        "enUS": "Mantle of the Scarlet Crusade",
+        "deDE": "[Mantle of the Scarlet Crusade]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22405/mantle-of-the-scarlet-crusade",
+        "https://www.wowhead.com/forever/de/item=22405/mantle-of-the-scarlet-crusade",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22405",
+        "https://foreverdb.net/item/22405-mantle-of-the-scarlet-crusade"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 17.27
+        }
+      ]
+    },
+    {
+      "id": 22408,
+      "name": {
+        "enUS": "Ritssyn's Wand of Bad Mojo",
+        "deDE": "[Ritssyn's Wand of Bad Mojo]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22408/ritssyns-wand-of-bad-mojo",
+        "https://www.wowhead.com/forever/de/item=22408/ritssyns-wand-of-bad-mojo",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22408",
+        "https://foreverdb.net/item/22408-ritssyns-wand-of-bad-mojo"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 17.21
+        }
+      ]
+    },
+    {
+      "id": 22433,
+      "name": {
+        "enUS": "Don Mauricio's Band of Domination",
+        "deDE": "[Don Mauricio's Band of Domination]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22433/don-mauricios-band-of-domination",
+        "https://www.wowhead.com/forever/de/item=22433/don-mauricios-band-of-domination",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22433",
+        "https://foreverdb.net/item/22433-don-mauricios-band-of-domination"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 12.69
+        }
+      ]
+    },
+    {
+      "id": 226945,
+      "name": {
+        "enUS": "Virtuous Robe",
+        "deDE": "Robe des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226945/virtuous-robe",
+        "https://www.wowhead.com/forever/de/item=226945/robe-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226945",
+        "https://foreverdb.net/item/226945-virtuous-robe"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.8666
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.2611
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226946,
+      "name": {
+        "enUS": "Virtuous Skirt",
+        "deDE": "Rock des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226946/virtuous-skirt",
+        "https://www.wowhead.com/forever/de/item=226946/rock-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226946",
+        "https://foreverdb.net/item/226946-virtuous-skirt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.3703
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.3703
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226947,
+      "name": {
+        "enUS": "Virtuous Crown",
+        "deDE": "Krone des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226947/virtuous-crown",
+        "https://www.wowhead.com/forever/de/item=226947/krone-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226947",
+        "https://foreverdb.net/item/226947-virtuous-crown"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.9872
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.5172
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226948,
+      "name": {
+        "enUS": "Virtuous Belt",
+        "deDE": "Gürtel des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226948/virtuous-belt",
+        "https://www.wowhead.com/forever/de/item=226948/g-rtel-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226948",
+        "https://foreverdb.net/item/226948-virtuous-belt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.7722
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.095
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226949,
+      "name": {
+        "enUS": "Virtuous Bracers",
+        "deDE": "Armschienen des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226949/virtuous-bracers",
+        "https://www.wowhead.com/forever/de/item=226949/armschienen-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226949",
+        "https://foreverdb.net/item/226949-virtuous-bracers"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.0985
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.7776
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226950,
+      "name": {
+        "enUS": "Virtuous Mitts",
+        "deDE": "Fäustlinge des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226950/virtuous-mitts",
+        "https://www.wowhead.com/forever/de/item=226950/f-ustlinge-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226950",
+        "https://foreverdb.net/item/226950-virtuous-mitts"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.4276
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 4.8849
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226951,
+      "name": {
+        "enUS": "Virtuous Mantle",
+        "deDE": "Mantel des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226951/virtuous-mantle",
+        "https://www.wowhead.com/forever/de/item=226951/mantel-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226951",
+        "https://foreverdb.net/item/226951-virtuous-mantle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.2432
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.2432
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226952,
+      "name": {
+        "enUS": "Virtuous Sandals",
+        "deDE": "Sandalen des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226952/virtuous-sandals",
+        "https://www.wowhead.com/forever/de/item=226952/sandalen-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226952",
+        "https://foreverdb.net/item/226952-virtuous-sandals"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.6908
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.6908
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226953,
+      "name": {
+        "enUS": "Virtuous Wraps",
+        "deDE": "Wickel des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226953/virtuous-wraps",
+        "https://www.wowhead.com/forever/de/item=226953/wickel-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226953",
+        "https://foreverdb.net/item/226953-virtuous-wraps"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.1872
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.8616
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226954,
+      "name": {
+        "enUS": "Virtuous Cord",
+        "deDE": "Kordel des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226954/virtuous-cord",
+        "https://www.wowhead.com/forever/de/item=226954/kordel-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226954",
+        "https://foreverdb.net/item/226954-virtuous-cord"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.9208
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.2288
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226955,
+      "name": {
+        "enUS": "Virtuous Epaulets",
+        "deDE": "Schulterklappen des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226955/virtuous-epaulets",
+        "https://www.wowhead.com/forever/de/item=226955/schulterklappen-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226955",
+        "https://foreverdb.net/item/226955-virtuous-epaulets"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.3767
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.3767
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226956,
+      "name": {
+        "enUS": "Virtuous Leggings",
+        "deDE": "Gamaschen des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226956/virtuous-leggings",
+        "https://www.wowhead.com/forever/de/item=226956/gamaschen-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226956",
+        "https://foreverdb.net/item/226956-virtuous-leggings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 13.1731
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 13.1731
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226957,
+      "name": {
+        "enUS": "Virtuous Cowl",
+        "deDE": "Gugel des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226957/virtuous-cowl",
+        "https://www.wowhead.com/forever/de/item=226957/gugel-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226957",
+        "https://foreverdb.net/item/226957-virtuous-cowl"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.3523
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.8651
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226958,
+      "name": {
+        "enUS": "Virtuous Hands",
+        "deDE": "Hände des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226958/virtuous-hands",
+        "https://www.wowhead.com/forever/de/item=226958/h-nde-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226958",
+        "https://foreverdb.net/item/226958-virtuous-hands"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.5849
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.0264
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226959,
+      "name": {
+        "enUS": "Virtuous Slippers",
+        "deDE": "Pantoffeln des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226959/virtuous-slippers",
+        "https://www.wowhead.com/forever/de/item=226959/pantoffeln-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226959",
+        "https://foreverdb.net/item/226959-virtuous-slippers"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.9352
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 9.9352
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226960,
+      "name": {
+        "enUS": "Virtuous Gown",
+        "deDE": "Gewand des Tugendhaften"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226960/virtuous-gown",
+        "https://www.wowhead.com/forever/de/item=226960/gewand-des-tugendhaften",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226960",
+        "https://foreverdb.net/item/226960-virtuous-gown"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.6212
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.0272
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 249409,
+      "name": {
+        "enUS": "Cerulean Dye",
+        "deDE": "Himmelblauer Farbstoff"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=249409/himmelblauer-farbstoff",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249409",
+        "https://foreverdb.net/de/item/249409-cerulean-dye"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 25,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 249430,
+      "name": {
+        "enUS": "Magenta Dye",
+        "deDE": "Magentafarbener Farbstoff"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=249430/magentafarbener-farbstoff",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249430",
+        "https://foreverdb.net/de/item/249430-magenta-dye"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 45,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 249469,
+      "name": {
+        "enUS": "Frozen Heart of the Mountain",
+        "deDE": "Gefrorenes Herz des Berges"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=249469/frozen-heart-of-the-mountain",
+        "https://www.wowhead.com/forever/de/item=249469/gefrorenes-herz-des-berges",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249469",
+        "https://foreverdb.net/de/item/249469-frozen-heart-of-the-mountain"
+      ],
+      "quality": "RARE",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "ENCHANTING",
+          "skill": 265,
+          "recipe": {
+            "spellId": 1249107,
+            "name": {
+              "enUS": "Formula: Frozen Heart of the Mountain",
+              "deDE": "Formel: Gefrorenes Herz des Berges"
+            },
+            "itemId": 249519,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 11382,
+              "count": 1,
+              "name": {
+                "enUS": "Blood of the Mountain",
+                "deDE": "Blut des Berges"
+              }
+            },
+            {
+              "item": 12808,
+              "count": 1,
+              "name": {
+                "enUS": "Essence of Undeath",
+                "deDE": "Essenz des Untodes"
+              }
+            },
+            {
+              "item": 14343,
+              "count": 3,
+              "name": {
+                "enUS": "Small Brilliant Shard",
+                "deDE": "Kleiner glänzender Splitter"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254067,
+      "name": {
+        "enUS": "Netherpearl Cuffs",
+        "deDE": "Netherperlenmanschetten"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254067/netherpearl-cuffs",
+        "https://www.wowhead.com/forever/de/item=254067/netherperlenmanschetten",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254067",
+        "https://foreverdb.net/de/item/254067-netherpearl-cuffs"
+      ],
+      "quality": "RARE",
+      "itemLevel": 50,
+      "requiredLevel": 45,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 205,
+          "recipe": {
+            "spellId": 1257459,
+            "name": {
+              "enUS": "Pattern: Netherpearl Cuffs",
+              "deDE": "Muster: Netherperlenmanschetten"
+            },
+            "itemId": 254068,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 4339,
+              "count": 10,
+              "name": {
+                "enUS": "Bolt of Mageweave",
+                "deDE": "Magiestoffballen"
+              }
+            },
+            {
+              "item": 8343,
+              "count": 3,
+              "name": {
+                "enUS": "Heavy Silken Thread",
+                "deDE": "Schwerer Seidenfaden"
+              }
+            },
+            {
+              "item": 249430,
+              "count": 4,
+              "name": {
+                "enUS": "Magenta Dye",
+                "deDE": "Magentafarbener Farbstoff"
+              }
+            },
+            {
+              "item": 249409,
+              "count": 2,
+              "name": {
+                "enUS": "Cerulean Dye",
+                "deDE": "Himmelblauer Farbstoff"
+              }
+            },
+            {
+              "item": 7971,
+              "count": 6,
+              "name": {
+                "enUS": "Black Pearl",
+                "deDE": "Schwarze Perle"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254077,
+      "name": {
+        "enUS": "Earthenweave Cord",
+        "deDE": "Irdene Stoffkordel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254077/earthenweave-cord",
+        "https://www.wowhead.com/forever/de/item=254077/irdene-stoffkordel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254077",
+        "https://foreverdb.net/de/item/254077-earthenweave-cord"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 52,
+      "requiredLevel": 47,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 215,
+          "recipe": {
+            "spellId": 1257464,
+            "name": {
+              "enUS": "Pattern: Earthenweave Cord",
+              "deDE": "Muster: Irdene Stoffkordel"
+            },
+            "itemId": 254078
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 4,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 7076,
+              "count": 2,
+              "name": {
+                "enUS": "Essence of Earth",
+                "deDE": "Essenz der Erde"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254119,
+      "name": {
+        "enUS": "Earthenweave Mantle",
+        "deDE": "Irdener Stoffmantel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254119/earthenweave-mantle",
+        "https://www.wowhead.com/forever/de/item=254119/irdener-stoffmantel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254119",
+        "https://foreverdb.net/de/item/254119-earthenweave-mantle"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 240,
+          "recipe": {
+            "spellId": 1257485,
+            "name": {
+              "enUS": "Pattern: Earthenweave Mantle",
+              "deDE": "Muster: Irdener Stoffmantel"
+            },
+            "itemId": 254120
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 6,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 7076,
+              "count": 1,
+              "name": {
+                "enUS": "Essence of Earth",
+                "deDE": "Essenz der Erde"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254123,
+      "name": {
+        "enUS": "Runecloth Cuffs",
+        "deDE": "Runenstoffmanschetten"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254123/runecloth-cuffs",
+        "https://www.wowhead.com/forever/de/item=254123/runenstoffmanschetten",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254123",
+        "https://foreverdb.net/de/item/254123-runecloth-cuffs"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 250,
+          "recipe": {
+            "spellId": 1257487,
+            "name": {
+              "enUS": "Pattern: Runecloth Cuffs",
+              "deDE": "Muster: Runenstoffmanschetten"
+            },
+            "itemId": 254124,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14227,
+              "count": 1,
+              "name": {
+                "enUS": "Ironweb Spider Silk",
+                "deDE": "Eisenweberseide"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254125,
+      "name": {
+        "enUS": "Earthenweave Leggings",
+        "deDE": "Irdene Stoffgamaschen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254125/earthenweave-leggings",
+        "https://www.wowhead.com/forever/de/item=254125/irdene-stoffgamaschen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254125",
+        "https://foreverdb.net/de/item/254125-earthenweave-leggings"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 245,
+          "recipe": {
+            "spellId": 1257488,
+            "name": {
+              "enUS": "Pattern: Earthenweave Leggings",
+              "deDE": "Muster: Irdene Stoffgamaschen"
+            },
+            "itemId": 254126
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 6,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 7076,
+              "count": 2,
+              "name": {
+                "enUS": "Essence of Earth",
+                "deDE": "Essenz der Erde"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 254131,
+      "name": {
+        "enUS": "Earthenweave Cuffs",
+        "deDE": "Irdene Stoffmanschetten"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=254131/earthenweave-cuffs",
+        "https://www.wowhead.com/forever/de/item=254131/irdene-stoffmanschetten",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254131",
+        "https://foreverdb.net/de/item/254131-earthenweave-cuffs"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 255,
+          "recipe": {
+            "spellId": 1257491,
+            "name": {
+              "enUS": "Pattern: Earthenweave Cuffs",
+              "deDE": "Muster: Irdene Stoffmanschetten"
+            },
+            "itemId": 254132
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 7076,
+              "count": 1,
+              "name": {
+                "enUS": "Essence of Earth",
+                "deDE": "Essenz der Erde"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 272393,
+      "name": {
+        "enUS": "Magician's Cord",
+        "deDE": "Magicuskordel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272393/magicians-cord",
+        "https://www.wowhead.com/forever/de/item=272393/magicuskordel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272393",
+        "https://foreverdb.net/item/272393-magicians-cord"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 100
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 272394,
+      "name": {
+        "enUS": "Penitent's Cinch",
+        "deDE": "Büßergurt"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272394/penitents-cinch",
+        "https://www.wowhead.com/forever/de/item=272394/b-ergurt",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272394",
+        "https://foreverdb.net/de/item/272394-penitents-cinch"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 100
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 273920,
+      "name": {
+        "enUS": "Pants of Conviction",
+        "deDE": "Hose der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273920/pants-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273920/hose-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273920",
+        "https://foreverdb.net/item/273920-pants-of-conviction"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292957,
+            "name": {
+              "enUS": "Pattern: Pants of Conviction",
+              "deDE": "Muster: Hose der Überzeugung"
+            },
+            "itemId": 273988,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 3,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 22,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273921,
+      "name": {
+        "enUS": "Gloves of Conviction",
+        "deDE": "Handschuhe der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273921/gloves-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273921/handschuhe-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273921",
+        "https://foreverdb.net/item/273921-gloves-of-conviction"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292958,
+            "name": {
+              "enUS": "Pattern: Gloves of Conviction",
+              "deDE": "Muster: Handschuhe der Überzeugung"
+            },
+            "itemId": 273989,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273922,
+      "name": {
+        "enUS": "Mantle of Conviction",
+        "deDE": "Mantelung der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273922/mantle-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273922/mantelung-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273922",
+        "https://foreverdb.net/item/273922-mantle-of-conviction"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292959,
+            "name": {
+              "enUS": "Pattern: Mantle of Conviction",
+              "deDE": "Muster: Mantelung der Überzeugung"
+            },
+            "itemId": 273990,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273923,
+      "name": {
+        "enUS": "Treads of Conviction",
+        "deDE": "Treter der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273923/treads-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273923/treter-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273923",
+        "https://foreverdb.net/item/273923-treads-of-conviction"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292960,
+            "name": {
+              "enUS": "Pattern: Treads of Conviction",
+              "deDE": "Muster: Treter der Überzeugung"
+            },
+            "itemId": 273991,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273924,
+      "name": {
+        "enUS": "Leggings of Conviction",
+        "deDE": "Gamaschen der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273924/leggings-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273924/gamaschen-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273924"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292961,
+            "name": {
+              "enUS": "Pattern: Leggings of Conviction",
+              "deDE": "Muster: Gamaschen der Überzeugung"
+            },
+            "itemId": 273992,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 3,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 22,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273925,
+      "name": {
+        "enUS": "Handguards of Conviction",
+        "deDE": "Handschützer der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273925/handguards-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273925/handsch-tzer-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273925"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292962,
+            "name": {
+              "enUS": "Pattern: Handguards of Conviction",
+              "deDE": "Muster: Handschützer der Überzeugung"
+            },
+            "itemId": 273993,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273926,
+      "name": {
+        "enUS": "Pauldrons of Conviction",
+        "deDE": "Schulterstücke des Glaubens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273926/pauldrons-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273926/schulterst-cke-des-glaubens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273926"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292963,
+            "name": {
+              "enUS": "Pattern: Pauldrons of Conviction",
+              "deDE": "Muster: Schulterstücke des Glaubens"
+            },
+            "itemId": 273994,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273927,
+      "name": {
+        "enUS": "Boots of Conviction",
+        "deDE": "Stiefel der Überzeugung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273927/boots-of-conviction",
+        "https://www.wowhead.com/forever/de/item=273927/stiefel-der-berzeugung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273927",
+        "https://foreverdb.net/item/273927-boots-of-conviction"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "PRIEST"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292964,
+            "name": {
+              "enUS": "Pattern: Boots of Conviction",
+              "deDE": "Muster: Stiefel der Überzeugung"
+            },
+            "itemId": 273995,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 16,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 275606,
+      "name": {
+        "enUS": "Venomspew Footpads",
+        "deDE": "Fußpolster des Giftspeiers"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=275606/venomspew-footpads",
+        "https://www.wowhead.com/forever/de/item=275606/fu-polster-des-giftspeiers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/275606",
+        "https://foreverdb.net/de/item/275606-venomspew-footpads"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 295,
+          "recipe": {
+            "spellId": 1297122,
+            "name": {
+              "enUS": "Pattern: Venomspew Footpads",
+              "deDE": "Muster: Fußpolster des Giftspeiers"
+            },
+            "itemId": 275582,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14343,
+              "count": 1,
+              "name": {
+                "enUS": "Small Brilliant Shard",
+                "deDE": "Kleiner glänzender Splitter"
+              }
+            },
+            {
+              "item": 7082,
+              "count": 3,
+              "name": {
+                "enUS": "Essence of Air",
+                "deDE": "Essenz der Luft"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 6,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 276072,
+      "name": {
+        "enUS": "Soulwoven Drape",
+        "deDE": "[Soulwoven Drape]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=276072/soulwoven-drape",
+        "https://www.wowhead.com/forever/de/item=276072/soulwoven-drape",
+        "https://nether.wowhead.com/forever/de/tooltip/item/276072",
+        "https://foreverdb.net/item/276072-soulwoven-drape"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_CLOAK",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "VECTUS",
+          "dropChance": 3.03
+        }
+      ]
+    },
+    {
+      "id": 276884,
+      "name": {
+        "enUS": "Verek's Loyal Wraps",
+        "deDE": "[Verek's Loyal Wraps]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=276884/vereks-loyal-wraps",
+        "https://www.wowhead.com/forever/de/item=276884/vereks-loyal-wraps",
+        "https://nether.wowhead.com/forever/de/tooltip/item/276884",
+        "https://foreverdb.net/item/276884-vereks-loyal-wraps"
+      ],
+      "quality": "RARE",
+      "itemLevel": 56,
+      "requiredLevel": 51,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "VEREK",
+          "dropChance": 30.46
+        }
+      ]
+    },
+    {
+      "id": 279246,
+      "name": {
+        "enUS": "Torch of Light",
+        "deDE": "Fackel des Lichts"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279246/torch-of-light",
+        "https://www.wowhead.com/forever/de/item=279246/fackel-des-lichts",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279246",
+        "https://foreverdb.net/de/item/279246-torch-of-light"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "ENCHANTING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306520,
+            "name": {
+              "enUS": "Formula: Torch of Light",
+              "deDE": "Formel: Fackel des Lichts"
+            },
+            "itemId": 279295,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 2,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 20725,
+              "count": 1,
+              "name": {
+                "enUS": "Nexus Crystal",
+                "deDE": "Nexuskristall"
+              }
+            },
+            {
+              "item": 14344,
+              "count": 6,
+              "name": {
+                "enUS": "Large Brilliant Shard",
+                "deDE": "Großer glänzender Splitter"
+              }
+            },
+            {
+              "item": 16202,
+              "count": 5,
+              "name": {
+                "enUS": "Lesser Eternal Essence",
+                "deDE": "Geringe ewige Essenz"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 279267,
+      "name": {
+        "enUS": "Mana-infused Cord",
+        "deDE": "Manaerfüllte Kordel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279267/mana-infused-cord",
+        "https://www.wowhead.com/forever/de/item=279267/manaerf-llte-kordel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279267",
+        "https://foreverdb.net/de/item/279267-mana-infused-cord"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306541,
+            "name": {
+              "enUS": "Pattern: Mana-infused Cord",
+              "deDE": "Muster: Manaerfüllte Kordel"
+            },
+            "itemId": 279316,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 2,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 7,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 279268,
+      "name": {
+        "enUS": "Rime-encrusted Boots",
+        "deDE": "Reifverkrustete Stiefel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279268/rime-encrusted-boots",
+        "https://www.wowhead.com/forever/de/item=279268/reifverkrustete-stiefel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279268",
+        "https://foreverdb.net/de/item/279268-rime-encrusted-boots"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306542,
+            "name": {
+              "enUS": "Pattern: Rime-encrusted Boots",
+              "deDE": "Muster: Reifverkrustete Stiefel"
+            },
+            "itemId": 279317,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 2,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 7,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 279269,
+      "name": {
+        "enUS": "Fel Cape",
+        "deDE": "Teufelscape"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279269/fel-cape",
+        "https://www.wowhead.com/forever/de/item=279269/teufelscape",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279269",
+        "https://foreverdb.net/de/item/279269-fel-cape"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_CLOAK",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306543,
+            "name": {
+              "enUS": "Pattern: Fel Cape",
+              "deDE": "Muster: Teufelscape"
+            },
+            "itemId": 279318,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 1,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 1,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 14048,
+              "count": 5,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 280057,
+      "name": {
+        "enUS": "Robes of Dark Summons",
+        "deDE": "[Robes of Dark Summons]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=280057/robes-of-dark-summons",
+        "https://www.wowhead.com/forever/de/item=280057/robes-of-dark-summons",
+        "https://nether.wowhead.com/forever/de/tooltip/item/280057",
+        "https://foreverdb.net/item/280057-robes-of-dark-summons"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_ROBE",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKMAW_HOLD",
+          "boss": "IMPAAN_THE_IMPRISONER",
+          "dropChance": 31.61
+        }
+      ]
+    },
+    {
+      "id": 284079,
+      "name": {
+        "enUS": "High Clerist's Seal",
+        "deDE": "[High Clerist's Seal]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=284079/high-clerists-seal",
+        "https://nether.wowhead.com/forever/de/tooltip/item/284079",
+        "https://foreverdb.net/item/284079-high-clerists-seal",
+        "https://foreverbis.net/priest/discipline/alliance/",
+        "https://foreverbis.net/priest/discipline/horde/",
+        "https://foreverbis.net/priest/holy/alliance/"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "other",
+          "text": {
+            "enUS": "Scarlet High Clerist  (Western Plaguelands , open world)"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,21 +8,804 @@
   },
   "role": "DPS_CASTER",
   "side": "BOTH",
-  "status": "STUB",
+  "status": "DRAFT",
   "talentTab": 2,
-  "statPriority": [],
+  "statPriority": [
+    "SPELL_HIT",
+    "SPELL_POWER",
+    "SPELL_CRIT",
+    "INTELLECT"
+  ],
   "meta": {
     "updated": "2026-12-09",
     "authors": [],
-    "sources": [],
-    "notes": "Stub – fill via docs/research/CHATGPT_RESEARCH_PROMPTS.md (Prompt A) and tools/import_bundle.py."
+    "sources": [
+      {
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/warlock/demonology/alliance/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Forever BiS",
+        "url": "https://foreverbis.net/warlock/demonology/horde/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Jessirocks",
+        "url": "https://jessirocks.tv/guide/wow-forever-daemonologie-hexenmeister-bis/",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Mobalytics",
+        "url": "https://mobalytics.gg/wow-forever/bis-lists/demonology-warlock",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "Icy Veins",
+        "url": "https://www.icy-veins.com/wow-forever/demonology-warlock-ranged-dps-pve-gear-best-in-slot",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "LootGuard",
+        "url": "https://www.lootguard.de/forever/bis/warlock/demonology",
+        "accessed": "2026-12-09"
+      },
+      {
+        "name": "WoW Forever Builds",
+        "url": "https://wowforeverbuilds.com/bis/demonology-warlock",
+        "accessed": "2026-12-09"
+      }
+    ],
+    "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
   },
   "phases": {
     "PRERAID": {
-      "slots": {}
+      "slots": {
+        "HEAD": [
+          {
+            "item": 22267,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18727,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 226909,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14111,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          },
+          {
+            "item": 10504,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "NECK": [
+          {
+            "item": 22403,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18691,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12103,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 274384,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins"
+            ],
+            "note": {
+              "enUS": "Guaranteed quest reward at turn-in.",
+              "deDE": "Feste Questbelohnung bei Abgabe."
+            }
+          }
+        ],
+        "SHOULDER": [
+          {
+            "item": 19050,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18681,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19059,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14112,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "BACK": [
+          {
+            "item": 272411,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 11623,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18510,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 15421,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Guaranteed quest reward at turn-in.",
+              "deDE": "Feste Questbelohnung bei Abgabe."
+            }
+          }
+        ],
+        "CHEST": [
+          {
+            "item": 280057,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14106,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14136,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          }
+        ],
+        "WRIST": [
+          {
+            "item": 18497,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 254123,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ]
+          },
+          {
+            "item": 254067,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ]
+          }
+        ],
+        "HANDS": [
+          {
+            "item": 226911,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14146,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18407,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18408,
+            "rank": "EASY",
+            "listedBy": [
+              "jessirocks"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          },
+          {
+            "item": 21318,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins"
+            ],
+            "note": {
+              "enUS": "Guaranteed quest reward at turn-in.",
+              "deDE": "Feste Questbelohnung bei Abgabe."
+            }
+          }
+        ],
+        "WAIST": [
+          {
+            "item": 18405,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 11662,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 272393,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          }
+        ],
+        "LEGS": [
+          {
+            "item": 13170,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22342,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 226910,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 14144,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          },
+          {
+            "item": 14107,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "FEET": [
+          {
+            "item": 11822,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18102,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22231,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 275606,
+            "rank": "EASY",
+            "listedBy": [
+              "mobalytics"
+            ],
+            "note": {
+              "enUS": "Tradeable craft. A crafter or the auction house can supply it.",
+              "deDE": "Handelbares Handwerksstück. Über Handwerker oder Auktionshaus erhältlich."
+            }
+          }
+        ],
+        "FINGER": [
+          {
+            "item": 272406,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22339,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22433,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12545,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13001,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 19325,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis"
+            ]
+          }
+        ],
+        "TRINKET": [
+          {
+            "item": 272438,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13968,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 12930,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 18467,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "jessirocks"
+            ]
+          },
+          {
+            "item": 276744,
+            "rank": "ALT",
+            "listedBy": [
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 249469,
+            "rank": "ALT",
+            "listedBy": [
+              "mobalytics"
+            ]
+          }
+        ],
+        "MAIN_HAND": [
+          {
+            "item": 18534,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13937,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22383,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ]
+          }
+        ],
+        "OFF_HAND": [
+          {
+            "item": 13353,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ]
+          },
+          {
+            "item": 11904,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ]
+          },
+          {
+            "item": 22253,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins"
+            ]
+          },
+          {
+            "item": 18316,
+            "rank": "EASY",
+            "listedBy": [
+              "icyveins",
+              "jessirocks"
+            ],
+            "note": {
+              "enUS": "Repeatable dungeon drop in Dire Maul with a comparatively high recorded drop rate.",
+              "deDE": "Wiederholbarer Dungeon-Fund mit vergleichsweise hoher Beuterate in Düsterbruch."
+            }
+          }
+        ],
+        "RANGED": [
+          {
+            "item": 13938,
+            "rank": "BIS",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "jessirocks",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 13396,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          },
+          {
+            "item": 22408,
+            "rank": "ALT",
+            "listedBy": [
+              "foreverbis",
+              "icyveins",
+              "mobalytics"
+            ]
+          }
+        ]
+      }
     },
     "RAID_P1": {
-      "slots": {}
+      "slots": {
+        "HEAD": [
+          {
+            "item": 18727,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "NECK": [
+          {
+            "item": 12103,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "SHOULDER": [
+          {
+            "item": 273942,
+            "rank": "BIS"
+          },
+          {
+            "item": 19050,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "BACK": [
+          {
+            "item": 279269,
+            "rank": "BIS"
+          },
+          {
+            "item": 18510,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "HANDS": [
+          {
+            "item": 273941,
+            "rank": "BIS"
+          },
+          {
+            "item": 14146,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "WAIST": [
+          {
+            "item": 18405,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "LEGS": [
+          {
+            "item": 273940,
+            "rank": "BIS"
+          }
+        ],
+        "FEET": [
+          {
+            "item": 273943,
+            "rank": "BIS"
+          }
+        ],
+        "FINGER": [
+          {
+            "item": 18403,
+            "rank": "BIS",
+            "note": {
+              "enUS": "One reward per Head of Onyxia quest turn-in.",
+              "deDE": "Eine Belohnung pro Abgabe des Kopfs von Onyxia."
+            }
+          },
+          {
+            "item": 22433,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "TRINKET": [
+          {
+            "item": 249469,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ],
+        "RANGED": [
+          {
+            "item": 279246,
+            "rank": "BIS"
+          },
+          {
+            "item": 22408,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
+              "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          }
+        ]
+      },
+      "note": {
+        "enUS": "Launch preview. Barrow Deeps and Hyjal Summit boss drops are pending confirmation.",
+        "deDE": "Vorschau zum Start. Bossbeute aus den Tiefengrabhügeln und dem Gipfel des Hyjal muss noch bestätigt werden."
+      }
     }
   }
 }

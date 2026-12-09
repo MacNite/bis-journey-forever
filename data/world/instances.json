@@ -93,6 +93,140 @@
             "enUS": "Next to the Emperor; loot only if she dies.",
             "deDE": "Neben dem Imperator; Beute nur, wenn sie stirbt."
           }
+        },
+        {
+          "key": "HIGH_INTERROGATOR_GERSTAHN",
+          "name": {
+            "enUS": "High Interrogator Gerstahn",
+            "deDE": "Verhörmeisterin Gerstahn"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": 9018,
+          "encounterId": null
+        },
+        {
+          "key": "MAGMUS",
+          "name": {
+            "enUS": "Magmus",
+            "deDE": "Magmus"
+          },
+          "kind": "BOSS",
+          "order": 210,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "VEREK",
+          "name": {
+            "enUS": "Verek",
+            "deDE": "Verek"
+          },
+          "order": 240,
+          "kind": "BOSS",
+          "npcId": 9042
+        },
+        {
+          "key": "PANZOR_THE_INVINCIBLE",
+          "name": {
+            "enUS": "Panzor the Invincible",
+            "deDE": "Panzor der Unbesiegbare"
+          },
+          "order": 240,
+          "kind": "RARE",
+          "npcId": 8923
+        },
+        {
+          "key": "HURLEY_BLACKBREATH",
+          "name": {
+            "enUS": "Hurley Blackbreath",
+            "deDE": "Hurley Pestatem"
+          },
+          "kind": "BOSS",
+          "order": 140,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "WARDER_STILGISS",
+          "name": {
+            "enUS": "Warder Stilgiss",
+            "deDE": "Wärter Stilgiss"
+          },
+          "kind": "BOSS",
+          "order": 90,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "GENERAL_ANGERFORGE",
+          "name": {
+            "enUS": "General Angerforge",
+            "deDE": "General Zornesschmied"
+          },
+          "kind": "BOSS",
+          "order": 120,
+          "npcId": 9033,
+          "encounterId": null
+        },
+        {
+          "key": "SECRET_SAFE",
+          "name": {
+            "enUS": "Secret Safe"
+          },
+          "order": 240,
+          "kind": "CHEST"
+        },
+        {
+          "key": "HOUNDMASTER_GREBMAR",
+          "name": {
+            "enUS": "Houndmaster Grebmar",
+            "deDE": "Hundemeister Grebmar"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "OKTHOR_THE_BREAKER",
+          "name": {
+            "enUS": "Ok'thor the Breaker",
+            "deDE": "Ok'thor der Zerstörer"
+          },
+          "order": 240,
+          "kind": "BOSS",
+          "npcId": 9030
+        },
+        {
+          "key": "PYROMANCER_LOREGRAIN",
+          "name": {
+            "enUS": "Pyromancer Loregrain",
+            "deDE": "Pyromant Weisenkorn"
+          },
+          "kind": "BOSS",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "DARK_COFFER",
+          "name": {
+            "enUS": "Dark Coffer"
+          },
+          "order": 240,
+          "kind": "CHEST"
+        },
+        {
+          "key": "FINEOUS_DARKVIRE",
+          "name": {
+            "enUS": "Fineous Darkvire",
+            "deDE": "Fineous Dunkelader"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -177,6 +311,169 @@
           "npcId": null,
           "encounterId": null,
           "wing": "UNDEAD"
+        },
+        {
+          "key": "STONESPINE",
+          "name": {
+            "enUS": "Stonespine",
+            "deDE": "Steinbuckel"
+          },
+          "kind": "RARE",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "optional": true
+        },
+        {
+          "key": "TIMMY_THE_CRUEL",
+          "name": {
+            "enUS": "Timmy the Cruel",
+            "deDE": "Timmy der Grausame"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "THE_UNFORGIVEN",
+          "name": {
+            "enUS": "The Unforgiven",
+            "deDE": "Der Unverziehene"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "MAGISTRATE_BARTHILAS",
+          "name": {
+            "enUS": "Magistrate Barthilas",
+            "deDE": "Magistrat Barthilas"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "NERUBENKAN",
+          "name": {
+            "enUS": "Nerub'enkan",
+            "deDE": "Nerub'enkan"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "CANNON_MASTER_WILLEY",
+          "name": {
+            "enUS": "Cannon Master Willey",
+            "deDE": "Kanonenmeister Willey"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "POSTMASTER_MALOWN",
+          "name": {
+            "enUS": "Postmaster Malown",
+            "deDE": "Postmeister Malown"
+          },
+          "kind": "EVENT",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "SOTHOS_AND_JARIENS_HEIRLOOMS",
+          "name": {
+            "enUS": "Sothos and Jarien's Heirlooms"
+          },
+          "order": 90,
+          "kind": "CHEST"
+        },
+        {
+          "key": "EZRA_GRIMM",
+          "name": {
+            "enUS": "Ezra Grimm",
+            "deDE": "Ezra Grimm"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "CRIMSON_HAMMERSMITH",
+          "name": {
+            "enUS": "Crimson Hammersmith",
+            "deDE": "Purpurroter Hammerschmied"
+          },
+          "kind": "EVENT",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "SKUL",
+          "name": {
+            "enUS": "Skul",
+            "deDE": "Skul"
+          },
+          "kind": "RARE",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "optional": true
+        },
+        {
+          "key": "MALEKI_THE_PALLID",
+          "name": {
+            "enUS": "Maleki the Pallid",
+            "deDE": "Maleki der Leichenblasse"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "ARCHIVIST_GALFORD",
+          "name": {
+            "enUS": "Archivist Galford",
+            "deDE": "Archivar Galford"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "HEARTHSINGER_FORRESTEN",
+          "name": {
+            "enUS": "Hearthsinger Forresten",
+            "deDE": "Herdsinger Forresten"
+          },
+          "kind": "RARE",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING",
+          "optional": true
         }
       ],
       "verified": false,
@@ -242,6 +539,125 @@
           },
           "kind": "BOSS",
           "order": 100,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "RAS_FROSTWHISPER",
+          "name": {
+            "enUS": "Ras Frostwhisper",
+            "deDE": "Ras Frostraunen"
+          },
+          "kind": "BOSS",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "LADY_ILLUCIA_BAROV",
+          "name": {
+            "enUS": "Lady Illucia Barov",
+            "deDE": "Lady Illucia Barov"
+          },
+          "kind": "BOSS",
+          "order": 130,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "LORD_ALEXEI_BAROV",
+          "name": {
+            "enUS": "Lord Alexei Barov",
+            "deDE": "Lord Alexei Barov"
+          },
+          "kind": "BOSS",
+          "order": 120,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "INSTRUCTOR_MALICIA",
+          "name": {
+            "enUS": "Instructor Malicia",
+            "deDE": "Instrukteurin Malicia"
+          },
+          "kind": "BOSS",
+          "order": 80,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "THE_RAVENIAN",
+          "name": {
+            "enUS": "The Ravenian",
+            "deDE": "Der Ravenier"
+          },
+          "kind": "BOSS",
+          "order": 110,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "LOREKEEPER_POLKELT",
+          "name": {
+            "enUS": "Lorekeeper Polkelt",
+            "deDE": "Hüter des Wissens Polkelt"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "DOCTOR_THEOLEN_KRASTINOV",
+          "name": {
+            "enUS": "Doctor Theolen Krastinov",
+            "deDE": "Doktor Theolen Krastinov"
+          },
+          "kind": "BOSS",
+          "order": 90,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "KORMOK",
+          "name": {
+            "enUS": "Kormok",
+            "deDE": "Kormok"
+          },
+          "kind": "QUEST",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "optional": true
+        },
+        {
+          "key": "MARDUK_BLACKPOOL",
+          "name": {
+            "enUS": "Marduk Blackpool",
+            "deDE": "Marduk Schwarzborn"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "OLD_TREASURE_CHEST",
+          "name": {
+            "enUS": "Old Treasure Chest"
+          },
+          "order": 150,
+          "kind": "CHEST"
+        },
+        {
+          "key": "RATTLEGORE",
+          "name": {
+            "enUS": "Rattlegore",
+            "deDE": "Blutrippe"
+          },
+          "kind": "BOSS",
+          "order": 30,
           "npcId": null,
           "encounterId": null
         }
@@ -406,6 +822,121 @@
           "npcId": null,
           "encounterId": null,
           "wing": "WEST"
+        },
+        {
+          "key": "ZEVRIM_THORNHOOF",
+          "name": {
+            "enUS": "Zevrim Thornhoof",
+            "deDE": "Zevrim Dornhuf"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "GORDOK_TRIBUTE",
+          "name": {
+            "enUS": "Gordok Tribute"
+          },
+          "order": 90,
+          "kind": "CHEST"
+        },
+        {
+          "key": "HYDROSPAWN",
+          "name": {
+            "enUS": "Hydrospawn",
+            "deDE": "Hydrobrut"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "MAGISTER_KALENDRIS",
+          "name": {
+            "enUS": "Magister Kalendris",
+            "deDE": "Magister Kalendris"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        },
+        {
+          "key": "ISALIEN",
+          "name": {
+            "enUS": "Isalien",
+            "deDE": "Isalien"
+          },
+          "kind": "QUEST",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST",
+          "optional": true
+        },
+        {
+          "key": "TENDRIS_WARPWOOD",
+          "name": {
+            "enUS": "Tendris Warpwood",
+            "deDE": "Tendris Wucherborke"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        },
+        {
+          "key": "GUARD_SLIPKIK",
+          "name": {
+            "enUS": "Guard Slip'kik",
+            "deDE": "Wache Slip'kik"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "GUARD_MOLDAR",
+          "name": {
+            "enUS": "Guard Mol'dar",
+            "deDE": "Wache Mol'dar"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "GUARD_FENGUS",
+          "name": {
+            "enUS": "Guard Fengus",
+            "deDE": "Wache Fengus"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "FERRA",
+          "name": {
+            "enUS": "Ferra",
+            "deDE": "Ferra"
+          },
+          "order": 90,
+          "kind": "BOSS",
+          "npcId": 14308
         }
       ],
       "verified": false,
@@ -490,6 +1021,202 @@
           "npcId": null,
           "encounterId": null,
           "wing": "UPPER"
+        },
+        {
+          "key": "GHOK_BASHGUUD",
+          "name": {
+            "enUS": "Ghok Bashguud",
+            "deDE": "Ghok Haudrauf"
+          },
+          "order": 120,
+          "kind": "RARE",
+          "npcId": 9718
+        },
+        {
+          "key": "WARCHIEF_REND_BLACKHAND",
+          "name": {
+            "enUS": "Warchief Rend Blackhand",
+            "deDE": "Kriegshäuptling Rend Schwarzfaust"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": 10429,
+          "encounterId": null,
+          "wing": "UPPER"
+        },
+        {
+          "key": "SHADOW_HUNTER_VOSHGAJIN",
+          "name": {
+            "enUS": "Shadow Hunter Vosh'gajin",
+            "deDE": "Schattenjägerin Vosh'gajin"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "PYROGUARD_EMBERSEER",
+          "name": {
+            "enUS": "Pyroguard Emberseer",
+            "deDE": "Feuerwache Glutseher"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UPPER"
+        },
+        {
+          "key": "THE_BEAST",
+          "name": {
+            "enUS": "The Beast",
+            "deDE": "Die Bestie"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UPPER"
+        },
+        {
+          "key": "WAR_MASTER_VOONE",
+          "name": {
+            "enUS": "War Master Voone",
+            "deDE": "Kriegsmeister Voone"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": 9237,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "OVERLORD_WYRMTHALAK",
+          "name": {
+            "enUS": "Overlord Wyrmthalak",
+            "deDE": "Oberanführer Wyrmthalak"
+          },
+          "kind": "BOSS",
+          "order": 110,
+          "npcId": 9568,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "MOR_GRAYHOOF",
+          "name": {
+            "enUS": "Mor Grayhoof",
+            "deDE": "Mor Grayhoof"
+          },
+          "kind": "QUEST",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER",
+          "optional": true
+        },
+        {
+          "key": "LORD_VALTHALAK",
+          "name": {
+            "enUS": "Lord Valthalak",
+            "deDE": "Lord Valthalak"
+          },
+          "kind": "QUEST",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UPPER",
+          "optional": true
+        },
+        {
+          "key": "HIGHLORD_OMOKK",
+          "name": {
+            "enUS": "Highlord Omokk",
+            "deDE": "Hochlord Omokk"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": 9196,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "UROK_DOOMHOWL",
+          "name": {
+            "enUS": "Urok Doomhowl",
+            "deDE": "Urok Schreckensbote"
+          },
+          "kind": "EVENT",
+          "order": 70,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "SPIRESTONE_BATTLE_LORD",
+          "name": {
+            "enUS": "Spirestone Battle Lord",
+            "deDE": "Kampflord der Felsspitzoger"
+          },
+          "order": 120,
+          "kind": "RARE",
+          "npcId": 9218
+        },
+        {
+          "key": "MOTHER_SMOLDERWEB",
+          "name": {
+            "enUS": "Mother Smolderweb",
+            "deDE": "Mutter Glimmernetz"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "QUARTERMASTER_ZIGRIS",
+          "name": {
+            "enUS": "Quartermaster Zigris",
+            "deDE": "Rüstmeister Zigris"
+          },
+          "kind": "BOSS",
+          "order": 80,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "JED_RUNEWATCHER",
+          "name": {
+            "enUS": "Jed Runewatcher",
+            "deDE": "Jed Runenblick"
+          },
+          "order": 120,
+          "kind": "RARE",
+          "npcId": 10509
+        },
+        {
+          "key": "HALYCON",
+          "name": {
+            "enUS": "Halycon",
+            "deDE": "Halycon"
+          },
+          "kind": "BOSS",
+          "order": 90,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "LARGE_MITHRIL_BOUND_CHEST",
+          "name": {
+            "enUS": "Large Mithril Bound Chest"
+          },
+          "order": 120,
+          "kind": "CHEST"
         }
       ],
       "verified": false,
@@ -550,6 +1277,17 @@
           "order": 30,
           "npcId": null,
           "encounterId": null
+        },
+        {
+          "key": "ANTUSUL",
+          "name": {
+            "enUS": "Antu'sul",
+            "deDE": "Antu'sul"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
         }
       ],
       "verified": false,
@@ -576,6 +1314,17 @@
           "kind": "BOSS",
           "order": 10,
           "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "THE_QUESTIONER",
+          "name": {
+            "enUS": "The Questioner",
+            "deDE": "Der Verhörer"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 256236,
           "encounterId": null
         }
       ],
@@ -619,7 +1368,40 @@
       "note": {
         "enUS": "New WoW Forever dungeon – bosses to research."
       },
-      "bosses": [],
+      "bosses": [
+        {
+          "key": "IMPAAN_THE_IMPRISONER",
+          "name": {
+            "enUS": "Impaan the Imprisoner",
+            "deDE": "Impaan der Kerkermeister"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": 247206,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Blackmaw Grove"
+            ]
+          }
+        },
+        {
+          "key": "BONESNOUT_THE_UNBROKEN",
+          "name": {
+            "enUS": "Bonesnout the Unbroken",
+            "deDE": "Knochenschnauze der Ungebrochene"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 247198,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Bonesnout's Thicket"
+            ]
+          }
+        }
+      ],
       "verified": false,
       "refs": []
     },
@@ -634,7 +1416,120 @@
       "note": {
         "enUS": "New WoW Forever dungeon – bosses to research."
       },
-      "bosses": [],
+      "bosses": [
+        {
+          "key": "TITANOSAUR",
+          "name": {
+            "enUS": "Titanosaur"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": 253201,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Path of the Shaper"
+            ]
+          }
+        },
+        {
+          "key": "THUNDERHOOF",
+          "name": {
+            "enUS": "Thunderhoof"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": 261812,
+          "encounterId": null
+        },
+        {
+          "key": "DIREHORN_MATRIARCH",
+          "name": {
+            "enUS": "Direhorn Matriarch"
+          },
+          "kind": "BOSS",
+          "order": 90,
+          "npcId": 262127,
+          "encounterId": null
+        },
+        {
+          "key": "NANAYA",
+          "name": {
+            "enUS": "Nanaya"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": 261809,
+          "encounterId": null
+        },
+        {
+          "key": "SNOWTALON",
+          "name": {
+            "enUS": "Snowtalon"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": 262297,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Path of the Shaper"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        },
+        {
+          "key": "VITRIX",
+          "name": {
+            "enUS": "Vitrix"
+          },
+          "kind": "BOSS",
+          "order": 70,
+          "npcId": 272561,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Regrowth Vestibule"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        },
+        {
+          "key": "CINDER",
+          "name": {
+            "enUS": "Cinder"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": 261974,
+          "encounterId": null,
+          "subzones": {
+            "enUS": [
+              "Path of the Shaper"
+            ]
+          },
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        },
+        {
+          "key": "BOLT",
+          "name": {
+            "enUS": "Bolt"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": 262081,
+          "encounterId": null,
+          "note": {
+            "enUS": "Summoned through the matching Titan Control Panel with 15 power crystals; non-linear order."
+          }
+        }
+      ],
       "verified": false,
       "refs": []
     },
@@ -704,6 +1599,62 @@
       ],
       "verified": false,
       "refs": []
+    },
+    {
+      "key": "MARAUDON",
+      "type": "DUNGEON",
+      "size": 5,
+      "name": {
+        "enUS": "Maraudon",
+        "deDE": "Maraudon"
+      },
+      "instanceId": 349,
+      "bosses": [
+        {
+          "key": "PRINCESS_THERADRAS",
+          "name": {
+            "enUS": "Princess Theradras",
+            "deDE": "Prinzessin Theradras"
+          },
+          "kind": "BOSS",
+          "order": 80,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "LORD_VYLETONGUE",
+          "name": {
+            "enUS": "Lord Vyletongue",
+            "deDE": "Lord Schlangenzunge"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "refs": [
+        "https://www.wowhead.com/forever/guide/dungeons-overview-locations-details",
+        "https://foreverdb.net/dungeons",
+        "https://foreverdb.net/de/dungeons",
+        "https://foreverdb.net/dungeon/349-maraudon"
+      ],
+      "minLevel": 45,
+      "maxLevel": 57,
+      "zone": {
+        "enUS": "Desolace",
+        "deDE": "Desolace"
+      },
+      "entrance": {
+        "uiMapId": null,
+        "x": 0.295,
+        "y": 0.578,
+        "zone": {
+          "enUS": "Desolace",
+          "deDE": "Desolace"
+        }
+      },
+      "verified": false
     }
   ]
 }

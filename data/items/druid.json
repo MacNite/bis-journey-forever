@@ -1,0 +1,6755 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "id": 7067,
+      "name": {
+        "enUS": "Elemental Earth",
+        "deDE": "Elementarerde"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=7067/elementarerde",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7067",
+        "https://foreverdb.net/de/item/7067-elemental-earth"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 25,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 8300,
+      "name": {
+        "enUS": "Traveler's Leggings",
+        "deDE": "Gamaschen des Reisenden"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=8300/travelers-leggings",
+        "https://www.wowhead.com/forever/de/item=8300/gamaschen-des-reisenden",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8300",
+        "https://foreverdb.net/item/8300-travelers-leggings"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "LARGE_MITHRIL_BOUND_CHEST",
+          "dropChance": 0.66
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "DARK_COFFER",
+          "dropChance": 0.81
+        },
+        {
+          "type": "other",
+          "text": {
+            "enUS": "Found in Large Solid Chest."
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 0.02
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Firebrand Darkweaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Firebrand Pyromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Smolderthorn Berserker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Veteran"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Raider"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Evoker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Worg"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spire Scorpid"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Warmonger"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Bloodaxe Summoner"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "PYROGUARD_EMBERSEER",
+          "dropChance": 0.03
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Dreadweaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Summoner"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Veteran"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Flamescale"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spire Scarab"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rookery Guardian"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Solakar Flamewreath"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Incarcerator"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Elite"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Assassin"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Iron Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragon Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Fire Tongue"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spire Spider"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Ravaged Cadaver"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Skeletal Berserker"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Black Guard Sentry"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Shadowcaster"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Plague Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Ghoul Ravener"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Fleshflayer Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Rockwing Screecher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Eye of Naxxramas"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crypt Crawler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crypt Beast"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Bile Spewer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Venom Belcher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Guardsman"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Conjuror"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Initiate"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Defender"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Sorcerer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Gallant"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Battle Mage"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Inquisitor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "VECTUS",
+          "dropChance": 0.03
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 0.65
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Whelp"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Shrieking Banshee"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Wailing Banshee"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Adept"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Occultist"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necrolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Splintered Skeleton"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Unstable Corpse"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Reanimated Corpse"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Aberration"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Warrior"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Protector"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Construct"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Bonewarder"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Diseased Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Spectral Tutor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Spectral Teacher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LADY_ILLUCIA_BAROV",
+          "dropChance": 0.04
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LORD_ALEXEI_BAROV",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "INSTRUCTOR_MALICIA",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 0.04
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Plagued Hatchling"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Dragon Handler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Elite Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Goraluk Anvilcrack"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LOREKEEPER_POLKELT",
+          "dropChance": 0.07
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Monk"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Handler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "dropChance": 0.06
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Necrofiend"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Guardian"
+          }
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 10418,
+      "name": {
+        "enUS": "Glimmering Mithril Insignia",
+        "deDE": "Gleißende Mithrilinsignien"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=10418/glimmering-mithril-insignia",
+        "https://www.wowhead.com/forever/de/item=10418/glei-ende-mithrilinsignien",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10418",
+        "https://foreverdb.net/de/item/10418-glimmering-mithril-insignia"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 50,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "DID_YOU_LOSE_THIS",
+          "choice": false
+        },
+        {
+          "type": "vendor",
+          "npc": "RIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 4.4401
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 11291,
+      "name": {
+        "enUS": "Star Wood",
+        "deDE": "Sternenholz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=11291/sternenholz",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11291",
+        "https://foreverdb.net/de/item/11291-star-wood"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 30,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 11821,
+      "name": {
+        "enUS": "Warstrife Leggings",
+        "deDE": "[Warstrife Leggings]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11821/warstrife-leggings",
+        "https://www.wowhead.com/forever/de/item=11821/warstrife-leggings",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11821",
+        "https://foreverdb.net/item/11821-warstrife-leggings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "GENERAL_ANGERFORGE",
+          "dropChance": 15.7
+        }
+      ]
+    },
+    {
+      "id": 11823,
+      "name": {
+        "enUS": "Luminary Kilt",
+        "deDE": "[Luminary Kilt]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11823/luminary-kilt",
+        "https://www.wowhead.com/forever/de/item=11823/luminary-kilt",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11823",
+        "https://foreverdb.net/item/11823-luminary-kilt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "dropChance": 21.69
+        }
+      ]
+    },
+    {
+      "id": 11841,
+      "name": {
+        "enUS": "Senior Designer's Pantaloons",
+        "deDE": "[Senior Designer's Pantaloons]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=11841/senior-designers-pantaloons",
+        "https://www.wowhead.com/forever/de/item=11841/senior-designers-pantaloons",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11841",
+        "https://foreverdb.net/item/11841-senior-designers-pantaloons"
+      ],
+      "quality": "RARE",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "FINEOUS_DARKVIRE",
+          "dropChance": 21.05
+        }
+      ]
+    },
+    {
+      "id": 12544,
+      "name": {
+        "enUS": "Thrall's Resolve",
+        "deDE": "[Thrall's Resolve]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=12544/thralls-resolve",
+        "https://www.wowhead.com/forever/de/item=12544/thralls-resolve",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12544",
+        "https://foreverdb.net/item/12544-thralls-resolve"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 48,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "THE_PRINCESS_SAVED",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 13252,
+      "name": {
+        "enUS": "Cloudrunner Girdle",
+        "deDE": "[Cloudrunner Girdle]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13252/cloudrunner-girdle",
+        "https://www.wowhead.com/forever/de/item=13252/cloudrunner-girdle",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13252",
+        "https://foreverdb.net/item/13252-cloudrunner-girdle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "QUARTERMASTER_ZIGRIS",
+          "dropChance": 9.79
+        }
+      ]
+    },
+    {
+      "id": 13358,
+      "name": {
+        "enUS": "Wyrmtongue Shoulders",
+        "deDE": "[Wyrmtongue Shoulders]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13358/wyrmtongue-shoulders",
+        "https://www.wowhead.com/forever/de/item=13358/wyrmtongue-shoulders",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13358",
+        "https://foreverdb.net/item/13358-wyrmtongue-shoulders"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Grand Crusader Dathrohan"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BALNAZZAR"
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BALNAZZAR",
+          "dropChance": 100.0
+        }
+      ]
+    },
+    {
+      "id": 13378,
+      "name": {
+        "enUS": "Songbird Blouse",
+        "deDE": "[Songbird Blouse]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=13378/songbird-blouse",
+        "https://www.wowhead.com/forever/de/item=13378/songbird-blouse",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13378",
+        "https://foreverdb.net/item/13378-songbird-blouse"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "HEARTHSINGER_FORRESTEN",
+          "dropChance": 18.48
+        }
+      ]
+    },
+    {
+      "id": 14047,
+      "name": {
+        "enUS": "Runecloth",
+        "deDE": "Runenstoff"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=14047/runenstoff",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14047",
+        "https://foreverdb.net/de/item/14047-runecloth"
+      ],
+      "quality": "COMMON",
+      "itemLevel": 50,
+      "armorType": "NONE",
+      "bind": "NONE",
+      "unique": false,
+      "side": "BOTH",
+      "isReagent": true
+    },
+    {
+      "id": 14539,
+      "name": {
+        "enUS": "Bone Ring Helm",
+        "deDE": "[Bone Ring Helm]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14539/bone-ring-helm",
+        "https://www.wowhead.com/forever/de/item=14539/bone-ring-helm",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14539",
+        "https://foreverdb.net/item/14539-bone-ring-helm"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "RATTLEGORE",
+          "dropChance": 12.5
+        }
+      ]
+    },
+    {
+      "id": 14641,
+      "name": {
+        "enUS": "Cadaverous Walkers",
+        "deDE": "[Cadaverous Walkers]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=14641/cadaverous-walkers",
+        "https://www.wowhead.com/forever/de/item=14641/cadaverous-walkers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14641",
+        "https://foreverdb.net/item/14641-cadaverous-walkers"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LADY_ILLUCIA_BAROV",
+          "dropChance": 0.71
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LORD_ALEXEI_BAROV",
+          "dropChance": 2.76
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "INSTRUCTOR_MALICIA",
+          "dropChance": 0.74
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "THE_RAVENIAN",
+          "dropChance": 0.68
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "LOREKEEPER_POLKELT",
+          "dropChance": 0.24
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "dropChance": 2.4
+        }
+      ]
+    },
+    {
+      "id": 15059,
+      "name": {
+        "enUS": "Living Breastplate",
+        "deDE": "Lebendige Brustplatte"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=15059/living-breastplate",
+        "https://www.wowhead.com/forever/de/item=15059/lebendige-brustplatte",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15059",
+        "https://foreverdb.net/de/item/15059-living-breastplate"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 290,
+          "recipe": {
+            "spellId": 19095,
+            "name": {
+              "enUS": "Pattern: Living Breastplate",
+              "deDE": "Muster: Lebendige Brustplatte"
+            },
+            "itemId": 15771
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 16,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 12803,
+              "count": 8,
+              "name": {
+                "enUS": "Living Essence",
+                "deDE": "Essenz des Lebens"
+              }
+            },
+            {
+              "item": 14342,
+              "count": 2,
+              "name": {
+                "enUS": "Mooncloth",
+                "deDE": "Mondstoff"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 1,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15060,
+      "name": {
+        "enUS": "Living Leggings",
+        "deDE": "Lebendige Gamaschen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=15060/living-leggings",
+        "https://www.wowhead.com/forever/de/item=15060/lebendige-gamaschen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15060",
+        "https://foreverdb.net/de/item/15060-living-leggings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 260,
+          "recipe": {
+            "spellId": 19078,
+            "name": {
+              "enUS": "Pattern: Living Leggings",
+              "deDE": "Muster: Lebendige Gamaschen"
+            },
+            "itemId": 15752
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 16,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 12803,
+              "count": 6,
+              "name": {
+                "enUS": "Living Essence",
+                "deDE": "Essenz des Lebens"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 1,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15064,
+      "name": {
+        "enUS": "Warbear Harness",
+        "deDE": "Kriegsbärenharnisch"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=15064/warbear-harness",
+        "https://www.wowhead.com/forever/de/item=15064/kriegsb-renharnisch",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15064",
+        "https://foreverdb.net/de/item/15064-warbear-harness"
+      ],
+      "quality": "RARE",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 250,
+          "recipe": {
+            "spellId": 19068,
+            "name": {
+              "enUS": "Pattern: Warbear Harness",
+              "deDE": "Muster: Kriegsbärenharnisch"
+            },
+            "itemId": 15742
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 28,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 15419,
+              "count": 12,
+              "name": {
+                "enUS": "Warbear Leather",
+                "deDE": "Kriegsbärenleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15092,
+      "name": {
+        "enUS": "Runic Leather Bracers",
+        "deDE": "Runenverzierte Lederarmschienen"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=15092/runic-leather-bracers",
+        "https://www.wowhead.com/forever/de/item=15092/runenverzierte-lederarmschienen",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15092",
+        "https://foreverdb.net/de/item/15092-runic-leather-bracers"
+      ],
+      "quality": "UNCOMMON",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 250,
+          "recipe": {
+            "spellId": 19065,
+            "name": {
+              "enUS": "Pattern: Runic Leather Bracers",
+              "deDE": "Muster: Runenverzierte Lederarmschienen"
+            },
+            "itemId": 15739
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 6,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 7971,
+              "count": 1,
+              "name": {
+                "enUS": "Black Pearl",
+                "deDE": "Schwarze Perle"
+              }
+            },
+            {
+              "item": 14047,
+              "count": 6,
+              "name": {
+                "enUS": "Runecloth",
+                "deDE": "Runenstoff"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 1,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 15855,
+      "name": {
+        "enUS": "Ring of Protection",
+        "deDE": "Ring des Schutzes"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=15855/ring-of-protection",
+        "https://www.wowhead.com/forever/de/item=15855/ring-des-schutzes",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15855",
+        "https://foreverdb.net/de/item/15855-ring-of-protection"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "HIDDEN_TREASURES",
+          "choice": false
+        }
+      ]
+    },
+    {
+      "id": 16712,
+      "name": {
+        "enUS": "Shadowcraft Gloves",
+        "deDE": "Handschuhe der Schattenkunst"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16712/shadowcraft-gloves",
+        "https://www.wowhead.com/forever/de/item=16712/handschuhe-der-schattenkunst",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16712",
+        "https://foreverdb.net/item/16712-shadowcraft-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "SHADOW_HUNTER_VOSHGAJIN",
+          "dropChance": 16.56
+        }
+      ]
+    },
+    {
+      "id": 16717,
+      "name": {
+        "enUS": "Wildheart Gloves",
+        "deDE": "Handschuhe des Wildherzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16717/wildheart-gloves",
+        "https://www.wowhead.com/forever/de/item=16717/handschuhe-des-wildherzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16717",
+        "https://foreverdb.net/item/16717-wildheart-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "THE_UNFORGIVEN",
+          "dropChance": 18.26
+        }
+      ]
+    },
+    {
+      "id": 16718,
+      "name": {
+        "enUS": "Wildheart Spaulders",
+        "deDE": "Schiftung des Wildherzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=16718/wildheart-spaulders",
+        "https://www.wowhead.com/forever/de/item=16718/schiftung-des-wildherzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16718",
+        "https://foreverdb.net/item/16718-wildheart-spaulders"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "GIZRUL_THE_SLAVENER",
+          "dropChance": 18.11
+        }
+      ]
+    },
+    {
+      "id": 18315,
+      "name": {
+        "enUS": "Ring of Demonic Potency",
+        "deDE": "[Ring of Demonic Potency]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18315/ring-of-demonic-potency",
+        "https://www.wowhead.com/forever/de/item=18315/ring-of-demonic-potency",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18315",
+        "https://foreverdb.net/item/18315-ring-of-demonic-potency"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 17.54
+        }
+      ]
+    },
+    {
+      "id": 18377,
+      "name": {
+        "enUS": "Quickdraw Gloves",
+        "deDE": "[Quickdraw Gloves]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18377/quickdraw-gloves",
+        "https://www.wowhead.com/forever/de/item=18377/quickdraw-gloves",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18377",
+        "https://foreverdb.net/item/18377-quickdraw-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "IMMOLTHAR",
+          "dropChance": 15.76
+        }
+      ]
+    },
+    {
+      "id": 18413,
+      "name": {
+        "enUS": "Cloak of Warding",
+        "deDE": "Schutzumhang der Verteidigung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18413/cloak-of-warding",
+        "https://www.wowhead.com/forever/de/item=18413/schutzumhang-der-verteidigung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18413",
+        "https://foreverdb.net/de/item/18413-cloak-of-warding"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_CLOAK",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 280,
+          "recipe": {
+            "spellId": 22870,
+            "name": {
+              "enUS": "Pattern: Cloak of Warding",
+              "deDE": "Muster: Schutzumhang der Verteidigung"
+            },
+            "itemId": 18418,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 12,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 12809,
+              "count": 4,
+              "name": {
+                "enUS": "Guardian Stone",
+                "deDE": "Wächterstein"
+              }
+            },
+            {
+              "item": 12360,
+              "count": 1,
+              "name": {
+                "enUS": "Arcanite Bar",
+                "deDE": "Arkanitbarren"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18420,
+      "name": {
+        "enUS": "Bonecrusher",
+        "deDE": "[Bonecrusher]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18420/bonecrusher",
+        "https://www.wowhead.com/forever/de/item=18420/bonecrusher",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18420",
+        "https://foreverdb.net/item/18420-bonecrusher"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "THE_TREASURE_OF_THE_SHENDRALAR",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "THE_TREASURE_OF_THE_SHENDRALAR_BOTH",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 18504,
+      "name": {
+        "enUS": "Girdle of Insight",
+        "deDE": "Gurt der Einsicht"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18504/girdle-of-insight",
+        "https://www.wowhead.com/forever/de/item=18504/gurt-der-einsicht",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18504",
+        "https://foreverdb.net/de/item/18504-girdle-of-insight"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 290,
+          "recipe": {
+            "spellId": 22921,
+            "name": {
+              "enUS": "Pattern: Girdle of Insight",
+              "deDE": "Muster: Gurt der Einsicht"
+            },
+            "itemId": 18514,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 12,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 12804,
+              "count": 12,
+              "name": {
+                "enUS": "Powerful Mojo",
+                "deDE": "Mächtiges Mojo"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 4,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 18531,
+      "name": {
+        "enUS": "Unyielding Maul",
+        "deDE": "[Unyielding Maul]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18531/unyielding-maul",
+        "https://www.wowhead.com/forever/de/item=18531/unyielding-maul",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18531",
+        "https://foreverdb.net/item/18531-unyielding-maul"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "GORDOK_TRIBUTE",
+          "dropChance": 11.74
+        }
+      ]
+    },
+    {
+      "id": 18700,
+      "name": {
+        "enUS": "Malefic Bracers",
+        "deDE": "[Malefic Bracers]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18700/malefic-bracers",
+        "https://www.wowhead.com/forever/de/item=18700/malefic-bracers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18700",
+        "https://foreverdb.net/item/18700-malefic-bracers"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "OLD_TREASURE_CHEST",
+          "dropChance": 0.1
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Adept"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Occultist"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necrolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necromancer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Splintered Skeleton"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Construct"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Risen Bonewarder"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Diseased Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Spectral Teacher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Handler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Necrofiend"
+          }
+        }
+      ]
+    },
+    {
+      "id": 18716,
+      "name": {
+        "enUS": "Ash Covered Boots",
+        "deDE": "[Ash Covered Boots]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18716/ash-covered-boots",
+        "https://www.wowhead.com/forever/de/item=18716/ash-covered-boots",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18716",
+        "https://foreverdb.net/item/18716-ash-covered-boots"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "ARCHIVIST_GALFORD",
+          "dropChance": 16.81
+        }
+      ]
+    },
+    {
+      "id": 18726,
+      "name": {
+        "enUS": "Magistrate's Cuffs",
+        "deDE": "[Magistrate's Cuffs]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=18726/magistrates-cuffs",
+        "https://www.wowhead.com/forever/de/item=18726/magistrates-cuffs",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18726",
+        "https://foreverdb.net/item/18726-magistrates-cuffs"
+      ],
+      "quality": "RARE",
+      "itemLevel": 59,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "MAGISTRATE_BARTHILAS",
+          "dropChance": 14.06
+        }
+      ]
+    },
+    {
+      "id": 19052,
+      "name": {
+        "enUS": "Dawn Treaders",
+        "deDE": "Stiefel der Dämmerung"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=19052/dawn-treaders",
+        "https://www.wowhead.com/forever/de/item=19052/stiefel-der-d-mmerung",
+        "https://nether.wowhead.com/forever/de/tooltip/item/19052",
+        "https://foreverdb.net/de/item/19052-dawn-treaders"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 265,
+          "recipe": {
+            "spellId": 23705,
+            "name": {
+              "enUS": "Pattern: Dawn Treaders",
+              "deDE": "Muster: Stiefel der Dämmerung"
+            },
+            "itemId": 19328,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 30,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 12809,
+              "count": 2,
+              "name": {
+                "enUS": "Guardian Stone",
+                "deDE": "Wächterstein"
+              }
+            },
+            {
+              "item": 7080,
+              "count": 4,
+              "name": {
+                "enUS": "Essence of Water",
+                "deDE": "Essenz des Wassers"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 2,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19288,
+      "name": {
+        "enUS": "Darkmoon Card: Blue Dragon",
+        "deDE": "Dunkelmond-Karte: Blauer Drache"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=19288/darkmoon-card-blue-dragon",
+        "https://www.wowhead.com/forever/de/item=19288/dunkelmond-karte-blauer-drache",
+        "https://nether.wowhead.com/forever/de/tooltip/item/19288",
+        "https://foreverdb.net/de/item/19288-darkmoon-card-blue-dragon"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_TRINKET",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": true,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "DARKMOON_BEAST_DECK",
+          "choice": false
+        }
+      ]
+    },
+    {
+      "id": 22397,
+      "name": {
+        "enUS": "Idol of Ferocity",
+        "deDE": "[Idol of Ferocity]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22397/idol-of-ferocity",
+        "https://www.wowhead.com/forever/de/item=22397/idol-of-ferocity",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22397",
+        "https://foreverdb.net/item/22397-idol-of-ferocity"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 52,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_DEPTHS",
+          "boss": "LORD_ROCCOR",
+          "dropChance": 21.96
+        }
+      ]
+    },
+    {
+      "id": 22398,
+      "name": {
+        "enUS": "Idol of Rejuvenation",
+        "deDE": "[Idol of Rejuvenation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=22398/idol-of-rejuvenation",
+        "https://www.wowhead.com/forever/de/item=22398/idol-of-rejuvenation",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22398",
+        "https://foreverdb.net/item/22398-idol-of-rejuvenation"
+      ],
+      "quality": "RARE",
+      "itemLevel": 62,
+      "requiredLevel": 57,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": "MOR_GRAYHOOF",
+          "dropChance": 20.51
+        }
+      ]
+    },
+    {
+      "id": 23197,
+      "name": {
+        "enUS": "Idol of the Moon",
+        "deDE": "Götze des Mondes"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=23197/idol-of-the-moon",
+        "https://www.wowhead.com/forever/de/item=23197/g-tze-des-mondes",
+        "https://nether.wowhead.com/forever/de/tooltip/item/23197",
+        "https://foreverdb.net/de/item/23197-idol-of-the-moon"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "OLD_TREASURE_CHEST",
+          "dropChance": 0.1
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Spirestone Battle Mage"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Smolderthorn Witch Doctor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Summoner"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Veteran"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Incarcerator"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Elite"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Assassin"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Iron Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Rage Talon Dragon Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Shadowcaster"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Thuzadin Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Plague Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Fleshflayer Ghoul"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Rockwing Gargoyle"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Rockwing Screecher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Bile Spewer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Venom Belcher"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Initiate"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Priest"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Gallant"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": null,
+          "note": {
+            "enUS": "Crimson Inquisitor"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Dragonspawn"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Adept"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Acolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Occultist"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Necrolyte"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Reanimated Corpse"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 0.04
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Blackhand Dragon Handler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Chromatic Elite Guard"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "BLACKROCK_SPIRE",
+          "boss": null,
+          "note": {
+            "enUS": "Goraluk Anvilcrack"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": null,
+          "note": {
+            "enUS": "Scholomance Handler"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "SCHOLOMANCE",
+          "boss": "RATTLEGORE",
+          "dropChance": 0.01
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": null,
+          "note": {
+            "enUS": "Gordok Mastiff"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": null,
+          "note": {
+            "enUS": "Carrion Swarmer"
+          }
+        },
+        {
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": null,
+          "note": {
+            "enUS": "Death Lash"
+          }
+        },
+        {
+          "type": "world",
+          "auctionHouse": true
+        }
+      ]
+    },
+    {
+      "id": 23198,
+      "name": {
+        "enUS": "Idol of Brutality",
+        "deDE": "[Idol of Brutality]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=23198/idol-of-brutality",
+        "https://www.wowhead.com/forever/de/item=23198/idol-of-brutality",
+        "https://nether.wowhead.com/forever/de/tooltip/item/23198",
+        "https://foreverdb.net/item/23198-idol-of-brutality"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "MAGISTRATE_BARTHILAS",
+          "dropChance": 14.34
+        }
+      ]
+    },
+    {
+      "id": 220606,
+      "name": {
+        "enUS": "Idol of the Dream",
+        "deDE": "Götze des Traums"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=220606/idol-of-the-dream",
+        "https://www.wowhead.com/forever/de/item=220606/g-tze-des-traums",
+        "https://nether.wowhead.com/forever/de/tooltip/item/220606",
+        "https://foreverdb.net/de/item/220606-idol-of-the-dream"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "ENCHANTING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1249128,
+            "name": {
+              "enUS": "Formula: Idol of the Dream",
+              "deDE": "Formel: Götze des Traums"
+            },
+            "itemId": 249529,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14344,
+              "count": 2,
+              "name": {
+                "enUS": "Large Brilliant Shard",
+                "deDE": "Großer glänzender Splitter"
+              }
+            },
+            {
+              "item": 16203,
+              "count": 4,
+              "name": {
+                "enUS": "Greater Eternal Essence",
+                "deDE": "Große ewige Essenz"
+              }
+            },
+            {
+              "item": 16204,
+              "count": 6,
+              "name": {
+                "enUS": "Illusion Dust",
+                "deDE": "Illusionsstaub"
+              }
+            },
+            {
+              "item": 249431,
+              "count": 4,
+              "name": {
+                "enUS": "Viridian Dye",
+                "deDE": "Viridiangrüner Farbstoff"
+              }
+            },
+            {
+              "item": 249430,
+              "count": 2,
+              "name": {
+                "enUS": "Magenta Dye",
+                "deDE": "Magentafarbener Farbstoff"
+              }
+            },
+            {
+              "item": 249409,
+              "count": 2,
+              "name": {
+                "enUS": "Cerulean Dye",
+                "deDE": "Himmelblauer Farbstoff"
+              }
+            },
+            {
+              "item": 11291,
+              "count": 4,
+              "name": {
+                "enUS": "Star Wood",
+                "deDE": "Sternenholz"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226772,
+      "name": {
+        "enUS": "Feralheart Sash",
+        "deDE": "Schärpe des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226772/feralheart-sash",
+        "https://www.wowhead.com/forever/de/item=226772/sch-rpe-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226772",
+        "https://foreverdb.net/item/226772-feralheart-sash"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.3969
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 8.2188
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226773,
+      "name": {
+        "enUS": "Feralheart Cowl",
+        "deDE": "Gugel des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226773/feralheart-cowl",
+        "https://www.wowhead.com/forever/de/item=226773/gugel-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226773",
+        "https://foreverdb.net/item/226773-feralheart-cowl"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.9312
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.9312
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226774,
+      "name": {
+        "enUS": "Feralheart Galoshes",
+        "deDE": "Galoschen des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226774/feralheart-galoshes",
+        "https://www.wowhead.com/forever/de/item=226774/galoschen-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226774",
+        "https://foreverdb.net/item/226774-feralheart-galoshes"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.6182
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.9091
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226775,
+      "name": {
+        "enUS": "Feralheart Wraps",
+        "deDE": "Wickeltücher des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226775/feralheart-wraps",
+        "https://www.wowhead.com/forever/de/item=226775/wickelt-cher-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226775",
+        "https://foreverdb.net/item/226775-feralheart-wraps"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.4808
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.4808
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226776,
+      "name": {
+        "enUS": "Feralheart Vest",
+        "deDE": "Weste des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226776/feralheart-vest",
+        "https://www.wowhead.com/forever/de/item=226776/weste-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226776",
+        "https://foreverdb.net/item/226776-feralheart-vest"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 14.7003
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 14.7003
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226777,
+      "name": {
+        "enUS": "Feralheart Hands",
+        "deDE": "Hände des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226777/feralheart-hands",
+        "https://www.wowhead.com/forever/de/item=226777/h-nde-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226777",
+        "https://foreverdb.net/item/226777-feralheart-hands"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.9967
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.663
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226778,
+      "name": {
+        "enUS": "Feralheart Spaulders",
+        "deDE": "Schiftung des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226778/feralheart-spaulders",
+        "https://www.wowhead.com/forever/de/item=226778/schiftung-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226778",
+        "https://foreverdb.net/item/226778-feralheart-spaulders"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.2881
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.5423
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226779,
+      "name": {
+        "enUS": "Feralheart Kilt",
+        "deDE": "Kilt des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226779/feralheart-kilt",
+        "https://www.wowhead.com/forever/de/item=226779/kilt-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226779",
+        "https://foreverdb.net/item/226779-feralheart-kilt"
+      ],
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.8187
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 17.5763
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226780,
+      "name": {
+        "enUS": "Feralheart Cord",
+        "deDE": "Kordel des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226780/feralheart-cord",
+        "https://www.wowhead.com/forever/de/item=226780/kordel-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226780",
+        "https://foreverdb.net/item/226780-feralheart-cord"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.621
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 8.4678
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226781,
+      "name": {
+        "enUS": "Feralheart Sandals",
+        "deDE": "Sandalen des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226781/feralheart-sandals",
+        "https://www.wowhead.com/forever/de/item=226781/sandalen-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226781",
+        "https://foreverdb.net/item/226781-feralheart-sandals"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.9235
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 13.2483
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226782,
+      "name": {
+        "enUS": "Feralheart Bindings",
+        "deDE": "Bindungen des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226782/feralheart-bindings",
+        "https://www.wowhead.com/forever/de/item=226782/bindungen-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226782",
+        "https://foreverdb.net/item/226782-feralheart-bindings"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.6775
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.6775
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226783,
+      "name": {
+        "enUS": "Feralheart Embrace",
+        "deDE": "Umarmung des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226783/feralheart-embrace",
+        "https://www.wowhead.com/forever/de/item=226783/umarmung-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226783",
+        "https://foreverdb.net/item/226783-feralheart-embrace"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.0838
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.0838
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226784,
+      "name": {
+        "enUS": "Feralheart Gauntlets",
+        "deDE": "Stulpen des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226784/feralheart-gauntlets",
+        "https://www.wowhead.com/forever/de/item=226784/stulpen-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226784",
+        "https://foreverdb.net/item/226784-feralheart-gauntlets"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.1525
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.8362
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226785,
+      "name": {
+        "enUS": "Feralheart Mantle",
+        "deDE": "Mantel des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226785/feralheart-mantle",
+        "https://www.wowhead.com/forever/de/item=226785/mantel-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226785",
+        "https://foreverdb.net/item/226785-feralheart-mantle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.5804
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.8671
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226786,
+      "name": {
+        "enUS": "Feralheart Headdress",
+        "deDE": "Kopfputz des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226786/feralheart-headdress",
+        "https://www.wowhead.com/forever/de/item=226786/kopfputz-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226786",
+        "https://foreverdb.net/item/226786-feralheart-headdress"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.4665
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.4665
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226787,
+      "name": {
+        "enUS": "Feralheart Pants",
+        "deDE": "Hose des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226787/feralheart-pants",
+        "https://www.wowhead.com/forever/de/item=226787/hose-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226787",
+        "https://foreverdb.net/item/226787-feralheart-pants"
+      ],
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.1167
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 16.7963
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226788,
+      "name": {
+        "enUS": "Feralheart Bands",
+        "deDE": "Bänder des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226788/feralheart-bands",
+        "https://www.wowhead.com/forever/de/item=226788/b-nder-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226788",
+        "https://foreverdb.net/item/226788-feralheart-bands"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.2841
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.2841
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226789,
+      "name": {
+        "enUS": "Feralheart Girdle",
+        "deDE": "Gurt des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226789/feralheart-girdle",
+        "https://www.wowhead.com/forever/de/item=226789/gurt-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226789",
+        "https://foreverdb.net/item/226789-feralheart-girdle"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.3123
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 8.1248
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226790,
+      "name": {
+        "enUS": "Feralheart Epaulets",
+        "deDE": "Schulterklappen des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226790/feralheart-epaulets",
+        "https://www.wowhead.com/forever/de/item=226790/schulterklappen-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226790",
+        "https://foreverdb.net/item/226790-feralheart-epaulets"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.9514
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.1682
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226792,
+      "name": {
+        "enUS": "Feralheart Cap",
+        "deDE": "Kappe des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226792/feralheart-cap",
+        "https://www.wowhead.com/forever/de/item=226792/kappe-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226792",
+        "https://foreverdb.net/item/226792-feralheart-cap"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.8886
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 10.8886
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226793,
+      "name": {
+        "enUS": "Feralheart Fists",
+        "deDE": "Fäuste des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226793/feralheart-fists",
+        "https://www.wowhead.com/forever/de/item=226793/f-uste-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226793",
+        "https://foreverdb.net/item/226793-feralheart-fists"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 5.9069
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.5632
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226794,
+      "name": {
+        "enUS": "Feralheart Walkers",
+        "deDE": "Laufschuhe des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226794/feralheart-walkers",
+        "https://www.wowhead.com/forever/de/item=226794/laufschuhe-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226794",
+        "https://foreverdb.net/item/226794-feralheart-walkers"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.6158
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.9064
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226795,
+      "name": {
+        "enUS": "Feralheart Tunic",
+        "deDE": "Tunika des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226795/feralheart-tunic",
+        "https://www.wowhead.com/forever/de/item=226795/tunika-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226795",
+        "https://foreverdb.net/item/226795-feralheart-tunic"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 14.6435
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 14.6435
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226796,
+      "name": {
+        "enUS": "Feralheart Wristguards",
+        "deDE": "Handgelenksschützer des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226796/feralheart-wristguards",
+        "https://www.wowhead.com/forever/de/item=226796/handgelenkssch-tzer-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226796",
+        "https://foreverdb.net/item/226796-feralheart-wristguards"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "AN_EARNEST_PROPOSITION",
+          "choice": true
+        },
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.5082
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.5082
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226797,
+      "name": {
+        "enUS": "Feralheart Waistguard",
+        "deDE": "Taillenschutz des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226797/feralheart-waistguard",
+        "https://www.wowhead.com/forever/de/item=226797/taillenschutz-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226797",
+        "https://foreverdb.net/item/226797-feralheart-waistguard"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 7.5364
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 8.3738
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226798,
+      "name": {
+        "enUS": "Feralheart Pauldrons",
+        "deDE": "Schulterstücke des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226798/feralheart-pauldrons",
+        "https://www.wowhead.com/forever/de/item=226798/schulterst-cke-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226798",
+        "https://foreverdb.net/item/226798-feralheart-pauldrons"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.2858
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.5397
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 25.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226799,
+      "name": {
+        "enUS": "Feralheart Legguards",
+        "deDE": "Beinschützer des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226799/feralheart-legguards",
+        "https://www.wowhead.com/forever/de/item=226799/beinsch-tzer-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226799",
+        "https://foreverdb.net/item/226799-feralheart-legguards"
+      ],
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.817
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 17.5744
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226801,
+      "name": {
+        "enUS": "Feralheart Faceguard",
+        "deDE": "Gesichtsschutz des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226801/feralheart-faceguard",
+        "https://www.wowhead.com/forever/de/item=226801/gesichtsschutz-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226801",
+        "https://foreverdb.net/item/226801-feralheart-faceguard"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.2588
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 11.2588
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226802,
+      "name": {
+        "enUS": "Feralheart Grips",
+        "deDE": "Handschutz des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226802/feralheart-grips",
+        "https://www.wowhead.com/forever/de/item=226802/handschutz-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226802",
+        "https://foreverdb.net/item/226802-feralheart-grips"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.107
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 6.7856
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226803,
+      "name": {
+        "enUS": "Feralheart Treads",
+        "deDE": "Treter des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226803/feralheart-treads",
+        "https://www.wowhead.com/forever/de/item=226803/treter-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226803",
+        "https://foreverdb.net/item/226803-feralheart-treads"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 12.324
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 13.6932
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 50.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 226804,
+      "name": {
+        "enUS": "Feralheart Armor",
+        "deDE": "Rüstung des ungezähmten Herzens"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226804/feralheart-armor",
+        "https://www.wowhead.com/forever/de/item=226804/r-stung-des-ungez-hmten-herzens",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226804",
+        "https://foreverdb.net/item/226804-feralheart-armor"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "MOKVAR",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.5331
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "DELIANA",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 15.5331
+            }
+          ],
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "vendor",
+          "npc": "IRONFORGE_GUARD",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        },
+        {
+          "type": "vendor",
+          "npc": "KORKRON_ELITE",
+          "cost": [
+            {
+              "currency": "GOLD",
+              "amount": 100.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 252485,
+      "name": {
+        "enUS": "Warbear Helm",
+        "deDE": "Kriegsbärenhelm"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=252485/warbear-helm",
+        "https://www.wowhead.com/forever/de/item=252485/kriegsb-renhelm",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252485",
+        "https://foreverdb.net/de/item/252485-warbear-helm"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1255013,
+            "name": {
+              "enUS": "Pattern: Warbear Helm",
+              "deDE": "Muster: Kriegsbärenhelm"
+            },
+            "itemId": 252894
+          },
+          "reagents": [
+            {
+              "item": 8170,
+              "count": 20,
+              "name": {
+                "enUS": "Rugged Leather",
+                "deDE": "Unverwüstliches Leder"
+              }
+            },
+            {
+              "item": 15419,
+              "count": 20,
+              "name": {
+                "enUS": "Warbear Leather",
+                "deDE": "Kriegsbärenleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 4,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 249429,
+              "count": 10,
+              "name": {
+                "enUS": "Pristine Scale",
+                "deDE": "Makellose Schuppe"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 20,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 252549,
+      "name": {
+        "enUS": "Warden's Leather Gauntlets",
+        "deDE": "Lederstulpen des Aufsehers"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=252549/wardens-leather-gauntlets",
+        "https://www.wowhead.com/forever/de/item=252549/lederstulpen-des-aufsehers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252549",
+        "https://foreverdb.net/de/item/252549-wardens-leather-gauntlets"
+      ],
+      "quality": "RARE",
+      "itemLevel": 55,
+      "requiredLevel": 50,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 250,
+          "recipe": {
+            "spellId": 1255038,
+            "name": {
+              "enUS": "Pattern: Warden's Leather Gauntlets",
+              "deDE": "Muster: Lederstulpen des Aufsehers"
+            },
+            "itemId": 252869
+          },
+          "reagents": [
+            {
+              "item": 4304,
+              "count": 16,
+              "name": {
+                "enUS": "Thick Leather",
+                "deDE": "Dickes Leder"
+              }
+            },
+            {
+              "item": 8172,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Thick Hide",
+                "deDE": "Geschmeidiger dicker Balg"
+              }
+            },
+            {
+              "item": 7067,
+              "count": 2,
+              "name": {
+                "enUS": "Elemental Earth",
+                "deDE": "Elementarerde"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 270115,
+      "name": {
+        "enUS": "Leggings of Freedom and Sorrow",
+        "deDE": "[Leggings of Freedom and Sorrow]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=270115/leggings-of-freedom-and-sorrow",
+        "https://www.wowhead.com/forever/de/item=270115/leggings-of-freedom-and-sorrow",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270115",
+        "https://foreverdb.net/item/270115-leggings-of-freedom-and-sorrow"
+      ],
+      "quality": "RARE",
+      "itemLevel": 55,
+      "requiredLevel": 38,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "JAMMALAN_THE_PROPHET",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 270124,
+      "name": {
+        "enUS": "Warpwood Bracers",
+        "deDE": "[Warpwood Bracers]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=270124/warpwood-bracers",
+        "https://www.wowhead.com/forever/de/item=270124/warpwood-bracers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270124",
+        "https://foreverdb.net/item/270124-warpwood-bracers"
+      ],
+      "quality": "RARE",
+      "itemLevel": 57,
+      "requiredLevel": 54,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "LETHTENDRIS_WEB_ALLIANCE",
+          "choice": true
+        },
+        {
+          "type": "quest",
+          "quest": "LETHTENDRIS_WEB_HORDE",
+          "choice": true
+        }
+      ]
+    },
+    {
+      "id": 272396,
+      "name": {
+        "enUS": "Shifter's Belt",
+        "deDE": "Wandlergürtel"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272396/shifters-belt",
+        "https://www.wowhead.com/forever/de/item=272396/wandlerg-rtel",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272396",
+        "https://foreverdb.net/de/item/272396-shifters-belt"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 100
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 272427,
+      "name": {
+        "enUS": "Howling Idol",
+        "deDE": "Heulender Götze"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272427/howling-idol",
+        "https://www.wowhead.com/forever/de/item=272427/heulender-g-tze",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272427",
+        "https://foreverdb.net/de/item/272427-howling-idol"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 50
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 272429,
+      "name": {
+        "enUS": "Idol of Synthesis",
+        "deDE": "Götze der Synthese"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272429/idol-of-synthesis",
+        "https://www.wowhead.com/forever/de/item=272429/g-tze-der-synthese",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272429",
+        "https://foreverdb.net/de/item/272429-idol-of-synthesis"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 50
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 272430,
+      "name": {
+        "enUS": "Swarming Idol",
+        "deDE": "Schwärmender Götze"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=272430/swarming-idol",
+        "https://www.wowhead.com/forever/de/item=272430/schw-rmender-g-tze",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272430",
+        "https://foreverdb.net/de/item/272430-swarming-idol"
+      ],
+      "quality": "RARE",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "vendor",
+          "npc": "PIX_XIZZIX",
+          "cost": [
+            {
+              "currency": "REALS",
+              "amount": 50
+            }
+          ],
+          "requires": {
+            "level": 60
+          }
+        }
+      ]
+    },
+    {
+      "id": 273884,
+      "name": {
+        "enUS": "Grovekeeper Trousers",
+        "deDE": "Beinkleider des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273884/grovekeeper-trousers",
+        "https://www.wowhead.com/forever/de/item=273884/beinkleider-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273884",
+        "https://foreverdb.net/item/273884-grovekeeper-trousers"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292920,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Trousers",
+              "deDE": "Muster: Beinkleider des Hainhüters"
+            },
+            "itemId": 273952,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 4,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 24,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273885,
+      "name": {
+        "enUS": "Grovekeeper Grips",
+        "deDE": "Handschutz des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273885/grovekeeper-grips",
+        "https://www.wowhead.com/forever/de/item=273885/handschutz-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273885"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292921,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Grips",
+              "deDE": "Muster: Handschutz des Hainhüters"
+            },
+            "itemId": 273953,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273886,
+      "name": {
+        "enUS": "Grovekeeper Shoulderpads",
+        "deDE": "Schulterpolster des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273886/grovekeeper-shoulderpads",
+        "https://www.wowhead.com/forever/de/item=273886/schulterpolster-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273886",
+        "https://foreverdb.net/item/273886-grovekeeper-shoulderpads"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292923,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Shoulderpads",
+              "deDE": "Muster: Schulterpolster des Hainhüters"
+            },
+            "itemId": 273954,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273887,
+      "name": {
+        "enUS": "Grovekeeper Stompers",
+        "deDE": "Stampfer des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273887/grovekeeper-stompers",
+        "https://www.wowhead.com/forever/de/item=273887/stampfer-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273887",
+        "https://foreverdb.net/item/273887-grovekeeper-stompers"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292924,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Stompers",
+              "deDE": "Muster: Stampfer des Hainhüters"
+            },
+            "itemId": 273955,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273888,
+      "name": {
+        "enUS": "Grovekeeper Kilt",
+        "deDE": "Kilt des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273888/grovekeeper-kilt",
+        "https://www.wowhead.com/forever/de/item=273888/kilt-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273888",
+        "https://foreverdb.net/item/273888-grovekeeper-kilt"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292925,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Kilt",
+              "deDE": "Muster: Kilt des Hainhüters"
+            },
+            "itemId": 273956,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 4,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 24,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273889,
+      "name": {
+        "enUS": "Grovekeeper Mitts",
+        "deDE": "Fäustlinge des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273889/grovekeeper-mitts",
+        "https://www.wowhead.com/forever/de/item=273889/f-ustlinge-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273889",
+        "https://foreverdb.net/item/273889-grovekeeper-mitts"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292926,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Mitts",
+              "deDE": "Muster: Fäustlinge des Hainhüters"
+            },
+            "itemId": 273957,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273890,
+      "name": {
+        "enUS": "Grovekeeper Mantle",
+        "deDE": "Mantelung des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273890/grovekeeper-mantle",
+        "https://www.wowhead.com/forever/de/item=273890/mantelung-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273890",
+        "https://foreverdb.net/item/273890-grovekeeper-mantle"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292927,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Mantle",
+              "deDE": "Muster: Mantelung des Hainhüters"
+            },
+            "itemId": 273958,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273891,
+      "name": {
+        "enUS": "Grovekeeper Sandals",
+        "deDE": "Sandalen des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273891/grovekeeper-sandals",
+        "https://www.wowhead.com/forever/de/item=273891/sandalen-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273891",
+        "https://foreverdb.net/item/273891-grovekeeper-sandals"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292928,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Sandals",
+              "deDE": "Muster: Sandalen des Hainhüters"
+            },
+            "itemId": 273959,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273892,
+      "name": {
+        "enUS": "Grovekeeper Legguards",
+        "deDE": "Beinschützer des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273892/grovekeeper-legguards",
+        "https://www.wowhead.com/forever/de/item=273892/beinsch-tzer-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273892",
+        "https://foreverdb.net/item/273892-grovekeeper-legguards"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292929,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Legguards",
+              "deDE": "Muster: Beinschützer des Hainhüters"
+            },
+            "itemId": 273960,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 4,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 24,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273893,
+      "name": {
+        "enUS": "Grovekeeper Handguards",
+        "deDE": "Handschützer des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273893/grovekeeper-handguards",
+        "https://www.wowhead.com/forever/de/item=273893/handsch-tzer-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273893",
+        "https://foreverdb.net/item/273893-grovekeeper-handguards"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292930,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Handguards",
+              "deDE": "Muster: Handschützer des Hainhüters"
+            },
+            "itemId": 273961,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273894,
+      "name": {
+        "enUS": "Grovekeeper Pauldrons",
+        "deDE": "Schulterstücke des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273894/grovekeeper-pauldrons",
+        "https://www.wowhead.com/forever/de/item=273894/schulterst-cke-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273894",
+        "https://foreverdb.net/item/273894-grovekeeper-pauldrons"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292931,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Pauldrons",
+              "deDE": "Muster: Schulterstücke des Hainhüters"
+            },
+            "itemId": 273962,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273895,
+      "name": {
+        "enUS": "Grovekeeper Boots",
+        "deDE": "Stiefel des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273895/grovekeeper-boots",
+        "https://www.wowhead.com/forever/de/item=273895/stiefel-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273895",
+        "https://foreverdb.net/item/273895-grovekeeper-boots"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292932,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Boots",
+              "deDE": "Muster: Stiefel des Hainhüters"
+            },
+            "itemId": 273963,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273896,
+      "name": {
+        "enUS": "Grovekeeper Leggings",
+        "deDE": "Gamaschen des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273896/grovekeeper-leggings",
+        "https://www.wowhead.com/forever/de/item=273896/gamaschen-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273896",
+        "https://foreverdb.net/item/273896-grovekeeper-leggings"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292933,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Leggings",
+              "deDE": "Muster: Gamaschen des Hainhüters"
+            },
+            "itemId": 273964,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 5,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 4,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 24,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273897,
+      "name": {
+        "enUS": "Grovekeeper Gauntlets",
+        "deDE": "Stulpen des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273897/grovekeeper-gauntlets",
+        "https://www.wowhead.com/forever/de/item=273897/stulpen-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273897",
+        "https://foreverdb.net/item/273897-grovekeeper-gauntlets"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292934,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Gauntlets",
+              "deDE": "Muster: Stulpen des Hainhüters"
+            },
+            "itemId": 273965,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273898,
+      "name": {
+        "enUS": "Grovekeeper Spaulders",
+        "deDE": "Schiftung des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273898/grovekeeper-spaulders",
+        "https://www.wowhead.com/forever/de/item=273898/schiftung-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273898",
+        "https://foreverdb.net/item/273898-grovekeeper-spaulders"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292935,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Spaulders",
+              "deDE": "Muster: Schiftung des Hainhüters"
+            },
+            "itemId": 273966,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 273899,
+      "name": {
+        "enUS": "Grovekeeper Treads",
+        "deDE": "Treter des Hainhüters"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=273899/grovekeeper-treads",
+        "https://www.wowhead.com/forever/de/item=273899/treter-des-hainh-ters",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273899",
+        "https://foreverdb.net/item/273899-grovekeeper-treads"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": true,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "LEATHERWORKING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1292936,
+            "name": {
+              "enUS": "Pattern: Grovekeeper Treads",
+              "deDE": "Muster: Treter des Hainhüters"
+            },
+            "itemId": 273967,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 3,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 15407,
+              "count": 2,
+              "name": {
+                "enUS": "Cured Rugged Hide",
+                "deDE": "Geschmeidiger unverwüstlicher Balg"
+              }
+            },
+            {
+              "item": 248825,
+              "count": 18,
+              "name": {
+                "enUS": "Fel Leather",
+                "deDE": "Teufelsleder"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 8,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 274432,
+      "name": {
+        "enUS": "Stone Keeper Spire",
+        "deDE": "[Stone Keeper Spire]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=274432/stone-keeper-spire",
+        "https://www.wowhead.com/forever/de/item=274432/stone-keeper-spire",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274432",
+        "https://foreverdb.net/item/274432-stone-keeper-spire"
+      ],
+      "quality": "RARE",
+      "itemLevel": 49,
+      "requiredLevel": 44,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "other",
+          "text": {
+            "enUS": "Drops from Archaedas."
+          }
+        }
+      ]
+    },
+    {
+      "id": 275607,
+      "name": {
+        "enUS": "Swarmtender's Gloves",
+        "deDE": "Handschuhe des Schwarmpflegers"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=275607/swarmtenders-gloves",
+        "https://www.wowhead.com/forever/de/item=275607/handschuhe-des-schwarmpflegers",
+        "https://nether.wowhead.com/forever/de/tooltip/item/275607",
+        "https://foreverdb.net/de/item/275607-swarmtenders-gloves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 58,
+      "requiredLevel": 53,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "TAILORING",
+          "skill": 285,
+          "recipe": {
+            "spellId": 1297123,
+            "name": {
+              "enUS": "Pattern: Swarmtender's Gloves",
+              "deDE": "Muster: Handschuhe des Schwarmpflegers"
+            },
+            "itemId": 275583,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 14048,
+              "count": 4,
+              "name": {
+                "enUS": "Bolt of Runecloth",
+                "deDE": "Runenstoffballen"
+              }
+            },
+            {
+              "item": 14343,
+              "count": 1,
+              "name": {
+                "enUS": "Small Brilliant Shard",
+                "deDE": "Kleiner glänzender Splitter"
+              }
+            },
+            {
+              "item": 7080,
+              "count": 3,
+              "name": {
+                "enUS": "Essence of Water",
+                "deDE": "Essenz des Wassers"
+              }
+            },
+            {
+              "item": 14341,
+              "count": 6,
+              "name": {
+                "enUS": "Rune Thread",
+                "deDE": "Runenfaden"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 279250,
+      "name": {
+        "enUS": "Idol of Swiftness",
+        "deDE": "Götze der Schnelligkeit"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279250/idol-of-swiftness",
+        "https://www.wowhead.com/forever/de/item=279250/g-tze-der-schnelligkeit",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279250",
+        "https://foreverdb.net/de/item/279250-idol-of-swiftness"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "ENCHANTING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306524,
+            "name": {
+              "enUS": "Formula: Idol of Swiftness",
+              "deDE": "Formel: Götze der Schnelligkeit"
+            },
+            "itemId": 279299,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 1,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 20725,
+              "count": 1,
+              "name": {
+                "enUS": "Nexus Crystal",
+                "deDE": "Nexuskristall"
+              }
+            },
+            {
+              "item": 16203,
+              "count": 2,
+              "name": {
+                "enUS": "Greater Eternal Essence",
+                "deDE": "Große ewige Essenz"
+              }
+            },
+            {
+              "item": 16204,
+              "count": 12,
+              "name": {
+                "enUS": "Illusion Dust",
+                "deDE": "Illusionsstaub"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 279251,
+      "name": {
+        "enUS": "Idol of the Ursine Twins",
+        "deDE": "Götze der Bärenzwillinge"
+      },
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item=279251/idol-of-the-ursine-twins",
+        "https://www.wowhead.com/forever/de/item=279251/g-tze-der-b-renzwillinge",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279251",
+        "https://foreverdb.net/de/item/279251-idol-of-the-ursine-twins"
+      ],
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "equipLoc": "INVTYPE_RELIC",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "craft",
+          "profession": "ENCHANTING",
+          "skill": 300,
+          "recipe": {
+            "spellId": 1306525,
+            "name": {
+              "enUS": "Formula: Idol of the Ursine Twins",
+              "deDE": "Formel: Götze der Bärenzwillinge"
+            },
+            "itemId": 279300,
+            "bind": "BOP"
+          },
+          "reagents": [
+            {
+              "item": 274030,
+              "count": 1,
+              "name": {
+                "enUS": "Malleable Essence of Nature",
+                "deDE": "Formbare Essenz der Natur"
+              }
+            },
+            {
+              "item": 20725,
+              "count": 1,
+              "name": {
+                "enUS": "Nexus Crystal",
+                "deDE": "Nexuskristall"
+              }
+            },
+            {
+              "item": 16203,
+              "count": 2,
+              "name": {
+                "enUS": "Greater Eternal Essence",
+                "deDE": "Große ewige Essenz"
+              }
+            },
+            {
+              "item": 16204,
+              "count": 12,
+              "name": {
+                "enUS": "Illusion Dust",
+                "deDE": "Illusionsstaub"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 280018,
+      "name": {
+        "enUS": "Hammer of Thundering Hooves",
+        "deDE": "[Hammer of Thundering Hooves]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=280018/hammer-of-thundering-hooves",
+        "https://www.wowhead.com/forever/de/item=280018/hammer-of-thundering-hooves",
+        "https://nether.wowhead.com/forever/de/tooltip/item/280018",
+        "https://foreverdb.net/item/280018-hammer-of-thundering-hooves"
+      ],
+      "quality": "RARE",
+      "itemLevel": 63,
+      "requiredLevel": 58,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "SHAPERS_TERRACE",
+          "boss": "THUNDERHOOF",
+          "dropChance": 31.75
+        }
+      ]
+    },
+    {
+      "id": 280059,
+      "name": {
+        "enUS": "Tuskblade Halberd",
+        "deDE": "[Tuskblade Halberd]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=280059/tuskblade-halberd",
+        "https://www.wowhead.com/forever/de/item=280059/tuskblade-halberd",
+        "https://nether.wowhead.com/forever/de/tooltip/item/280059",
+        "https://foreverdb.net/item/280059-tuskblade-halberd"
+      ],
+      "quality": "RARE",
+      "itemLevel": 60,
+      "requiredLevel": 55,
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "armorType": "NONE",
+      "bind": "BOP",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "BLACKMAW_HOLD",
+          "boss": "BONESNOUT_THE_UNBROKEN",
+          "dropChance": 33.22
+        }
+      ]
+    },
+    {
+      "id": 284282,
+      "name": {
+        "enUS": "Queen Guard's Royal Seal",
+        "deDE": "Königliches Siegel der Königinnengarde"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=284282/k-nigliches-siegel-der-k-niginnengarde",
+        "https://nether.wowhead.com/forever/de/tooltip/item/284282",
+        "https://foreverdb.net/item/284282-queen-guards-royal-seal",
+        "https://foreverbis.net/druid/feral-cat/alliance/",
+        "https://foreverbis.net/druid/feral-cat/horde/"
+      ],
+      "quality": "RARE",
+      "itemLevel": 50,
+      "requiredLevel": 45,
+      "equipLoc": "INVTYPE_FINGER",
+      "armorType": "NONE",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "other",
+          "text": {
+            "enUS": "Varo'then's Ghost  (Azshara , open world)"
+          }
+        }
+      ]
+    },
+    {
+      "id": 287040,
+      "name": {
+        "enUS": "Dinosaur Hide Belt",
+        "deDE": "[Dinosaur Hide Belt]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/de/item=287040/dinosaur-hide-belt",
+        "https://nether.wowhead.com/forever/de/tooltip/item/287040",
+        "https://foreverdb.net/item/287040-dinosaur-hide-belt",
+        "https://foreverbis.net/druid/feral-bear/alliance/",
+        "https://foreverbis.net/druid/feral-bear/horde/",
+        "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot"
+      ],
+      "quality": "RARE",
+      "itemLevel": 61,
+      "requiredLevel": 56,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "unique": false,
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "other",
+          "text": {
+            "enUS": "Acquisition in WoW Forever is unconfirmed.",
+            "deDE": "Die Herkunft in WoW Forever ist unbestätigt."
+          }
+        }
+      ]
+    }
+  ]
+}

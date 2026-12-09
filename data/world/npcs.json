@@ -24,6 +24,452 @@
       },
       "verified": false,
       "refs": []
+    },
+    {
+      "key": "WARLORD_GORETOOTH",
+      "name": {
+        "enUS": "Warlord Goretooth"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
+        "https://www.wowhead.com/forever/npc=9077"
+      ],
+      "npcId": 9077,
+      "location": {
+        "zone": {
+          "enUS": "Badlands",
+          "deDE": "Ödland"
+        },
+        "uiMapId": null,
+        "x": 0.058,
+        "y": 0.476
+      },
+      "side": "HORDE"
+    },
+    {
+      "key": "THRALL",
+      "name": {
+        "enUS": "Thrall"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
+        "https://www.wowhead.com/forever/npc=4949"
+      ],
+      "npcId": 4949,
+      "location": {
+        "zone": {
+          "enUS": "Orgrimmar",
+          "deDE": "Orgrimmar"
+        },
+        "uiMapId": null,
+        "x": 0.32,
+        "y": 0.378
+      },
+      "side": "HORDE"
+    },
+    {
+      "key": "TAELAN_FORDRING",
+      "npcId": null,
+      "name": {
+        "enUS": "Taelan Fordring"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5944"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Western Plaguelands",
+          "deDE": "Westliche Pestländer"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "GRUNNDA_WOLFHEART",
+      "npcId": 13218,
+      "name": {
+        "enUS": "Grunnda Wolfheart",
+        "deDE": "Grunnda Wolfheart"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13218/grunnda-wolfheart"
+      ]
+    },
+    {
+      "key": "JEKYLL_FLANDRING",
+      "npcId": 13219,
+      "name": {
+        "enUS": "Jekyll Flandring",
+        "deDE": "Jekyll Flandring"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13219/jekyll-flandring"
+      ]
+    },
+    {
+      "key": "PRIMAL_TORNTUSK",
+      "npcId": 14736,
+      "name": {
+        "enUS": "Primal Torntusk",
+        "deDE": "Primal Torntusk"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14736/primal-torntusk"
+      ]
+    },
+    {
+      "key": "GAELDEN_HAMMERSMITH",
+      "npcId": 13216,
+      "name": {
+        "enUS": "Gaelden Hammersmith",
+        "deDE": "Gaelden Hammersmith"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13216/gaelden-hammersmith"
+      ]
+    },
+    {
+      "key": "THANTHALDIS_SNOWGLEAM",
+      "npcId": 13217,
+      "name": {
+        "enUS": "Thanthaldis Snowgleam",
+        "deDE": "Thanthaldis Snowgleam"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13217/thanthaldis-snowgleam"
+      ]
+    },
+    {
+      "key": "GELVAS_GRIMEGATE",
+      "npcId": 14828,
+      "name": {
+        "enUS": "Gelvas Grimegate",
+        "deDE": "Gelvas Grimegate"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14828/gelvas-grimegate"
+      ]
+    },
+    {
+      "key": "KELM_HARGUNTH",
+      "npcId": 14754,
+      "name": {
+        "enUS": "Kelm Hargunth",
+        "deDE": "Kelm Hargunth"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14754/kelm-hargunth"
+      ]
+    },
+    {
+      "key": "MOKVAR",
+      "npcId": 230317,
+      "name": {
+        "enUS": "Mokvar",
+        "deDE": "Mokvar"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=230317/mokvar"
+      ]
+    },
+    {
+      "key": "DELIANA",
+      "npcId": 230319,
+      "name": {
+        "enUS": "Deliana",
+        "deDE": "Deliana"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=230319/deliana"
+      ]
+    },
+    {
+      "key": "IRONFORGE_GUARD",
+      "npcId": 230565,
+      "name": {
+        "enUS": "Ironforge Guard",
+        "deDE": "[Ironforge Guard]"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=230565/ironforge-guard"
+      ]
+    },
+    {
+      "key": "KORKRON_ELITE",
+      "npcId": 230566,
+      "name": {
+        "enUS": "Kor'kron Elite",
+        "deDE": "[Kor'kron Elite]"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=230566/korkron-elite"
+      ]
+    },
+    {
+      "key": "ILLIYANA_MOONBLAZE",
+      "npcId": 14753,
+      "name": {
+        "enUS": "Illiyana Moonblaze",
+        "deDE": "Illiyana Moonblaze"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14753/illiyana-moonblaze"
+      ]
+    },
+    {
+      "key": "GATEKEEPER_RAGEROAR",
+      "name": {
+        "enUS": "Gatekeeper Rageroar"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+      ],
+      "npcId": null,
+      "location": {
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        },
+        "uiMapId": null,
+        "x": 0.424,
+        "y": 0.202
+      },
+      "side": "BOTH"
+    },
+    {
+      "key": "TIALA_WHITEMANE",
+      "npcId": null,
+      "name": {
+        "enUS": "Tiala Whitemane"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93848",
+        "https://www.wowhead.com/forever/quest=99670"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "BERDUN_CLIFFBREW",
+      "npcId": 240482,
+      "name": {
+        "enUS": "Berdun Cliffbrew"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=240482",
+        "https://www.wowhead.com/forever/quest=89015"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        }
+      },
+      "side": "ALLIANCE"
+    },
+    {
+      "key": "CAPTAIN_DIRGEHAMMER",
+      "npcId": 12777,
+      "name": {
+        "enUS": "Captain Dirgehammer",
+        "deDE": "Captain Dirgehammer"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=12777/captain-dirgehammer"
+      ]
+    },
+    {
+      "key": "BLAZIK_FIRECLAW",
+      "npcId": 30885,
+      "name": {
+        "enUS": "Blazik Fireclaw",
+        "deDE": "Blazik Feuerklaue"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=30885/blazik-fireclaw"
+      ]
+    },
+    {
+      "key": "LATRONICUS_MOONSPEAR",
+      "npcId": null,
+      "name": {
+        "enUS": "Latronicus Moonspear"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7488"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Feralas",
+          "deDE": "Feralas"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "TALO_THORNHOOF",
+      "npcId": null,
+      "name": {
+        "enUS": "Talo Thornhoof"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7489"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Feralas",
+          "deDE": "Feralas"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "KEEPER_MARANDIS",
+      "npcId": 13698,
+      "name": {
+        "enUS": "Keeper Marandis",
+        "deDE": "Bewahrer Marandis"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13698/keeper-marandis"
+      ]
+    },
+    {
+      "key": "SELENDRA",
+      "npcId": 13699,
+      "name": {
+        "enUS": "Selendra",
+        "deDE": "Selendra"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13699/selendra"
+      ]
+    },
+    {
+      "key": "LINKEN",
+      "npcId": 8737,
+      "name": {
+        "enUS": "Linken",
+        "deDE": "Linken"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8737/linken"
+      ]
+    },
+    {
+      "key": "FAYRAN_ELTHAS",
+      "npcId": null,
+      "name": {
+        "enUS": "Fayran Elthas"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93444"
+      ],
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        }
+      },
+      "note": {
+        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+      }
+    },
+    {
+      "key": "RIX_XIZZIX",
+      "npcId": 214954,
+      "name": {
+        "enUS": "Rix Xizzix",
+        "deDE": "Rix Xizzix"
+      },
+      "kind": "VENDOR",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=214954/rix-xizzix"
+      ]
     }
   ]
 }

@@ -12,17 +12,23 @@
     },
     {
       "key": "REALS",
-      "kind": "UNKNOWN",
-      "currencyId": null,
+      "kind": "CURRENCY",
+      "currencyId": 3469,
       "itemId": null,
       "name": {
-        "enUS": "Tarnished Undermine Real"
+        "enUS": "Tarnished Undermine Real",
+        "deDE": "Angelaufener Lorenhallreal"
       },
       "howToEarn": {
-        "enUS": "Drops in level-60 endgame dungeons; spent at Pix Xizzix in Booty Bay.",
-        "deDE": "Droppt in Endgame-Dungeons; Händler Pix Xizzix in Beutebucht."
+        "enUS": "Dungeon bosses in level-52+ endgame content, generally once per eligible boss per day; amounts vary by boss. Currency cap 165. Spend at Pix Xizzix in Booty Bay. Check weekly satchel rewards separately.",
+        "deDE": "Bosse in Endgame-Dungeons ab Stufe 52; in der Regel einmal pro berechtigtem Boss pro Tag. Menge je Boss unterschiedlich. Obergrenze 165. Händler Pix Xizzix in Beutebucht."
       },
-      "verified": false
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/currency=3469/tarnished-undermine-real",
+        "https://www.wowhead.com/forever/de/currency=3469/angelaufener-lorenhallreal",
+        "https://www.wowhead.com/forever/guide/currency/tarnished-undermine-real-overview"
+      ]
     }
   ]
 }

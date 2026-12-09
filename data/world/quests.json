@@ -3,7 +3,7 @@
   "quests": [
     {
       "key": "IN_DREAMS",
-      "questId": null,
+      "questId": 5944,
       "name": {
         "enUS": "In Dreams",
         "deDE": "In Träumen"
@@ -14,10 +14,15 @@
       },
       "groupSize": 5,
       "note": {
-        "enUS": "Rewards Fordring's Seal (ring) according to planning notes.",
-        "deDE": "Belohnung laut Planung: Fordrings Siegel (Ring)."
+        "enUS": "Elite escort; group size is a planning recommendation, not a requirement."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5944"
+      ],
+      "giver": "TAELAN_FORDRING",
+      "level": 60,
+      "minLevel": 52
     },
     {
       "key": "DEADLIEST_CATCH",
@@ -34,7 +39,7 @@
     },
     {
       "key": "WORK_WELL_DONE",
-      "questId": null,
+      "questId": 93848,
       "name": {
         "enUS": "Work Well Done"
       },
@@ -43,11 +48,21 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93848"
+      ],
+      "giver": "TIALA_WHITEMANE",
+      "level": 60,
+      "minLevel": 54,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Hyjal quest chain; exact prerequisites and reward variants require review."
+      }
     },
     {
       "key": "RETURN_TO_JEREMAN",
-      "questId": null,
+      "questId": 99670,
       "name": {
         "enUS": "Return to Jereman"
       },
@@ -56,11 +71,18 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=99670"
+      ],
+      "giver": "TIALA_WHITEMANE",
+      "level": 60,
+      "minLevel": 54,
+      "side": "BOTH"
     },
     {
       "key": "BAIT_THE_BEAST",
-      "questId": null,
+      "questId": 93444,
       "name": {
         "enUS": "Bait the Beast"
       },
@@ -69,11 +91,21 @@
         "deDE": "Hyjal"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93444"
+      ],
+      "giver": "FAYRAN_ELTHAS",
+      "level": 60,
+      "minLevel": 56,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Elite quest. Rewards Ghansurok Hide Tunic or Chimaera Wing Cape; prerequisite chain is not settled in the comments."
+      }
     },
     {
       "key": "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
-      "questId": null,
+      "questId": 5167,
       "name": {
         "enUS": "Legplates of the Chromatic Defier"
       },
@@ -82,7 +114,16 @@
         "deDE": "Westliche Pestländer"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5167"
+      ],
+      "level": 60,
+      "minLevel": 57,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Starts from a catalogue/object rather than a quest-giver NPC; exact Forever group recommendation and turn-in location pending."
+      }
     },
     {
       "key": "LETHTENDRIS_WEB",
@@ -180,6 +221,999 @@
       "repeatable": true,
       "weekly": true,
       "verified": false
+    },
+    {
+      "key": "BREASTPLATE_OF_THE_CHROMATIC_FLIGHT",
+      "questId": 5166,
+      "name": {
+        "enUS": "Breastplate of the Chromatic Flight",
+        "deDE": "Brustplatte des Chromatischen Drachenschwarms"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5166/breastplate-of-the-chromatic-flight"
+      ],
+      "side": "BOTH",
+      "minLevel": 57,
+      "level": 60
+    },
+    {
+      "key": "ONYXIA_H_WARLORDS_COMMAND",
+      "name": {
+        "enUS": "Warlord's Command"
+      },
+      "questId": 4903,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4903",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "side": "HORDE",
+      "giver": "WARLORD_GORETOOTH",
+      "groupSize": 5,
+      "note": {
+        "enUS": "Horde attunement chain; guide may refer to initial step as Blood and Thunder / Warlord’s Command."
+      }
+    },
+    {
+      "key": "MAXWELLS_MISSION",
+      "questId": 5081,
+      "name": {
+        "enUS": "Maxwell's Mission",
+        "deDE": "Maxwells Mission"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5081/maxwells-mission"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "ONYXIA_H_FOR_THE_HORDE",
+      "name": {
+        "enUS": "For The Horde!"
+      },
+      "questId": 4974,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4974",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "side": "HORDE",
+      "giver": "THRALL",
+      "groupSize": 10
+    },
+    {
+      "key": "GENERAL_DRAKKISATHS_DEMISE",
+      "questId": 5102,
+      "name": {
+        "enUS": "General Drakkisath's Demise",
+        "deDE": "General Drakkisaths Niedergang"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5102/general-drakkisaths-demise"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "KIRTONOS_THE_HERALD",
+      "questId": 5384,
+      "name": {
+        "enUS": "Kirtonos the Herald",
+        "deDE": "Kirtonos der Herold"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5384/kirtonos-the-herald"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "FOR_ALL_TO_SEE",
+      "questId": 7491,
+      "name": {
+        "enUS": "For All To See",
+        "deDE": "Für alle sichtbar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7491/for-all-to-see"
+      ],
+      "side": "HORDE",
+      "minLevel": 60,
+      "level": 60
+    },
+    {
+      "key": "CELEBRATING_GOOD_TIMES",
+      "questId": 7496,
+      "name": {
+        "enUS": "Celebrating Good Times",
+        "deDE": "Gute Zeiten feiern"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7496/celebrating-good-times"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 60,
+      "level": 60
+    },
+    {
+      "key": "CODEX_OF_DEFENSE",
+      "questId": 7499,
+      "name": {
+        "enUS": "Codex of Defense",
+        "deDE": "Kodex der Verteidigung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7499/codex-of-defense"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "THE_LEGEND_OF_KORRAK",
+      "questId": 7181,
+      "name": {
+        "enUS": "The Legend of Korrak",
+        "deDE": "Die Legende von Korrak"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak"
+      ],
+      "minLevel": 51,
+      "level": 60
+    },
+    {
+      "key": "KORRAK_THE_BLOODRAGER",
+      "questId": 7202,
+      "name": {
+        "enUS": "Korrak the Bloodrager",
+        "deDE": "Korrak der Blutrünstige"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7202/korrak-the-bloodrager"
+      ],
+      "minLevel": 51,
+      "level": 60
+    },
+    {
+      "key": "HERO_OF_THE_STORMPIKE",
+      "questId": 8271,
+      "name": {
+        "enUS": "Hero of the Stormpike",
+        "deDE": "Held der Stormpike"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8271/hero-of-the-stormpike"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "HERO_OF_THE_FROSTWOLF",
+      "questId": 8272,
+      "name": {
+        "enUS": "Hero of the Frostwolf",
+        "deDE": "Held der Frostwolf"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JOB_OPENING_GUARD_CAPTAIN_OF_REVANTUSK_VILLAGE",
+      "questId": 7862,
+      "name": {
+        "enUS": "Job Opening: Guard Captain of Revantusk Village",
+        "deDE": "Offener Posten: Wachbefehlshaber von Revantusk"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7862/job-opening-guard-captain-of-revantusk-village"
+      ],
+      "side": "HORDE",
+      "minLevel": 46,
+      "level": 51
+    },
+    {
+      "key": "DARKMOON_ELEMENTALS_DECK",
+      "questId": 7929,
+      "name": {
+        "enUS": "Darkmoon Elementals Deck",
+        "deDE": "Elementarkartenset des Dunkelmond-Jahrmarkts"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7929/darkmoon-elementals-deck"
+      ],
+      "side": "BOTH",
+      "minLevel": 1,
+      "level": 55
+    },
+    {
+      "key": "QUEST_1200_TICKETS_AMULET_OF_THE_DARKMOON",
+      "questId": 7981,
+      "name": {
+        "enUS": "1200 Tickets - Amulet of the Darkmoon",
+        "deDE": "1200 Lose - Amulett des Dunkelmonds"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7981/1200-tickets-amulet-of-the-darkmoon"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "VOODOO_FEATHERS",
+      "questId": 8425,
+      "name": {
+        "enUS": "Voodoo Feathers",
+        "deDE": "Voodoofedern"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8425/voodoo-feathers"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "BLACKMAW_RECLAMATION",
+      "name": {
+        "enUS": "Blackmaw Reclamation"
+      },
+      "questId": 92065,
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92065",
+        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+      ],
+      "side": "BOTH",
+      "giver": "GATEKEEPER_RAGEROAR",
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 47,
+      "note": {
+        "enUS": "Rewards one of four rings, including Ouroboros Ring and Malefactor’s End. Requires Timbermaw reputation and preceding quest chain; exact gating to be verified."
+      }
+    },
+    {
+      "key": "SAVING_SHARPBEAK",
+      "questId": 2994,
+      "name": {
+        "enUS": "Saving Sharpbeak",
+        "deDE": "Scharfschnabels Rettung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2994/saving-sharpbeak"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 40,
+      "level": 51
+    },
+    {
+      "key": "BLIND_VENGEANCE",
+      "questId": 97010,
+      "name": {
+        "enUS": "Blind Vengeance",
+        "deDE": "Blinde Rache"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97010/blind-vengeance"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 59
+    },
+    {
+      "key": "MAUL_OR_NOTHING",
+      "questId": 97271,
+      "name": {
+        "enUS": "Maul or Nothing!",
+        "deDE": "Mehr Blut! Mehr Spektakel!"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97271/maul-or-nothing"
+      ],
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "DEADLIEST_CATCH_ALLIANCE",
+      "questId": 89015,
+      "name": {
+        "enUS": "Deadliest Catch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=89015"
+      ],
+      "giver": "BERDUN_CLIFFBREW",
+      "level": 56,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
+    },
+    {
+      "key": "DEADLIEST_CATCH_HORDE",
+      "questId": 91611,
+      "name": {
+        "enUS": "Deadliest Catch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=91611"
+      ],
+      "level": 56,
+      "minLevel": 50,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
+    },
+    {
+      "key": "DIVINO_MATIC_ROD",
+      "questId": 2768,
+      "name": {
+        "enUS": "Divino-matic Rod",
+        "deDE": "Wünschel-mato-Rute"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2768/divino-matic-rod"
+      ],
+      "side": "BOTH",
+      "minLevel": 40,
+      "level": 47
+    },
+    {
+      "key": "THE_ESSENCE_OF_ERANIKUS",
+      "questId": 3373,
+      "name": {
+        "enUS": "The Essence of Eranikus",
+        "deDE": "Die Essenz des Eranikus"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3373/the-essence-of-eranikus"
+      ],
+      "side": "BOTH",
+      "minLevel": 48,
+      "level": 55
+    },
+    {
+      "key": "UNFINISHED_GORDOK_BUSINESS",
+      "questId": 1318,
+      "name": {
+        "enUS": "Unfinished Gordok Business",
+        "deDE": "Die offene Rechnung der Gordok"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=1318/unfinished-gordok-business"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "UNFINISHED_GORDOK_BUSINESS_7703",
+      "questId": 7703,
+      "name": {
+        "enUS": "Unfinished Gordok Business",
+        "deDE": "Die offene Rechnung der Gordok"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7703/unfinished-gordok-business"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "THE_TREASURE_OF_THE_SHENDRALAR",
+      "questId": 7462,
+      "name": {
+        "enUS": "The Treasure of the Shen'dralar",
+        "deDE": "Der Schatz der Shen'dralar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7462/the-treasure-of-the-shendralar"
+      ],
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "THE_TREASURE_OF_THE_SHENDRALAR_BOTH",
+      "questId": 7877,
+      "name": {
+        "enUS": "The Treasure of the Shen'dralar",
+        "deDE": "Der Schatz der Shen'dralar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7877/the-treasure-of-the-shendralar"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION",
+      "questId": 84164,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84164/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE",
+      "questId": 84172,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84172/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "LETHTENDRIS_WEB_ALLIANCE",
+      "questId": 7488,
+      "name": {
+        "enUS": "Lethtendris's Web"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7488"
+      ],
+      "giver": "LATRONICUS_MOONSPEAR",
+      "level": 57,
+      "minLevel": 54,
+      "groupSize": 5,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      }
+    },
+    {
+      "key": "LETHTENDRIS_WEB_HORDE",
+      "questId": 7489,
+      "name": {
+        "enUS": "Lethtendris's Web"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7489"
+      ],
+      "giver": "TALO_THORNHOOF",
+      "level": 57,
+      "minLevel": 54,
+      "groupSize": 5,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      }
+    },
+    {
+      "key": "MAPPING_THE_WAY_FORWARD",
+      "questId": 95925,
+      "name": {
+        "enUS": "Mapping the Way Forward",
+        "deDE": "Alles auf eine Karte"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=95925/mapping-the-way-forward"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "THE_DARK_CRYSTAL",
+      "questId": 95926,
+      "name": {
+        "enUS": "The Dark Crystal",
+        "deDE": "Der dunkle Kristall"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=95926/the-dark-crystal"
+      ],
+      "side": "HORDE",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "CORRUPTION_OF_EARTH_AND_SEED",
+      "questId": 7064,
+      "name": {
+        "enUS": "Corruption of Earth and Seed",
+        "deDE": "Verderbnis von Erde und Samenkorn"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7064/corruption-of-earth-and-seed"
+      ],
+      "side": "HORDE",
+      "minLevel": 45,
+      "level": 51
+    },
+    {
+      "key": "CORRUPTION_OF_EARTH_AND_SEED_ALLIANCE",
+      "questId": 7065,
+      "name": {
+        "enUS": "Corruption of Earth and Seed",
+        "deDE": "Verderbnis von Erde und Samenkorn"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7065/corruption-of-earth-and-seed"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 45,
+      "level": 51
+    },
+    {
+      "key": "THE_AZURE_KEY",
+      "questId": 8236,
+      "name": {
+        "enUS": "The Azure Key",
+        "deDE": "Der azurblaue Schlüssel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8236/the-azure-key"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "FALRINS_VENDETTA",
+      "questId": 8949,
+      "name": {
+        "enUS": "Falrin's Vendetta",
+        "deDE": "Falrins Rachefeldzug"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8949/falrins-vendetta"
+      ],
+      "side": "BOTH",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE",
+      "questId": 84168,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84168/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84175",
+      "questId": 84175,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84175/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "ITS_DANGEROUS_TO_GO_ALONE",
+      "questId": 3962,
+      "name": {
+        "enUS": "It's Dangerous to Go Alone",
+        "deDE": "Allein ist es gefährlich"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone"
+      ],
+      "side": "BOTH",
+      "minLevel": 47,
+      "level": 56
+    },
+    {
+      "key": "THE_PRINCESS_SAVED",
+      "questId": 4004,
+      "name": {
+        "enUS": "The Princess Saved?",
+        "deDE": "Ist die Prinzessin gerettet?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4004/the-princess-saved"
+      ],
+      "minLevel": 48,
+      "level": 60
+    },
+    {
+      "key": "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
+      "questId": 7504,
+      "name": {
+        "enUS": "Holy Bologna: What the Light Won't Tell You",
+        "deDE": "Heiliger Fleischklops: Was das Licht Dir nicht erzählt"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7504/holy-bologna-what-the-light-wont-tell-you"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "BLOOD_OF_MORPHAZ",
+      "questId": 8257,
+      "name": {
+        "enUS": "Blood of Morphaz",
+        "deDE": "Morphaz' Blut"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8257/blood-of-morphaz"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "FROST_SHOCK_AND_YOU",
+      "questId": 7505,
+      "name": {
+        "enUS": "Frost Shock and You",
+        "deDE": "Frostschock und Du"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7505/frost-shock-and-you"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON",
+      "questId": 7940,
+      "name": {
+        "enUS": "1200 Tickets - Orb of the Darkmoon",
+        "deDE": "1200 Lose - Kugel des Dunkelmonds"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7940/1200-tickets-orb-of-the-darkmoon"
+      ],
+      "side": "BOTH",
+      "minLevel": 55,
+      "level": 60
+    },
+    {
+      "key": "THE_DARKREAVER_MENACE",
+      "questId": 8258,
+      "name": {
+        "enUS": "The Darkreaver Menace",
+        "deDE": "Die Bedrohung durch Schattensichel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8258/the-darkreaver-menace"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "THE_DARKREAVER_MENACE_ALLIANCE",
+      "questId": 97169,
+      "name": {
+        "enUS": "The Darkreaver Menace",
+        "deDE": "Die Bedrohung durch Schattensichel"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97169/the-darkreaver-menace"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
+      "questId": 97447,
+      "name": {
+        "enUS": "An Earnest Proposition"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97447"
+      ],
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Shaman variant; full class/faction matrix pending."
+      }
+    },
+    {
+      "key": "THE_LOVE_POTION",
+      "questId": 4201,
+      "name": {
+        "enUS": "The Love Potion",
+        "deDE": "Der Liebestrank"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4201/the-love-potion"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 54
+    },
+    {
+      "key": "THE_ARCANISTS_COOKBOOK",
+      "questId": 7500,
+      "name": {
+        "enUS": "The Arcanist's Cookbook",
+        "deDE": "Das Arkanistenkochbuch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7500/the-arcanists-cookbook"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "DESTROY_MORPHAZ",
+      "questId": 8253,
+      "name": {
+        "enUS": "Destroy Morphaz",
+        "deDE": "Vernichtet Morphaz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8253/destroy-morphaz"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE_84165",
+      "questId": 84165,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84165/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84173",
+      "questId": 84173,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84173/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "HARNESSING_SHADOWS",
+      "questId": 7502,
+      "name": {
+        "enUS": "Harnessing Shadows",
+        "deDE": "Schatten einspannen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7502/harnessing-shadows"
+      ],
+      "side": "BOTH",
+      "minLevel": 54,
+      "level": 60
+    },
+    {
+      "key": "TROLLS_OF_A_FEATHER",
+      "questId": 8422,
+      "name": {
+        "enUS": "Trolls of a Feather",
+        "deDE": "Federn von Trollen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8422/trolls-of-a-feather"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 52
+    },
+    {
+      "key": "WINTERFALL_ACTIVITY",
+      "questId": 8464,
+      "name": {
+        "enUS": "Winterfall Activity",
+        "deDE": "Aktivität der Winterfelle"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8464/winterfall-activity"
+      ],
+      "side": "BOTH",
+      "minLevel": 45,
+      "level": 58
+    },
+    {
+      "key": "JUST_COMPENSATION_ALLIANCE_84169",
+      "questId": 84169,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84169/just-compensation"
+      ],
+      "side": "ALLIANCE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "JUST_COMPENSATION_HORDE_84177",
+      "questId": 84177,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "[Just Compensation]"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84177/just-compensation"
+      ],
+      "side": "HORDE",
+      "minLevel": 58,
+      "level": 60
+    },
+    {
+      "key": "SOLDIERS_SOLACE",
+      "questId": 96558,
+      "name": {
+        "enUS": "Soldier's Solace",
+        "deDE": "Des Soldaten Trost"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=96558/soldiers-solace"
+      ],
+      "side": "BOTH",
+      "minLevel": 56,
+      "level": 60
+    },
+    {
+      "key": "DID_YOU_LOSE_THIS",
+      "questId": 3321,
+      "name": {
+        "enUS": "Did You Lose This?",
+        "deDE": "Habt Ihr das verloren?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3321/did-you-lose-this"
+      ],
+      "side": "BOTH",
+      "minLevel": 40,
+      "level": 50
+    },
+    {
+      "key": "HIDDEN_TREASURES",
+      "questId": 5942,
+      "name": {
+        "enUS": "Hidden Treasures",
+        "deDE": "Versteckte Schätze"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5942/hidden-treasures"
+      ],
+      "side": "BOTH",
+      "minLevel": 50,
+      "level": 60
+    },
+    {
+      "key": "DARKMOON_BEAST_DECK",
+      "questId": 7907,
+      "name": {
+        "enUS": "Darkmoon Beast Deck",
+        "deDE": "Bestienkartenset des Dunkelmond-Jahrmarkts"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7907/darkmoon-beast-deck"
+      ],
+      "side": "BOTH",
+      "minLevel": 1,
+      "level": 55
+    },
+    {
+      "key": "JAMMALAN_THE_PROPHET",
+      "questId": 1446,
+      "name": {
+        "enUS": "Jammal'an the Prophet",
+        "deDE": "Jammal'an der Prophet"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=1446/jammalan-the-prophet"
+      ],
+      "side": "BOTH",
+      "minLevel": 38,
+      "level": 53
     }
   ]
 }
