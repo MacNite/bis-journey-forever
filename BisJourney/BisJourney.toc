@@ -73,6 +73,7 @@ UI\Minimap.lua
 UI\Tooltip.lua
 UI\LootHighlight.lua
 UI\Waypoints.lua
+UI\ExportDialog.lua
 
 # Entry points (slash commands, key bindings, addon compartment) – load last
 Core\Commands.lua

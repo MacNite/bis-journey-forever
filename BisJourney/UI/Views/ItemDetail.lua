@@ -338,9 +338,9 @@ local function renderItem()
             _G.DressUpItemLink(cache:GetLink(itemId))
         end }
     end
-    if ns.CustomLists and ns.CustomLists.OpenAssignMenu then
+    if ns.CustomLists and ns.Builds:GetActive() then
         actions[#actions + 1] = { L["BTN_CUSTOM"], function(btn)
-            ns.CustomLists:OpenAssignMenu(btn, itemId)
+            ns.UI:OpenCustomMenu(btn, itemId, state.fromSlot)
         end }
     end
     local loot = ns.UI:GetView("LOOT")
@@ -466,8 +466,18 @@ local function renderSlot()
         addItem(e.item, {
             rank = e.rank, status = e.status, verified = data and data.verified,
             effort = effort and effort.tier, isNext = s.nextUpgrade ~= nil and s.nextUpgrade.item == e.item,
-            subtitle = bestSourceText(e.item),
+            subtitle = (e.custom and (L["CUSTOM_ENTRY"] .. " · ") or "") .. (bestSourceText(e.item) or ""),
         })
+    end
+    if ns.CustomLists and ns.CustomLists:IsCustomized(build, phase, slot) then
+        space(4)
+        addButton(L["BTN_RESET_SLOT"], function()
+            Widgets.Confirm(L["CONFIRM_RESET_SLOT"]:format(ns.Format.SlotName(slot)), function()
+                ns.CustomLists:ResetSlot(build, phase, slot)
+                Detail:Refresh()
+            end)
+        end, 0, 200)
+        y = y + 30
     end
     if ns.db.global.ui.showPending ~= false then
         for _, p in ipairs(ns.Builds:GetPending(build, phase)) do
@@ -522,4 +532,71 @@ end
 
 function ns.UI:CloseDetail(silent)
     Detail:Close(silent)
+end
+
+--- Slot an item would go into for the active build: explicit slot, current usage, else its equip location.
+function Detail.CustomSlotFor(itemId, slot)
+    if slot then
+        return slot
+    end
+    local build = ns.Builds:GetActive()
+    for _, u in ipairs(ns.Builds:GetUsage(itemId)) do
+        if u.build == build then
+            return u.slot
+        end
+    end
+    return ns.Compat.SlotForEquipLoc(ns.ItemCache:GetEquipLoc(itemId))
+end
+
+--- Custom-list menu (popup list, controller friendly): rank, move, remove, reset.
+function ns.UI:OpenCustomMenu(anchor, itemId, slot)
+    local CL = ns.CustomLists
+    local build, phase = ns.Builds:GetActive(), ns.Builds:GetPhase()
+    slot = Detail.CustomSlotFor(itemId, slot)
+    if not build or not slot then
+        ns:Print(L["CUSTOM_NO_SLOT"])
+        return
+    end
+    local inList
+    for _, e in ipairs(ns.Builds:GetSlotEntries(build, phase, slot)) do
+        if e.item == itemId then
+            inList = e
+        end
+    end
+    local values = {
+        { value = "BIS", text = L["CUSTOM_SET_BIS"] },
+        { value = "ALT", text = L["CUSTOM_SET_ALT"] },
+        { value = "EASY", text = L["CUSTOM_SET_EASY"] },
+    }
+    if inList then
+        values[#values + 1] = { value = "UP", text = L["CUSTOM_MOVE_UP"] }
+        values[#values + 1] = { value = "DOWN", text = L["CUSTOM_MOVE_DOWN"] }
+        values[#values + 1] = { value = "REMOVE", text = L["CUSTOM_REMOVE"] }
+    end
+    if CL:IsCustomized(build, phase, slot) then
+        values[#values + 1] = { value = "RESET", text = L["BTN_RESET_SLOT"] }
+    end
+    Widgets.OpenPopupList(anchor, values, inList and inList.rank, function(choice)
+        local ok, reason = true, nil
+        if CL.RANKS[choice] then
+            if inList then
+                ok = CL:SetRank(build, phase, slot, itemId, choice)
+            else
+                ok, reason = CL:AddEntry(build, phase, slot, itemId, choice)
+            end
+        elseif choice == "UP" or choice == "DOWN" then
+            ok = CL:Move(build, phase, slot, itemId, choice == "UP" and -1 or 1)
+            reason = not ok and "MOVE" or nil
+        elseif choice == "REMOVE" then
+            CL:RemoveEntry(build, phase, slot, itemId)
+        elseif choice == "RESET" then
+            CL:ResetSlot(build, phase, slot)
+        end
+        if not ok then
+            ns:Print(L["CUSTOM_FAIL_" .. (reason or "INVALID")] or L["CUSTOM_FAIL_INVALID"])
+        else
+            ns:Print(L["CUSTOM_SAVED"]:format(ns.Format.SlotName(slot), ns.Format.BuildName(build)))
+        end
+        Detail:Refresh()
+    end)
 end

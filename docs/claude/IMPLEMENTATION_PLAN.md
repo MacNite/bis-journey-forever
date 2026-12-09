@@ -203,10 +203,10 @@ Acceptance: with only a controller the maintainer can open the addon (binding/ma
 Acceptance: entering BRD/Strat/Scholo shows the instance summary once; after each boss kill the next boss with relevant drops appears; no Lua errors when GUIDs are secret; tooltip lines appear on items in bags and chat links; loot alerts fire for list items; waypoints set via TomTom or Blizzard pin.
 
 ### M10 – Custom lists, export/import, polish, v1.0
-- [ ] `Logic/CustomLists.lua` + UI actions ("set as my BIS/ALT/EASY", remove, reorder, reset) + specs.
-- [ ] `Core/Serializer.lua` + `Logic/ExportImport.lua` + Settings UI (export box, import with preview) + specs (round-trip, malicious input).
-- [ ] Localization pass (deDE complete), performance pass (memory, CPU profiling with `/run` + `debugprofilestop`), accessibility pass.
-- [ ] README feature list + screenshots placeholder, CHANGELOG, version bump, tag `v1.0.0`.
+- [x] `Logic/CustomLists.lua` + UI actions ("set as my BIS/ALT/EASY", remove, reorder, reset) + specs.
+- [x] `Core/Serializer.lua` + `Logic/ExportImport.lua` + Settings UI (export box, import with preview) + specs (round-trip, malicious input).
+- [x] Localization pass (deDE complete – key sets identical, checked by script), performance pass headless (planner worst case ≈ 28 ms with all 28 builds, ≈ 1–9 ms for a normal character; export round trip < 5 ms). *In game still open:* memory / `debugprofilestop` profiling and the accessibility pass (UI scale, text glyphs, contrast) – see the in-game test plan.
+- [ ] README feature list + screenshots placeholder, CHANGELOG, version bump – **done**; tag `v1.0.0` – **open: maintainer tags after the in-game checks**.
 Acceptance: all Part A requirements demonstrably met; no Lua errors in a 1-hour play session (BugSack/BugGrabber); release zip installs by unzip only.
 
 ---

@@ -19,6 +19,7 @@ local function printHelp()
     print("  " .. L["HELP_NEXT"])
     print("  " .. L["HELP_SETTINGS"])
     print("  " .. L["HELP_INSTANCE"])
+    print("  " .. L["HELP_EXPORT"])
     print("  " .. L["HELP_VERSION"])
     print("  " .. L["HELP_DEBUG"])
 end
@@ -50,6 +51,8 @@ local commands = {
     config = function() ns.UI:OpenSettings() end,
     instance = function() ns:ShowInstanceLoot() end,
     help = printHelp,
+    export = function() if ns.ExportUI then ns.ExportUI:ShowExport() end end,
+    import = function() if ns.ExportUI then ns.ExportUI:ShowImport() end end,
     debug = function()
         ns.db.global.debug = not ns.db.global.debug
         ns:Print(ns.db.global.debug and L["DEBUG_ON"] or L["DEBUG_OFF"])

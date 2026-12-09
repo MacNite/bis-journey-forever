@@ -5,7 +5,23 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
+Feature-complete for **v1.0.0** (all milestones M1–M10). The version comes from the git tag; the
+`v1.0.0` tag is set by the maintainer after the in-game checks (M0 checklist, 1-hour play session).
+
 ### Added
+- **M10 – custom lists, export/import, polish:** `Logic/CustomLists.lua` (per build / phase / slot
+  overrides: add with equip-location check, re-rank, remove, move within a rank, reset slot / build,
+  `custom` marker, REPLACE mode for imports; applied inside `Builds:Resolve` so planner, progress, tooltips
+  and loot alerts all follow), "Set as my…" menu in the item detail (BiS / alternative / easy, move up /
+  down, remove, reset slot; controller friendly popup list) and "Reset slot" in the slot panel;
+  `Core/Serializer.lua` (`BJ1:<base64>:<adler32>`, typed length-prefixed encoding, strict parser without
+  `loadstring`, limits 200 000 chars / depth 10 / 20 000 values); `Logic/ExportImport.lua` (kinds custom
+  lists / build selection / everything incl. pinned goals, whitelist sanitizing, unknown builds / phases /
+  slots reported and skipped, preview before apply); export / import dialog (Settings → Data, `/bis export`,
+  `/bis import`); specs for round trip, malicious input and custom lists; smoke round trip with the real
+  library (≈ 5 kB, < 5 ms). Localization check: enUS and deDE have identical key sets. *In game:* open an
+  item, "Set as my…" → "Set as my BiS"; the paperdoll shows it as BiS. `/bis export`, copy, `/bis import`,
+  paste, Check, Import.
 - **M9 – in-instance features:** `Logic/InstanceTracker.lua` (secret-safe: instance by ID or localized
   name, runs with 30-minute continuation, raid kills restored from saved instances, kills via
   ENCOUNTER_END / BOSS_KILL by encounter ID or boss name, wing and "approaching" via subzone, relevance

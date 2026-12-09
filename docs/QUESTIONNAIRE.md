@@ -249,3 +249,14 @@ Additional fixed requirements from the original brief:
 57. **Planner effort of unknown data** – unknown drop chance, unknown standing or a quest without ID never
     raises effort (and unknown drop chance counts as 15 % for scoring). OK?
     Answer:
+58. **Import scope** – importing custom lists replaces your lists *for the builds contained in the string*
+    and keeps your lists for other builds; selection and pins are replaced as a whole. Default as described
+    (the preview says what will be replaced). OK?
+    Answer:
+59. **Custom items the client does not know yet** – an item ID unknown to the data library and not yet
+    cached by the client cannot be slot-checked. Default: allowed (shown as "custom item – no source
+    data"); a known item that does not fit the slot is refused. OK?
+    Answer:
+60. **Export content** – exports contain custom lists, build selection, phase and pinned goals, never
+    owned items, alts or character names. OK, or should progress be exportable too?
+    Answer:

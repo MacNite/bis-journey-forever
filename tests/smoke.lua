@@ -104,6 +104,24 @@ end
 for id in pairs(ns.DataAPI:GetAllItems()) do
     WoWMock.ShowItemTooltip(id)
 end
+-- custom lists + export/import with the real library: customise every build, round-trip the profile
+for key in pairs(ns.DataAPI:GetAllBuilds()) do
+    local phase = ns.DataAPI:GetPhases()[1]
+    local list = ns.Builds:GetSlotEntries(key, phase, "HEAD")
+    if list[1] then
+        ns.CustomLists:SetRank(key, phase, "HEAD", list[1].item, "EASY")
+    end
+end
+local t0 = os.clock()
+local exported = ns.ExportImport:Export("PROFILE")
+local preview = ns.ExportImport:Preview(exported)
+check(preview and #preview.skipped == 0, "export/import round trip with the real library")
+ns.ExportImport:Apply(preview)
+io.write(("export/import round trip: %.1f ms, %d chars\n"):format((os.clock() - t0) * 1000, #exported))
+SlashCmdList.BISJOURNEY("export")
+SlashCmdList.BISJOURNEY("import")
+ns.ExportUI:Hide()
+ns.CustomLists:ResetAll()
 SlashCmdList.BISJOURNEY("settings")
 SlashCmdList.BISJOURNEY("next")
 SlashCmdList.BISJOURNEY("instance")

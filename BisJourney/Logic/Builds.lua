@@ -109,6 +109,8 @@ local function resolveRaw(key, seen)
     return resolved
 end
 
+Builds.ResolveRaw = resolveRaw -- base lists without custom overrides (CustomLists)
+
 --- Stable sort by rank (BIS, ALT, EASY), keeping data order within a rank.
 local function sortEntries(list)
     for i, e in ipairs(list) do
