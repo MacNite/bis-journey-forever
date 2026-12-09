@@ -7,7 +7,7 @@
         "enUS": "Cured Heavy Hide",
         "deDE": "Geschmeidiger schwerer Balg"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=4236/geschmeidiger-schwerer-balg",
         "https://nether.wowhead.com/forever/de/tooltip/item/4236",
@@ -27,7 +27,7 @@
         "enUS": "Thick Leather",
         "deDE": "Dickes Leder"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=4304/dickes-leder",
         "https://nether.wowhead.com/forever/de/tooltip/item/4304",
@@ -47,7 +47,7 @@
         "enUS": "Simple Wood",
         "deDE": "Einfaches Holz"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=4470/einfaches-holz",
         "https://nether.wowhead.com/forever/de/tooltip/item/4470",
@@ -67,7 +67,7 @@
         "enUS": "Iridescent Pearl",
         "deDE": "Schillernde Perle"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=5500/schillernde-perle",
         "https://nether.wowhead.com/forever/de/tooltip/item/5500",
@@ -87,7 +87,7 @@
         "enUS": "Cured Thick Hide",
         "deDE": "Geschmeidiger dicker Balg"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=8172/geschmeidiger-dicker-balg",
         "https://nether.wowhead.com/forever/de/tooltip/item/8172",
@@ -105,9 +105,9 @@
       "id": 9469,
       "name": {
         "enUS": "Gahz'rilla Scale Armor",
-        "deDE": "[Gahz'rilla Scale Armor]"
+        "deDE": "Gahz'rillaschuppenrüstung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=9469/gahzrilla-scale-armor",
         "https://nether.wowhead.com/forever/de/tooltip/item/9469",
@@ -125,7 +125,8 @@
         {
           "type": "drop",
           "instance": "ZULFARRAK",
-          "boss": "GAHZRILLA"
+          "boss": "GAHZRILLA",
+          "dropChance": 30.35
         }
       ]
     },
@@ -133,9 +134,9 @@
       "id": 10829,
       "name": {
         "enUS": "Dragon's Eye",
-        "deDE": "[Dragon's Eye]"
+        "deDE": "Großdrachenauge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=10829/dragons-eye",
         "https://www.wowhead.com/forever/de/item=10829/dragons-eye",
@@ -163,9 +164,9 @@
       "id": 10833,
       "name": {
         "enUS": "Horns of Eranikus",
-        "deDE": "[Horns of Eranikus]"
+        "deDE": "Hörner des Eranikus"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=10833/horns-of-eranikus",
         "https://www.wowhead.com/forever/de/item=10833/horns-of-eranikus",
@@ -195,7 +196,7 @@
         "enUS": "Greater Magic Essence",
         "deDE": "Große Magieessenz"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=10939/gro-e-magieessenz",
         "https://nether.wowhead.com/forever/de/tooltip/item/10939",
@@ -215,7 +216,7 @@
         "enUS": "Strange Dust",
         "deDE": "Seltsamer Staub"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=10940/seltsamer-staub",
         "https://nether.wowhead.com/forever/de/tooltip/item/10940",
@@ -235,7 +236,7 @@
         "enUS": "Large Glimmering Shard",
         "deDE": "Großer gleißender Splitter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=11084/gro-er-glei-ender-splitter",
         "https://nether.wowhead.com/forever/de/tooltip/item/11084",
@@ -253,9 +254,9 @@
       "id": 11783,
       "name": {
         "enUS": "Chillsteel Girdle",
-        "deDE": "[Chillsteel Girdle]"
+        "deDE": "Fröstelstahlgurt"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11783/chillsteel-girdle",
         "https://www.wowhead.com/forever/de/item=11783/chillsteel-girdle",
@@ -283,9 +284,9 @@
       "id": 12606,
       "name": {
         "enUS": "Crystallized Girdle",
-        "deDE": "[Crystallized Girdle]"
+        "deDE": "Kristallisierter Gurt"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12606/crystallized-girdle",
         "https://www.wowhead.com/forever/de/item=12606/crystallized-girdle",
@@ -307,7 +308,8 @@
           "boss": null,
           "note": {
             "enUS": "Solakar Flamewreath"
-          }
+          },
+          "dropChance": 15.72
         }
       ]
     },
@@ -394,9 +396,9 @@
       "id": 12966,
       "name": {
         "enUS": "Blackmist Armguards",
-        "deDE": "[Blackmist Armguards]"
+        "deDE": "Armschützer des schwarzen Nebels"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12966/blackmist-armguards",
         "https://www.wowhead.com/forever/de/item=12966/blackmist-armguards",
@@ -424,9 +426,9 @@
       "id": 13208,
       "name": {
         "enUS": "Bleak Howler Armguards",
-        "deDE": "[Bleak Howler Armguards]"
+        "deDE": "Armschützer des kahlen Heulers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13208/bleak-howler-armguards",
         "https://www.wowhead.com/forever/de/item=13208/bleak-howler-armguards",
@@ -454,9 +456,9 @@
       "id": 13211,
       "name": {
         "enUS": "Slashclaw Bracers",
-        "deDE": "[Slashclaw Bracers]"
+        "deDE": "Wolfsklauenarmschienen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13211/slashclaw-bracers",
         "https://www.wowhead.com/forever/de/item=13211/slashclaw-bracers",
@@ -484,9 +486,9 @@
       "id": 13956,
       "name": {
         "enUS": "Clutch of Andros",
-        "deDE": "[Clutch of Andros]"
+        "deDE": "Klammer von Andros"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13956/clutch-of-andros",
         "https://www.wowhead.com/forever/de/item=13956/clutch-of-andros",
@@ -514,9 +516,9 @@
       "id": 13960,
       "name": {
         "enUS": "Heart of the Fiend",
-        "deDE": "[Heart of the Fiend]"
+        "deDE": "Herz der Satanskreatur"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13960/heart-of-the-fiend",
         "https://www.wowhead.com/forever/de/item=13960/heart-of-the-fiend",
@@ -544,9 +546,9 @@
       "id": 13964,
       "name": {
         "enUS": "Witchblade",
-        "deDE": "[Witchblade]"
+        "deDE": "Hexenklinge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13964/witchblade",
         "https://www.wowhead.com/forever/de/item=13964/witchblade",
@@ -574,9 +576,9 @@
       "id": 14548,
       "name": {
         "enUS": "Royal Cap Spaulders",
-        "deDE": "[Royal Cap Spaulders]"
+        "deDE": "Königliche Kappen-Schiftung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14548/royal-cap-spaulders",
         "https://nether.wowhead.com/forever/de/tooltip/item/14548",
@@ -594,7 +596,8 @@
         {
           "type": "drop",
           "instance": "SCHOLOMANCE",
-          "boss": "JANDICE_BAROV"
+          "boss": "JANDICE_BAROV",
+          "dropChance": 11.06
         }
       ]
     },
@@ -602,7 +605,7 @@
       "id": 14612,
       "name": {
         "enUS": "Bloodmail Legguards",
-        "deDE": "[Bloodmail Legguards]"
+        "deDE": "Blutpanzerbeinschützer"
       },
       "verified": false,
       "refs": [
@@ -662,7 +665,7 @@
       "id": 14615,
       "name": {
         "enUS": "Bloodmail Gauntlets",
-        "deDE": "[Bloodmail Gauntlets]"
+        "deDE": "Blutpanzerstulpen"
       },
       "verified": false,
       "refs": [
@@ -937,7 +940,7 @@
         "enUS": "Blue Dragonscale",
         "deDE": "Blaue Drachenschuppe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=15415/blaue-drachenschuppe",
         "https://nether.wowhead.com/forever/de/tooltip/item/15415",
@@ -1015,9 +1018,9 @@
       "id": 18048,
       "name": {
         "enUS": "Mastersmith's Hammer",
-        "deDE": "[Mastersmith's Hammer]"
+        "deDE": "Meisterschmiedhammer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18048/mastersmiths-hammer",
         "https://www.wowhead.com/forever/de/item=18048/mastersmiths-hammer",
@@ -1039,7 +1042,8 @@
           "boss": null,
           "note": {
             "enUS": "Goraluk Anvilcrack"
-          }
+          },
+          "dropChance": 22.19
         }
       ]
     },
@@ -1047,7 +1051,7 @@
       "id": 18289,
       "name": {
         "enUS": "Barbed Thorn Necklace",
-        "deDE": "[Barbed Thorn Necklace]"
+        "deDE": "Stachelige Dornenhalskette"
       },
       "verified": false,
       "refs": [
@@ -1111,9 +1115,9 @@
       "id": 18304,
       "name": {
         "enUS": "Greenroot Mail",
-        "deDE": "[Greenroot Mail]"
+        "deDE": "Grünwurzel-Panzerung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=18304/greenroot-mail",
         "https://nether.wowhead.com/forever/de/tooltip/item/18304",
@@ -1129,11 +1133,10 @@
       "side": "BOTH",
       "sources": [
         {
-          "type": "other",
-          "text": {
-            "enUS": "Acquisition in WoW Forever is unconfirmed.",
-            "deDE": "Die Herkunft in WoW Forever ist unbestätigt."
-          }
+          "type": "drop",
+          "instance": "DIRE_MAUL",
+          "boss": "PUSILLIN",
+          "dropChance": 19.13
         }
       ]
     },
@@ -1141,9 +1144,9 @@
       "id": 18309,
       "name": {
         "enUS": "Gloves of Restoration",
-        "deDE": "[Gloves of Restoration]"
+        "deDE": "Handschuhe der Wiederherstellung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=18309/gloves-of-restoration",
         "https://nether.wowhead.com/forever/de/tooltip/item/18309",
@@ -1161,7 +1164,8 @@
         {
           "type": "drop",
           "instance": "DIRE_MAUL",
-          "boss": "ALZZIN_THE_WILDSHAPER"
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 18.26
         }
       ]
     },
@@ -1169,9 +1173,9 @@
       "id": 18322,
       "name": {
         "enUS": "Waterspout Boots",
-        "deDE": "[Waterspout Boots]"
+        "deDE": "Wasserschwallstiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18322/waterspout-boots",
         "https://www.wowhead.com/forever/de/item=18322/waterspout-boots",
@@ -1199,9 +1203,9 @@
       "id": 18378,
       "name": {
         "enUS": "Silvermoon Leggings",
-        "deDE": "[Silvermoon Leggings]"
+        "deDE": "Silbermondbeinlinge"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18378/silvermoon-leggings",
         "https://www.wowhead.com/forever/de/item=18378/silvermoon-leggings",
@@ -1229,9 +1233,9 @@
       "id": 18385,
       "name": {
         "enUS": "Robe of Everlasting Night",
-        "deDE": "[Robe of Everlasting Night]"
+        "deDE": "Robe der Immerwährenden Nacht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18385/robe-of-everlasting-night",
         "https://www.wowhead.com/forever/de/item=18385/robe-of-everlasting-night",
@@ -1259,9 +1263,9 @@
       "id": 18389,
       "name": {
         "enUS": "Cloak of the Cosmos",
-        "deDE": "[Cloak of the Cosmos]"
+        "deDE": "Umhang des Kosmos"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18389/cloak-of-the-cosmos",
         "https://www.wowhead.com/forever/de/item=18389/cloak-of-the-cosmos",
@@ -1289,9 +1293,9 @@
       "id": 18391,
       "name": {
         "enUS": "Eyestalk Cord",
-        "deDE": "[Eyestalk Cord]"
+        "deDE": "Augenstielkordel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18391/eyestalk-cord",
         "https://www.wowhead.com/forever/de/item=18391/eyestalk-cord",
@@ -1319,7 +1323,7 @@
       "id": 18458,
       "name": {
         "enUS": "Modest Armguards",
-        "deDE": "[Modest Armguards]"
+        "deDE": "Bescheidene Armschützer"
       },
       "verified": false,
       "refs": [
@@ -1361,7 +1365,7 @@
       "id": 18471,
       "name": {
         "enUS": "Royal Seal of Eldre'Thalas",
-        "deDE": "[Royal Seal of Eldre'Thalas]"
+        "deDE": "Königliches Siegel von Eldre'Thalas"
       },
       "verified": false,
       "refs": [
@@ -1393,9 +1397,9 @@
       "id": 18490,
       "name": {
         "enUS": "Insightful Hood",
-        "deDE": "[Insightful Hood]"
+        "deDE": "Erkenntnisreiche Kapuze"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18490/insightful-hood",
         "https://www.wowhead.com/forever/de/item=18490/insightful-hood",
@@ -1423,7 +1427,7 @@
       "id": 18494,
       "name": {
         "enUS": "Denwatcher's Shoulders",
-        "deDE": "[Denwatcher's Shoulders]"
+        "deDE": "Baubehüters Schultern"
       },
       "verified": false,
       "refs": [
@@ -1459,9 +1463,9 @@
       "id": 18507,
       "name": {
         "enUS": "Boots of the Full Moon",
-        "deDE": "[Boots of the Full Moon]"
+        "deDE": "Stiefel des Vollmonds"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18507/boots-of-the-full-moon",
         "https://www.wowhead.com/forever/de/item=18507/boots-of-the-full-moon",
@@ -1489,9 +1493,9 @@
       "id": 18525,
       "name": {
         "enUS": "Bracers of Prosperity",
-        "deDE": "[Bracers of Prosperity]"
+        "deDE": "Armschienen des Wohlstands"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18525/bracers-of-prosperity",
         "https://www.wowhead.com/forever/de/item=18525/bracers-of-prosperity",
@@ -1519,9 +1523,9 @@
       "id": 18527,
       "name": {
         "enUS": "Harmonious Gauntlets",
-        "deDE": "[Harmonious Gauntlets]"
+        "deDE": "Harmonische Stulpen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18527/harmonious-gauntlets",
         "https://www.wowhead.com/forever/de/item=18527/harmonious-gauntlets",
@@ -1549,7 +1553,7 @@
       "id": 18538,
       "name": {
         "enUS": "Treant's Bane",
-        "deDE": "[Treant's Bane]"
+        "deDE": "Verderben der Treants"
       },
       "verified": false,
       "refs": [
@@ -1579,9 +1583,9 @@
       "id": 18676,
       "name": {
         "enUS": "Sash of the Windreaver",
-        "deDE": "[Sash of the Windreaver]"
+        "deDE": "Schärpe des Windhäschers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18676/sash-of-the-windreaver",
         "https://www.wowhead.com/forever/de/item=18676/sash-of-the-windreaver",
@@ -1612,9 +1616,9 @@
       "id": 18721,
       "name": {
         "enUS": "Barrage Girdle",
-        "deDE": "[Barrage Girdle]"
+        "deDE": "Sperrfeuer-Gürtel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18721/barrage-girdle",
         "https://www.wowhead.com/forever/de/item=18721/barrage-girdle",
@@ -1852,9 +1856,9 @@
       "id": 22231,
       "name": {
         "enUS": "Kayser's Boots of Precision",
-        "deDE": "[Kayser's Boots of Precision]"
+        "deDE": "Kaysers Stiefel der Präzision"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22231/kaysers-boots-of-precision",
         "https://www.wowhead.com/forever/de/item=22231/kaysers-boots-of-precision",
@@ -1882,9 +1886,9 @@
       "id": 22253,
       "name": {
         "enUS": "Tome of the Lost",
-        "deDE": "[Tome of the Lost]"
+        "deDE": "Foliant der Verlorenen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22253/tome-of-the-lost",
         "https://www.wowhead.com/forever/de/item=22253/tome-of-the-lost",
@@ -1912,9 +1916,9 @@
       "id": 22395,
       "name": {
         "enUS": "Totem of Rage",
-        "deDE": "[Totem of Rage]"
+        "deDE": "Totem des Zorns"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22395/totem-of-rage",
         "https://www.wowhead.com/forever/de/item=22395/totem-of-rage",
@@ -1945,9 +1949,9 @@
       "id": 22409,
       "name": {
         "enUS": "Tunic of the Crescent Moon",
-        "deDE": "[Tunic of the Crescent Moon]"
+        "deDE": "Tunika des Sichelmonds"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22409/tunic-of-the-crescent-moon",
         "https://www.wowhead.com/forever/de/item=22409/tunic-of-the-crescent-moon",
@@ -2308,7 +2312,7 @@
       "id": 23200,
       "name": {
         "enUS": "Totem of Sustaining",
-        "deDE": "[Totem of Sustaining]"
+        "deDE": "Totem der Erhaltung"
       },
       "verified": false,
       "refs": [
@@ -4068,7 +4072,7 @@
         "enUS": "Pristine Leather",
         "deDE": "Makelloses Leder"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249427/makelloses-leder",
         "https://nether.wowhead.com/forever/de/tooltip/item/249427",
@@ -4088,7 +4092,7 @@
         "enUS": "Pristine Hide",
         "deDE": "Makelloser Balg"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249428/makelloser-balg",
         "https://nether.wowhead.com/forever/de/tooltip/item/249428",
@@ -5304,11 +5308,10 @@
       "side": "BOTH",
       "sources": [
         {
-          "type": "other",
-          "text": {
-            "enUS": "Acquisition in WoW Forever is unconfirmed.",
-            "deDE": "Die Herkunft in WoW Forever ist unbestätigt."
-          }
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "BLACK_GUARD_SWORDSMITH",
+          "dropChance": 33.32
         }
       ]
     },

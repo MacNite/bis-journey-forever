@@ -7,7 +7,7 @@
         "enUS": "Jade",
         "deDE": "Jade"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=1529/jade",
         "https://nether.wowhead.com/forever/de/tooltip/item/1529",
@@ -27,7 +27,7 @@
         "enUS": "Gold Bar",
         "deDE": "Goldbarren"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=3577/goldbarren",
         "https://nether.wowhead.com/forever/de/tooltip/item/3577",
@@ -47,7 +47,7 @@
         "enUS": "Truesilver Bar",
         "deDE": "Echtsilberbarren"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=6037/echtsilberbarren",
         "https://nether.wowhead.com/forever/de/tooltip/item/6037",
@@ -67,7 +67,7 @@
         "enUS": "Essence of Fire",
         "deDE": "Essenz des Feuers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7078/essenz-des-feuers",
         "https://nether.wowhead.com/forever/de/tooltip/item/7078",
@@ -87,7 +87,7 @@
         "enUS": "Star Ruby",
         "deDE": "Sternrubin"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7910/sternrubin",
         "https://nether.wowhead.com/forever/de/tooltip/item/7910",
@@ -107,7 +107,7 @@
         "enUS": "Black Pearl",
         "deDE": "Schwarze Perle"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7971/schwarze-perle",
         "https://nether.wowhead.com/forever/de/tooltip/item/7971",
@@ -127,7 +127,7 @@
         "enUS": "Ghost Dye",
         "deDE": "Geisterfarbstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=9210/geisterfarbstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/9210",
@@ -145,9 +145,9 @@
       "id": 9639,
       "name": {
         "enUS": "The Hand of Antu'sul",
-        "deDE": "[The Hand of Antu'sul]"
+        "deDE": "Die Hand von Antu'sul"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=9639/the-hand-of-antusul",
         "https://www.wowhead.com/forever/de/item=9639/the-hand-of-antusul",
@@ -177,7 +177,7 @@
         "enUS": "Large Glowing Shard",
         "deDE": "Großer leuchtender Splitter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=11139/gro-er-leuchtender-splitter",
         "https://nether.wowhead.com/forever/de/tooltip/item/11139",
@@ -289,7 +289,7 @@
         "enUS": "Blood of the Mountain",
         "deDE": "Blut des Berges"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=11382/blut-des-berges",
         "https://nether.wowhead.com/forever/de/tooltip/item/11382",
@@ -307,9 +307,9 @@
       "id": 11669,
       "name": {
         "enUS": "Naglering",
-        "deDE": "[Naglering]"
+        "deDE": "Nagelring"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11669/naglering",
         "https://www.wowhead.com/forever/de/item=11669/naglering",
@@ -337,9 +337,9 @@
       "id": 11810,
       "name": {
         "enUS": "Force of Will",
-        "deDE": "[Force of Will]"
+        "deDE": "Macht des Willens"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11810/force-of-will",
         "https://www.wowhead.com/forever/de/item=11810/force-of-will",
@@ -367,9 +367,9 @@
       "id": 11819,
       "name": {
         "enUS": "Second Wind",
-        "deDE": "[Second Wind]"
+        "deDE": "Zweiter Wind"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11819/second-wind",
         "https://www.wowhead.com/forever/de/item=11819/second-wind",
@@ -397,9 +397,9 @@
       "id": 11832,
       "name": {
         "enUS": "Burst of Knowledge",
-        "deDE": "[Burst of Knowledge]"
+        "deDE": "Explosion des Wissens"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11832/burst-of-knowledge",
         "https://www.wowhead.com/forever/de/item=11832/burst-of-knowledge",
@@ -427,7 +427,7 @@
       "id": 12554,
       "name": {
         "enUS": "Hands of the Exalted Herald",
-        "deDE": "[Hands of the Exalted Herald]"
+        "deDE": "Hände des erhabenen Herolds"
       },
       "verified": false,
       "refs": [
@@ -615,7 +615,7 @@
         "enUS": "Demonic Rune",
         "deDE": "Dämonische Rune"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=12662/d-monische-rune",
         "https://nether.wowhead.com/forever/de/tooltip/item/12662",
@@ -712,7 +712,7 @@
       "id": 12945,
       "name": {
         "enUS": "Legplates of the Chromatic Defier",
-        "deDE": "[Legplates of the Chromatic Defier]"
+        "deDE": "Beinplatten des chromatischen Widersetzers"
       },
       "verified": false,
       "refs": [
@@ -1193,9 +1193,9 @@
       "id": 13141,
       "name": {
         "enUS": "Tooth of Gnarr",
-        "deDE": "[Tooth of Gnarr]"
+        "deDE": "Zahn des Gnarr"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13141/tooth-of-gnarr",
         "https://www.wowhead.com/forever/de/item=13141/tooth-of-gnarr",
@@ -1223,9 +1223,9 @@
       "id": 13168,
       "name": {
         "enUS": "Plate of the Shaman King",
-        "deDE": "[Plate of the Shaman King]"
+        "deDE": "Platte des Schamanenkönigs"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13168/plate-of-the-shaman-king",
         "https://www.wowhead.com/forever/de/item=13168/plate-of-the-shaman-king",
@@ -1253,9 +1253,9 @@
       "id": 13178,
       "name": {
         "enUS": "Rosewine Circle",
-        "deDE": "[Rosewine Circle]"
+        "deDE": "Rosenweinreif"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13178/rosewine-circle",
         "https://www.wowhead.com/forever/de/item=13178/rosewine-circle",
@@ -1283,9 +1283,9 @@
       "id": 13285,
       "name": {
         "enUS": "The Blackrock Slicer",
-        "deDE": "[The Blackrock Slicer]"
+        "deDE": "Der Schwarzfelsschlitzer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13285/the-blackrock-slicer",
         "https://www.wowhead.com/forever/de/item=13285/the-blackrock-slicer",
@@ -1313,9 +1313,9 @@
       "id": 13381,
       "name": {
         "enUS": "Master Cannoneer Boots",
-        "deDE": "[Master Cannoneer Boots]"
+        "deDE": "Meisterkanonier-Stiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13381/master-cannoneer-boots",
         "https://www.wowhead.com/forever/de/item=13381/master-cannoneer-boots",
@@ -1343,9 +1343,9 @@
       "id": 13393,
       "name": {
         "enUS": "Malown's Slam",
-        "deDE": "[Malown's Slam]"
+        "deDE": "Malowns Zerschmetterer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13393/malowns-slam",
         "https://www.wowhead.com/forever/de/item=13393/malowns-slam",
@@ -1375,7 +1375,7 @@
         "enUS": "Flask of Distilled Wisdom",
         "deDE": "Fläschchen mit destillierter Weisheit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=13511/fl-schchen-mit-destillierter-weisheit",
         "https://nether.wowhead.com/forever/de/tooltip/item/13511",
@@ -1396,7 +1396,7 @@
         "enUS": "Flask of Supreme Power",
         "deDE": "Fläschchen mit oberster Macht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=13512/fl-schchen-mit-oberster-macht",
         "https://nether.wowhead.com/forever/de/tooltip/item/13512",
@@ -1415,9 +1415,9 @@
       "id": 13954,
       "name": {
         "enUS": "Verdant Footpads",
-        "deDE": "[Verdant Footpads]"
+        "deDE": "Tiefgrüne Fußpolster"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13954/verdant-footpads",
         "https://www.wowhead.com/forever/de/item=13954/verdant-footpads",
@@ -1445,9 +1445,9 @@
       "id": 13969,
       "name": {
         "enUS": "Loomguard Armbraces",
-        "deDE": "[Loomguard Armbraces]"
+        "deDE": "Armstützen der Lichtwacht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13969/loomguard-armbraces",
         "https://www.wowhead.com/forever/de/item=13969/loomguard-armbraces",
@@ -1477,7 +1477,7 @@
         "enUS": "Bolt of Runecloth",
         "deDE": "Runenstoffballen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14048/runenstoffballen",
         "https://nether.wowhead.com/forever/de/tooltip/item/14048",
@@ -1560,7 +1560,7 @@
         "enUS": "Mooncloth",
         "deDE": "Mondstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14342/mondstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/14342",
@@ -1580,7 +1580,7 @@
         "enUS": "Small Brilliant Shard",
         "deDE": "Kleiner glänzender Splitter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14343/kleiner-gl-nzender-splitter",
         "https://nether.wowhead.com/forever/de/tooltip/item/14343",
@@ -1600,7 +1600,7 @@
         "enUS": "Large Brilliant Shard",
         "deDE": "Großer glänzender Splitter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14344/gro-er-gl-nzender-splitter",
         "https://nether.wowhead.com/forever/de/tooltip/item/14344",
@@ -1618,7 +1618,7 @@
       "id": 14552,
       "name": {
         "enUS": "Stockade Pauldrons",
-        "deDE": "[Stockade Pauldrons]"
+        "deDE": "Palisadenschulterstücke"
       },
       "verified": false,
       "refs": [
@@ -1918,7 +1918,7 @@
       "id": 14553,
       "name": {
         "enUS": "Sash of Mercy",
-        "deDE": "[Sash of Mercy]"
+        "deDE": "Schärpe der Gnade"
       },
       "verified": false,
       "refs": [
@@ -2148,7 +2148,7 @@
       "id": 14558,
       "name": {
         "enUS": "Lady Maye's Pendant",
-        "deDE": "[Lady Maye's Pendant]"
+        "deDE": "Fürstin Mayes Anhänger"
       },
       "verified": false,
       "refs": [
@@ -2186,7 +2186,7 @@
       "id": 14620,
       "name": {
         "enUS": "Deathbone Girdle",
-        "deDE": "[Deathbone Girdle]"
+        "deDE": "Gurt des Totenwächters"
       },
       "verified": false,
       "refs": [
@@ -2246,7 +2246,7 @@
       "id": 14621,
       "name": {
         "enUS": "Deathbone Sabatons",
-        "deDE": "[Deathbone Sabatons]"
+        "deDE": "Sabatons des Totenwächters"
       },
       "verified": false,
       "refs": [
@@ -2306,7 +2306,7 @@
       "id": 14622,
       "name": {
         "enUS": "Deathbone Gauntlets",
-        "deDE": "[Deathbone Gauntlets]"
+        "deDE": "Stulpen des Totenwächters"
       },
       "verified": false,
       "refs": [
@@ -2366,7 +2366,7 @@
       "id": 14623,
       "name": {
         "enUS": "Deathbone Legguards",
-        "deDE": "[Deathbone Legguards]"
+        "deDE": "Beinschützer des Totenwächters"
       },
       "verified": false,
       "refs": [
@@ -2426,7 +2426,7 @@
       "id": 14624,
       "name": {
         "enUS": "Deathbone Chestplate",
-        "deDE": "[Deathbone Chestplate]"
+        "deDE": "Brustplatte des Totenwächters"
       },
       "verified": false,
       "refs": [
@@ -2488,7 +2488,7 @@
         "enUS": "Heavy Scorpid Scale",
         "deDE": "Schwere Skorpidschuppe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=15408/schwere-skorpidschuppe",
         "https://nether.wowhead.com/forever/de/tooltip/item/15408",
@@ -2508,7 +2508,7 @@
         "enUS": "Ironfeather",
         "deDE": "Eisenfeder"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=15420/eisenfeder",
         "https://nether.wowhead.com/forever/de/tooltip/item/15420",
@@ -2595,7 +2595,7 @@
       "id": 15805,
       "name": {
         "enUS": "Penelope's Rose",
-        "deDE": "[Penelope's Rose]"
+        "deDE": "Penelopes Rose"
       },
       "verified": false,
       "refs": [
@@ -2624,7 +2624,7 @@
       "id": 16058,
       "name": {
         "enUS": "Fordring's Seal",
-        "deDE": "[Fordring's Seal]"
+        "deDE": "Fordrings Siegel"
       },
       "verified": false,
       "refs": [
@@ -2655,7 +2655,7 @@
         "enUS": "Greater Eternal Essence",
         "deDE": "Große ewige Essenz"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=16203/gro-e-ewige-essenz",
         "https://nether.wowhead.com/forever/de/tooltip/item/16203",
@@ -2675,7 +2675,7 @@
         "enUS": "Illusion Dust",
         "deDE": "Illusionsstaub"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=16204/illusionsstaub",
         "https://nether.wowhead.com/forever/de/tooltip/item/16204",
@@ -2842,9 +2842,9 @@
       "id": 18314,
       "name": {
         "enUS": "Ring of Demonic Guile",
-        "deDE": "[Ring of Demonic Guile]"
+        "deDE": "Ring der dämonischen List"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18314/ring-of-demonic-guile",
         "https://www.wowhead.com/forever/de/item=18314/ring-of-demonic-guile",
@@ -2872,9 +2872,9 @@
       "id": 18317,
       "name": {
         "enUS": "Tempest Talisman",
-        "deDE": "[Tempest Talisman]"
+        "deDE": "Sturmtalisman"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18317/tempest-talisman",
         "https://www.wowhead.com/forever/de/item=18317/tempest-talisman",
@@ -2902,9 +2902,9 @@
       "id": 18327,
       "name": {
         "enUS": "Whipvine Cord",
-        "deDE": "[Whipvine Cord]"
+        "deDE": "Peitschenrankenschnur"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18327/whipvine-cord",
         "https://www.wowhead.com/forever/de/item=18327/whipvine-cord",
@@ -2932,9 +2932,9 @@
       "id": 18371,
       "name": {
         "enUS": "Mindtap Talisman",
-        "deDE": "[Mindtap Talisman]"
+        "deDE": "Talisman des Gedankenzapfens"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18371/mindtap-talisman",
         "https://www.wowhead.com/forever/de/item=18371/mindtap-talisman",
@@ -2962,9 +2962,9 @@
       "id": 18380,
       "name": {
         "enUS": "Eldritch Reinforced Legplates",
-        "deDE": "[Eldritch Reinforced Legplates]"
+        "deDE": "Unheimliche Verstärkte Beinplatten"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18380/eldritch-reinforced-legplates",
         "https://www.wowhead.com/forever/de/item=18380/eldritch-reinforced-legplates",
@@ -2992,9 +2992,9 @@
       "id": 18386,
       "name": {
         "enUS": "Padre's Trousers",
-        "deDE": "[Padre's Trousers]"
+        "deDE": "Hose des Paters"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18386/padres-trousers",
         "https://www.wowhead.com/forever/de/item=18386/padres-trousers",
@@ -3022,9 +3022,9 @@
       "id": 18395,
       "name": {
         "enUS": "Emerald Flame Ring",
-        "deDE": "[Emerald Flame Ring]"
+        "deDE": "Smaragdflammenring"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18395/emerald-flame-ring",
         "https://www.wowhead.com/forever/de/item=18395/emerald-flame-ring",
@@ -3191,9 +3191,9 @@
       "id": 18495,
       "name": {
         "enUS": "Redoubt Cloak",
-        "deDE": "[Redoubt Cloak]"
+        "deDE": "Verschanzmantel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18495/redoubt-cloak",
         "https://www.wowhead.com/forever/de/item=18495/redoubt-cloak",
@@ -3221,9 +3221,9 @@
       "id": 18499,
       "name": {
         "enUS": "Barrier Shield",
-        "deDE": "[Barrier Shield]"
+        "deDE": "Barrierenschild"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18499/barrier-shield",
         "https://www.wowhead.com/forever/de/item=18499/barrier-shield",
@@ -3340,7 +3340,7 @@
         "enUS": "Larval Acid",
         "deDE": "Larvensäure"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=18512/larvens-ure",
         "https://nether.wowhead.com/forever/de/tooltip/item/18512",
@@ -3358,9 +3358,9 @@
       "id": 18692,
       "name": {
         "enUS": "Death Knight Sabatons",
-        "deDE": "[Death Knight Sabatons]"
+        "deDE": "Todesrittersabatons"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18692/death-knight-sabatons",
         "https://www.wowhead.com/forever/de/item=18692/death-knight-sabatons",
@@ -3388,7 +3388,7 @@
       "id": 18717,
       "name": {
         "enUS": "Hammer of the Grand Crusader",
-        "deDE": "[Hammer of the Grand Crusader]"
+        "deDE": "Hammer des obersten Kreuzzüglers"
       },
       "verified": false,
       "refs": [
@@ -3425,9 +3425,9 @@
       "id": 18723,
       "name": {
         "enUS": "Animated Chain Necklace",
-        "deDE": "[Animated Chain Necklace]"
+        "deDE": "Animiertes Kettenhalsband"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18723/animated-chain-necklace",
         "https://www.wowhead.com/forever/de/item=18723/animated-chain-necklace",
@@ -3455,7 +3455,7 @@
       "id": 18741,
       "name": {
         "enUS": "Morlune's Bracer",
-        "deDE": "[Morlune's Bracer]"
+        "deDE": "Morlunes Armschienen"
       },
       "verified": false,
       "refs": [
@@ -3591,7 +3591,7 @@
       "id": 18743,
       "name": {
         "enUS": "Gracious Cape",
-        "deDE": "[Gracious Cape]"
+        "deDE": "Anmutiger Umhang"
       },
       "verified": false,
       "refs": [
@@ -4074,7 +4074,7 @@
         "enUS": "Silithid Chitin",
         "deDE": "Silithidenchitin"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=20498/silithidenchitin",
         "https://nether.wowhead.com/forever/de/tooltip/item/20498",
@@ -4094,7 +4094,7 @@
         "enUS": "Light Silithid Carapace",
         "deDE": "Leichter Silithidenknochenpanzer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=20500/leichter-silithidenknochenpanzer",
         "https://nether.wowhead.com/forever/de/tooltip/item/20500",
@@ -4114,7 +4114,7 @@
         "enUS": "Nexus Crystal",
         "deDE": "Nexuskristall"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=20725/nexuskristall",
         "https://nether.wowhead.com/forever/de/tooltip/item/20725",
@@ -4132,9 +4132,9 @@
       "id": 22234,
       "name": {
         "enUS": "Mantle of Lost Hope",
-        "deDE": "[Mantle of Lost Hope]"
+        "deDE": "Mantel der verlorenen Hoffnung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22234/mantle-of-lost-hope",
         "https://www.wowhead.com/forever/de/item=22234/mantle-of-lost-hope",
@@ -4162,9 +4162,9 @@
       "id": 22240,
       "name": {
         "enUS": "Greaves of Withering Despair",
-        "deDE": "[Greaves of Withering Despair]"
+        "deDE": "Schienbeinschützer der schwindenden Verzweiflung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22240/greaves-of-withering-despair",
         "https://www.wowhead.com/forever/de/item=22240/greaves-of-withering-despair",
@@ -4192,9 +4192,9 @@
       "id": 22315,
       "name": {
         "enUS": "Hammer of Revitalization",
-        "deDE": "[Hammer of Revitalization]"
+        "deDE": "Hammer der Wiederbelebung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22315/hammer-of-revitalization",
         "https://www.wowhead.com/forever/de/item=22315/hammer-of-revitalization",
@@ -4222,9 +4222,9 @@
       "id": 22319,
       "name": {
         "enUS": "Tome of Divine Right",
-        "deDE": "[Tome of Divine Right]"
+        "deDE": "Foliant des göttlichen Rechts"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22319/tome-of-divine-right",
         "https://www.wowhead.com/forever/de/item=22319/tome-of-divine-right",
@@ -4252,7 +4252,7 @@
       "id": 22327,
       "name": {
         "enUS": "Amulet of the Redeemed",
-        "deDE": "[Amulet of the Redeemed]"
+        "deDE": "Amulett des Erlösten"
       },
       "verified": false,
       "refs": [
@@ -4282,7 +4282,7 @@
       "id": 22328,
       "name": {
         "enUS": "Legplates of Vigilance",
-        "deDE": "[Legplates of Vigilance]"
+        "deDE": "Beinplatten der Wachsamkeit"
       },
       "verified": false,
       "refs": [
@@ -4312,9 +4312,9 @@
       "id": 22332,
       "name": {
         "enUS": "Blade of Necromancy",
-        "deDE": "[Blade of Necromancy]"
+        "deDE": "Klinge der Totenbeschwörung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22332/blade-of-necromancy",
         "https://www.wowhead.com/forever/de/item=22332/blade-of-necromancy",
@@ -4342,9 +4342,9 @@
       "id": 22333,
       "name": {
         "enUS": "Hammer of Divine Might",
-        "deDE": "[Hammer of Divine Might]"
+        "deDE": "Hammer der göttlichen Macht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22333/hammer-of-divine-might",
         "https://www.wowhead.com/forever/de/item=22333/hammer-of-divine-might",
@@ -4372,7 +4372,7 @@
       "id": 22334,
       "name": {
         "enUS": "Band of Mending",
-        "deDE": "[Band of Mending]"
+        "deDE": "Heilungsband"
       },
       "verified": false,
       "refs": [
@@ -4402,7 +4402,8 @@
           "boss": null,
           "note": {
             "enUS": "Grand Crusader Dathrohan"
-          }
+          },
+          "dropChance": 2.0
         }
       ]
     },
@@ -4410,9 +4411,9 @@
       "id": 22336,
       "name": {
         "enUS": "Draconian Aegis of the Legion",
-        "deDE": "[Draconian Aegis of the Legion]"
+        "deDE": "Drakonische Aegis der Legion"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22336/draconian-aegis-of-the-legion",
         "https://www.wowhead.com/forever/de/item=22336/draconian-aegis-of-the-legion",
@@ -4440,9 +4441,9 @@
       "id": 22339,
       "name": {
         "enUS": "Rune Band of Wizardry",
-        "deDE": "[Rune Band of Wizardry]"
+        "deDE": "Runenband der Zauberei"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22339/rune-band-of-wizardry",
         "https://www.wowhead.com/forever/de/item=22339/rune-band-of-wizardry",
@@ -4541,9 +4542,9 @@
       "id": 22400,
       "name": {
         "enUS": "Libram of Truth",
-        "deDE": "[Libram of Truth]"
+        "deDE": "Buchband der Wahrheit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22400/libram-of-truth",
         "https://www.wowhead.com/forever/de/item=22400/libram-of-truth",
@@ -4574,9 +4575,9 @@
       "id": 22401,
       "name": {
         "enUS": "Libram of Hope",
-        "deDE": "[Libram of Hope]"
+        "deDE": "Buchband der Hoffnung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22401/libram-of-hope",
         "https://www.wowhead.com/forever/de/item=22401/libram-of-hope",
@@ -4607,9 +4608,9 @@
       "id": 22403,
       "name": {
         "enUS": "Nacreous Shell Necklace",
-        "deDE": "[Nacreous Shell Necklace]"
+        "deDE": "Perlmuttmuschelhalskette"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22403/nacreous-shell-necklace",
         "https://www.wowhead.com/forever/de/item=22403/nacreous-shell-necklace",
@@ -4637,7 +4638,7 @@
       "id": 23201,
       "name": {
         "enUS": "Libram of Divinity",
-        "deDE": "[Libram of Divinity]"
+        "deDE": "Buchband der Offenbarung"
       },
       "verified": false,
       "refs": [
@@ -6480,7 +6481,7 @@
         "enUS": "Viridian Dye",
         "deDE": "Viridiangrüner Farbstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249431/viridiangr-ner-farbstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/249431",
@@ -6564,7 +6565,7 @@
         "enUS": "Azerothium Bar",
         "deDE": "Azerothiumbarren"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249726/azerothiumbarren",
         "https://nether.wowhead.com/forever/de/tooltip/item/249726",

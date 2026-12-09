@@ -133,3 +133,8 @@ anywhere exist; reagents exist in the catalog; route include cycles.
 2. `python tools/build_data.py` – fix every ERROR, consider every WARNING.
 3. Commit the JSON **and** the regenerated `BisJourney/Data/Generated/` files together.
 4. In game: `/bis version` shows the data hash; Settings → Data lists invalid item IDs found by the client.
+
+`python tools/verify_wowhead.py report` compares the item catalog with Wowhead Forever tooltips (name,
+German name, quality, item level, slot, bind, required level, "Dropped by", recipes) and `apply` writes
+corrections and `verified` flags; `world` does the same for boss/NPC/quest IDs. The rules it applies are
+in `docs/research/reports/2026-12-09-wowhead-verification.md`.

@@ -7,7 +7,7 @@
         "enUS": "Heart of Fire",
         "deDE": "Herz des Feuers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7077/herz-des-feuers",
         "https://nether.wowhead.com/forever/de/tooltip/item/7077",
@@ -27,7 +27,7 @@
         "enUS": "Aquamarine",
         "deDE": "Aquamarin"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7909/aquamarin",
         "https://nether.wowhead.com/forever/de/tooltip/item/7909",
@@ -183,9 +183,9 @@
       "id": 13382,
       "name": {
         "enUS": "Cannonball Runner",
-        "deDE": "[Cannonball Runner]"
+        "deDE": "Kanonenkugelläufer"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13382/cannonball-runner",
         "https://www.wowhead.com/forever/de/item=13382/cannonball-runner",
@@ -213,9 +213,9 @@
       "id": 18350,
       "name": {
         "enUS": "Amplifying Cloak",
-        "deDE": "[Amplifying Cloak]"
+        "deDE": "Verstärkender Umhang"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18350/amplifying-cloak",
         "https://www.wowhead.com/forever/de/item=18350/amplifying-cloak",
@@ -243,7 +243,7 @@
       "id": 18467,
       "name": {
         "enUS": "Royal Seal of Eldre'Thalas",
-        "deDE": "[Royal Seal of Eldre'Thalas]"
+        "deDE": "Königliches Siegel von Eldre'Thalas"
       },
       "verified": false,
       "refs": [
@@ -275,9 +275,9 @@
       "id": 18534,
       "name": {
         "enUS": "Rod of the Ogre Magi",
-        "deDE": "[Rod of the Ogre Magi]"
+        "deDE": "Rute des Ogermagiers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18534/rod-of-the-ogre-magi",
         "https://www.wowhead.com/forever/de/item=18534/rod-of-the-ogre-magi",
@@ -305,7 +305,7 @@
       "id": 20534,
       "name": {
         "enUS": "Abyss Shard",
-        "deDE": "[Abyss Shard]"
+        "deDE": "Abysssplitter"
       },
       "verified": false,
       "refs": [

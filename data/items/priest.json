@@ -5,7 +5,7 @@
       "id": 812,
       "name": {
         "enUS": "Glowing Brightwood Staff",
-        "deDE": "[Glowing Brightwood Staff]"
+        "deDE": "Glimmender Reinholzstab"
       },
       "verified": false,
       "refs": [
@@ -225,7 +225,7 @@
       "id": 1443,
       "name": {
         "enUS": "Jeweled Amulet of Cainwyn",
-        "deDE": "[Jeweled Amulet of Cainwyn]"
+        "deDE": "Juwelenbesetztes Amulett von Cainwyn"
       },
       "verified": false,
       "refs": [
@@ -729,7 +729,7 @@
         "enUS": "Bolt of Mageweave",
         "deDE": "Magiestoffballen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=4339/magiestoffballen",
         "https://nether.wowhead.com/forever/de/tooltip/item/4339",
@@ -749,7 +749,7 @@
         "enUS": "Globe of Water",
         "deDE": "Kugel des Wassers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=7079/kugel-des-wassers",
         "https://nether.wowhead.com/forever/de/tooltip/item/7079",
@@ -769,7 +769,7 @@
         "enUS": "Heavy Silken Thread",
         "deDE": "Schwerer Seidenfaden"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=8343/schwerer-seidenfaden",
         "https://nether.wowhead.com/forever/de/tooltip/item/8343",
@@ -841,7 +841,8 @@
                 "deDE": "Schwerer Seidenfaden"
               }
             }
-          ]
+          ],
+          "skill": 190
         }
       ]
     },
@@ -914,7 +915,7 @@
         "enUS": "Shadow Silk",
         "deDE": "Schattenseide"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=10285/schattenseide",
         "https://nether.wowhead.com/forever/de/tooltip/item/10285",
@@ -932,9 +933,9 @@
       "id": 11623,
       "name": {
         "enUS": "Spritecaster Cape",
-        "deDE": "[Spritecaster Cape]"
+        "deDE": "Cape des Geisterzaubers"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11623/spritecaster-cape",
         "https://www.wowhead.com/forever/de/item=11623/spritecaster-cape",
@@ -962,9 +963,9 @@
       "id": 11662,
       "name": {
         "enUS": "Ban'thok Sash",
-        "deDE": "[Ban'thok Sash]"
+        "deDE": "Ban'thokschärpe"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11662/banthok-sash",
         "https://www.wowhead.com/forever/de/item=11662/banthok-sash",
@@ -992,9 +993,9 @@
       "id": 11822,
       "name": {
         "enUS": "Omnicast Boots",
-        "deDE": "[Omnicast Boots]"
+        "deDE": "Alleszauber-Stiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11822/omnicast-boots",
         "https://www.wowhead.com/forever/de/item=11822/omnicast-boots",
@@ -1061,9 +1062,9 @@
       "id": 11928,
       "name": {
         "enUS": "Thaurissan's Royal Scepter",
-        "deDE": "[Thaurissan's Royal Scepter]"
+        "deDE": "Thaurissans königliches Szepter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=11928/thaurissans-royal-scepter",
         "https://www.wowhead.com/forever/de/item=11928/thaurissans-royal-scepter",
@@ -1091,7 +1092,7 @@
       "id": 12103,
       "name": {
         "enUS": "Star of Mystaria",
-        "deDE": "[Star of Mystaria]"
+        "deDE": "Stern von Mystaria"
       },
       "verified": false,
       "refs": [
@@ -1134,9 +1135,9 @@
       "id": 12462,
       "name": {
         "enUS": "Embrace of the Wind Serpent",
-        "deDE": "[Embrace of the Wind Serpent]"
+        "deDE": "Umarmung der Windnatter"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12462/embrace-of-the-wind-serpent",
         "https://www.wowhead.com/forever/de/item=12462/embrace-of-the-wind-serpent",
@@ -1158,7 +1159,8 @@
           "boss": null,
           "note": {
             "enUS": "Shade of Hakkar"
-          }
+          },
+          "dropChance": 1.88
         }
       ]
     },
@@ -1166,7 +1168,7 @@
       "id": 12545,
       "name": {
         "enUS": "Eye of Orgrimmar",
-        "deDE": "[Eye of Orgrimmar]"
+        "deDE": "Auge von Orgrimmar"
       },
       "verified": false,
       "refs": [
@@ -1195,9 +1197,9 @@
       "id": 12929,
       "name": {
         "enUS": "Emberfury Talisman",
-        "deDE": "[Emberfury Talisman]"
+        "deDE": "Talisman des glühenden Zorns"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12929/emberfury-talisman",
         "https://www.wowhead.com/forever/de/item=12929/emberfury-talisman",
@@ -1225,9 +1227,9 @@
       "id": 12930,
       "name": {
         "enUS": "Briarwood Reed",
-        "deDE": "[Briarwood Reed]"
+        "deDE": "Briarwood-Rohr"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=12930/briarwood-reed",
         "https://www.wowhead.com/forever/de/item=12930/briarwood-reed",
@@ -1255,7 +1257,7 @@
       "id": 13001,
       "name": {
         "enUS": "Maiden's Circle",
-        "deDE": "[Maiden's Circle]"
+        "deDE": "Jungfernreif"
       },
       "verified": false,
       "refs": [
@@ -1561,9 +1563,9 @@
       "id": 13170,
       "name": {
         "enUS": "Skyshroud Leggings",
-        "deDE": "[Skyshroud Leggings]"
+        "deDE": "Himmelstuchgamaschen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13170/skyshroud-leggings",
         "https://www.wowhead.com/forever/de/item=13170/skyshroud-leggings",
@@ -1591,9 +1593,9 @@
       "id": 13253,
       "name": {
         "enUS": "Hands of Power",
-        "deDE": "[Hands of Power]"
+        "deDE": "Hände der Macht"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13253/hands-of-power",
         "https://www.wowhead.com/forever/de/item=13253/hands-of-power",
@@ -1621,9 +1623,9 @@
       "id": 13282,
       "name": {
         "enUS": "Ogreseer Tower Boots",
-        "deDE": "[Ogreseer Tower Boots]"
+        "deDE": "Ogerseherturmstiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13282/ogreseer-tower-boots",
         "https://www.wowhead.com/forever/de/item=13282/ogreseer-tower-boots",
@@ -1651,9 +1653,9 @@
       "id": 13346,
       "name": {
         "enUS": "Robes of the Exalted",
-        "deDE": "[Robes of the Exalted]"
+        "deDE": "Roben des Erhabenen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13346/robes-of-the-exalted",
         "https://www.wowhead.com/forever/de/item=13346/robes-of-the-exalted",
@@ -1681,9 +1683,9 @@
       "id": 13349,
       "name": {
         "enUS": "Scepter of the Unholy",
-        "deDE": "[Scepter of the Unholy]"
+        "deDE": "Szepter des Unheiligen"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13349/scepter-of-the-unholy",
         "https://www.wowhead.com/forever/de/item=13349/scepter-of-the-unholy",
@@ -1711,9 +1713,9 @@
       "id": 13353,
       "name": {
         "enUS": "Book of the Dead",
-        "deDE": "[Book of the Dead]"
+        "deDE": "Buch der Toten"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13353/book-of-the-dead",
         "https://www.wowhead.com/forever/de/item=13353/book-of-the-dead",
@@ -1735,7 +1737,8 @@
           "boss": null,
           "note": {
             "enUS": "Grand Crusader Dathrohan"
-          }
+          },
+          "dropChance": 1.87
         }
       ]
     },
@@ -1743,7 +1746,7 @@
       "id": 13360,
       "name": {
         "enUS": "Gift of the Elven Magi",
-        "deDE": "[Gift of the Elven Magi]"
+        "deDE": "Gabe der Elfen-Magier"
       },
       "verified": false,
       "refs": [
@@ -1780,9 +1783,9 @@
       "id": 13396,
       "name": {
         "enUS": "Skul's Ghastly Touch",
-        "deDE": "[Skul's Ghastly Touch]"
+        "deDE": "Skuls garstige Berührung"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13396/skuls-ghastly-touch",
         "https://www.wowhead.com/forever/de/item=13396/skuls-ghastly-touch",
@@ -1812,7 +1815,7 @@
         "enUS": "Golden Pearl",
         "deDE": "Goldene Perle"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=13926/goldene-perle",
         "https://nether.wowhead.com/forever/de/tooltip/item/13926",
@@ -1830,9 +1833,9 @@
       "id": 13937,
       "name": {
         "enUS": "Headmaster's Charge",
-        "deDE": "[Headmaster's Charge]"
+        "deDE": "Attacke des Direktors"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13937/headmasters-charge",
         "https://www.wowhead.com/forever/de/item=13937/headmasters-charge",
@@ -1860,9 +1863,9 @@
       "id": 13938,
       "name": {
         "enUS": "Bonecreeper Stylus",
-        "deDE": "[Bonecreeper Stylus]"
+        "deDE": "Gräuelknochengriffel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=13938/bonecreeper-stylus",
         "https://www.wowhead.com/forever/de/item=13938/bonecreeper-stylus",
@@ -1890,7 +1893,7 @@
       "id": 13958,
       "name": {
         "enUS": "Wyrmthalak's Shackles",
-        "deDE": "[Wyrmthalak's Shackles]"
+        "deDE": "Wyrmthalaks Fesseln"
       },
       "verified": false,
       "refs": [
@@ -1924,7 +1927,7 @@
       "id": 13968,
       "name": {
         "enUS": "Eye of the Beast",
-        "deDE": "[Eye of the Beast]"
+        "deDE": "Auge der Bestie"
       },
       "verified": false,
       "refs": [
@@ -2791,7 +2794,7 @@
         "enUS": "Felcloth",
         "deDE": "Teufelsstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=14256/teufelsstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/14256",
@@ -2811,7 +2814,7 @@
         "enUS": "Lesser Eternal Essence",
         "deDE": "Geringe ewige Essenz"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=16202/geringe-ewige-essenz",
         "https://nether.wowhead.com/forever/de/tooltip/item/16202",
@@ -2973,7 +2976,8 @@
           "boss": null,
           "note": {
             "enUS": "Solakar Flamewreath"
-          }
+          },
+          "dropChance": 18.66
         }
       ]
     },
@@ -2981,9 +2985,9 @@
       "id": 18102,
       "name": {
         "enUS": "Dragonrider Boots",
-        "deDE": "[Dragonrider Boots]"
+        "deDE": "Drachenreiterstiefel"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18102/dragonrider-boots",
         "https://www.wowhead.com/forever/de/item=18102/dragonrider-boots",
@@ -3011,9 +3015,9 @@
       "id": 18316,
       "name": {
         "enUS": "Obsidian Bauble",
-        "deDE": "[Obsidian Bauble]"
+        "deDE": "Obsidianschmuckstück"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18316/obsidian-bauble",
         "https://www.wowhead.com/forever/de/item=18316/obsidian-bauble",
@@ -3041,9 +3045,9 @@
       "id": 18372,
       "name": {
         "enUS": "Blade of the New Moon",
-        "deDE": "[Blade of the New Moon]"
+        "deDE": "Klinge des Neumonds"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18372/blade-of-the-new-moon",
         "https://www.wowhead.com/forever/de/item=18372/blade-of-the-new-moon",
@@ -3223,7 +3227,7 @@
       "id": 18469,
       "name": {
         "enUS": "Royal Seal of Eldre'Thalas",
-        "deDE": "[Royal Seal of Eldre'Thalas]"
+        "deDE": "Königliches Siegel von Eldre'Thalas"
       },
       "verified": false,
       "refs": [
@@ -3255,7 +3259,7 @@
       "id": 18491,
       "name": {
         "enUS": "Lorespinner",
-        "deDE": "[Lorespinner]"
+        "deDE": "Lehrenspinner"
       },
       "verified": false,
       "refs": [
@@ -3289,7 +3293,7 @@
       "id": 18497,
       "name": {
         "enUS": "Sublime Wristguards",
-        "deDE": "[Sublime Wristguards]"
+        "deDE": "Sublime Handgelenksschützer"
       },
       "verified": false,
       "refs": [
@@ -3325,9 +3329,9 @@
       "id": 18691,
       "name": {
         "enUS": "Dark Advisor's Pendant",
-        "deDE": "[Dark Advisor's Pendant]"
+        "deDE": "Halskette des dunklen Beraters"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18691/dark-advisors-pendant",
         "https://www.wowhead.com/forever/de/item=18691/dark-advisors-pendant",
@@ -3355,9 +3359,9 @@
       "id": 18727,
       "name": {
         "enUS": "Crimson Felt Hat",
-        "deDE": "[Crimson Felt Hat]"
+        "deDE": "Purpurroter Filzhut"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18727/crimson-felt-hat",
         "https://www.wowhead.com/forever/de/item=18727/crimson-felt-hat",
@@ -3385,9 +3389,9 @@
       "id": 18761,
       "name": {
         "enUS": "Oblivion's Touch",
-        "deDE": "[Oblivion's Touch]"
+        "deDE": "Berührung der Vergessenheit"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=18761/oblivions-touch",
         "https://www.wowhead.com/forever/de/item=18761/oblivions-touch",
@@ -3409,7 +3413,8 @@
           "boss": null,
           "note": {
             "enUS": "Death Knight Darkreaver"
-          }
+          },
+          "dropChance": 22.88
         }
       ]
     },
@@ -3543,7 +3548,7 @@
       "id": 20082,
       "name": {
         "enUS": "Woestave",
-        "deDE": "[Woestave]"
+        "deDE": "Stab des Leidens"
       },
       "verified": false,
       "refs": [
@@ -3677,7 +3682,7 @@
       "id": 22254,
       "name": {
         "enUS": "Wand of Eternal Light",
-        "deDE": "[Wand of Eternal Light]"
+        "deDE": "Zauberstab des ewigen Lichts"
       },
       "verified": false,
       "refs": [
@@ -3707,9 +3712,9 @@
       "id": 22267,
       "name": {
         "enUS": "Spellweaver's Turban",
-        "deDE": "[Spellweaver's Turban]"
+        "deDE": "Spruchwirkerturban"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22267/spellweavers-turban",
         "https://www.wowhead.com/forever/de/item=22267/spellweavers-turban",
@@ -3737,9 +3742,9 @@
       "id": 22342,
       "name": {
         "enUS": "Leggings of Torment",
-        "deDE": "[Leggings of Torment]"
+        "deDE": "Gamaschen der Qual"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22342/leggings-of-torment",
         "https://www.wowhead.com/forever/de/item=22342/leggings-of-torment",
@@ -3767,9 +3772,9 @@
       "id": 22405,
       "name": {
         "enUS": "Mantle of the Scarlet Crusade",
-        "deDE": "[Mantle of the Scarlet Crusade]"
+        "deDE": "Mantel des Scharlachroten Kreuzzugs"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22405/mantle-of-the-scarlet-crusade",
         "https://www.wowhead.com/forever/de/item=22405/mantle-of-the-scarlet-crusade",
@@ -3797,9 +3802,9 @@
       "id": 22408,
       "name": {
         "enUS": "Ritssyn's Wand of Bad Mojo",
-        "deDE": "[Ritssyn's Wand of Bad Mojo]"
+        "deDE": "Ritssyns Zauberstab des schlechten Mojo"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22408/ritssyns-wand-of-bad-mojo",
         "https://www.wowhead.com/forever/de/item=22408/ritssyns-wand-of-bad-mojo",
@@ -3827,9 +3832,9 @@
       "id": 22433,
       "name": {
         "enUS": "Don Mauricio's Band of Domination",
-        "deDE": "[Don Mauricio's Band of Domination]"
+        "deDE": "Don Mauricio's Band der Herrschaft"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/item=22433/don-mauricios-band-of-domination",
         "https://www.wowhead.com/forever/de/item=22433/don-mauricios-band-of-domination",
@@ -4975,7 +4980,7 @@
         "enUS": "Cerulean Dye",
         "deDE": "Himmelblauer Farbstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249409/himmelblauer-farbstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/249409",
@@ -4995,7 +5000,7 @@
         "enUS": "Magenta Dye",
         "deDE": "Magentafarbener Farbstoff"
       },
-      "verified": false,
+      "verified": true,
       "refs": [
         "https://www.wowhead.com/forever/de/item=249430/magentafarbener-farbstoff",
         "https://nether.wowhead.com/forever/de/tooltip/item/249430",

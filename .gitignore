@@ -25,3 +25,6 @@ Thumbs.db
 data/inbox/*.json
 !data/inbox/.gitkeep
 data/inbox/*.md
+
+# Wowhead tooltip cache of tools/verify_wowhead.py
+.wowhead-cache/

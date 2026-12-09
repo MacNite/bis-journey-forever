@@ -6,7 +6,7 @@
       "questId": 5944,
       "name": {
         "enUS": "In Dreams",
-        "deDE": "In Träumen"
+        "deDE": "In den Träumen"
       },
       "zone": {
         "enUS": "Western Plaguelands",
@@ -41,7 +41,8 @@
       "key": "WORK_WELL_DONE",
       "questId": 93848,
       "name": {
-        "enUS": "Work Well Done"
+        "enUS": "Work Well Done",
+        "deDE": "Gute Arbeit"
       },
       "zone": {
         "enUS": "Mount Hyjal",
@@ -64,7 +65,8 @@
       "key": "RETURN_TO_JEREMAN",
       "questId": 99670,
       "name": {
-        "enUS": "Return to Jereman"
+        "enUS": "Return to Jereman",
+        "deDE": "Rückkehr zu Jereman"
       },
       "zone": {
         "enUS": "Mount Hyjal",
@@ -84,7 +86,8 @@
       "key": "BAIT_THE_BEAST",
       "questId": 93444,
       "name": {
-        "enUS": "Bait the Beast"
+        "enUS": "Bait the Beast",
+        "deDE": "Ein Köder für die Bestie"
       },
       "zone": {
         "enUS": "Mount Hyjal",
@@ -107,7 +110,8 @@
       "key": "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
       "questId": 5167,
       "name": {
-        "enUS": "Legplates of the Chromatic Defier"
+        "enUS": "Legplates of the Chromatic Defier",
+        "deDE": "Beinplatten des chromatischen Widersetzers"
       },
       "zone": {
         "enUS": "Western Plaguelands",
@@ -240,7 +244,8 @@
     {
       "key": "ONYXIA_H_WARLORDS_COMMAND",
       "name": {
-        "enUS": "Warlord's Command"
+        "enUS": "Warlord's Command",
+        "deDE": "Befehl des Kriegsherrn"
       },
       "questId": 4903,
       "verified": false,
@@ -273,7 +278,8 @@
     {
       "key": "ONYXIA_H_FOR_THE_HORDE",
       "name": {
-        "enUS": "For The Horde!"
+        "enUS": "For The Horde!",
+        "deDE": "Für die Horde!"
       },
       "questId": 4974,
       "verified": false,
@@ -481,7 +487,8 @@
     {
       "key": "BLACKMAW_RECLAMATION",
       "name": {
-        "enUS": "Blackmaw Reclamation"
+        "enUS": "Blackmaw Reclamation",
+        "deDE": "De Rückeroberung des Schwarzschlunds"
       },
       "questId": 92065,
       "verified": false,
@@ -546,7 +553,8 @@
       "key": "DEADLIEST_CATCH_ALLIANCE",
       "questId": 89015,
       "name": {
-        "enUS": "Deadliest Catch"
+        "enUS": "Deadliest Catch",
+        "deDE": "Der tödlichste Fang"
       },
       "verified": false,
       "refs": [
@@ -565,7 +573,8 @@
       "key": "DEADLIEST_CATCH_HORDE",
       "questId": 91611,
       "name": {
-        "enUS": "Deadliest Catch"
+        "enUS": "Deadliest Catch",
+        "deDE": "Der tödlichste Fang"
       },
       "verified": false,
       "refs": [
@@ -700,7 +709,8 @@
       "key": "LETHTENDRIS_WEB_ALLIANCE",
       "questId": 7488,
       "name": {
-        "enUS": "Lethtendris's Web"
+        "enUS": "Lethtendris's Web",
+        "deDE": "Lethtendris' Netz"
       },
       "verified": false,
       "refs": [
@@ -720,7 +730,8 @@
       "key": "LETHTENDRIS_WEB_HORDE",
       "questId": 7489,
       "name": {
-        "enUS": "Lethtendris's Web"
+        "enUS": "Lethtendris's Web",
+        "deDE": "Lethtendris' Netz"
       },
       "verified": false,
       "refs": [
@@ -979,7 +990,8 @@
       "key": "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
       "questId": 97447,
       "name": {
-        "enUS": "An Earnest Proposition"
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
       },
       "verified": false,
       "refs": [

@@ -3,7 +3,7 @@
   "npcs": [
     {
       "key": "PIX_XIZZIX",
-      "npcId": null,
+      "npcId": 227853,
       "name": {
         "enUS": "Pix Xizzix"
       },
@@ -28,7 +28,8 @@
     {
       "key": "WARLORD_GORETOOTH",
       "name": {
-        "enUS": "Warlord Goretooth"
+        "enUS": "Warlord Goretooth",
+        "deDE": "Kriegsherr Goretooth"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
@@ -51,7 +52,8 @@
     {
       "key": "THRALL",
       "name": {
-        "enUS": "Thrall"
+        "enUS": "Thrall",
+        "deDE": "Thrall"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
@@ -73,9 +75,10 @@
     },
     {
       "key": "TAELAN_FORDRING",
-      "npcId": null,
+      "npcId": 1842,
       "name": {
-        "enUS": "Taelan Fordring"
+        "enUS": "Highlord Taelan Fordring",
+        "deDE": "Hochlord Taelan Fordring"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
@@ -349,9 +352,10 @@
     },
     {
       "key": "LATRONICUS_MOONSPEAR",
-      "npcId": null,
+      "npcId": 7877,
       "name": {
-        "enUS": "Latronicus Moonspear"
+        "enUS": "Latronicus Moonspear",
+        "deDE": "Latronicus Moonspear"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
@@ -373,9 +377,10 @@
     },
     {
       "key": "TALO_THORNHOOF",
-      "npcId": null,
+      "npcId": 7776,
       "name": {
-        "enUS": "Talo Thornhoof"
+        "enUS": "Talo Thornhoof",
+        "deDE": "Talo Thornhoof"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
