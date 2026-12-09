@@ -1,0 +1,257 @@
+# BiS Journey – Implementation Plan for Claude Code (Claude Opus 5.5)
+
+You are implementing **BiS Journey**, a World of Warcraft **Forever** addon (interface 16001) that
+shows level-60 Best-in-Slot lists for every class/build (BIS + 2 alternatives + "easy" alternatives),
+explains how to obtain each item (dungeon/raid boss, quest, crafting, reputation, vendor) ranked by
+effort, tracks progress per character, recommends the next step, and pops up "what could drop" inside
+dungeons. Mouse + keyboard by default, fully usable with the native WoW Forever gamepad support.
+
+This document is the **work order**. The detailed behaviour is in:
+
+| Document | Content |
+|---|---|
+| `docs/QUESTIONNAIRE.md` | product decisions – Part A binding, Part B defaults (re-read before every milestone) |
+| `docs/claude/SPEC_LOGIC.md` | data API, compat layer, SavedVariables, builds, inventory, progress, effort, planner, routes, weekly, instance tracker, export/import, tests |
+| `docs/claude/SPEC_UI_AND_INPUT.md` | windows, views, widgets, toast, tooltip, loot highlight, waypoints, settings, gamepad, focus manager, ConsolePort |
+| `docs/FOREVER_CLIENT_NOTES.md` | client facts (interface, retail API family, **secret values**, gamepad API) + in-game checklist |
+| `data/README.md` | JSON data format, how to add/verify data, generator usage |
+| `docs/research/CHATGPT_RESEARCH_PROMPTS.md` | how the BiS library is researched (bundle format you import) |
+| `docs/source/WoW_Forever_Resto_Endgame.md` | the maintainer's original planning notes (Resto Shaman) |
+
+---
+
+## 0. Golden rules
+
+1. **Read before you write.** At the start of every session: `CLAUDE.md`, this plan, the questionnaire,
+   and the spec sections of the milestone you work on. Check `CHANGELOG.md` "Unreleased" and
+   `git log` to see where the last session stopped.
+2. **One milestone at a time**, in order. Finish its acceptance criteria, keep CI green, update
+   `CHANGELOG.md` (Unreleased) and tick the milestone checklist in this file, then commit.
+3. **Product decisions are the maintainer's.** If something is not covered by Part A/B of the
+   questionnaire or the specs, choose the conservative default, implement it behind a setting if it is
+   user-visible, and add a new question with your default to Part B of `docs/QUESTIONNAIRE.md`.
+   Technical decisions (structure, algorithms, naming) are yours – document non-obvious ones in the
+   relevant spec.
+4. **Never invent game data.** No made-up item, quest, NPC, encounter or map IDs – not in `data/`, not in
+   code, not in tests against the real library. Unknown → `null` / `pending` / `verified: false`. Test
+   fixtures use obviously fake IDs (e.g. 900001+).
+5. **API-defensive code.** Forever runs the retail API family with Midnight-era restrictions. All
+   version-dependent calls go through `Core/Compat.lua`; every wrapper tolerates missing APIs. Never
+   compare/store/concatenate a value that may be **secret** (`ns.Compat.IsSecret`). Never identify
+   bosses by unit GUID/name inside instances (see `FOREVER_CLIENT_NOTES.md` §2).
+6. **No taint.** Non-secure frames only, no `UIDropDownMenu`, no modification of Blizzard secure frames,
+   no secure frame changes in combat. Hooks only via `hooksecurefunc`/`HookScript`/`TooltipDataProcessor`.
+7. **Controller from day one.** Every interactive widget registers with the FocusManager when it is
+   created (M2 onward). A view without a focus order is not done.
+8. **Performance.** No `OnUpdate` while hidden; throttle scans (≥ 0.5 s, `C_Timer`); nothing but
+   queueing in combat; memory < 5 MB with the full library.
+9. **Generated data is generated.** Never edit `BisJourney/Data/Generated/*` by hand. Change
+   `data/*.json` (or the generator) and run `python tools/build_data.py`. Commit JSON + generated Lua
+   together.
+10. **Tests are part of the feature.** Logic modules get busted specs; the headless smoke test must pass;
+    luacheck 0 warnings; generator tests pass. Run the full check list (§3) before every commit.
+11. **Lua 5.1.** WoW uses Lua 5.1: no `goto`, no integer division `//`, no `table.unpack` (use `unpack`),
+    no bit operators (use `bit.*`), `#` on sequences only.
+12. **Locales.** Every user-visible string via `ns.L`; add the key to `enUS.lua` **and** `deDE.lua`.
+
+---
+
+## 1. Repository map
+
+```
+bis-journey-forever/
+├── BisJourney/                  ← the addon folder (zipped as-is by the release workflow)
+│   ├── BisJourney.toc           ← load order; Interface 16001
+│   ├── Bindings.xml             ← key/gamepad bindings
+│   ├── Libs/                    ← vendored libs (LibStub, CallbackHandler, LDB, LibDBIcon) – M2
+│   ├── Locales/                 ← enUS (all keys), deDE
+│   ├── Core/                    ← Init, Util, Compat, Events, DB, ItemCache, Serializer, Commands, Bootstrap
+│   ├── Data/Generated/          ← GENERATED Lua (Meta, World, Items, Builds/*.lua, Data.xml)
+│   ├── Data/DataAPI.lua         ← read-only access + indexes
+│   ├── Logic/                   ← no frames; unit-tested
+│   ├── Input/                   ← Gamepad, FocusManager, ConsolePort bridge
+│   └── UI/                      ← Theme, Widgets/, MainFrame, Views/, Onboarding, Toast, Minimap, Tooltip, LootHighlight, Waypoints
+├── data/                        ← JSON BiS library (source of truth) + schema/
+├── tools/build_data.py          ← JSON → Lua generator + validator;  tools/tests/ (pytest)
+├── tools/import_bundle.py       ← research bundle importer (M1)
+├── tests/                       ← mocks/, harness/, smoke.lua, spec/ (busted), fixtures/
+├── docs/                        ← questionnaire, client notes, claude/ specs, research prompts, source notes
+└── .github/workflows/           ← ci.yml (data, lua, preview zip), release.yml (tag → release zip)
+```
+
+Current state (skeleton, 2026-12-09): the addon loads, initialises SavedVariables, answers `/bis`
+(status line), has key bindings and Addon Compartment entry points. All other modules are stubs with
+a header describing their job and spec section. Data: 28 builds (Resto Shaman = DRAFT seed with 3
+resolved items + 51 pending entries, 27 stubs), 14 instances, 14 quests, 6 factions.
+
+## 2. Architecture
+
+```
+            data/*.json ──(tools/build_data.py)──► Data/Generated/*.lua ──► DataAPI (indexes)
+                                                                              │
+ WoW API ◄── Compat ◄── Logic: Builds ◄ CustomLists                           │
+                          Inventory ─► Progress ─► Planner ◄─ Effort ◄─ Professions/Reputation/Currency
+                          Routes, Weekly, InstanceTracker, ExportImport
+                                   │  ns:Fire("BJ_*") messages
+                                   ▼
+ UI: MainFrame (Paperdoll, Loot, Journey, Tracker, Settings, ItemDetail), Onboarding, Toast,
+     Minimap/LDB, Tooltip, LootHighlight, Waypoints      ◄── Input: Gamepad, FocusManager, ConsolePort
+```
+
+* Modules: `ns:NewModule(name)` → `OnInitialize` (SV ready) → `OnEnable` (login). TOC order = init order.
+* Communication: internal messages (`SPEC_LOGIC.md` §15); UI never computes game logic itself.
+* Persistence: one account-wide `BisJourneyDB` (`SPEC_LOGIC.md` §3).
+
+## 3. Check list before every commit
+
+```bash
+python tools/build_data.py --check        # data valid + generated Lua current
+python -m pytest -q tools/tests           # generator tests
+luacheck BisJourney tests                 # 0 warnings
+lua5.1 tests/smoke.lua                    # headless load + login + slash commands   (CI: lua tests/smoke.lua)
+busted tests/spec                         # unit tests (from M1 on)
+```
+
+Install locally if missing: `pip install jsonschema pytest`, `apt-get install lua5.1 luarocks`,
+`luarocks install luacheck busted`. CI (`.github/workflows/ci.yml`) runs the same.
+
+---
+
+## 4. Milestones
+
+Tick the boxes as you complete them. Each milestone ends with: checks green, CHANGELOG updated, commit
+(`feat(M<n>): …`), and a short "how to test in game" note in the commit body or CHANGELOG.
+
+### M0 – In-game verification (needs the maintainer)
+Goal: replace assumptions in `FOREVER_CLIENT_NOTES.md` with facts.
+- [ ] Maintainer runs the checklist in `FOREVER_CLIENT_NOTES.md` §5 with a preview zip (CI artifact) or a `v0.0.1-beta.1` release and pastes the results.
+- [ ] Claude records them in §6 of that file and adjusts `Compat.lua`/specs where reality differs (e.g. TOC suffix, gamepad script names, talent API shape, Reals currency id).
+Acceptance: addon listed as up to date; `/bis` prints the status line; findings recorded.
+*(M1–M2 can start before M0 is done; revisit Compat after M0.)*
+
+### M1 – Data tooling, DataAPI, Compat, ItemCache
+- [ ] `tools/import_bundle.py` (see §5): validate a research bundle against `data/schema/bundle.schema.json`, merge into `data/`, write a review report, run the generator, roll back on failure. Pytest coverage.
+- [ ] `build_data.py`: keep as is, extend only if needed (e.g. emit `pending` per phase – already included).
+- [ ] `Data/DataAPI.lua` complete per `SPEC_LOGIC.md` §1 incl. indexes and `BJ_DATA_INDEXED`.
+- [ ] `Core/Compat.lua` complete per §2 with busted specs for both API shapes.
+- [ ] `Core/ItemCache.lua` per §14 incl. invalid-ID detection.
+- [ ] Set up busted: `tests/spec/helpers.lua` (loads mock + addon, swaps in fixtures), `tests/fixtures/data_small.lua`.
+Acceptance: `busted tests/spec` green; importing `data/inbox/example.json` (create a small fake bundle in `tests/fixtures/`) works in a temp copy; DataAPI answers all functions for the seed data.
+
+### M2 – Libraries, UI shell, widgets, focus core, minimap, settings
+- [ ] Vendor LibStub, CallbackHandler-1.0, LibDataBroker-1.1, LibDBIcon-1.0 into `BisJourney/Libs/` (check licenses, fill `Libs/README.md`, enable `embeds.xml`). If downloads are blocked in your environment, ask the maintainer to add them and continue with the built-in fallback button.
+- [ ] `UI/Theme.lua`, widgets (ItemButton, TabBar, ScrollList, Selector, ProgressBar, HintBar skeleton).
+- [ ] `Input/FocusManager.lua` core (registration, context stack, spatial `PickNeighbor` with busted tests) and keyboard arrow support for testing without a pad.
+- [ ] `UI/MainFrame.lua` shell with tabs (empty placeholder views), ESC/B close, position/scale persistence.
+- [ ] `UI/Minimap.lua` (LDB + LibDBIcon + fallback button), Addon Compartment opens the window.
+- [ ] `UI/Views/Settings.lua` (sections from SPEC_UI §14, wired to `ns.db.global`) + Blizzard Settings category.
+Acceptance: minimap button / compartment / `/bis` / key binding open the window; tabs switch with mouse and LB/RB (or arrow keys in dev mode); settings persist across `/reload`.
+
+### M3 – Builds & onboarding
+- [ ] `Logic/Builds.lua` (resolution, default values, selection, phase, default detection, dual-spec link) + specs.
+- [ ] `UI/Onboarding.lua` wizard per SPEC_UI §8 (class fixed to player class, builds pre-checked, multi-select, dual spec, phase, preferences, macro offer).
+- [ ] Header build/phase selectors in MainFrame.
+Acceptance: fresh character → onboarding appears (not in combat/instance), defaults correct, selections persist; dual-spec swap switches the active build.
+
+### M4 – Inventory, progress, paperdoll, item detail
+- [ ] `Logic/Inventory.lua`, `Logic/Professions.lua`, `Logic/Reputation.lua`, `Logic/Currency.lua` + specs.
+- [ ] `Logic/Progress.lua` (paired slots, covered, value-weighted percent, WhoNeeds) + specs.
+- [ ] `UI/Views/Paperdoll.lua` (slot rows, statuses, pending entries, model toggle, slot panel).
+- [ ] `UI/Views/ItemDetail.lua` (sources, requirements, effort placeholder until M6, actions: mark obtained, link, dressing room).
+Acceptance: equipping/bagging/banking a list item updates statuses within 1 s; manual toggle works and wins over scans; percent matches spec examples in tests.
+
+### M5 – Loot browser
+- [ ] `UI/Views/LootBrowser.lua`: categories, sources, items, filters (relevant only, alts, browse class, phase, faction, AH-only), crafting reagents have/need, reputation standing view.
+Acceptance: every source type of the seed data is browsable; relevance badges correct for active build and alts; fully controller-navigable.
+
+### M6 – Effort, planner, routes, journey
+- [ ] `Logic/Effort.lua` (hybrid model, reasons, expected runs) + specs for every rule.
+- [ ] `Logic/Planner.lua` (candidates, activities, scoring, pinned, tie-breakers, easy wins, broker text) + specs.
+- [ ] `Logic/Routes.lua` (expansion, detection, manual ticks) + specs.
+- [ ] `UI/Views/Journey.lua` (next-step card, up next, easy wins, pinned goals, route checklist, preparation).
+- [ ] `/bis next`, key binding "Show next step", LDB text use the Planner.
+Acceptance: next step changes when an item is obtained; pinned goals come first; easy wins only effort ≤ 2; route steps auto-complete where detectable.
+
+### M7 – Tracker & weekly
+- [ ] `Logic/Weekly.lua` + specs; `UI/Views/Tracker.lua` (shopping list, reputation bars, currencies, weekly checklist with countdown).
+Acceptance: reagent counts include bank; weekly items reset at the weekly reset; raid lockout progress shows "x/y".
+
+### M8 – Full controller support
+- [ ] `Input/Gamepad.lua` (detection, modes, mapping, repeat, vibration, glyphs) per SPEC_UI §15/§17.
+- [ ] FocusManager polish: focus visuals, tooltips on focus, scroll integration, remembered focus, every view's `GetHints`.
+- [ ] `Input/ConsolePort.lua` bridge per §18.
+- [ ] Onboarding controller extras (macro creation).
+Acceptance: with only a controller the maintainer can open the addon (binding/macro), complete onboarding, browse all tabs, open item details, toggle obtained, pin goals, change build/phase and close – no mouse needed. Mouse use hides focus visuals in AUTO.
+
+### M9 – Instance tracker, toast, tooltip, loot highlight, waypoints
+- [ ] `Logic/InstanceTracker.lua` per SPEC_LOGIC §12 (secret-safe!) + specs with secret-value mocks.
+- [ ] `UI/Toast.lua` per SPEC_UI §9 (modes, combat queue, stepper, alts section, pin).
+- [ ] `UI/Tooltip.lua`, `UI/LootHighlight.lua`, `UI/Waypoints.lua`.
+Acceptance: entering BRD/Strat/Scholo shows the instance summary once; after each boss kill the next boss with relevant drops appears; no Lua errors when GUIDs are secret; tooltip lines appear on items in bags and chat links; loot alerts fire for list items; waypoints set via TomTom or Blizzard pin.
+
+### M10 – Custom lists, export/import, polish, v1.0
+- [ ] `Logic/CustomLists.lua` + UI actions ("set as my BIS/ALT/EASY", remove, reorder, reset) + specs.
+- [ ] `Core/Serializer.lua` + `Logic/ExportImport.lua` + Settings UI (export box, import with preview) + specs (round-trip, malicious input).
+- [ ] Localization pass (deDE complete), performance pass (memory, CPU profiling with `/run` + `debugprofilestop`), accessibility pass.
+- [ ] README feature list + screenshots placeholder, CHANGELOG, version bump, tag `v1.0.0`.
+Acceptance: all Part A requirements demonstrably met; no Lua errors in a 1-hour play session (BugSack/BugGrabber); release zip installs by unzip only.
+
+---
+
+## 5. `tools/import_bundle.py` specification (M1)
+
+Input: a research bundle JSON (format: `data/schema/bundle.schema.json`, produced by the ChatGPT
+prompts in `docs/research/CHATGPT_RESEARCH_PROMPTS.md`), usually saved as `data/inbox/<name>.json`
+(git-ignored).
+
+```
+python tools/import_bundle.py data/inbox/shaman.json [--dry-run] [--prefer-bundle] [--report PATH]
+```
+
+1. Parse + validate against the bundle schema (fail with readable errors; ChatGPT output may contain
+   markdown fences or comments → strip a single surrounding ```json fence, reject anything else).
+2. Merge into a **temporary copy** of `data/`:
+   * **items** → `data/items/items.json` (create topic files later if it grows, e.g. by phase);
+     new ids appended (sorted by id); existing ids: add missing locales, union sources (dedupe by
+     canonical JSON), never downgrade `verified: true`; differing scalar fields → conflict.
+   * **quests / npcs / factions / currencies** → merge by `key`; fill `null` game IDs; both non-null and
+     different → conflict (keep existing unless `--prefer-bundle`).
+   * **instances** → merge by `key`, bosses merged by boss `key` (same rules), wings by key.
+   * **builds** → `data/builds/<class>/<build>.json`: for each phase in the bundle replace that phase's
+     `slots`; drop `pending` entries that the bundle resolved (same slot + rank + matching name in any
+     locale, case-insensitive); keep phases not in the bundle; replace `route`/`enchants`/`consumables`/
+     `statPriority` when present; set `status` from the bundle (never back to `STUB`); add unknown build
+     keys to `data/meta/classes.json`.
+3. Run the generator validation on the temp copy; on errors print them and abort (nothing changed).
+4. On success copy the temp files over `data/`, run `tools/build_data.py` to regenerate Lua.
+5. Write a Markdown report (default `data/inbox/<name>.report.md`): added/updated records, conflicts,
+   the bundle's `unresolved` and `conflicts` sections, items still `verified: false`.
+`--dry-run` stops after step 3 and prints the report.
+
+---
+
+## 6. Releases
+
+* `CHANGELOG.md` → move "Unreleased" to the new version.
+* Tag `vX.Y.Z` (pre-release `vX.Y.Z-beta.N`) and push the tag: `.github/workflows/release.yml` validates,
+  stamps the version into the TOC and publishes `BisJourney-vX.Y.Z.zip` (single top folder `BisJourney/`).
+* Every push to `main` also builds a preview zip artifact in CI (`package-preview` job).
+* Only tag when the maintainer asks for a release.
+
+## 7. Definition of done (v1.0)
+
+* All Part A decisions implemented; Part B defaults (or answers) respected.
+* All milestone acceptance criteria met; CI green; no luacheck warnings.
+* deDE and enUS complete; controller-only walkthrough possible; no taint, no errors with secret values.
+* Data pipeline: research bundle → import → generator → release works end-to-end for at least two classes.
+
+## 8. Risks & mitigations
+
+| Risk | Mitigation |
+|---|---|
+| Forever API differs from retail assumptions | Compat layer + M0 verification + pcall/existence checks |
+| Secret values break boss detection | encounter IDs/subzones/manual stepper; never GUIDs in instances |
+| Gamepad API incomplete in beta client | keyboard-arrow fallback for focus nav, ConsolePort bridge, bindings + macro |
+| Research data wrong (IDs, sources) | `verified` flags, invalid-ID detection via ItemCache, import reports, community PRs |
+| Big data tables cost memory | generated Lua is compact; consider load-on-demand per class only if > 5 MB |
+| Libraries unavailable offline | built-in minimap fallback; libs vendored once by the maintainer if needed |

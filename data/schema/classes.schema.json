@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – classes meta file",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "classes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/classKey" },
+          "classId": { "description": "Numeric class ID (UnitClass 3rd return).", "type": "integer", "minimum": 1 },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "armor": { "enum": ["CLOTH", "LEATHER", "MAIL", "PLATE"] },
+          "builds": {
+            "description": "Build keys in display order. Every key must have a file in data/builds/<class>/.",
+            "type": "array",
+            "items": { "$ref": "common.schema.json#/$defs/key" }
+          }
+        },
+        "required": ["key", "classId", "name", "builds"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["classes"],
+  "additionalProperties": false
+}

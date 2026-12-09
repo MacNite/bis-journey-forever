@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – weekly reset checklist file",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "weekly": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "kind": { "description": "RAID = lockout tracked via saved instances, QUEST = weekly quest, TASK = manual tick.", "enum": ["RAID", "QUEST", "TASK"] },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "instance": { "$ref": "common.schema.json#/$defs/key" },
+          "quest": { "$ref": "common.schema.json#/$defs/key" },
+          "npc": { "$ref": "common.schema.json#/$defs/key" },
+          "minLevel": { "type": "integer", "minimum": 1, "maximum": 80 },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+        },
+        "required": ["key", "kind", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["weekly"],
+  "additionalProperties": false
+}

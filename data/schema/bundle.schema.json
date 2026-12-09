@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – research bundle (ChatGPT output format)",
+  "description": "One JSON object produced per research run (e.g. one class). Imported with tools/import_bundle.py, which merges records by key/id into data/ and re-validates. Records use exactly the same shapes as the regular data files.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "bundleVersion": { "const": 1 },
+    "scope": {
+      "type": "object",
+      "properties": {
+        "kind": { "enum": ["BUILDS", "WORLD", "VERIFY"] },
+        "class": { "$ref": "common.schema.json#/$defs/classKey" },
+        "phases": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/key" } }
+      },
+      "required": ["kind"],
+      "additionalProperties": false
+    },
+    "generatedAt": { "type": "string" },
+    "generator": { "description": "Free text: which assistant/model produced it.", "type": "string" },
+    "builds": { "type": "array", "items": { "$ref": "build.schema.json" } },
+    "items": { "type": "array", "items": { "$ref": "items.schema.json#/$defs/item" } },
+    "quests": { "$ref": "quests.schema.json#/properties/quests" },
+    "npcs": { "$ref": "npcs.schema.json#/properties/npcs" },
+    "instances": { "$ref": "instances.schema.json#/properties/instances" },
+    "factions": { "$ref": "factions.schema.json#/properties/factions" },
+    "currencies": { "$ref": "currencies.schema.json#/properties/currencies" },
+    "unresolved": {
+      "description": "Everything that could not be verified with an ID. Never invent IDs – put the record here instead.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": { "enum": ["ITEM", "QUEST", "NPC", "INSTANCE", "BOSS", "FACTION", "CURRENCY", "OTHER"] },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "context": { "description": "Build/slot/rank or where it is referenced.", "type": "string" },
+          "reason": { "type": "string" },
+          "candidateUrls": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["kind", "name", "reason"],
+        "additionalProperties": false
+      }
+    },
+    "conflicts": {
+      "description": "Places where sources disagree (different BiS picks, different drop sources, ...).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "context": { "type": "string" },
+          "options": { "type": "array", "items": { "type": "string" } },
+          "chosen": { "type": "string" },
+          "reason": { "type": "string" }
+        },
+        "required": ["context", "chosen"],
+        "additionalProperties": false
+      }
+    },
+    "sourceNotes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "url": { "type": "string" },
+          "accessed": { "type": "string" },
+          "note": { "type": "string" }
+        },
+        "required": ["name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["bundleVersion", "scope"],
+  "additionalProperties": false
+}

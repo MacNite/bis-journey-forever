@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – item catalog file",
+  "description": "data/items/*.json – every item referenced by any build, reagent list or route must exist here exactly once (across all item files).",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "required": ["items"],
+  "additionalProperties": false,
+  "$defs": {
+    "item": {
+      "type": "object",
+      "properties": {
+        "id": { "$ref": "common.schema.json#/$defs/itemId" },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "equipLoc": { "$ref": "common.schema.json#/$defs/equipLoc" },
+        "quality": { "enum": ["POOR", "COMMON", "UNCOMMON", "RARE", "EPIC", "LEGENDARY", "ARTIFACT", "HEIRLOOM"] },
+        "itemLevel": { "type": "integer", "minimum": 1 },
+        "requiredLevel": { "type": "integer", "minimum": 1, "maximum": 80 },
+        "armorType": { "enum": ["CLOTH", "LEATHER", "MAIL", "PLATE", "NONE"] },
+        "bind": { "enum": ["BOP", "BOE", "BOU", "QUEST", "ACCOUNT", "NONE"] },
+        "unique": { "type": "boolean" },
+        "side": { "$ref": "common.schema.json#/$defs/side" },
+        "classes": {
+          "description": "Class restriction printed on the item (e.g. tier sets, totems).",
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/classKey" }
+        },
+        "isReagent": { "description": "true for crafting materials / tokens that are not equipped.", "type": "boolean" },
+        "sources": {
+          "type": "array",
+          "items": { "$ref": "common.schema.json#/$defs/source" }
+        },
+        "effortOverride": {
+          "description": "Manual effort tier 1 (trivial) .. 5 (raid/very hard). Overrides the computed score (hybrid effort model).",
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "notes": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "verified": { "description": "true only after the ID, name and sources were checked on Wowhead Forever / ForeverDB.", "type": "boolean" },
+        "refs": { "$ref": "common.schema.json#/$defs/refs" }
+      },
+      "required": ["id", "name"],
+      "additionalProperties": false
+    }
+  }
+}

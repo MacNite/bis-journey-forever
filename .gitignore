@@ -1,0 +1,26 @@
+# Build / release output
+dist/
+.release/
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Lua tooling
+luacov.*.out
+.luarocks/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Research scratch (paste ChatGPT output here, commit only after review)
+data/inbox/*.json
+!data/inbox/.gitkeep

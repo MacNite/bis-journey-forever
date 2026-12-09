@@ -1,0 +1,82 @@
+{
+  "$schema": "../../data/schema/bundle.schema.json",
+  "bundleVersion": 1,
+  "scope": { "kind": "BUILDS", "class": "SHAMAN", "phases": ["PRERAID"] },
+  "generatedAt": "2026-12-09",
+  "generator": "FORMAT EXAMPLE – values in angle brackets are placeholders",
+  "builds": [
+    {
+      "key": "SHAMAN_RESTORATION",
+      "class": "SHAMAN",
+      "name": { "enUS": "Restoration", "deDE": "Wiederherstellung" },
+      "role": "HEALER",
+      "side": "BOTH",
+      "status": "DRAFT",
+      "talentTab": 3,
+      "statPriority": ["HEALING_POWER", "SPELL_CRIT", "INTELLECT", "MP5", "SPIRIT"],
+      "meta": {
+        "updated": "2026-12-09",
+        "sources": [
+          { "name": "jessirocks.tv", "url": "https://jessirocks.tv/guide/wow-forever-bis-listen/", "accessed": "2026-12-09" },
+          { "name": "mobalytics.gg", "url": "https://mobalytics.gg/wow-forever/bis-lists", "accessed": "2026-12-09" },
+          { "name": "icy-veins.com", "url": "https://www.icy-veins.com/wow-forever/", "accessed": "2026-12-09" }
+        ]
+      },
+      "phases": {
+        "PRERAID": {
+          "slots": {
+            "HEAD": [
+              { "item": 252561, "rank": "BIS", "listedBy": ["<guide A>", "<guide B>"], "note": { "enUS": "Crafted (Leatherworking 300).", "deDE": "Hergestellt (Lederverarbeitung 300)." } },
+              { "item": 260212, "rank": "EASY", "note": { "enUS": "Quest reward, solo.", "deDE": "Questbelohnung, solo." } }
+            ],
+            "RANGED": [
+              { "item": 272431, "rank": "BIS", "listedBy": ["<guide A>"] }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": 272431,
+      "name": { "enUS": "Tidal Totem", "deDE": "Totem der Gezeiten" },
+      "equipLoc": "INVTYPE_RELIC",
+      "classes": ["SHAMAN"],
+      "sources": [{ "type": "vendor", "npc": "PIX_XIZZIX", "cost": [{ "currency": "REALS", "amount": 50 }] }],
+      "verified": false,
+      "refs": ["https://www.wowhead.com/forever/de/item=272431"]
+    }
+  ],
+  "npcs": [
+    {
+      "key": "PIX_XIZZIX",
+      "npcId": null,
+      "name": { "enUS": "Pix Xizzix" },
+      "kind": "VENDOR",
+      "location": { "uiMapId": null, "x": null, "y": null, "zone": { "enUS": "Booty Bay, Stranglethorn Vale", "deDE": "Beutebucht, Schlingendorntal" } },
+      "verified": false,
+      "refs": []
+    }
+  ],
+  "unresolved": [
+    {
+      "kind": "ITEM",
+      "name": { "enUS": "<item name>", "deDE": "<Gegenstandsname>" },
+      "context": "SHAMAN_RESTORATION / PRERAID / HANDS / BIS",
+      "reason": "Listed by <guide>, but no Wowhead Forever item page found – ID not verified.",
+      "candidateUrls": []
+    }
+  ],
+  "conflicts": [
+    {
+      "context": "SHAMAN_RESTORATION / PRERAID / TRINKET",
+      "options": ["<item A> (<guide A>, <guide B>)", "<item B> (<guide C>)"],
+      "chosen": "<item A>",
+      "reason": "Majority of sources (2 of 3)."
+    }
+  ],
+  "sourceNotes": [
+    { "name": "Wowhead Forever (de)", "url": "https://www.wowhead.com/forever/de", "accessed": "2026-12-09", "note": "IDs and German names" }
+  ]
+}

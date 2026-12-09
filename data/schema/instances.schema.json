@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – instances file",
+  "description": "data/world/instances.json – dungeons and raids with their bosses in kill order. Used by the loot browser and the in-instance popups.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "instances": { "type": "array", "items": { "$ref": "#/$defs/instance" } }
+  },
+  "required": ["instances"],
+  "additionalProperties": false,
+  "$defs": {
+    "instance": {
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "common.schema.json#/$defs/key" },
+        "instanceId": {
+          "description": "8th return value of GetInstanceInfo() inside the instance (map ID). Primary detection key for popups.",
+          "$ref": "common.schema.json#/$defs/nullableGameId"
+        },
+        "uiMapIds": {
+          "description": "uiMapIDs of the instance floors (C_Map.GetBestMapForUnit('player') inside).",
+          "type": "array",
+          "items": { "type": "integer", "minimum": 1 }
+        },
+        "type": { "enum": ["DUNGEON", "RAID"] },
+        "size": { "type": "integer", "enum": [5, 10, 15, 20, 25, 40] },
+        "minLevel": { "type": "integer", "minimum": 1, "maximum": 80 },
+        "maxLevel": { "type": "integer", "minimum": 1, "maximum": 80 },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "shortName": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "zone": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "entrance": { "$ref": "common.schema.json#/$defs/mapPoint" },
+        "attunement": { "description": "Quest key required to enter.", "$ref": "common.schema.json#/$defs/key" },
+        "keyItem": { "description": "Key item needed for (parts of) the instance.", "type": ["integer", "null"], "minimum": 1 },
+        "wings": {
+          "description": "Wings sharing one instance ID (e.g. Dire Maul East/North/West, Stratholme Live/Undead, LBRS/UBRS).",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "key": { "$ref": "common.schema.json#/$defs/key" },
+              "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+              "subzones": { "$ref": "common.schema.json#/$defs/localizedStringList" },
+              "uiMapIds": { "type": "array", "items": { "type": "integer", "minimum": 1 } }
+            },
+            "required": ["key", "name"],
+            "additionalProperties": false
+          }
+        },
+        "bosses": { "type": "array", "items": { "$ref": "#/$defs/boss" } },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "verified": { "type": "boolean" },
+        "refs": { "$ref": "common.schema.json#/$defs/refs" }
+      },
+      "required": ["key", "type", "size", "name", "bosses"],
+      "additionalProperties": false
+    },
+    "boss": {
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "common.schema.json#/$defs/key" },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "kind": {
+          "description": "BOSS = normal encounter, RARE = rare spawn, CHEST = container/cache, EVENT = scripted event, QUEST = quest-summoned boss.",
+          "enum": ["BOSS", "RARE", "CHEST", "EVENT", "QUEST"]
+        },
+        "order": { "description": "Typical kill order inside the instance/wing (10, 20, 30 ... leaves room for inserts).", "type": "integer", "minimum": 0 },
+        "wing": { "$ref": "common.schema.json#/$defs/key" },
+        "npcId": { "description": "Creature ID. NOTE: unit GUIDs are secret inside instances on Forever, so this is informational / open-world only.", "$ref": "common.schema.json#/$defs/nullableGameId" },
+        "encounterId": { "description": "DungeonEncounter ID as delivered by ENCOUNTER_START / ENCOUNTER_END. Primary kill detection key.", "$ref": "common.schema.json#/$defs/nullableGameId" },
+        "subzones": { "description": "Subzone texts (GetSubZoneText) of the boss area, used as 'approaching boss' hint.", "$ref": "common.schema.json#/$defs/localizedStringList" },
+        "uiMapId": { "description": "Instance floor uiMapID the boss is on.", "$ref": "common.schema.json#/$defs/nullableGameId" },
+        "optional": { "type": "boolean" },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+      },
+      "required": ["key", "name", "order"],
+      "additionalProperties": false
+    }
+  }
+}

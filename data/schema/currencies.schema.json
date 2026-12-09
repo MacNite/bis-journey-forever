@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – currencies file",
+  "description": "GOLD is built in. Others are either a real currency (C_CurrencyInfo) or an item counted in bags/bank.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "currencies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "kind": { "enum": ["GOLD", "CURRENCY", "ITEM", "UNKNOWN"] },
+          "currencyId": { "$ref": "common.schema.json#/$defs/nullableGameId" },
+          "itemId": { "type": ["integer", "null"], "minimum": 1 },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "howToEarn": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "verified": { "type": "boolean" },
+          "refs": { "$ref": "common.schema.json#/$defs/refs" }
+        },
+        "required": ["key", "kind", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["currencies"],
+  "additionalProperties": false
+}

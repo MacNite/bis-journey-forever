@@ -1,0 +1,54 @@
+{
+  "$schema": "../schema/weekly.schema.json",
+  "weekly": [
+    {
+      "key": "WEEKLY_PIX_DUNGEON",
+      "kind": "QUEST",
+      "name": {
+        "enUS": "Dungeon weekly at Pix Xizzix",
+        "deDE": "Dungeon-Weekly bei Pix Xizzix"
+      },
+      "quest": "PIX_WEEKLY_DUNGEON",
+      "npc": "PIX_XIZZIX",
+      "minLevel": 60
+    },
+    {
+      "key": "WEEKLY_BARROW_DEEPS",
+      "kind": "RAID",
+      "name": {
+        "enUS": "Barrow Deeps (10)",
+        "deDE": "Tiefengrabhügel (10)"
+      },
+      "instance": "BARROW_DEEPS",
+      "minLevel": 60
+    },
+    {
+      "key": "WEEKLY_HYJAL_SUMMIT",
+      "kind": "RAID",
+      "name": {
+        "enUS": "Hyjal Summit (20)",
+        "deDE": "Gipfel des Hyjal (20)"
+      },
+      "instance": "HYJAL_SUMMIT",
+      "minLevel": 60
+    },
+    {
+      "key": "WEEKLY_ONYXIA",
+      "kind": "RAID",
+      "name": {
+        "enUS": "Onyxia's Lair (40)",
+        "deDE": "Onyxias Hort (40)"
+      },
+      "instance": "ONYXIAS_LAIR",
+      "minLevel": 60
+    },
+    {
+      "key": "WEEKLY_RESTOCK",
+      "kind": "TASK",
+      "name": {
+        "enUS": "Restock gold, Reals and consumables",
+        "deDE": "Gold, Reals und Verbrauchsmaterial nachfarmen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/build.schema.json",
+  "key": "HUNTER_MARKSMANSHIP",
+  "class": "HUNTER",
+  "name": {
+    "enUS": "Marksmanship",
+    "deDE": "Treffsicherheit"
+  },
+  "role": "DPS_RANGED",
+  "side": "BOTH",
+  "status": "STUB",
+  "talentTab": 2,
+  "statPriority": [],
+  "meta": {
+    "updated": "2026-12-09",
+    "authors": [],
+    "sources": [],
+    "notes": "Stub – fill via docs/research/CHATGPT_RESEARCH_PROMPTS.md (Prompt A) and tools/import_bundle.py."
+  },
+  "phases": {
+    "PRERAID": {
+      "slots": {}
+    },
+    "RAID_P1": {
+      "slots": {}
+    }
+  }
+}

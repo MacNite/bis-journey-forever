@@ -1,0 +1,34 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  <!-- GENERATED FILE – DO NOT EDIT. Regenerate with: python tools/build_data.py -->
+  <Script file="Meta.lua"/>
+  <Script file="World.lua"/>
+  <Script file="Items.lua"/>
+  <Script file="Builds\DRUID_BALANCE.lua"/>
+  <Script file="Builds\DRUID_FERAL_BEAR.lua"/>
+  <Script file="Builds\DRUID_FERAL_CAT.lua"/>
+  <Script file="Builds\DRUID_RESTORATION.lua"/>
+  <Script file="Builds\HUNTER_BEAST_MASTERY.lua"/>
+  <Script file="Builds\HUNTER_MARKSMANSHIP.lua"/>
+  <Script file="Builds\HUNTER_SURVIVAL.lua"/>
+  <Script file="Builds\MAGE_ARCANE.lua"/>
+  <Script file="Builds\MAGE_FIRE.lua"/>
+  <Script file="Builds\MAGE_FROST.lua"/>
+  <Script file="Builds\PALADIN_HOLY.lua"/>
+  <Script file="Builds\PALADIN_PROTECTION.lua"/>
+  <Script file="Builds\PALADIN_RETRIBUTION.lua"/>
+  <Script file="Builds\PRIEST_DISCIPLINE.lua"/>
+  <Script file="Builds\PRIEST_HOLY.lua"/>
+  <Script file="Builds\PRIEST_SHADOW.lua"/>
+  <Script file="Builds\ROGUE_ASSASSINATION.lua"/>
+  <Script file="Builds\ROGUE_COMBAT.lua"/>
+  <Script file="Builds\ROGUE_SUBTLETY.lua"/>
+  <Script file="Builds\SHAMAN_ELEMENTAL.lua"/>
+  <Script file="Builds\SHAMAN_ENHANCEMENT.lua"/>
+  <Script file="Builds\SHAMAN_RESTORATION.lua"/>
+  <Script file="Builds\WARLOCK_AFFLICTION.lua"/>
+  <Script file="Builds\WARLOCK_DEMONOLOGY.lua"/>
+  <Script file="Builds\WARLOCK_DESTRUCTION.lua"/>
+  <Script file="Builds\WARRIOR_ARMS.lua"/>
+  <Script file="Builds\WARRIOR_FURY.lua"/>
+  <Script file="Builds\WARRIOR_PROTECTION.lua"/>
+</Ui>

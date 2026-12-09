@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – quests file",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "quests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "questId": { "description": "Game quest ID; enables auto-completion via C_QuestLog.IsQuestFlaggedCompleted.", "$ref": "common.schema.json#/$defs/nullableGameId" },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "zone": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "giver": { "description": "NPC key of the quest giver.", "$ref": "common.schema.json#/$defs/key" },
+          "minLevel": { "type": "integer", "minimum": 1, "maximum": 80 },
+          "level": { "type": "integer", "minimum": 1, "maximum": 80 },
+          "groupSize": { "description": "1 = solo, 5 = dungeon/elite group, 10/20/40 = raid.", "type": "integer", "minimum": 1, "maximum": 40 },
+          "side": { "$ref": "common.schema.json#/$defs/side" },
+          "prereqs": { "description": "Quest keys that must be completed first (chain).", "type": "array", "items": { "$ref": "common.schema.json#/$defs/key" } },
+          "repeatable": { "type": "boolean" },
+          "weekly": { "type": "boolean" },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "verified": { "type": "boolean" },
+          "refs": { "$ref": "common.schema.json#/$defs/refs" }
+        },
+        "required": ["key", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["quests"],
+  "additionalProperties": false
+}

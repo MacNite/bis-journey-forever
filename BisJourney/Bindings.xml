@@ -1,0 +1,13 @@
+<Bindings>
+  <!-- Key / gamepad bindings: Game Menu > Options > Keybindings > AddOns > BiS Journey.
+       Controller players can bind any gamepad button combination here. -->
+  <Binding name="BISJOURNEY_TOGGLE" header="BISJOURNEY" category="ADDONS">
+    BisJourney_Toggle()
+  </Binding>
+  <Binding name="BISJOURNEY_NEXTSTEP" category="ADDONS">
+    BisJourney_ShowNextStep()
+  </Binding>
+  <Binding name="BISJOURNEY_INSTANCE" category="ADDONS">
+    BisJourney_ShowInstanceLoot()
+  </Binding>
+</Bindings>

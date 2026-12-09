@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.lua  text eol=lf
+*.toc  text eol=lf
+*.xml  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.tga  binary
+*.blp  binary
+*.png  binary
+
+# Generated addon data: collapse in diffs/PRs
+BisJourney/Data/Generated/** linguist-generated=true

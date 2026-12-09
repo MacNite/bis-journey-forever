@@ -1,0 +1,71 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  data:
+    name: Data library (schema + references + generated Lua up to date)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: pip install jsonschema pytest
+      - name: Validate data and check generated Lua
+        run: python tools/build_data.py --check --report
+      - name: Generator tests
+        run: python -m pytest -q tools/tests
+
+  lua:
+    name: Lua (lint + syntax + headless smoke test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leafo/gh-actions-lua@v10
+        with:
+          luaVersion: "5.1.5"
+      - uses: leafo/gh-actions-luarocks@v4
+      - name: Install luacheck and busted
+        run: |
+          luarocks install luacheck
+          luarocks install busted
+      - name: luacheck
+        run: luacheck BisJourney tests
+      - name: Syntax check (incl. generated data)
+        run: find BisJourney -name '*.lua' -not -path '*/Libs/*' -print0 | xargs -0 -n1 luac -p
+      - name: Headless smoke test
+        run: lua tests/smoke.lua
+      - name: Unit tests (busted)
+        if: ${{ hashFiles('tests/spec/**/*_spec.lua') != '' }}
+        run: busted tests/spec
+
+  package-preview:
+    name: Build preview zip (main only)
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: [data, lua]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stamp preview version
+        run: |
+          VERSION="dev-$(date -u +%Y%m%d)-${GITHUB_SHA::7}"
+          sed -i "s/@project-version@/${VERSION}/g" BisJourney/BisJourney.toc
+          echo "VERSION=${VERSION}" >> "$GITHUB_ENV"
+      - name: Zip addon folder
+        run: |
+          mkdir -p dist
+          zip -r -q "dist/BisJourney-${VERSION}.zip" BisJourney -x '*/.gitkeep'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BisJourney-${{ env.VERSION }}
+          path: dist/*.zip
+          retention-days: 14

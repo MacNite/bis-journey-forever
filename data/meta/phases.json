@@ -1,0 +1,27 @@
+{
+  "$schema": "../schema/phases.schema.json",
+  "phases": [
+    {
+      "key": "PRERAID",
+      "order": 10,
+      "name": { "enUS": "Pre-Raid (Level 60)", "deDE": "Pre-Raid (Stufe 60)" },
+      "description": {
+        "enUS": "Dungeons, quests, crafting, reputation and vendor items available before raiding.",
+        "deDE": "Dungeons, Quests, Handwerk, Ruf und Händlergegenstände vor dem Raiden."
+      },
+      "instances": ["BLACKROCK_DEPTHS", "STRATHOLME", "SCHOLOMANCE", "DIRE_MAUL", "BLACKROCK_SPIRE", "SUNKEN_TEMPLE", "ZULFARRAK", "ALCAZ_PRISON", "KROLDOK_STRONGHOLD", "BLACKMAW_HOLD", "SHAPERS_TERRACE"],
+      "available": true
+    },
+    {
+      "key": "RAID_P1",
+      "order": 20,
+      "name": { "enUS": "Raid Phase 1", "deDE": "Raidphase 1" },
+      "description": {
+        "enUS": "First raid tier (opened 2026-12-09 according to community sources – verify): Barrow Deeps (10), Hyjal Summit (20), Onyxia's Lair (40).",
+        "deDE": "Erste Raidstufe (laut Community-Quellen seit 09.12.2026 – prüfen): Tiefengrabhügel (10), Gipfel des Hyjal (20), Onyxias Hort (40)."
+      },
+      "instances": ["BARROW_DEEPS", "HYJAL_SUMMIT", "ONYXIAS_LAIR"],
+      "available": true
+    }
+  ]
+}

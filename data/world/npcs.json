@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/npcs.schema.json",
+  "npcs": [
+    {
+      "key": "PIX_XIZZIX",
+      "npcId": null,
+      "name": {
+        "enUS": "Pix Xizzix"
+      },
+      "kind": "VENDOR",
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Booty Bay, Stranglethorn Vale",
+          "deDE": "Beutebucht, Schlingendorntal"
+        }
+      },
+      "side": "BOTH",
+      "note": {
+        "enUS": "Sells items for Tarnished Undermine Reals; offers the dungeon weekly.",
+        "deDE": "Verkauft Gegenstände gegen Reals; vergibt die Dungeon-Weekly."
+      },
+      "verified": false,
+      "refs": []
+    }
+  ]
+}

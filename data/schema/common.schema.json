@@ -1,0 +1,304 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – shared definitions",
+  "description": "Reusable definitions referenced by all other BiS Journey data schemas.",
+  "$defs": {
+    "key": {
+      "description": "Stable internal key: UPPER_SNAKE_CASE, never shown to players, never changes once published.",
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9_]*$"
+    },
+    "nullableGameId": {
+      "description": "A numeric game ID (quest, NPC, map, encounter, faction, ...). null = not yet researched/verified.",
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "itemId": {
+      "description": "Numeric item ID as used by the WoW Forever client (Wowhead Forever: /forever/de/item=<id>).",
+      "type": "integer",
+      "minimum": 1
+    },
+    "localizedString": {
+      "description": "Localized text. enUS is required (fallback), deDE strongly recommended. Other WoW locales allowed.",
+      "type": "object",
+      "properties": {
+        "enUS": { "type": "string", "minLength": 1 },
+        "deDE": { "type": "string", "minLength": 1 }
+      },
+      "required": ["enUS"],
+      "propertyNames": {
+        "enum": ["enUS", "enGB", "deDE", "frFR", "esES", "esMX", "itIT", "ptBR", "ruRU", "koKR", "zhCN", "zhTW"]
+      },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "localizedStringList": {
+      "description": "Localized list of strings (e.g. subzone names a boss can be found in).",
+      "type": "object",
+      "properties": {
+        "enUS": { "type": "array", "items": { "type": "string" } },
+        "deDE": { "type": "array", "items": { "type": "string" } }
+      },
+      "propertyNames": {
+        "enum": ["enUS", "enGB", "deDE", "frFR", "esES", "esMX", "itIT", "ptBR", "ruRU", "koKR", "zhCN", "zhTW"]
+      },
+      "additionalProperties": { "type": "array", "items": { "type": "string" } }
+    },
+    "side": {
+      "description": "Faction availability.",
+      "enum": ["ALLIANCE", "HORDE", "BOTH"]
+    },
+    "standing": {
+      "enum": ["HATED", "HOSTILE", "UNFRIENDLY", "NEUTRAL", "FRIENDLY", "HONORED", "REVERED", "EXALTED"]
+    },
+    "profession": {
+      "enum": [
+        "ALCHEMY", "BLACKSMITHING", "ENCHANTING", "ENGINEERING", "LEATHERWORKING", "TAILORING",
+        "MINING", "HERBALISM", "SKINNING", "JEWELCRAFTING", "INSCRIPTION",
+        "FIRST_AID", "COOKING", "FISHING"
+      ]
+    },
+    "classKey": {
+      "enum": ["WARRIOR", "PALADIN", "HUNTER", "ROGUE", "PRIEST", "SHAMAN", "MAGE", "WARLOCK", "DRUID", "DEATHKNIGHT", "MONK", "DEMONHUNTER", "EVOKER"]
+    },
+    "buildSlot": {
+      "description": "Gear slot as used in build lists. FINGER and TRINKET hold two items (2 BIS allowed). RANGED also covers relics (totem/libram/idol), wands and thrown weapons. MAIN_HAND may hold a two-hander (then OFF_HAND is ignored for that choice).",
+      "enum": [
+        "HEAD", "NECK", "SHOULDER", "BACK", "CHEST", "WRIST", "HANDS", "WAIST", "LEGS", "FEET",
+        "FINGER", "TRINKET", "MAIN_HAND", "OFF_HAND", "RANGED"
+      ]
+    },
+    "equipLoc": {
+      "description": "Blizzard inventory type exactly as returned by C_Item.GetItemInfoInstant (itemEquipLoc).",
+      "enum": [
+        "INVTYPE_HEAD", "INVTYPE_NECK", "INVTYPE_SHOULDER", "INVTYPE_CLOAK", "INVTYPE_CHEST", "INVTYPE_ROBE",
+        "INVTYPE_WRIST", "INVTYPE_HAND", "INVTYPE_WAIST", "INVTYPE_LEGS", "INVTYPE_FEET", "INVTYPE_FINGER",
+        "INVTYPE_TRINKET", "INVTYPE_WEAPON", "INVTYPE_WEAPONMAINHAND", "INVTYPE_WEAPONOFFHAND", "INVTYPE_2HWEAPON",
+        "INVTYPE_SHIELD", "INVTYPE_HOLDABLE", "INVTYPE_RANGED", "INVTYPE_RANGEDRIGHT", "INVTYPE_THROWN",
+        "INVTYPE_RELIC", "INVTYPE_NON_EQUIP_IGNORE"
+      ]
+    },
+    "mapPoint": {
+      "description": "A point on the world map. uiMapId = C_Map uiMapID, x/y normalized 0..1 (Wowhead/ForeverDB show 0..100: divide by 100).",
+      "type": "object",
+      "properties": {
+        "uiMapId": { "$ref": "#/$defs/nullableGameId" },
+        "x": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "y": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+        "zone": { "$ref": "#/$defs/localizedString" }
+      },
+      "additionalProperties": false
+    },
+    "refs": {
+      "description": "Source URLs used to verify this record (Wowhead Forever, ForeverDB, guides).",
+      "type": "array",
+      "items": { "type": "string", "format": "uri" }
+    },
+    "requirements": {
+      "description": "Conditions that must be met before this source can be used.",
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 1, "maximum": 80 },
+        "side": { "$ref": "#/$defs/side" },
+        "reputation": {
+          "type": "object",
+          "properties": {
+            "faction": { "$ref": "#/$defs/key" },
+            "standing": { "$ref": "#/$defs/standing" }
+          },
+          "required": ["faction", "standing"],
+          "additionalProperties": false
+        },
+        "profession": {
+          "type": "object",
+          "properties": {
+            "profession": { "$ref": "#/$defs/profession" },
+            "skill": { "type": "integer", "minimum": 1, "maximum": 450 }
+          },
+          "required": ["profession"],
+          "additionalProperties": false
+        },
+        "quest": { "description": "Prerequisite/attunement quest key.", "$ref": "#/$defs/key" },
+        "note": { "$ref": "#/$defs/localizedString" }
+      },
+      "additionalProperties": false
+    },
+    "cost": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "currency": { "description": "Currency key from world/currencies.json (GOLD = amount in gold).", "$ref": "#/$defs/key" },
+          "amount": { "type": "number", "exclusiveMinimum": 0 }
+        },
+        "required": ["currency", "amount"],
+        "additionalProperties": false
+      }
+    },
+    "source": {
+      "description": "How an item can be obtained. Discriminated by 'type'.",
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["drop", "quest", "craft", "vendor", "world", "trainer", "other"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "drop" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "instance": { "description": "Instance key (world/instances.json).", "$ref": "#/$defs/key" },
+              "boss": { "description": "Boss key inside that instance; null = trash drop.", "anyOf": [{ "$ref": "#/$defs/key" }, { "type": "null" }] },
+              "dropChance": { "description": "Percent 0..100 if known.", "type": "number", "minimum": 0, "maximum": 100 },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "required": ["instance"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "quest" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "quest": { "description": "Quest key (world/quests.json).", "$ref": "#/$defs/key" },
+              "choice": { "description": "true if one of several reward choices.", "type": "boolean" },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "required": ["quest"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "craft" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "profession": { "$ref": "#/$defs/profession" },
+              "skill": { "type": "integer", "minimum": 1, "maximum": 450 },
+              "recipe": {
+                "type": "object",
+                "properties": {
+                  "itemId": { "description": "Recipe/pattern item ID, if the recipe is an item.", "type": ["integer", "null"], "minimum": 1 },
+                  "spellId": { "description": "Craft spell ID, if known.", "type": ["integer", "null"], "minimum": 1 },
+                  "name": { "$ref": "#/$defs/localizedString" },
+                  "bind": { "enum": ["BOP", "BOE", "NONE"] },
+                  "sources": { "description": "Where the recipe comes from (drop/vendor/quest/trainer/...).", "type": "array", "items": { "$ref": "#/$defs/source" } }
+                },
+                "additionalProperties": false
+              },
+              "reagents": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "item": { "$ref": "#/$defs/itemId" },
+                    "count": { "type": "integer", "minimum": 1 },
+                    "name": { "$ref": "#/$defs/localizedString" }
+                  },
+                  "required": ["item", "count"],
+                  "additionalProperties": false
+                }
+              },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "required": ["profession"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "vendor" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "npc": { "description": "NPC key (world/npcs.json).", "$ref": "#/$defs/key" },
+              "cost": { "$ref": "#/$defs/cost" },
+              "limited": { "description": "Limited supply vendor item.", "type": "boolean" },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "required": ["npc"],
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "world" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "zone": { "$ref": "#/$defs/localizedString" },
+              "auctionHouse": { "description": "Commonly bought on the auction house (BoE).", "type": "boolean" },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "trainer" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "profession": { "$ref": "#/$defs/profession" },
+              "skill": { "type": "integer", "minimum": 1, "maximum": 450 },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "additionalProperties": false
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "other" } } },
+          "then": {
+            "properties": {
+              "type": true,
+              "text": { "$ref": "#/$defs/localizedString" },
+              "requires": { "$ref": "#/$defs/requirements" },
+              "note": { "$ref": "#/$defs/localizedString" }
+            },
+            "required": ["text"],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "routeStep": {
+      "description": "One step of a curated progression route. Steps auto-complete where the addon can detect it (quest flagged complete, standing reached, item owned, skill reached, ...). TASK steps are ticked manually.",
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "type": { "enum": ["TASK", "LEVEL", "QUEST", "INSTANCE", "REPUTATION", "PROFESSION", "CURRENCY", "ITEM", "ROUTE"] },
+        "text": { "$ref": "#/$defs/localizedString" },
+        "level": { "type": "integer", "minimum": 1, "maximum": 80 },
+        "quest": { "$ref": "#/$defs/key" },
+        "instance": { "$ref": "#/$defs/key" },
+        "faction": { "$ref": "#/$defs/key" },
+        "standing": { "$ref": "#/$defs/standing" },
+        "profession": { "$ref": "#/$defs/profession" },
+        "skill": { "type": "integer", "minimum": 1, "maximum": 450 },
+        "currency": { "$ref": "#/$defs/key" },
+        "amount": { "type": "number", "exclusiveMinimum": 0 },
+        "item": { "$ref": "#/$defs/itemId" },
+        "route": { "description": "Include a shared route (routes/*.json) at this position.", "$ref": "#/$defs/key" },
+        "optional": { "type": "boolean" },
+        "note": { "$ref": "#/$defs/localizedString" }
+      },
+      "required": ["key", "type"],
+      "additionalProperties": false,
+      "allOf": [
+        { "if": { "properties": { "type": { "const": "TASK" } } }, "then": { "required": ["text"] } },
+        { "if": { "properties": { "type": { "const": "LEVEL" } } }, "then": { "required": ["level"] } },
+        { "if": { "properties": { "type": { "const": "QUEST" } } }, "then": { "required": ["quest"] } },
+        { "if": { "properties": { "type": { "const": "INSTANCE" } } }, "then": { "required": ["instance"] } },
+        { "if": { "properties": { "type": { "const": "REPUTATION" } } }, "then": { "required": ["faction", "standing"] } },
+        { "if": { "properties": { "type": { "const": "PROFESSION" } } }, "then": { "required": ["profession", "skill"] } },
+        { "if": { "properties": { "type": { "const": "CURRENCY" } } }, "then": { "required": ["currency", "amount"] } },
+        { "if": { "properties": { "type": { "const": "ITEM" } } }, "then": { "required": ["item"] } },
+        { "if": { "properties": { "type": { "const": "ROUTE" } } }, "then": { "required": ["route"] } }
+      ]
+    }
+  }
+}

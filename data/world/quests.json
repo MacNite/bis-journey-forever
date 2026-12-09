@@ -1,0 +1,185 @@
+{
+  "$schema": "../schema/quests.schema.json",
+  "quests": [
+    {
+      "key": "IN_DREAMS",
+      "questId": null,
+      "name": {
+        "enUS": "In Dreams",
+        "deDE": "In Träumen"
+      },
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "groupSize": 5,
+      "note": {
+        "enUS": "Rewards Fordring's Seal (ring) according to planning notes.",
+        "deDE": "Belohnung laut Planung: Fordrings Siegel (Ring)."
+      },
+      "verified": false
+    },
+    {
+      "key": "DEADLIEST_CATCH",
+      "questId": null,
+      "name": {
+        "enUS": "Deadliest Catch"
+      },
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "WORK_WELL_DONE",
+      "questId": null,
+      "name": {
+        "enUS": "Work Well Done"
+      },
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "RETURN_TO_JEREMAN",
+      "questId": null,
+      "name": {
+        "enUS": "Return to Jereman"
+      },
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "BAIT_THE_BEAST",
+      "questId": null,
+      "name": {
+        "enUS": "Bait the Beast"
+      },
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "LEGPLATES_OF_THE_CHROMATIC_DEFIER",
+      "questId": null,
+      "name": {
+        "enUS": "Legplates of the Chromatic Defier"
+      },
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "LETHTENDRIS_WEB",
+      "questId": null,
+      "name": {
+        "enUS": "Lethtendris's Web",
+        "deDE": "Lethtendris' Netz"
+      },
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      },
+      "groupSize": 5,
+      "verified": false
+    },
+    {
+      "key": "DALARAN_ACCESS",
+      "questId": null,
+      "name": {
+        "enUS": "Dalaran access questline (name TODO)",
+        "deDE": "Dalaran-Zugangsquest (Name prüfen)"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "ONYXIA_ATTUNEMENT",
+      "questId": null,
+      "name": {
+        "enUS": "Onyxia attunement (Alliance: Drakefire Amulet chain – verify)",
+        "deDE": "Onyxia-Zugang (Allianz: Drachenfeueramulett-Kette – prüfen)"
+      },
+      "groupSize": 5,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Connects BRD and UBRS.",
+        "deDE": "Verbindet BRD und UBRS."
+      },
+      "verified": false
+    },
+    {
+      "key": "WATCHERS_OWL_INTRO",
+      "questId": null,
+      "name": {
+        "enUS": "Owl statuette introduction quest (name TODO)",
+        "deDE": "Eulenstatuetten-Einführungsquest (Name prüfen)"
+      },
+      "groupSize": 1,
+      "note": {
+        "enUS": "+1,500 reputation with The Watchers according to planning notes.",
+        "deDE": "+1.500 Ruf bei den Behütern laut Planung."
+      },
+      "verified": false
+    },
+    {
+      "key": "AN_EARNEST_PROPOSITION",
+      "questId": null,
+      "name": {
+        "enUS": "An Earnest Proposition"
+      },
+      "groupSize": 1,
+      "verified": false
+    },
+    {
+      "key": "ANTHIONS_PARTING_WORDS",
+      "questId": null,
+      "name": {
+        "enUS": "Anthion's Parting Words"
+      },
+      "groupSize": 5,
+      "verified": false
+    },
+    {
+      "key": "SAVING_THE_BEST_FOR_LAST",
+      "questId": null,
+      "name": {
+        "enUS": "Saving the Best for Last"
+      },
+      "groupSize": 10,
+      "verified": false
+    },
+    {
+      "key": "PIX_WEEKLY_DUNGEON",
+      "questId": null,
+      "name": {
+        "enUS": "Dungeon weekly (Pix Xizzix) – name changes weekly",
+        "deDE": "Dungeon-Weekly (Pix Xizzix) – wechselt wöchentlich"
+      },
+      "zone": {
+        "enUS": "Booty Bay",
+        "deDE": "Beutebucht"
+      },
+      "groupSize": 5,
+      "giver": "PIX_XIZZIX",
+      "repeatable": true,
+      "weekly": true,
+      "verified": false
+    }
+  ]
+}

@@ -1,0 +1,709 @@
+{
+  "$schema": "../schema/instances.schema.json",
+  "instances": [
+    {
+      "key": "BLACKROCK_DEPTHS",
+      "instanceId": 230,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 52,
+      "name": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "shortName": {
+        "enUS": "BRD",
+        "deDE": "BRT"
+      },
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "bosses": [
+        {
+          "key": "LORD_ROCCOR",
+          "name": {
+            "enUS": "Lord Roccor",
+            "deDE": "Lord Roccor"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "GOROSH_THE_DERVISH",
+          "name": {
+            "enUS": "Gorosh the Dervish",
+            "deDE": "Gorosh der Derwisch"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "note": {
+            "enUS": "Ring of Law (random).",
+            "deDE": "Ring des Gesetzes (zufällig)."
+          }
+        },
+        {
+          "key": "GOLEM_LORD_ARGELMACH",
+          "name": {
+            "enUS": "Golem Lord Argelmach",
+            "deDE": "Golemlord Argelmach"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "AMBASSADOR_FLAMELASH",
+          "name": {
+            "enUS": "Ambassador Flamelash",
+            "deDE": "Botschafter Flammenschlag"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "EMPEROR_DAGRAN_THAURISSAN",
+          "name": {
+            "enUS": "Emperor Dagran Thaurissan",
+            "deDE": "Imperator Dagran Thaurissan"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "PRINCESS_MOIRA_BRONZEBEARD",
+          "name": {
+            "enUS": "Princess Moira Bronzebeard",
+            "deDE": "Prinzessin Moira Bronzebart"
+          },
+          "kind": "BOSS",
+          "order": 101,
+          "npcId": null,
+          "encounterId": null,
+          "note": {
+            "enUS": "Next to the Emperor; loot only if she dies.",
+            "deDE": "Neben dem Imperator; Beute nur, wenn sie stirbt."
+          }
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "STRATHOLME",
+      "instanceId": 329,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 58,
+      "name": {
+        "enUS": "Stratholme"
+      },
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "wings": [
+        {
+          "key": "LIVING",
+          "name": {
+            "enUS": "Stratholme – Living Side",
+            "deDE": "Stratholme – Lebende Seite"
+          }
+        },
+        {
+          "key": "UNDEAD",
+          "name": {
+            "enUS": "Stratholme – Undead Side",
+            "deDE": "Stratholme – Untote Seite"
+          }
+        }
+      ],
+      "bosses": [
+        {
+          "key": "BALNAZZAR",
+          "name": {
+            "enUS": "Balnazzar (Grand Crusader Dathrohan)",
+            "deDE": "Balnazzar (Großkreuzzügler Dathrohan)"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LIVING"
+        },
+        {
+          "key": "BLACK_GUARD_SWORDSMITH",
+          "name": {
+            "enUS": "Black Guard Swordsmith"
+          },
+          "kind": "EVENT",
+          "order": 15,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD",
+          "note": {
+            "enUS": "Spawns for the Black Guard quest – verify spawn condition on Forever."
+          }
+        },
+        {
+          "key": "RAMSTEIN_THE_GORGER",
+          "name": {
+            "enUS": "Ramstein the Gorger",
+            "deDE": "Ramstein der Verschlinger"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        },
+        {
+          "key": "BARON_RIVENDARE",
+          "name": {
+            "enUS": "Baron Rivendare",
+            "deDE": "Baron Totenschwur"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UNDEAD"
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "SCHOLOMANCE",
+      "instanceId": 289,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 58,
+      "name": {
+        "enUS": "Scholomance",
+        "deDE": "Scholomance"
+      },
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "bosses": [
+        {
+          "key": "KIRTONOS_THE_HERALD",
+          "name": {
+            "enUS": "Kirtonos the Herald",
+            "deDE": "Kirtonos der Herold"
+          },
+          "kind": "QUEST",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "note": {
+            "enUS": "Summoned with Blood of Innocents.",
+            "deDE": "Wird mit Blut von Unschuldigen beschworen."
+          }
+        },
+        {
+          "key": "JANDICE_BAROV",
+          "name": {
+            "enUS": "Jandice Barov",
+            "deDE": "Jandice Barov"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "VECTUS",
+          "name": {
+            "enUS": "Vectus",
+            "deDE": "Vectus"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null
+        },
+        {
+          "key": "DARKMASTER_GANDLING",
+          "name": {
+            "enUS": "Darkmaster Gandling",
+            "deDE": "Dunkelmeister Gandling"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "DIRE_MAUL",
+      "instanceId": 429,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 55,
+      "name": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "zone": {
+        "enUS": "Feralas",
+        "deDE": "Feralas"
+      },
+      "wings": [
+        {
+          "key": "EAST",
+          "name": {
+            "enUS": "Dire Maul – East",
+            "deDE": "Düsterbruch – Ost"
+          }
+        },
+        {
+          "key": "NORTH",
+          "name": {
+            "enUS": "Dire Maul – North",
+            "deDE": "Düsterbruch – Nord"
+          }
+        },
+        {
+          "key": "WEST",
+          "name": {
+            "enUS": "Dire Maul – West",
+            "deDE": "Düsterbruch – West"
+          }
+        }
+      ],
+      "bosses": [
+        {
+          "key": "PUSILLIN",
+          "name": {
+            "enUS": "Pusillin",
+            "deDE": "Pusillin"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "LETHTENDRIS",
+          "name": {
+            "enUS": "Lethtendris",
+            "deDE": "Lethtendris"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "ALZZIN_THE_WILDSHAPER",
+          "name": {
+            "enUS": "Alzzin the Wildshaper",
+            "deDE": "Alzzin der Wildformer"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "EAST"
+        },
+        {
+          "key": "KNOT_THIMBLEJACKS_CACHE",
+          "name": {
+            "enUS": "Knot Thimblejack's Cache",
+            "deDE": "Knot Zwingschraubs Behälter"
+          },
+          "kind": "CHEST",
+          "order": 15,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "CAPTAIN_KROMCRUSH",
+          "name": {
+            "enUS": "Captain Kromcrush",
+            "deDE": "Hauptmann Krombruch"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "CHORUSH_THE_OBSERVER",
+          "name": {
+            "enUS": "Cho'Rush the Observer",
+            "deDE": "Cho'Rush der Beobachter"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "KING_GORDOK",
+          "name": {
+            "enUS": "King Gordok",
+            "deDE": "König Gordok"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "NORTH"
+        },
+        {
+          "key": "ILLYANNA_RAVENOAK",
+          "name": {
+            "enUS": "Illyanna Ravenoak",
+            "deDE": "Illyanna Rabeneiche"
+          },
+          "kind": "BOSS",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        },
+        {
+          "key": "IMMOLTHAR",
+          "name": {
+            "enUS": "Immol'thar",
+            "deDE": "Immol'thar"
+          },
+          "kind": "BOSS",
+          "order": 50,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        },
+        {
+          "key": "PRINCE_TORTHELDRIN",
+          "name": {
+            "enUS": "Prince Tortheldrin",
+            "deDE": "Prinz Tortheldrin"
+          },
+          "kind": "BOSS",
+          "order": 60,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "WEST"
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "BLACKROCK_SPIRE",
+      "instanceId": 229,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 55,
+      "name": {
+        "enUS": "Blackrock Spire",
+        "deDE": "Schwarzfelsspitze"
+      },
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "keyItem": null,
+      "wings": [
+        {
+          "key": "LOWER",
+          "name": {
+            "enUS": "Lower Blackrock Spire",
+            "deDE": "Untere Schwarzfelsspitze"
+          }
+        },
+        {
+          "key": "UPPER",
+          "name": {
+            "enUS": "Upper Blackrock Spire",
+            "deDE": "Obere Schwarzfelsspitze"
+          }
+        }
+      ],
+      "bosses": [
+        {
+          "key": "SPIRESTONE_LORD_MAGUS",
+          "name": {
+            "enUS": "Spirestone Lord Magus",
+            "deDE": "Felsspitz-Lordmagus"
+          },
+          "kind": "RARE",
+          "order": 20,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "GIZRUL_THE_SLAVENER",
+          "name": {
+            "enUS": "Gizrul the Slavener",
+            "deDE": "Gizrul der Geifernde"
+          },
+          "kind": "BOSS",
+          "order": 40,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "LOWER"
+        },
+        {
+          "key": "GYTH",
+          "name": {
+            "enUS": "Gyth",
+            "deDE": "Gyth"
+          },
+          "kind": "BOSS",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UPPER"
+        },
+        {
+          "key": "GENERAL_DRAKKISATH",
+          "name": {
+            "enUS": "General Drakkisath",
+            "deDE": "General Drakkisath"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null,
+          "wing": "UPPER"
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "SUNKEN_TEMPLE",
+      "instanceId": 109,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 45,
+      "name": {
+        "enUS": "Sunken Temple",
+        "deDE": "Versunkener Tempel"
+      },
+      "zone": {
+        "enUS": "Swamp of Sorrows",
+        "deDE": "Sümpfe des Elends"
+      },
+      "bosses": [
+        {
+          "key": "SHADE_OF_ERANIKUS",
+          "name": {
+            "enUS": "Shade of Eranikus",
+            "deDE": "Schemen von Eranikus"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "ZULFARRAK",
+      "instanceId": 209,
+      "type": "DUNGEON",
+      "size": 5,
+      "minLevel": 42,
+      "name": {
+        "enUS": "Zul'Farrak",
+        "deDE": "Zul'Farrak"
+      },
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "bosses": [
+        {
+          "key": "GAHZRILLA",
+          "name": {
+            "enUS": "Gahz'rilla",
+            "deDE": "Gahz'rilla"
+          },
+          "kind": "QUEST",
+          "order": 30,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "ALCAZ_PRISON",
+      "instanceId": null,
+      "type": "DUNGEON",
+      "size": 5,
+      "name": {
+        "enUS": "Alcaz Prison",
+        "deDE": "Alcaz-Gefängnis"
+      },
+      "note": {
+        "enUS": "New WoW Forever dungeon – names/IDs to research."
+      },
+      "bosses": [
+        {
+          "key": "BLAZEROAR",
+          "name": {
+            "enUS": "Blazeroar"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "KROLDOK_STRONGHOLD",
+      "instanceId": null,
+      "type": "DUNGEON",
+      "size": 5,
+      "name": {
+        "enUS": "Krol'dok Stronghold"
+      },
+      "note": {
+        "enUS": "New WoW Forever dungeon – names/IDs to research."
+      },
+      "bosses": [
+        {
+          "key": "BOSSMAN_TOOF",
+          "name": {
+            "enUS": "Bossman Toof"
+          },
+          "kind": "BOSS",
+          "order": 10,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "BLACKMAW_HOLD",
+      "instanceId": null,
+      "type": "DUNGEON",
+      "size": 5,
+      "name": {
+        "enUS": "Blackmaw Hold"
+      },
+      "note": {
+        "enUS": "New WoW Forever dungeon – bosses to research."
+      },
+      "bosses": [],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "SHAPERS_TERRACE",
+      "instanceId": null,
+      "type": "DUNGEON",
+      "size": 5,
+      "name": {
+        "enUS": "Shaper's Terrace"
+      },
+      "note": {
+        "enUS": "New WoW Forever dungeon – bosses to research."
+      },
+      "bosses": [],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "BARROW_DEEPS",
+      "instanceId": null,
+      "type": "RAID",
+      "size": 10,
+      "minLevel": 60,
+      "name": {
+        "enUS": "Barrow Deeps",
+        "deDE": "Tiefengrabhügel"
+      },
+      "note": {
+        "enUS": "10-player raid, 8 bosses according to planning notes – research boss list.",
+        "deDE": "10-Spieler-Raid, laut Planung 8 Bosse – Bossliste recherchieren."
+      },
+      "bosses": [],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "HYJAL_SUMMIT",
+      "instanceId": null,
+      "type": "RAID",
+      "size": 20,
+      "minLevel": 60,
+      "name": {
+        "enUS": "Hyjal Summit",
+        "deDE": "Gipfel des Hyjal"
+      },
+      "note": {
+        "enUS": "20-player raid, 13 bosses according to community guides – research boss list and order.",
+        "deDE": "20-Spieler-Raid, laut Community 13 Bosse – Bossliste und Reihenfolge recherchieren."
+      },
+      "bosses": [],
+      "verified": false,
+      "refs": []
+    },
+    {
+      "key": "ONYXIAS_LAIR",
+      "instanceId": 249,
+      "type": "RAID",
+      "size": 40,
+      "minLevel": 60,
+      "name": {
+        "enUS": "Onyxia's Lair",
+        "deDE": "Onyxias Hort"
+      },
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "attunement": "ONYXIA_ATTUNEMENT",
+      "bosses": [
+        {
+          "key": "ONYXIA",
+          "name": {
+            "enUS": "Onyxia",
+            "deDE": "Onyxia"
+          },
+          "kind": "BOSS",
+          "order": 100,
+          "npcId": null,
+          "encounterId": null
+        }
+      ],
+      "verified": false,
+      "refs": []
+    }
+  ]
+}

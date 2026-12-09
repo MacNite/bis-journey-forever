@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/build.schema.json",
+  "key": "DRUID_FERAL_BEAR",
+  "class": "DRUID",
+  "name": {
+    "enUS": "Feral (Bear)",
+    "deDE": "Wilder Kampf (Bär)"
+  },
+  "role": "TANK",
+  "side": "BOTH",
+  "status": "STUB",
+  "talentTab": 2,
+  "statPriority": [],
+  "meta": {
+    "updated": "2026-12-09",
+    "authors": [],
+    "sources": [],
+    "notes": "Stub – fill via docs/research/CHATGPT_RESEARCH_PROMPTS.md (Prompt A) and tools/import_bundle.py."
+  },
+  "phases": {
+    "PRERAID": {
+      "slots": {}
+    },
+    "RAID_P1": {
+      "slots": {}
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – gear phases meta file",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "order": { "type": "integer", "minimum": 0 },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "description": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "instances": { "description": "Raids/dungeons whose loot belongs to this phase.", "type": "array", "items": { "$ref": "common.schema.json#/$defs/key" } },
+          "available": { "description": "false = announced but not yet released on live servers.", "type": "boolean" }
+        },
+        "required": ["key", "order", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["phases"],
+  "additionalProperties": false
+}

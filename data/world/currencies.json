@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/currencies.schema.json",
+  "currencies": [
+    {
+      "key": "GOLD",
+      "kind": "GOLD",
+      "name": {
+        "enUS": "Gold",
+        "deDE": "Gold"
+      },
+      "verified": true
+    },
+    {
+      "key": "REALS",
+      "kind": "UNKNOWN",
+      "currencyId": null,
+      "itemId": null,
+      "name": {
+        "enUS": "Tarnished Undermine Real"
+      },
+      "howToEarn": {
+        "enUS": "Drops in level-60 endgame dungeons; spent at Pix Xizzix in Booty Bay.",
+        "deDE": "Droppt in Endgame-Dungeons; Händler Pix Xizzix in Beutebucht."
+      },
+      "verified": false
+    }
+  ]
+}

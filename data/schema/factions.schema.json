@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – reputation factions file",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "factions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "factionId": { "description": "Game faction ID (C_Reputation / GetFactionInfoByID).", "$ref": "common.schema.json#/$defs/nullableGameId" },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "side": { "$ref": "common.schema.json#/$defs/side" },
+          "howToFarm": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "repeatables": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "text": { "$ref": "common.schema.json#/$defs/localizedString" },
+                "rep": { "description": "Reputation gained per turn-in/kill.", "type": "integer" },
+                "item": { "description": "Item handed in.", "type": ["integer", "null"], "minimum": 1 },
+                "count": { "type": "integer", "minimum": 1 },
+                "untilStanding": { "$ref": "common.schema.json#/$defs/standing" }
+              },
+              "required": ["text"],
+              "additionalProperties": false
+            }
+          },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "verified": { "type": "boolean" },
+          "refs": { "$ref": "common.schema.json#/$defs/refs" }
+        },
+        "required": ["key", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["factions"],
+  "additionalProperties": false
+}

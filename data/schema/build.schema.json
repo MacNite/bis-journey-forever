@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – build (class + spec/role) file",
+  "description": "data/builds/<class>/<build>.json – one file per build. Lists per phase and slot: 1 BIS (2 for FINGER/TRINKET), up to 2 ALT and up to 2 EASY entries (slightly worse but much easier to obtain).",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "key": { "description": "CLASS_BUILD, e.g. SHAMAN_RESTORATION.", "$ref": "common.schema.json#/$defs/key" },
+    "class": { "$ref": "common.schema.json#/$defs/classKey" },
+    "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "role": { "enum": ["TANK", "HEALER", "DPS_MELEE", "DPS_RANGED", "DPS_CASTER"] },
+    "side": { "$ref": "common.schema.json#/$defs/side" },
+    "status": {
+      "description": "STUB = no data yet, DRAFT = researched but unverified, REVIEWED = checked by a human, VERIFIED = checked in game.",
+      "enum": ["STUB", "DRAFT", "REVIEWED", "VERIFIED"]
+    },
+    "talentTab": {
+      "description": "Talent tree index (1..3) used to pre-select this build during onboarding. null if not applicable.",
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 4
+    },
+    "specId": { "description": "Specialization ID if the Forever client exposes one (GetSpecializationInfo).", "$ref": "common.schema.json#/$defs/nullableGameId" },
+    "extends": {
+      "description": "Inherit all phases/slots from another build; slots listed here replace the parent's slot completely.",
+      "anyOf": [{ "$ref": "common.schema.json#/$defs/key" }, { "type": "null" }]
+    },
+    "statPriority": {
+      "description": "Ordered stat priority, e.g. [\"HEALING_POWER\", \"MP5\", \"INTELLECT\", \"SPELL_CRIT\", \"SPIRIT\"].",
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]*$" }
+    },
+    "summary": { "$ref": "common.schema.json#/$defs/localizedString" },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "updated": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "url": { "type": "string", "format": "uri" },
+              "accessed": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+            },
+            "required": ["name"],
+            "additionalProperties": false
+          }
+        },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "phases": {
+      "description": "Keys are phase keys from meta/phases.json (PRERAID, RAID_P1, ...).",
+      "type": "object",
+      "propertyNames": { "$ref": "common.schema.json#/$defs/key" },
+      "additionalProperties": { "$ref": "#/$defs/phaseList" }
+    },
+    "route": {
+      "description": "Optional curated progression route for this build (shown in the Journey tab).",
+      "type": "array",
+      "items": { "$ref": "common.schema.json#/$defs/routeStep" }
+    },
+    "enchants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "slot": { "$ref": "common.schema.json#/$defs/buildSlot" },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "itemId": { "type": ["integer", "null"], "minimum": 1 },
+          "spellId": { "type": ["integer", "null"], "minimum": 1 },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+        },
+        "required": ["slot", "name"],
+        "additionalProperties": false
+      }
+    },
+    "consumables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": { "$ref": "common.schema.json#/$defs/itemId" },
+          "target": { "description": "Desired stock count for raid nights.", "type": "integer", "minimum": 1 },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+        },
+        "required": ["item"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["key", "class", "name", "role", "status", "phases"],
+  "additionalProperties": false,
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "properties": {
+        "item": { "$ref": "common.schema.json#/$defs/itemId" },
+        "rank": { "enum": ["BIS", "ALT", "EASY"] },
+        "value": {
+          "description": "Relative value 0..100 for this build (default by rank/order: BIS 100, ALT 90/85, EASY 75/70).",
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "listedBy": {
+          "description": "Which guides list this item for this slot (jessirocks, mobalytics, icyveins, foreverbis, ...).",
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "required": ["item", "rank"],
+      "additionalProperties": false
+    },
+    "pendingEntry": {
+      "description": "Planned entry whose item ID is not yet researched. Ignored by the addon logic, reported by the generator, may be shown greyed out in the UI.",
+      "type": "object",
+      "properties": {
+        "slot": { "$ref": "common.schema.json#/$defs/buildSlot" },
+        "rank": { "enum": ["BIS", "ALT", "EASY"] },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "sourceText": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+      },
+      "required": ["slot", "rank", "name"],
+      "additionalProperties": false
+    },
+    "phaseList": {
+      "type": "object",
+      "properties": {
+        "slots": {
+          "type": "object",
+          "propertyNames": { "$ref": "common.schema.json#/$defs/buildSlot" },
+          "additionalProperties": {
+            "type": "array",
+            "items": { "$ref": "#/$defs/entry" }
+          }
+        },
+        "pending": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/pendingEntry" }
+        },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

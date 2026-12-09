@@ -1,0 +1,75 @@
+# BiS Journey – Best-in-Slot companion for WoW Forever
+
+**BiS Journey** is a World of Warcraft **Forever** addon (interface 16001) that shows level-60
+Best-in-Slot gear for every class and build – the BiS item, two good alternatives and "easy" picks that
+are almost as good but much easier to get – and guides you there: which dungeon boss, quest, recipe,
+reputation or vendor, how hard it is, what to do next, and what can drop for you in the dungeon you
+just entered.
+
+> **Status: early development (skeleton).** The addon loads and answers `/bis`, the data pipeline and
+> the BiS library format are in place; the user interface is being implemented milestone by milestone
+> (see [`docs/claude/IMPLEMENTATION_PLAN.md`](docs/claude/IMPLEMENTATION_PLAN.md)).
+
+## Planned features (v1.0)
+
+* BiS lists for **all classes and builds**, pre-raid and raid phases: BIS + 2 alternatives + easy alternatives per slot
+* **Paperdoll view** with your progress per slot, **AtlasLoot-style loot browser**, **Journey** tab with
+  the recommended next step, curated routes and easy wins, **tracker** for crafting materials, reputation,
+  Reals and the weekly reset
+* **Effort rating** for every item (solo quest … raid) and **"next step" planner** (pinned goals first,
+  then best upgrade per effort)
+* **Dungeon popups**: on entering an instance and before each boss – what can drop for you and your alts
+* Simple **onboarding** per character (one or several builds, class pre-selected), dual-spec aware
+* **Mouse & keyboard** by default, fully usable with the **WoW Forever gamepad** (ConsolePort supported)
+* **Minimap button** / Addon Compartment / DataBroker, item **tooltip lines**, **loot highlight**,
+  **waypoints** (TomTom or built-in), custom list overrides, export/import strings
+* English and German
+
+## Installation
+
+1. Download `BisJourney-vX.Y.Z.zip` from the [Releases](https://github.com/MacNite/bis-journey-forever/releases) page
+   (not the green "Code → Download ZIP" button – that archive has the wrong folder name).
+2. Unzip it into `World of Warcraft/_forever_/Interface/AddOns/` so that you get
+   `…/Interface/AddOns/BisJourney/BisJourney.toc`.
+3. Start the game (or `/reload`) and type `/bis`.
+
+Development snapshots: every push to `main` builds a preview zip (GitHub Actions → CI → artifacts).
+
+### Installation (Deutsch)
+
+`BisJourney-vX.Y.Z.zip` unter *Releases* herunterladen (nicht „Code → Download ZIP“), nach
+`World of Warcraft/_forever_/Interface/AddOns/` entpacken, sodass `AddOns/BisJourney/BisJourney.toc`
+existiert, Spiel starten und `/bis` eingeben.
+
+## Commands
+
+| Command | Action |
+|---|---|
+| `/bis` | open / close the window |
+| `/bis next` | show the next recommended step |
+| `/bis version` | version and data status |
+| `/bis debug` | toggle debug output |
+
+Key bindings (also bindable to gamepad buttons): *Options → Keybindings → AddOns → BiS Journey*.
+
+## The BiS library
+
+All lists live as JSON in [`data/`](data/README.md) (one file per build, shared catalogs for items,
+instances, quests, NPCs, factions). `tools/build_data.py` validates them and generates the Lua the addon
+loads. Research is done with the prompts in
+[`docs/research/CHATGPT_RESEARCH_PROMPTS.md`](docs/research/CHATGPT_RESEARCH_PROMPTS.md); corrections are
+welcome – see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+## Development
+
+* Requirements: Python 3.10+ (`pip install jsonschema pytest`), Lua 5.1 + luarocks (`luacheck`, `busted`).
+* Checks: `python tools/build_data.py --check`, `python -m pytest -q tools/tests`, `luacheck BisJourney tests`,
+  `lua5.1 tests/smoke.lua`.
+* Release: push a tag `vX.Y.Z` → GitHub Actions builds and publishes `BisJourney-vX.Y.Z.zip`.
+* Implementation is driven by Claude Code using [`CLAUDE.md`](CLAUDE.md) and [`docs/claude/`](docs/claude/);
+  product decisions are in [`docs/QUESTIONNAIRE.md`](docs/QUESTIONNAIRE.md).
+
+## License
+
+[GPL-3.0](LICENSE). Bundled libraries in `BisJourney/Libs/` keep their own licenses.
+World of Warcraft is a trademark of Blizzard Entertainment; this is an unofficial fan project.

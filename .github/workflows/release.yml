@@ -1,0 +1,60 @@
+name: Release
+
+# Push a tag like v0.1.0 (or v0.1.0-beta.1) to build BisJourney-v0.1.0.zip and publish a GitHub Release.
+# The zip contains a single top-level folder "BisJourney/" – unpack it into
+#   World of Warcraft/_forever_/Interface/AddOns/
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to (re)build, e.g. v0.1.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.tag || github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate data and generated Lua
+        run: |
+          pip install jsonschema
+          python tools/build_data.py --check
+      - uses: leafo/gh-actions-lua@v10
+        with:
+          luaVersion: "5.1.5"
+      - name: Syntax check + smoke test
+        run: |
+          find BisJourney -name '*.lua' -not -path '*/Libs/*' -print0 | xargs -0 -n1 luac -p
+          lua tests/smoke.lua
+      - name: Determine version
+        run: |
+          TAG="${{ github.event.inputs.tag || github.ref_name }}"
+          echo "TAG=${TAG}" >> "$GITHUB_ENV"
+      - name: Stamp version into TOC
+        run: sed -i "s/@project-version@/${TAG}/g" BisJourney/BisJourney.toc
+      - name: Build zip
+        run: |
+          mkdir -p dist
+          zip -r -q "dist/BisJourney-${TAG}.zip" BisJourney -x '*/.gitkeep'
+          unzip -l "dist/BisJourney-${TAG}.zip" | head -20
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          PRERELEASE=""
+          case "$TAG" in *-*) PRERELEASE="--prerelease" ;; esac
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/BisJourney-${TAG}.zip" --clobber
+          else
+            gh release create "$TAG" "dist/BisJourney-${TAG}.zip" --title "BiS Journey ${TAG}" --generate-notes $PRERELEASE
+          fi

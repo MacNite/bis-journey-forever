@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/routes.schema.json",
+  "routes": [
+    {
+      "key": "ONYXIA_ATTUNEMENT",
+      "name": { "enUS": "Onyxia attunement", "deDE": "Onyxia-Zugang" },
+      "description": { "enUS": "Questline linking Blackrock Depths and Upper Blackrock Spire.", "deDE": "Questreihe, die BRD und UBRS verbindet." },
+      "steps": [
+        { "key": "ONY_BRD", "type": "INSTANCE", "instance": "BLACKROCK_DEPTHS" },
+        { "key": "ONY_UBRS", "type": "INSTANCE", "instance": "BLACKROCK_SPIRE" },
+        { "key": "ONY_DONE", "type": "QUEST", "quest": "ONYXIA_ATTUNEMENT" }
+      ]
+    },
+    {
+      "key": "TIER_05_QUESTLINE",
+      "name": { "enUS": "Tier 0.5 questline", "deDE": "T0.5-Questreihe" },
+      "description": {
+        "enUS": "Upgrades the dungeon set (Shaman: The Five Thunders) piece by piece.",
+        "deDE": "Wertet das Dungeon-Set (Schamane: Die fünf Donner) Stück für Stück auf."
+      },
+      "steps": [
+        { "key": "T05_WRIST", "type": "QUEST", "quest": "AN_EARNEST_PROPOSITION", "note": { "enUS": "Bracers.", "deDE": "Armschienen." } },
+        { "key": "T05_EARLY", "type": "TASK", "text": { "enUS": "Early phase: belt and gloves.", "deDE": "Frühe Questphase: Gürtel und Handschuhe." } },
+        { "key": "T05_SHOULDER", "type": "QUEST", "quest": "ANTHIONS_PARTING_WORDS", "note": { "enUS": "Shoulders.", "deDE": "Schultern." } },
+        { "key": "T05_MID", "type": "TASK", "text": { "enUS": "Middle phase: legs and boots.", "deDE": "Mittlere Questphase: Hose und Schuhe." } },
+        { "key": "T05_FINAL", "type": "QUEST", "quest": "SAVING_THE_BEST_FOR_LAST", "note": { "enUS": "Head and chest.", "deDE": "Kopf und Brust." } },
+        { "key": "T05_VALTHALAK", "type": "TASK", "text": { "enUS": "Lord Valthalak – finish the chain; check Legacy point.", "deDE": "Lord Valthalak / Questreihe abschließen; Vermächtnispunkt prüfen." } }
+      ]
+    }
+  ]
+}

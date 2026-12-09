@@ -1,0 +1,28 @@
+{
+  "$schema": "../../schema/build.schema.json",
+  "key": "HUNTER_SURVIVAL",
+  "class": "HUNTER",
+  "name": {
+    "enUS": "Survival",
+    "deDE": "Überleben"
+  },
+  "role": "DPS_RANGED",
+  "side": "BOTH",
+  "status": "STUB",
+  "talentTab": 3,
+  "statPriority": [],
+  "meta": {
+    "updated": "2026-12-09",
+    "authors": [],
+    "sources": [],
+    "notes": "Stub – fill via docs/research/CHATGPT_RESEARCH_PROMPTS.md (Prompt A) and tools/import_bundle.py."
+  },
+  "phases": {
+    "PRERAID": {
+      "slots": {}
+    },
+    "RAID_P1": {
+      "slots": {}
+    }
+  }
+}

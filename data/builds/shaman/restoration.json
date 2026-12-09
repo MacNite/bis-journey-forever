@@ -1,0 +1,910 @@
+{
+  "$schema": "../../schema/build.schema.json",
+  "key": "SHAMAN_RESTORATION",
+  "class": "SHAMAN",
+  "name": {
+    "enUS": "Restoration",
+    "deDE": "Wiederherstellung"
+  },
+  "role": "HEALER",
+  "side": "BOTH",
+  "status": "DRAFT",
+  "talentTab": 3,
+  "specId": null,
+  "statPriority": [
+    "HEALING_POWER",
+    "SPELL_CRIT",
+    "INTELLECT",
+    "MP5",
+    "SPIRIT"
+  ],
+  "summary": {
+    "enUS": "Seed list from the maintainer's personal planning notes (docs/source/WoW_Forever_Resto_Endgame.md). Only three items have verified IDs; everything else is in 'pending' until researched.",
+    "deDE": "Startliste aus den persönlichen Planungsnotizen (docs/source/WoW_Forever_Resto_Endgame.md). Nur drei Gegenstände haben IDs; alles andere steht unter 'pending' bis zur Recherche."
+  },
+  "meta": {
+    "updated": "2026-12-08",
+    "authors": [
+      "MacNite"
+    ],
+    "sources": [
+      {
+        "name": "Personal planning notes",
+        "accessed": "2026-12-08"
+      },
+      {
+        "name": "foreverbis.net",
+        "url": "https://foreverbis.net/shaman/restoration/alliance/"
+      }
+    ],
+    "notes": "Personal BiS favourites: ★ = BIS, ◇ = ALT. Not re-verified against ForeverDB/Wowhead."
+  },
+  "phases": {
+    "PRERAID": {
+      "slots": {
+        "HEAD": [
+          {
+            "item": 252561,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Crafted (Leatherworking 300).",
+              "deDE": "Hergestellt (Lederverarbeitung 300)."
+            }
+          },
+          {
+            "item": 260212,
+            "rank": "EASY",
+            "note": {
+              "enUS": "Quest reward 'Deadliest Catch', Azshara.",
+              "deDE": "Questbelohnung „Deadliest Catch“, Azshara."
+            }
+          }
+        ],
+        "RANGED": [
+          {
+            "item": 272431,
+            "rank": "BIS",
+            "note": {
+              "enUS": "50 Reals at Pix Xizzix – buy first.",
+              "deDE": "50 Reals bei Pix Xizzix – zuerst kaufen."
+            }
+          }
+        ]
+      },
+      "pending": [
+        {
+          "slot": "HEAD",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Black Guard Skullcap"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Black Guard Swordsmith",
+            "deDE": "Stratholme – Black Guard Swordsmith"
+          }
+        },
+        {
+          "slot": "HEAD",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Insightful Hood"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul North – Cho'Rush the Observer",
+            "deDE": "Düsterbruch Nord – Cho'Rush der Beobachter"
+          }
+        },
+        {
+          "slot": "NECK",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Animated Chain Necklace",
+            "deDE": "Animierte Kettenhalskette"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Ramstein the Gorger",
+            "deDE": "Stratholme – Ramstein der Verschlinger"
+          }
+        },
+        {
+          "slot": "NECK",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Heart of the Fiend",
+            "deDE": "Herz des Unholds"
+          },
+          "sourceText": {
+            "enUS": "Scholomance – Kirtonos the Herald",
+            "deDE": "Scholomance – Kirtonos der Herold"
+          }
+        },
+        {
+          "slot": "NECK",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Tooth of Gnarr",
+            "deDE": "Zahn von Gnarr"
+          },
+          "sourceText": {
+            "enUS": "UBRS – General Drakkisath",
+            "deDE": "UBRS – General Drakkisath"
+          }
+        },
+        {
+          "slot": "NECK",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Dragon's Eye",
+            "deDE": "Drachenauge"
+          },
+          "sourceText": {
+            "enUS": "Sunken Temple – Shade of Eranikus",
+            "deDE": "Versunkener Tempel – Schemen von Eranikus"
+          }
+        },
+        {
+          "slot": "NECK",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Orb of the Darkmoon",
+            "deDE": "Kugel des Dunkelmonds"
+          },
+          "sourceText": {
+            "enUS": "Darkmoon Faire – 1,200 tickets",
+            "deDE": "Dunkelmond-Jahrmarkt – 1.200 Lose"
+          }
+        },
+        {
+          "slot": "SHOULDER",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Living Shoulders",
+            "deDE": "Lebendige Schultern"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking 270 (Classic reference) – pattern vendor in Feralas",
+            "deDE": "Lederverarbeitung 270 (Classic-Referenz) – Musterhändler Feralas"
+          }
+        },
+        {
+          "slot": "SHOULDER",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Mantle of Lost Hope",
+            "deDE": "Mantel der verlorenen Hoffnung"
+          },
+          "sourceText": {
+            "enUS": "BRD – Lord Roccor",
+            "deDE": "BRD – Lord Roccor"
+          }
+        },
+        {
+          "slot": "SHOULDER",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Royal Cap Spaulders"
+          },
+          "sourceText": {
+            "enUS": "Scholomance – Jandice Barov",
+            "deDE": "Scholomance – Jandice Barov"
+          }
+        },
+        {
+          "slot": "SHOULDER",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Ironfeather Shoulders"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking 245 (alternatives: Eternity Pauldrons, Spiritcaller Epaulets)",
+            "deDE": "Lederverarbeitung 245 (Alternativen: Eternity Pauldrons, Spiritcaller Epaulets)"
+          }
+        },
+        {
+          "slot": "BACK",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Hide of the Wild",
+            "deDE": "Balg der Wildnis"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking 300 – pattern from Knot Thimblejack's Cache, Dire Maul North",
+            "deDE": "Lederverarbeitung 300 – Muster aus Knot Zwingschraubs Behälter, Düsterbruch Nord"
+          }
+        },
+        {
+          "slot": "BACK",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Cloak of the Cosmos",
+            "deDE": "Umhang des Kosmos"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul West – Immol'thar",
+            "deDE": "Dire Maul West – Immol'thar"
+          }
+        },
+        {
+          "slot": "BACK",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Cloak of Recovery (verify English name)",
+            "deDE": "Umhang der Erholung"
+          },
+          "sourceText": {
+            "enUS": "Pix Xizzix – 75 Reals (skip if Hide of the Wild)",
+            "deDE": "Pix Xizzix – 75 Reals (überspringen bei Balg der Wildnis)"
+          }
+        },
+        {
+          "slot": "BACK",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Chimaera Wing Cape"
+          },
+          "sourceText": {
+            "enUS": "Quest 'Bait the Beast', Mount Hyjal",
+            "deDE": "Quest „Bait the Beast“, Hyjal"
+          }
+        },
+        {
+          "slot": "CHEST",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Robes of the Exalted",
+            "deDE": "Roben des Erhabenen"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Baron Rivendare",
+            "deDE": "Stratholme – Baron Totenschwur"
+          }
+        },
+        {
+          "slot": "CHEST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Tunic of the Crescent Moon"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Baron Rivendare",
+            "deDE": "Stratholme – Baron Totenschwur"
+          }
+        },
+        {
+          "slot": "CHEST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Greenroot Mail"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul East – Pusillin",
+            "deDE": "Düsterbruch Ost – Pusillin"
+          }
+        },
+        {
+          "slot": "CHEST",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Gahz'rilla Scale Armor"
+          },
+          "sourceText": {
+            "enUS": "Zul'Farrak – Gahz'rilla",
+            "deDE": "Zul'Farrak – Gahz'rilla"
+          }
+        },
+        {
+          "slot": "WRIST",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Loomguard Armbraces"
+          },
+          "sourceText": {
+            "enUS": "Scholomance – Kirtonos the Herald",
+            "deDE": "Scholomance – Kirtonos der Herold"
+          }
+        },
+        {
+          "slot": "WRIST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Bracers of Prosperity"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul North – King Gordok",
+            "deDE": "Düsterbruch Nord – König Gordok"
+          }
+        },
+        {
+          "slot": "WRIST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Bleak Howler Armguards"
+          },
+          "sourceText": {
+            "enUS": "LBRS – Gizrul the Slavener",
+            "deDE": "LBRS – Gizrul der Geifernde"
+          }
+        },
+        {
+          "slot": "WRIST",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Mender's Mail Bracers"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking",
+            "deDE": "Lederverarbeitung"
+          }
+        },
+        {
+          "slot": "HANDS",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Hands of the Exalted Herald",
+            "deDE": "Hände des erhabenen Herolds"
+          },
+          "sourceText": {
+            "enUS": "BRD – Princess Moira Bronzebeard",
+            "deDE": "BRD – Prinzessin Moira Bronzebart"
+          }
+        },
+        {
+          "slot": "HANDS",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Harmonious Gauntlets"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul North – King Gordok",
+            "deDE": "Düsterbruch Nord – König Gordok"
+          }
+        },
+        {
+          "slot": "HANDS",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Gloves of Restoration (verify English name)",
+            "deDE": "Handschuhe der Wiederherstellung"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul East – Alzzin the Wildshaper",
+            "deDE": "Düsterbruch Ost – Alzzin der Wildformer"
+          }
+        },
+        {
+          "slot": "HANDS",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Mender's Mail Gauntlets"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking 250, BoP (alternative: Green Dragonscale Gauntlets)",
+            "deDE": "Lederverarbeitung 250, BoP (Alternative: Green Dragonscale Gauntlets)"
+          }
+        },
+        {
+          "slot": "WAIST",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Wisdom of the Timbermaw",
+            "deDE": "Weisheit der Holzschlundfeste"
+          },
+          "sourceText": {
+            "enUS": "Tailoring 300, Timbermaw Hold reputation recipe",
+            "deDE": "Schneiderei 300, Rufrezept Holzschlundfeste"
+          }
+        },
+        {
+          "slot": "WAIST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Eyestalk Cord (verify English name)",
+            "deDE": "Augenstielkordel"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul West – Immol'thar",
+            "deDE": "Dire Maul West – Immol'thar"
+          }
+        },
+        {
+          "slot": "WAIST",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Sash of Grace (verify English name)",
+            "deDE": "Schärpe der Gnade"
+          },
+          "sourceText": {
+            "enUS": "World drop / auction house",
+            "deDE": "Weltdrop / Auktionshaus"
+          }
+        },
+        {
+          "slot": "WAIST",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Mender's Mail Belt"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking (alternative: Elderwild Waistcord)",
+            "deDE": "Lederverarbeitung (Alternative: Elderwild Waistcord)"
+          }
+        },
+        {
+          "slot": "LEGS",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Padre's Trousers",
+            "deDE": "Padres Hose"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul West – Illyanna Ravenoak",
+            "deDE": "Düsterbruch West – Illyanna Rabeneiche"
+          }
+        },
+        {
+          "slot": "LEGS",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Legplates of the Chromatic Defier"
+          },
+          "sourceText": {
+            "enUS": "Quest of the same name, Western Plaguelands (?)",
+            "deDE": "Gleichnamige Quest, Westliche Pestländer (?)"
+          }
+        },
+        {
+          "slot": "LEGS",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Ironfeather Leggings"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking (alternative: Elderwild Pants)",
+            "deDE": "Lederverarbeitung (Alternative: Elderwild Pants)"
+          }
+        },
+        {
+          "slot": "FEET",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Ogreseer Tower Boots"
+          },
+          "sourceText": {
+            "enUS": "LBRS – Spirestone Lord Magus (rare)",
+            "deDE": "LBRS – Felsspitz-Lordmagus (Rare)"
+          }
+        },
+        {
+          "slot": "FEET",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Boots of the Full Moon",
+            "deDE": "Stiefel des Vollmonds"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul North – Captain Kromcrush",
+            "deDE": "Düsterbruch Nord – Hauptmann Krombruch"
+          }
+        },
+        {
+          "slot": "FEET",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Spiritcaller Greaves"
+          },
+          "sourceText": {
+            "enUS": "Leatherworking (alternative: Mender's Mail Sabatons)",
+            "deDE": "Lederverarbeitung (Alternative: Mender's Mail Sabatons)"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Fordring's Seal (verify English name)",
+            "deDE": "Fordrings Siegel"
+          },
+          "sourceText": {
+            "enUS": "Quest 'In Dreams', Western Plaguelands",
+            "deDE": "Quest „In Träumen“, Westliche Pestländer"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Band of Mending"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Balnazzar (living side)",
+            "deDE": "Stratholme – Balnazzar (lebende Seite)"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Emerald Flame Ring"
+          },
+          "sourceText": {
+            "enUS": "Dire Maul West – Prince Tortheldrin",
+            "deDE": "Düsterbruch West – Prinz Tortheldrin"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Don Mauricio's Band of Domination"
+          },
+          "sourceText": {
+            "enUS": "Scholomance – Darkmaster Gandling",
+            "deDE": "Scholomance – Dunkelmeister Gandling"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Jereman's Bauble"
+          },
+          "sourceText": {
+            "enUS": "Quest 'Return to Jereman', Mount Hyjal",
+            "deDE": "Quest „Return to Jereman“, Hyjal"
+          }
+        },
+        {
+          "slot": "FINGER",
+          "rank": "EASY",
+          "name": {
+            "enUS": "Ring of Nature's Cycles"
+          },
+          "sourceText": {
+            "enUS": "Quest 'Work Well Done', Mount Hyjal (?)",
+            "deDE": "Quest „Work Well Done“, Hyjal (?)"
+          }
+        },
+        {
+          "slot": "TRINKET",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Second Wind",
+            "deDE": "Zweiter Wind"
+          },
+          "sourceText": {
+            "enUS": "BRD – Golem Lord Argelmach",
+            "deDE": "BRD – Golemlord Argelmach"
+          }
+        },
+        {
+          "slot": "TRINKET",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Field of Tranquility (verify English name)",
+            "deDE": "Feld der Beschaulichkeit"
+          },
+          "sourceText": {
+            "enUS": "Pix Xizzix – 125 Reals",
+            "deDE": "Pix Xizzix – 125 Reals"
+          }
+        },
+        {
+          "slot": "TRINKET",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Burst of Knowledge",
+            "deDE": "Wissensschub"
+          },
+          "sourceText": {
+            "enUS": "BRD – Ambassador Flamelash",
+            "deDE": "BRD – Botschafter Flammenschlag"
+          }
+        },
+        {
+          "slot": "TRINKET",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Zarla's Snack Pouch"
+          },
+          "sourceText": {
+            "enUS": "Alcaz Prison – Blazeroar",
+            "deDE": "Alcaz-Gefängnis – Blazeroar"
+          }
+        },
+        {
+          "slot": "MAIN_HAND",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Gift of the Elven Magi"
+          },
+          "sourceText": {
+            "enUS": "Stratholme – Balnazzar (living side)",
+            "deDE": "Stratholme – Balnazzar (lebende Seite)"
+          }
+        },
+        {
+          "slot": "MAIN_HAND",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Lorespinner"
+          },
+          "sourceText": {
+            "enUS": "Quest 'Lethtendris's Web', Dire Maul East",
+            "deDE": "Quest „Lethtendris’ Netz“, Düsterbruch Ost"
+          }
+        },
+        {
+          "slot": "OFF_HAND",
+          "rank": "BIS",
+          "name": {
+            "enUS": "Penelope's Rose"
+          },
+          "sourceText": {
+            "enUS": "Scholomance – Kirtonos quest",
+            "deDE": "Scholomance – Kirtonos-Quest"
+          }
+        },
+        {
+          "slot": "OFF_HAND",
+          "rank": "ALT",
+          "name": {
+            "enUS": "Thaurissan's Royal Scepter",
+            "deDE": "Thaurissans königliches Szepter"
+          },
+          "sourceText": {
+            "enUS": "BRD – Emperor Dagran Thaurissan",
+            "deDE": "BRD – Imperator Dagran Thaurissan"
+          }
+        }
+      ]
+    },
+    "RAID_P1": {
+      "slots": {},
+      "note": {
+        "enUS": "To be researched once raid loot tables are known.",
+        "deDE": "Wird recherchiert, sobald Raid-Beute bekannt ist."
+      }
+    }
+  },
+  "route": [
+    {
+      "key": "SPELL_RANKS",
+      "type": "TASK",
+      "text": {
+        "enUS": "Buy the last spell ranks",
+        "deDE": "Letzte Zauberränge kaufen"
+      }
+    },
+    {
+      "key": "DUAL_SPEC",
+      "type": "TASK",
+      "text": {
+        "enUS": "Set up dual spec for solo farming",
+        "deDE": "Dual-Spec zum Solo-Farmen einrichten"
+      }
+    },
+    {
+      "key": "LEGACY_TALENTS",
+      "type": "TASK",
+      "text": {
+        "enUS": "Optimise Legacy talents (check reputation bonus; 16-point limit noted)",
+        "deDE": "Vermächtnistalente optimieren (Rufbonus prüfen; bisher genannte Grenze: 16 Punkte)"
+      }
+    },
+    {
+      "key": "FORDRING_SEAL",
+      "type": "QUEST",
+      "quest": "IN_DREAMS",
+      "note": {
+        "enUS": "Fordring's Seal (ring).",
+        "deDE": "Fordrings Siegel (Ring)."
+      }
+    },
+    {
+      "key": "DALARAN",
+      "type": "QUEST",
+      "quest": "DALARAN_ACCESS"
+    },
+    {
+      "key": "HYJAL_INTRO",
+      "type": "TASK",
+      "text": {
+        "enUS": "Finish the Hyjal questlines and the Barrow Deeps introduction",
+        "deDE": "Hyjal-Questreihen und Tiefengrabhügel-Einführung abschließen"
+      }
+    },
+    {
+      "key": "ONYXIA",
+      "type": "ROUTE",
+      "route": "ONYXIA_ATTUNEMENT"
+    },
+    {
+      "key": "RUN_BRD",
+      "type": "INSTANCE",
+      "instance": "BLACKROCK_DEPTHS"
+    },
+    {
+      "key": "RUN_STRAT",
+      "type": "INSTANCE",
+      "instance": "STRATHOLME",
+      "note": {
+        "enUS": "Farm Argent Dawn in parallel.",
+        "deDE": "Argentumdämmerung parallel farmen."
+      }
+    },
+    {
+      "key": "RUN_SCHOLO",
+      "type": "INSTANCE",
+      "instance": "SCHOLOMANCE",
+      "note": {
+        "enUS": "Collect Scourgestones.",
+        "deDE": "Geißelsteine sammeln."
+      }
+    },
+    {
+      "key": "RUN_DM",
+      "type": "INSTANCE",
+      "instance": "DIRE_MAUL",
+      "note": {
+        "enUS": "West first, then North and East.",
+        "deDE": "Zuerst West, dann Nord/Ost."
+      }
+    },
+    {
+      "key": "RUN_BRS",
+      "type": "INSTANCE",
+      "instance": "BLACKROCK_SPIRE"
+    },
+    {
+      "key": "REALS_BIS",
+      "type": "CURRENCY",
+      "currency": "REALS",
+      "amount": 175,
+      "note": {
+        "enUS": "Tidal Totem (50) + trinket (125).",
+        "deDE": "Totem der Gezeiten (50) + Schmuck (125)."
+      }
+    },
+    {
+      "key": "AD_HONORED",
+      "type": "REPUTATION",
+      "faction": "ARGENT_DAWN",
+      "standing": "HONORED"
+    },
+    {
+      "key": "HYJAL_REVERED",
+      "type": "REPUTATION",
+      "faction": "GUARDIANS_OF_HYJAL",
+      "standing": "REVERED"
+    },
+    {
+      "key": "LW_300",
+      "type": "PROFESSION",
+      "profession": "LEATHERWORKING",
+      "skill": 300
+    },
+    {
+      "key": "CRAFT_BIS",
+      "type": "TASK",
+      "text": {
+        "enUS": "Craft BiS items and fill every slot with pre-raid gear",
+        "deDE": "Crafting-BiS herstellen und alle Slots mit Pre-Raid-Gear besetzen"
+      }
+    },
+    {
+      "key": "T05",
+      "type": "ROUTE",
+      "route": "TIER_05_QUESTLINE"
+    },
+    {
+      "key": "ENCHANTS",
+      "type": "TASK",
+      "text": {
+        "enUS": "Enchant gear and stock raid consumables",
+        "deDE": "Ausrüstung verzaubern und Raidvorrat anlegen"
+      }
+    },
+    {
+      "key": "FIRST_AID_300",
+      "type": "PROFESSION",
+      "profession": "FIRST_AID",
+      "skill": 300,
+      "optional": true
+    },
+    {
+      "key": "COOKING_300",
+      "type": "PROFESSION",
+      "profession": "COOKING",
+      "skill": 300,
+      "optional": true
+    },
+    {
+      "key": "FISHING_300",
+      "type": "PROFESSION",
+      "profession": "FISHING",
+      "skill": 300,
+      "optional": true
+    },
+    {
+      "key": "EPIC_MOUNT",
+      "type": "TASK",
+      "text": {
+        "enUS": "Finance the epic 100% mount",
+        "deDE": "Episches 100%-Reittier finanzieren"
+      },
+      "optional": true
+    }
+  ],
+  "enchants": [
+    {
+      "slot": "HEAD",
+      "name": {
+        "enUS": "+8 Intellect (verify availability)",
+        "deDE": "+8 Intelligenz (Verfügbarkeit prüfen)"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "LEGS",
+      "name": {
+        "enUS": "+8 Intellect (verify availability)",
+        "deDE": "+8 Intelligenz (Verfügbarkeit prüfen)"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "NECK",
+      "name": {
+        "enUS": "+11 Healing / +4 Spell Damage",
+        "deDE": "+11 Heilung / +4 Zauberschaden"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "CHEST",
+      "name": {
+        "enUS": "+10 Intellect",
+        "deDE": "+10 Intelligenz"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "WRIST",
+      "name": {
+        "enUS": "+24 Healing",
+        "deDE": "+24 Heilung"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "HANDS",
+      "name": {
+        "enUS": "Mystic Rugged Armor Kit"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "FEET",
+      "name": {
+        "enUS": "Mystic Rugged Armor Kit"
+      },
+      "itemId": null,
+      "spellId": null
+    },
+    {
+      "slot": "MAIN_HAND",
+      "name": {
+        "enUS": "Best healing weapon enchant",
+        "deDE": "Passende Heilungsverzauberung"
+      },
+      "itemId": null,
+      "spellId": null
+    }
+  ]
+}

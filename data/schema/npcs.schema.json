@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – NPCs file (vendors, quest givers)",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "npcs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "npcId": { "$ref": "common.schema.json#/$defs/nullableGameId" },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "title": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "kind": { "enum": ["VENDOR", "QUEST_GIVER", "TRAINER", "REPUTATION_QUARTERMASTER", "OTHER"] },
+          "location": { "$ref": "common.schema.json#/$defs/mapPoint" },
+          "side": { "$ref": "common.schema.json#/$defs/side" },
+          "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "verified": { "type": "boolean" },
+          "refs": { "$ref": "common.schema.json#/$defs/refs" }
+        },
+        "required": ["key", "name"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["npcs"],
+  "additionalProperties": false
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "../schema/classes.schema.json",
+  "classes": [
+    {
+      "key": "WARRIOR",
+      "classId": 1,
+      "name": {
+        "enUS": "Warrior",
+        "deDE": "Krieger"
+      },
+      "armor": "PLATE",
+      "builds": [
+        "WARRIOR_ARMS",
+        "WARRIOR_FURY",
+        "WARRIOR_PROTECTION"
+      ]
+    },
+    {
+      "key": "PALADIN",
+      "classId": 2,
+      "name": {
+        "enUS": "Paladin",
+        "deDE": "Paladin"
+      },
+      "armor": "PLATE",
+      "builds": [
+        "PALADIN_HOLY",
+        "PALADIN_PROTECTION",
+        "PALADIN_RETRIBUTION"
+      ]
+    },
+    {
+      "key": "HUNTER",
+      "classId": 3,
+      "name": {
+        "enUS": "Hunter",
+        "deDE": "Jäger"
+      },
+      "armor": "MAIL",
+      "builds": [
+        "HUNTER_BEAST_MASTERY",
+        "HUNTER_MARKSMANSHIP",
+        "HUNTER_SURVIVAL"
+      ]
+    },
+    {
+      "key": "ROGUE",
+      "classId": 4,
+      "name": {
+        "enUS": "Rogue",
+        "deDE": "Schurke"
+      },
+      "armor": "LEATHER",
+      "builds": [
+        "ROGUE_ASSASSINATION",
+        "ROGUE_COMBAT",
+        "ROGUE_SUBTLETY"
+      ]
+    },
+    {
+      "key": "PRIEST",
+      "classId": 5,
+      "name": {
+        "enUS": "Priest",
+        "deDE": "Priester"
+      },
+      "armor": "CLOTH",
+      "builds": [
+        "PRIEST_DISCIPLINE",
+        "PRIEST_HOLY",
+        "PRIEST_SHADOW"
+      ]
+    },
+    {
+      "key": "SHAMAN",
+      "classId": 7,
+      "name": {
+        "enUS": "Shaman",
+        "deDE": "Schamane"
+      },
+      "armor": "MAIL",
+      "builds": [
+        "SHAMAN_ELEMENTAL",
+        "SHAMAN_ENHANCEMENT",
+        "SHAMAN_RESTORATION"
+      ]
+    },
+    {
+      "key": "MAGE",
+      "classId": 8,
+      "name": {
+        "enUS": "Mage",
+        "deDE": "Magier"
+      },
+      "armor": "CLOTH",
+      "builds": [
+        "MAGE_ARCANE",
+        "MAGE_FIRE",
+        "MAGE_FROST"
+      ]
+    },
+    {
+      "key": "WARLOCK",
+      "classId": 9,
+      "name": {
+        "enUS": "Warlock",
+        "deDE": "Hexenmeister"
+      },
+      "armor": "CLOTH",
+      "builds": [
+        "WARLOCK_AFFLICTION",
+        "WARLOCK_DEMONOLOGY",
+        "WARLOCK_DESTRUCTION"
+      ]
+    },
+    {
+      "key": "DRUID",
+      "classId": 11,
+      "name": {
+        "enUS": "Druid",
+        "deDE": "Druide"
+      },
+      "armor": "LEATHER",
+      "builds": [
+        "DRUID_BALANCE",
+        "DRUID_FERAL_CAT",
+        "DRUID_FERAL_BEAR",
+        "DRUID_RESTORATION"
+      ]
+    }
+  ]
+}

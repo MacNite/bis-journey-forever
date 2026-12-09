@@ -1,0 +1,78 @@
+## Interface: 16001
+## Title: BiS Journey
+## Notes: Best-in-Slot lists, routes and progress tracking for WoW Forever – all classes and builds.
+## Notes-deDE: Best-in-Slot-Listen, Routen und Fortschritt für WoW Forever – alle Klassen und Builds.
+## Author: MacNite
+## Version: @project-version@
+## X-License: GPL-3.0-or-later
+## X-Website: https://github.com/MacNite/bis-journey-forever
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+## SavedVariables: BisJourneyDB
+## OptionalDeps: TomTom, ConsolePort
+## AddonCompartmentFunc: BisJourney_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: BisJourney_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: BisJourney_OnAddonCompartmentLeave
+
+# Libraries (vendored, see Libs/README.md)
+Libs\embeds.xml
+
+# Core
+Core\Init.lua
+Locales\enUS.lua
+Locales\deDE.lua
+Core\Util.lua
+Core\Compat.lua
+Core\Events.lua
+Core\DB.lua
+Core\ItemCache.lua
+Core\Serializer.lua
+
+# Data (generated from data/*.json by tools/build_data.py – do not edit)
+Data\Generated\Data.xml
+Data\DataAPI.lua
+
+# Logic (no frames – unit-testable)
+Logic\Builds.lua
+Logic\CustomLists.lua
+Logic\Inventory.lua
+Logic\Professions.lua
+Logic\Reputation.lua
+Logic\Currency.lua
+Logic\Progress.lua
+Logic\Effort.lua
+Logic\Planner.lua
+Logic\Routes.lua
+Logic\Weekly.lua
+Logic\InstanceTracker.lua
+Logic\ExportImport.lua
+
+# Input (gamepad / controller)
+Input\Gamepad.lua
+Input\FocusManager.lua
+Input\ConsolePort.lua
+
+# UI
+UI\Theme.lua
+UI\Widgets\ItemButton.lua
+UI\Widgets\TabBar.lua
+UI\Widgets\ScrollList.lua
+UI\Widgets\Selector.lua
+UI\Widgets\ProgressBar.lua
+UI\Widgets\HintBar.lua
+UI\MainFrame.lua
+UI\Views\Paperdoll.lua
+UI\Views\LootBrowser.lua
+UI\Views\Journey.lua
+UI\Views\Tracker.lua
+UI\Views\ItemDetail.lua
+UI\Views\Settings.lua
+UI\Onboarding.lua
+UI\Toast.lua
+UI\Minimap.lua
+UI\Tooltip.lua
+UI\LootHighlight.lua
+UI\Waypoints.lua
+
+# Entry points (slash commands, key bindings, addon compartment) – load last
+Core\Commands.lua
+Core\Bootstrap.lua

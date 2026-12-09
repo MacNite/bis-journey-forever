@@ -1,0 +1,100 @@
+{
+  "$schema": "../schema/factions.schema.json",
+  "factions": [
+    {
+      "key": "ARGENT_DAWN",
+      "factionId": 529,
+      "name": {
+        "enUS": "Argent Dawn",
+        "deDE": "Argentumdämmerung"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Plaguelands quests, Stratholme, Scholomance, undead kills and Scourgestones (wear the Argent Dawn commission).",
+        "deDE": "Pestländer-Quests, Stratholme, Scholomance, Untote und Geißelsteine (Anstecknadel tragen)."
+      },
+      "verified": false
+    },
+    {
+      "key": "TIMBERMAW_HOLD",
+      "factionId": 576,
+      "name": {
+        "enUS": "Timbermaw Hold",
+        "deDE": "Holzschlundfeste"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Felwood and Winterspring: hostile furbolgs and feather/bead turn-ins.",
+        "deDE": "Teufelswald und Winterquell: feindliche Furbolgs und Abgaben."
+      },
+      "verified": false
+    },
+    {
+      "key": "GUARDIANS_OF_HYJAL",
+      "factionId": null,
+      "name": {
+        "enUS": "Guardians of Hyjal",
+        "deDE": "Wächter des Hyjal"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Mount Hyjal quests; repeatable source to research. Revered: Awakening Seed Pod (up to two crafting-tier items).",
+        "deDE": "Hyjal-Quests; wiederholbare Quelle offen. Respektvoll: Erwachende Samenkapsel."
+      },
+      "verified": false
+    },
+    {
+      "key": "THE_WATCHERS",
+      "factionId": null,
+      "name": {
+        "enUS": "The Watchers (verify English name)",
+        "deDE": "Die Behüter"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Owl statuette intro quest and the Barrow Deeps raid; ring vendor by standing.",
+        "deDE": "Eulenstatuetten-Einführungsquest und Tiefengrabhügel-Raid; Ringe je Rufstufe."
+      },
+      "verified": false
+    },
+    {
+      "key": "BAUMRINDE_FURBOLGS",
+      "factionId": null,
+      "name": {
+        "enUS": "Baumrinde Furbolgs (English name TODO)",
+        "deDE": "Baumrindenfurbolgs"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Hyjal quests and bead turn-ins at Brerufa.",
+        "deDE": "Hyjal-Quests und Perlen bei Brerufa."
+      },
+      "repeatables": [
+        {
+          "text": {
+            "enUS": "Hand in 8 beads to Brerufa (planning notes, unverified).",
+            "deDE": "8 Perlen bei Brerufa abgeben (bisherige Angabe, unbestätigt)."
+          },
+          "rep": 150,
+          "item": null,
+          "count": 8
+        }
+      ],
+      "verified": false
+    },
+    {
+      "key": "KIRIN_TOR",
+      "factionId": null,
+      "name": {
+        "enUS": "Kirin Tor",
+        "deDE": "Kirin Tor"
+      },
+      "side": "BOTH",
+      "howToFarm": {
+        "enUS": "Dalaran questline and unstable magic particles.",
+        "deDE": "Dalaran-Questreihe und instabile Magiepartikel."
+      },
+      "verified": false
+    }
+  ]
+}

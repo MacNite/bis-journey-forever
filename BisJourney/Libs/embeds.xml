@@ -1,0 +1,13 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+  <!--
+    Vendored libraries are loaded from here. They are committed to the repository
+    so that the release zip (and a raw checkout) works without a packager.
+    See Libs/README.md for versions, sources and licenses.
+
+    Uncomment once the library folders exist (milestone M2 in docs/claude/IMPLEMENTATION_PLAN.md):
+    <Script file="LibStub\LibStub.lua"/>
+    <Include file="CallbackHandler-1.0\CallbackHandler-1.0.xml"/>
+    <Script file="LibDataBroker-1.1\LibDataBroker-1.1.lua"/>
+    <Include file="LibDBIcon-1.0\lib.xml"/>
+  -->
+</Ui>

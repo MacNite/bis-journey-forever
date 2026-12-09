@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – shared routes file",
+  "description": "data/routes/*.json – reusable route fragments (attunements, T0.5 chain, reputation intros) that builds include with a ROUTE step.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": { "$ref": "common.schema.json#/$defs/key" },
+          "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "description": { "$ref": "common.schema.json#/$defs/localizedString" },
+          "classes": { "description": "Restrict to classes (omit = all).", "type": "array", "items": { "$ref": "common.schema.json#/$defs/classKey" } },
+          "side": { "$ref": "common.schema.json#/$defs/side" },
+          "steps": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/routeStep" } }
+        },
+        "required": ["key", "name", "steps"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["routes"],
+  "additionalProperties": false
+}
