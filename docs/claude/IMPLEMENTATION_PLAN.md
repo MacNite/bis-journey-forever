@@ -188,10 +188,11 @@ Acceptance: next step changes when an item is obtained; pinned goals come first;
 Acceptance: reagent counts include bank; weekly items reset at the weekly reset; raid lockout progress shows "x/y".
 
 ### M8 – Full controller support
-- [ ] `Input/Gamepad.lua` (detection, modes, mapping, repeat, vibration, glyphs) per SPEC_UI §15/§17.
-- [ ] FocusManager polish: focus visuals, tooltips on focus, scroll integration, remembered focus, every view's `GetHints`.
-- [ ] `Input/ConsolePort.lua` bridge per §18.
-- [ ] Onboarding controller extras (macro creation).
+*Done 2026-12-09.* Verified headless with the mock (acceptance walkthrough in `tests/spec/gamepad_spec.lua`); button scripts, stick names, atlas glyph names and Sony detection must be confirmed in game (M0 checklist). Onboarding: Menu/RB = next step, LB = previous. Focus is remembered per tab.
+- [x] `Input/Gamepad.lua` (detection, modes, mapping, repeat, vibration, glyphs) per SPEC_UI §15/§17.
+- [x] FocusManager polish: focus visuals, tooltips on focus, scroll integration, remembered focus, every view's `GetHints`.
+- [x] `Input/ConsolePort.lua` bridge per §18.
+- [x] Onboarding controller extras (macro creation).
 Acceptance: with only a controller the maintainer can open the addon (binding/macro), complete onboarding, browse all tabs, open item details, toggle obtained, pin goals, change build/phase and close – no mouse needed. Mouse use hides focus visuals in AUTO.
 
 ### M9 – Instance tracker, toast, tooltip, loot highlight, waypoints

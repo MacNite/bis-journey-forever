@@ -238,6 +238,12 @@ function UI:Create()
     f:SetScript("OnShow", function() UI:OnWindowShow() end)
     f:SetScript("OnHide", function() UI:OnWindowHide() end)
     f:SetScript("OnKeyDown", onKeyDown)
+    f:SetScript("OnMouseDown", function()
+        if ns.Gamepad and ns.Gamepad.OnMouseUsed then
+            ns.Gamepad:OnMouseUsed()
+        end
+    end)
+    f.lastFocus = {}
 
     restorePosition(f)
     self:ApplyScale()
@@ -270,6 +276,9 @@ function UI:SelectTab(key)
         key = "PAPERDOLL"
     end
     local old = currentView()
+    if frame.currentTab and ns.FocusManager:GetContext() == "MAIN" then
+        frame.lastFocus[frame.currentTab] = ns.FocusManager:GetFocus()
+    end
     if old and old.frame and frame.currentTab ~= key then
         old.frame:Hide()
         if old.OnHide then
@@ -294,7 +303,9 @@ function UI:SelectTab(key)
             view:Refresh()
         end
         if ns.FocusManager:IsActive() then
-            local def = view.GetDefaultFocus and view:GetDefaultFocus()
+            local remembered = frame.lastFocus[key]
+            local def = (remembered and ns.FocusManager:IsFocusable(remembered) and remembered)
+                or (view.GetDefaultFocus and view:GetDefaultFocus())
             if not (def and ns.FocusManager:SetFocus(def)) then
                 ns.FocusManager:FocusDefault()
             end

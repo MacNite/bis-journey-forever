@@ -6,6 +6,13 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ## [Unreleased]
 
 ### Added
+- **M8 – controller support:** `Input/Gamepad.lua` (modes AUTO / NATIVE / CONSOLEPORT / OFF, gamepad
+  input capture for our windows with combat-safe deferral, D-pad and left-stick repeat 0.35 s / 0.08 s,
+  right stick scrolls lists, Xbox / PlayStation / text glyphs with validated atlases, vibration, mouse use
+  hides focus visuals in AUTO), `Input/ConsolePort.lua` bridge (registers our frames with ConsolePort's
+  cursor and turns native handling off), focus remembered per tab, onboarding shortcuts (Menu/RB next,
+  LB back), controller-only acceptance spec. *In game:* with the gamepad UI enabled, open BiS Journey via
+  its key binding and use D-pad, A/B/X/Y, LB/RB, LT/RT without the mouse.
 - **M7 – tracker & weekly:** `Logic/Weekly.lua` (reset time from the server, manual ticks cleared at the
   reset, raid lockouts "x/y bosses" from saved instances by instance ID or name, weekly quests open /
   active / done, manual tasks), shopping list (`Professions:GetShoppingList`, reagents of missing crafted

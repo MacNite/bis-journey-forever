@@ -406,6 +406,12 @@ function Onboarding:Show(force)
     ns.FocusManager:PushContext(CONTEXT, {
         onBack = function() Onboarding:Back() end,
         defaultFocus = function() return frame.next end,
+        -- controller shortcuts: Menu / RB = next step, LB = previous step
+        buttons = {
+            PADFORWARD = function() Onboarding:Next() end,
+            PADRSHOULDER = function() Onboarding:Next() end,
+            PADLSHOULDER = function() Onboarding:Back() end,
+        },
     })
     if ns.Gamepad and ns.Gamepad.AttachWindow then
         ns.Gamepad:AttachWindow(frame)
