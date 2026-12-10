@@ -18,7 +18,7 @@
     "HIT"
   ],
   "meta": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "authors": [],
     "sources": [
       {
@@ -55,6 +55,11 @@
         "name": "WoW Forever Builds",
         "url": "https://wowforeverbuilds.com/bis/feral-combat-druid",
         "accessed": "2026-12-09"
+      },
+      {
+        "name": "Swing Timer – Feral Tank Druid Phase 1",
+        "url": "https://swingtimer.com/bis/feral-tank-druid/",
+        "accessed": "2026-12-10"
       }
     ],
     "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
@@ -575,6 +580,14 @@
             "note": {
               "enUS": "One reward per Head of Onyxia quest turn-in.",
               "deDE": "Eine Belohnung pro Abgabe des Kopfs von Onyxia."
+            }
+          },
+          {
+            "item": 18205,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
             }
           }
         ]

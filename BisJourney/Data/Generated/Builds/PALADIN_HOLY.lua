@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/paladin/holy.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -25,8 +25,13 @@ D.Builds["PALADIN_HOLY"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/paladin/holy" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/holy-paladin" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Holy Paladin Phase 1",
+        url = "https://swingtimer.com/bis/holy-paladin/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Heilig", enUS = "Holy" },
   phases = {
@@ -439,6 +444,14 @@ D.Builds["PALADIN_HOLY"] = {
             },
             rank = "BIS",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         CHEST = {
           { item = 279266, rank = "BIS" },
@@ -531,6 +544,14 @@ D.Builds["PALADIN_HOLY"] = {
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
             },
             rank = "BIS",
+          },
+          {
+            item = 17064,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         WAIST = {

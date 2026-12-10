@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/mage/fire.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -25,8 +25,9 @@ D.Builds["MAGE_FIRE"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/mage/fire" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/fire-mage" },
+      { accessed = "2026-12-10", name = "Swing Timer – Fire Mage Phase 1", url = "https://swingtimer.com/bis/fire-mage/" },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Feuer", enUS = "Fire" },
   phases = {
@@ -390,6 +391,14 @@ D.Builds["MAGE_FIRE"] = {
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
             },
             rank = "BIS",
+          },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         CHEST = {

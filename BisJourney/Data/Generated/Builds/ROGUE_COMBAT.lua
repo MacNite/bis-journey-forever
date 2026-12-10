@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/rogue/combat.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -25,8 +25,13 @@ D.Builds["ROGUE_COMBAT"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/rogue/combat" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/combat-rogue" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Combat Rogue Phase 1",
+        url = "https://swingtimer.com/bis/combat-rogue/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Kampf", enUS = "Combat" },
   phases = {
@@ -442,6 +447,14 @@ D.Builds["ROGUE_COMBAT"] = {
         MAIN_HAND = {
           { item = 279261, rank = "BIS" },
           { item = 279259, rank = "ALT" },
+          {
+            item = 17068,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         NECK = {
           {

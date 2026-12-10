@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/priest/shadow.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -29,8 +29,13 @@ D.Builds["PRIEST_SHADOW"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/priest/shadow" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/shadow-priest" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Shadow Priest Phase 1",
+        url = "https://swingtimer.com/bis/shadow-priest/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Schatten", enUS = "Shadow" },
   phases = {
@@ -423,6 +428,14 @@ D.Builds["PRIEST_SHADOW"] = {
             },
             rank = "ALT",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         FEET = {
           { item = 273923, rank = "BIS" },
@@ -477,6 +490,24 @@ D.Builds["PRIEST_SHADOW"] = {
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
             },
             rank = "BIS",
+          },
+        },
+        OFF_HAND = {
+          {
+            item = 18316,
+            note = {
+              deDE = "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen.",
+              enUS = "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+            },
+            rank = "BIS",
+          },
+          {
+            item = 17067,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         RANGED = {

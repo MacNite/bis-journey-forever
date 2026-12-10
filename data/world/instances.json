@@ -4150,8 +4150,8 @@
         "deDE": "Tiefengrabhügel"
       },
       "note": {
-        "enUS": "10-player raid, 8 bosses according to planning notes – research boss list.",
-        "deDE": "10-Spieler-Raid, laut Planung 8 Bosse – Bossliste recherchieren."
+        "enUS": "Eight encounters on a weekly lockout. Enter from Mount Hyjal, Winterspring (52.8, 40.4) or Blackmaw Hold. Three encounters are behind the Brooch of the Wardens gate.",
+        "deDE": "Acht Begegnungen mit wöchentlicher Schlachtzugssperre. Zugänge befinden sich in Hyjal, in Winterquell (52,8, 40,4) und in der Schwarzschlundfeste. Drei Begegnungen liegen hinter dem Tor für die Brosche der Behüter."
       },
       "bosses": [
         {
@@ -4294,9 +4294,23 @@
       "verified": false,
       "refs": [
         "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8663",
-        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L686"
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L686",
+        "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview"
       ],
-      "maxLevel": 60
+      "maxLevel": 60,
+      "entrance": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.7,
+        "y": 0.62
+      },
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      }
     },
     {
       "key": "HYJAL_SUMMIT",
@@ -4309,8 +4323,8 @@
         "deDE": "Gipfel des Hyjal"
       },
       "note": {
-        "enUS": "20-player raid, 13 bosses according to community guides – research boss list and order.",
-        "deDE": "20-Spieler-Raid, laut Community 13 Bosse – Bossliste und Reihenfolge recherchieren."
+        "enUS": "Thirteen encounters on a weekly lockout. The raid branches after the first encounter.",
+        "deDE": "Dreizehn Begegnungen mit wöchentlicher Schlachtzugssperre. Nach der ersten Begegnung verzweigt sich der Schlachtzug."
       },
       "bosses": [
         {
@@ -4526,12 +4540,22 @@
         "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L680",
         "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L452",
         "https://nether.wowhead.com/forever/tooltip/zone/616",
-        "https://nether.wowhead.com/forever/de/tooltip/zone/616"
+        "https://nether.wowhead.com/forever/de/tooltip/zone/616",
+        "https://www.wowhead.com/forever/guide/raids/hyjal-summit-overview"
       ],
       "maxLevel": 60,
       "zone": {
         "deDE": "Hyjal",
         "enUS": "Mount Hyjal"
+      },
+      "entrance": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.89,
+        "y": 0.32
       }
     },
     {
@@ -4570,9 +4594,23 @@
       "verified": false,
       "refs": [
         "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8739",
-        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L671"
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L671",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview"
       ],
-      "maxLevel": 60
+      "maxLevel": 60,
+      "entrance": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Dustwallow Marsh",
+          "deDE": "Düstermarschen"
+        },
+        "x": 0.56,
+        "y": 0.71
+      },
+      "note": {
+        "enUS": "Weekly lockout. Every player needs the Drakefire Amulet in their bags.",
+        "deDE": "Wöchentliche Schlachtzugssperre. Alle Spieler benötigen das Drachenfeueramulett im Inventar."
+      }
     },
     {
       "key": "MARAUDON",
@@ -5263,7 +5301,8 @@
         "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Core/Journal.lua#L2822",
         "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2121",
         "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Localization/Content_NewDungeons.lua#L16",
-        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L677"
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L677",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
       ],
       "size": 5,
       "type": "DUNGEON",
@@ -5271,6 +5310,10 @@
       "zone": {
         "deDE": "Alteracgebirge",
         "enUS": "Alterac Mountains"
+      },
+      "note": {
+        "enUS": "Speak to the Image of Archmage Modera by the sewers to get the key after your faction’s lead-in. One player can open the gate for the party.",
+        "deDE": "Sprecht nach der Einführungsquest eurer Fraktion mit dem Abbild von Erzmagierin Modera am Kanaleingang, um den Schlüssel zu erhalten. Ein Gruppenmitglied kann das Tor für die Gruppe öffnen."
       }
     },
     {

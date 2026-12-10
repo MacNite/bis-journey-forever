@@ -13,7 +13,10 @@
       "quality": "EPIC",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/17064",
-        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8748"
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8748",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=17064",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17064"
       ],
       "requiredLevel": 60,
       "sources": [
@@ -39,7 +42,10 @@
       "quality": "EPIC",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/17068",
-        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8749"
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8749",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=17068",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17068"
       ],
       "requiredLevel": 60,
       "sources": [
@@ -65,7 +71,10 @@
       "quality": "EPIC",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/17075",
-        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8750"
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8750",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=17075",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17075"
       ],
       "requiredLevel": 60,
       "sources": [

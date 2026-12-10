@@ -18,11 +18,16 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5944"
+        "https://www.wowhead.com/forever/quest=5944",
+        "https://www.wowhead.com/forever/de/quest=5944",
+        "https://foreverdb.net/quest/5944"
       ],
       "giver": "TAELAN_FORDRING",
       "level": 60,
-      "minLevel": 52
+      "minLevel": 52,
+      "prereqs": [
+        "SCARLET_SUBTERFUGE"
+      ]
     },
     {
       "key": "DEADLIEST_CATCH",
@@ -51,7 +56,9 @@
       "groupSize": 1,
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=93848"
+        "https://www.wowhead.com/forever/quest=93848",
+        "https://www.wowhead.com/forever/de/quest=93848",
+        "https://foreverdb.net/quest/93848"
       ],
       "giver": "TIALA_WHITEMANE",
       "level": 60,
@@ -59,7 +66,10 @@
       "side": "BOTH",
       "note": {
         "enUS": "Hyjal quest chain; exact prerequisites and reward variants require review."
-      }
+      },
+      "prereqs": [
+        "VEHANS_FALL"
+      ]
     },
     {
       "key": "RETURN_TO_JEREMAN",
@@ -75,7 +85,9 @@
       "groupSize": 1,
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=99670"
+        "https://www.wowhead.com/forever/quest=99670",
+        "https://www.wowhead.com/forever/de/quest=99670",
+        "https://foreverdb.net/quest/99670"
       ],
       "giver": "TIALA_WHITEMANE",
       "level": 60,
@@ -120,14 +132,20 @@
       "groupSize": 1,
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5167"
+        "https://www.wowhead.com/forever/quest=5167",
+        "https://www.wowhead.com/forever/de/quest=5167",
+        "https://foreverdb.net/quest/5167"
       ],
       "level": 60,
       "minLevel": 57,
       "side": "BOTH",
       "note": {
-        "enUS": "Starts from a catalogue/object rather than a quest-giver NPC; exact Forever group recommendation and turn-in location pending."
-      }
+        "enUS": "Starts at the Catalogue of the Wayward in Western Plaguelands (39.3, 66.7).",
+        "deDE": "Beginnt am Katalog der Unberechenbaren in den Westlichen Pestländern (39,3, 66,7)."
+      },
+      "prereqs": [
+        "CATALOGUE_OF_THE_WAYWARD"
+      ]
     },
     {
       "key": "LETHTENDRIS_WEB",
@@ -147,74 +165,127 @@
       "key": "DALARAN_ACCESS",
       "questId": null,
       "name": {
-        "enUS": "Dalaran access questline (name TODO)",
-        "deDE": "Dalaran-Zugangsquest (Name prüfen)"
+        "enUS": "Heart of Disruption",
+        "deDE": "Das Herz der Störung"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Alliance: start with Emissary Jacques in Southshore, Hillsbrad Foothills (48.3, 60.0). Horde: start with Magus Wordeen Voidglare in Tarren Mill, Hillsbrad Foothills (61.6, 20.8).",
+        "deDE": "Allianz: Start bei Abgesandter Jacques in Süderstade, Vorgebirge des Hügellands (48,3, 60,0). Horde: Start bei Magus Wordeen Voidglare in Tarrens Mühle, Vorgebirge des Hügellands (61,6, 20,8)."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ]
     },
     {
       "key": "ONYXIA_ATTUNEMENT",
       "questId": null,
       "name": {
-        "enUS": "Onyxia attunement (Alliance: Drakefire Amulet chain – verify)",
-        "deDE": "Onyxia-Zugang (Allianz: Drachenfeueramulett-Kette – prüfen)"
+        "enUS": "Onyxia’s Lair attunement",
+        "deDE": "Zugang zu Onyxias Hort"
       },
       "groupSize": 5,
       "side": "BOTH",
       "note": {
-        "enUS": "Connects BRD and UBRS.",
-        "deDE": "Verbindet BRD und UBRS."
+        "enUS": "Alliance: start with Helendis Riverhorn at Morgan’s Vigil, Burning Steppes (85.7, 69.0). Horde: start with Warlord Goretooth in Kargath, Badlands (5.8, 47.5).",
+        "deDE": "Allianz: Start bei Helendis Riverhorn in Morgans Wacht, Brennende Steppe (85,7, 69,0). Horde: Start bei Kriegsherr Goretooth in Kargath, Ödland (5,8, 47,5)."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ]
     },
     {
       "key": "WATCHERS_OWL_INTRO",
-      "questId": null,
+      "questId": 97267,
       "name": {
-        "enUS": "Owl statuette introduction quest (name TODO)",
-        "deDE": "Eulenstatuetten-Einführungsquest (Name prüfen)"
+        "enUS": "Unsullied Owl Statuette",
+        "deDE": "Unbefleckte Eulenstatuette"
       },
-      "groupSize": 1,
+      "groupSize": 10,
       "note": {
-        "enUS": "+1,500 reputation with The Watchers according to planning notes.",
-        "deDE": "+1.500 Ruf bei den Behütern laut Planung."
+        "enUS": "Use the Unsullied Owl Statuette (275985) from Barrow Deeps. Return it to Thera Duskwhisper outside the Winterspring entrance for 1,500 Watchers reputation.",
+        "deDE": "Benutzt die Unbefleckte Eulenstatuette (275985) aus dem Tiefengrabhügel. Gebt sie für 1.500 Ruf bei den Behütern bei Thera Duskwhisper vor dem Eingang in Winterquell ab."
       },
-      "verified": false
+      "verified": false,
+      "level": 60,
+      "minLevel": 60,
+      "side": "BOTH",
+      "zone": {
+        "enUS": "Barrow Deeps",
+        "deDE": "Tiefengrabhügel"
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97267",
+        "https://www.wowhead.com/forever/de/quest=97267",
+        "https://www.wowhead.com/forever/quest=97267/unsullied-owl-statuette",
+        "https://www.wowhead.com/forever/guide/raids/barrow-deeps-overview",
+        "https://www.wowhead.com/forever/item=275985/unsullied-owl-statuette"
+      ],
+      "repeatable": false
     },
     {
       "key": "AN_EARNEST_PROPOSITION",
       "questId": null,
       "name": {
-        "enUS": "An Earnest Proposition"
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
       },
       "groupSize": 1,
-      "verified": false
+      "verified": false,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Alliance: Deliana in the High Seat, Ironforge. Horde: Mokvar in Thrall’s room, Orgrimmar.",
+        "deDE": "Allianz: Deliana im Hohen Sitz in Eisenschmiede. Horde: Mokvar in Thralls Kammer in Orgrimmar."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ]
     },
     {
       "key": "ANTHIONS_PARTING_WORDS",
       "questId": null,
       "name": {
-        "enUS": "Anthion's Parting Words"
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
       },
       "groupSize": 5,
-      "verified": false
+      "verified": false,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Both factions: Anthion Harmon outside Stratholme, Eastern Plaguelands (26.1, 11.3). The chain starts with Deliana in Ironforge or Mokvar in Orgrimmar.",
+        "deDE": "Beide Fraktionen: Anthion Harmon vor Stratholme, Östliche Pestländer (26,1, 11,3). Die Reihe beginnt bei Deliana in Eisenschmiede oder Mokvar in Orgrimmar."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ]
     },
     {
       "key": "SAVING_THE_BEST_FOR_LAST",
       "questId": null,
       "name": {
-        "enUS": "Saving the Best for Last"
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
       },
       "groupSize": 10,
-      "verified": false
+      "verified": false,
+      "side": "BOTH",
+      "note": {
+        "enUS": "Alliance: Deliana in Ironforge. Horde: Mokvar in Orgrimmar. Finish Bodley’s chain before returning to your faction’s quest giver.",
+        "deDE": "Allianz: Deliana in Eisenschmiede. Horde: Mokvar in Orgrimmar. Schließt Bodleys Questreihe ab, bevor ihr zum Questgeber eurer Fraktion zurückkehrt."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ]
     },
     {
       "key": "PIX_WEEKLY_DUNGEON",
       "questId": null,
       "name": {
-        "enUS": "Dungeon weekly (Pix Xizzix) – name changes weekly",
-        "deDE": "Dungeon-Weekly (Pix Xizzix) – wechselt wöchentlich"
+        "enUS": "In Demand weekly dungeon quest",
+        "deDE": "Gefragt: Wöchentliche Dungeonquest"
       },
       "zone": {
         "enUS": "Booty Bay",
@@ -224,7 +295,15 @@
       "giver": "PIX_XIZZIX",
       "repeatable": true,
       "weekly": true,
-      "verified": false
+      "verified": false,
+      "note": {
+        "enUS": "Speak to Pix Xizzix in Booty Bay. The objectives rotate on weekly reset and the reward is an Undermine Satchel.",
+        "deDE": "Sprecht mit Pix Xizzix in Beutebucht. Die Ziele wechseln mit der wöchentlichen Zurücksetzung. Als Belohnung erhaltet ihr einen Lorenhallbeutel."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/news/complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest-384140",
+        "https://www.wowhead.com/forever/guide/currency/tarnished-undermine-real-overview"
+      ]
     },
     {
       "key": "BREASTPLATE_OF_THE_CHROMATIC_FLIGHT",
@@ -235,11 +314,21 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5166/breastplate-of-the-chromatic-flight"
+        "https://www.wowhead.com/forever/quest=5166/breastplate-of-the-chromatic-flight",
+        "https://www.wowhead.com/forever/quest=5166",
+        "https://www.wowhead.com/forever/de/quest=5166",
+        "https://foreverdb.net/quest/5166"
       ],
       "side": "BOTH",
       "minLevel": 57,
-      "level": 60
+      "level": 60,
+      "note": {
+        "enUS": "Starts at the Catalogue of the Wayward in Western Plaguelands (39.4, 66.6).",
+        "deDE": "Beginnt am Katalog der Unberechenbaren in den Westlichen Pestländern (39,4, 66,6)."
+      },
+      "prereqs": [
+        "CATALOGUE_OF_THE_WAYWARD"
+      ]
     },
     {
       "key": "ONYXIA_H_WARLORDS_COMMAND",
@@ -251,14 +340,21 @@
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/quest=4903",
-        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
+        "https://www.wowhead.com/forever/de/quest=4903",
+        "https://foreverdb.net/quest/4903"
       ],
       "side": "HORDE",
       "giver": "WARLORD_GORETOOTH",
       "groupSize": 5,
       "note": {
-        "enUS": "Horde attunement chain; guide may refer to initial step as Blood and Thunder / Warlord’s Command."
-      }
+        "enUS": "Use the order Warlord Goretooth gives you after Blood and Thunder.",
+        "deDE": "Benutzt den Befehl, den Kriegsherr Goretooth nach „Blut und Donner“ überreicht."
+      },
+      "level": 60,
+      "prereqs": [
+        "BLOOD_AND_THUNDER"
+      ]
     },
     {
       "key": "MAXWELLS_MISSION",
@@ -269,11 +365,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5081/maxwells-mission"
+        "https://www.wowhead.com/forever/quest=5081/maxwells-mission",
+        "https://www.wowhead.com/forever/quest=5081",
+        "https://www.wowhead.com/forever/de/quest=5081",
+        "https://foreverdb.net/quest/5081"
       ],
       "side": "ALLIANCE",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "MARSHAL_MAXWELL",
+      "prereqs": [
+        "MESSAGE_TO_MAXWELL"
+      ]
     },
     {
       "key": "ONYXIA_H_FOR_THE_HORDE",
@@ -285,11 +392,22 @@
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/quest=4974",
-        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
+        "https://www.wowhead.com/forever/de/quest=4974",
+        "https://foreverdb.net/quest/4974"
       ],
       "side": "HORDE",
       "giver": "THRALL",
-      "groupSize": 10
+      "groupSize": 10,
+      "level": 60,
+      "minLevel": 55,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "EITRIGGS_WISDOM"
+      ]
     },
     {
       "key": "GENERAL_DRAKKISATHS_DEMISE",
@@ -300,11 +418,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5102/general-drakkisaths-demise"
+        "https://www.wowhead.com/forever/quest=5102/general-drakkisaths-demise",
+        "https://www.wowhead.com/forever/quest=5102",
+        "https://www.wowhead.com/forever/de/quest=5102",
+        "https://foreverdb.net/quest/5102"
       ],
       "side": "ALLIANCE",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "MARSHAL_MAXWELL",
+      "prereqs": [
+        "GENERAL_DRAKKISATHS_COMMAND"
+      ]
     },
     {
       "key": "KIRTONOS_THE_HERALD",
@@ -315,11 +445,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5384/kirtonos-the-herald"
+        "https://www.wowhead.com/forever/quest=5384/kirtonos-the-herald",
+        "https://www.wowhead.com/forever/quest=5384",
+        "https://www.wowhead.com/forever/de/quest=5384",
+        "https://foreverdb.net/quest/5384"
       ],
       "side": "BOTH",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "EVA_SARKHOFF",
+      "prereqs": [
+        "KRASTINOVS_BAG_OF_HORRORS"
+      ]
     },
     {
       "key": "FOR_ALL_TO_SEE",
@@ -330,11 +472,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7491/for-all-to-see"
+        "https://www.wowhead.com/forever/quest=7491/for-all-to-see",
+        "https://www.wowhead.com/forever/quest=7491",
+        "https://www.wowhead.com/forever/de/quest=7491",
+        "https://foreverdb.net/quest/7491"
       ],
       "side": "HORDE",
       "minLevel": 60,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "THRALL",
+      "groupSize": 1,
+      "prereqs": [
+        "VICTORY_FOR_THE_HORDE"
+      ]
     },
     {
       "key": "CELEBRATING_GOOD_TIMES",
@@ -345,11 +499,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7496/celebrating-good-times"
+        "https://www.wowhead.com/forever/quest=7496/celebrating-good-times",
+        "https://www.wowhead.com/forever/quest=7496",
+        "https://www.wowhead.com/forever/de/quest=7496",
+        "https://foreverdb.net/quest/7496"
       ],
       "side": "ALLIANCE",
       "minLevel": 60,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "HIGHLORD_BOLVAR_FORDRAGON",
+      "groupSize": 1,
+      "prereqs": [
+        "VICTORY_FOR_THE_ALLIANCE"
+      ]
     },
     {
       "key": "CODEX_OF_DEFENSE",
@@ -360,11 +526,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7499/codex-of-defense"
+        "https://www.wowhead.com/forever/quest=7499/codex-of-defense",
+        "https://www.wowhead.com/forever/quest=7499",
+        "https://www.wowhead.com/forever/de/quest=7499",
+        "https://foreverdb.net/quest/7499"
       ],
       "side": "BOTH",
       "minLevel": 54,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "note": {
+        "enUS": "Use the book Codex of Defense to start, then take it to the Athenaeum in Dire Maul.",
+        "deDE": "Benutzt das Buch „Kodex der Verteidigung“ und bringt es zur Bibliothek in Düsterbruch."
+      }
     },
     {
       "key": "THE_LEGEND_OF_KORRAK",
@@ -375,10 +552,14 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak"
+        "https://www.wowhead.com/forever/quest=7181/the-legend-of-korrak",
+        "https://www.wowhead.com/forever/quest=7181",
+        "https://www.wowhead.com/forever/de/quest=7181",
+        "https://foreverdb.net/quest/7181"
       ],
       "minLevel": 51,
-      "level": 60
+      "level": 60,
+      "side": "HORDE"
     },
     {
       "key": "KORRAK_THE_BLOODRAGER",
@@ -389,10 +570,14 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7202/korrak-the-bloodrager"
+        "https://www.wowhead.com/forever/quest=7202/korrak-the-bloodrager",
+        "https://www.wowhead.com/forever/quest=7202",
+        "https://www.wowhead.com/forever/de/quest=7202",
+        "https://foreverdb.net/quest/7202"
       ],
       "minLevel": 51,
-      "level": 60
+      "level": 60,
+      "side": "ALLIANCE"
     },
     {
       "key": "HERO_OF_THE_STORMPIKE",
@@ -403,11 +588,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8271/hero-of-the-stormpike"
+        "https://www.wowhead.com/forever/quest=8271/hero-of-the-stormpike",
+        "https://www.wowhead.com/forever/quest=8271",
+        "https://www.wowhead.com/forever/de/quest=8271",
+        "https://foreverdb.net/quest/8271"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Alterac Mountains",
+        "deDE": "Alteracgebirge"
+      },
+      "giver": "PROSPECTOR_STONEHEWER",
+      "prereqs": [
+        "THE_BATTLE_OF_ALTERAC"
+      ]
     },
     {
       "key": "HERO_OF_THE_FROSTWOLF",
@@ -418,11 +614,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf"
+        "https://www.wowhead.com/forever/quest=8272/hero-of-the-frostwolf",
+        "https://www.wowhead.com/forever/quest=8272",
+        "https://www.wowhead.com/forever/de/quest=8272",
+        "https://foreverdb.net/quest/8272"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Alterac Mountains",
+        "deDE": "Alteracgebirge"
+      },
+      "giver": "VOGGAH_DEATHGRIP",
+      "prereqs": [
+        "THE_BATTLE_FOR_ALTERAC"
+      ]
     },
     {
       "key": "JOB_OPENING_GUARD_CAPTAIN_OF_REVANTUSK_VILLAGE",
@@ -433,11 +640,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7862/job-opening-guard-captain-of-revantusk-village"
+        "https://www.wowhead.com/forever/quest=7862/job-opening-guard-captain-of-revantusk-village",
+        "https://www.wowhead.com/forever/quest=7862",
+        "https://www.wowhead.com/forever/de/quest=7862",
+        "https://foreverdb.net/quest/7862"
       ],
       "side": "HORDE",
       "minLevel": 46,
-      "level": 51
+      "level": 51,
+      "note": {
+        "enUS": "Starts at the Call to Arms! notice in Revantusk Village, The Hinterlands (79.0, 79.0).",
+        "deDE": "Beginnt am Aushang „Zu den Waffen!“ im Dorf der Bruchhauer im Hinterland (79,0, 79,0)."
+      }
     },
     {
       "key": "DARKMOON_ELEMENTALS_DECK",
@@ -448,11 +662,17 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7929/darkmoon-elementals-deck"
+        "https://www.wowhead.com/forever/quest=7929/darkmoon-elementals-deck",
+        "https://www.wowhead.com/forever/quest=7929",
+        "https://www.wowhead.com/forever/de/quest=7929"
       ],
       "side": "BOTH",
       "minLevel": 1,
-      "level": 55
+      "level": 55,
+      "note": {
+        "enUS": "Use the Elementals Deck to start the quest.",
+        "deDE": "Benutzt das Elementarkartenset, um die Quest zu starten."
+      }
     },
     {
       "key": "QUEST_1200_TICKETS_AMULET_OF_THE_DARKMOON",
@@ -463,11 +683,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7981/1200-tickets-amulet-of-the-darkmoon"
+        "https://www.wowhead.com/forever/quest=7981/1200-tickets-amulet-of-the-darkmoon",
+        "https://www.wowhead.com/forever/quest=7981",
+        "https://www.wowhead.com/forever/de/quest=7981",
+        "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
       ],
       "side": "BOTH",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "note": {
+        "enUS": "Gelvas Grimegate offers the reward for 1,200 Darkmoon Prize Tickets. The Faire moves between Elwynn Forest and Mulgore.",
+        "deDE": "Gelvas Grimegate bietet die Belohnung für 1.200 Dunkelmond-Gewinnlose an. Der Jahrmarkt wechselt zwischen dem Wald von Elwynn und Mulgore."
+      }
     },
     {
       "key": "VOODOO_FEATHERS",
@@ -478,11 +705,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8425/voodoo-feathers"
+        "https://www.wowhead.com/forever/quest=8425/voodoo-feathers",
+        "https://www.wowhead.com/forever/quest=8425",
+        "https://www.wowhead.com/forever/de/quest=8425",
+        "https://foreverdb.net/quest/8425"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 52
+      "level": 52,
+      "zone": {
+        "enUS": "Swamp of Sorrows",
+        "deDE": "Sümpfe des Elends"
+      },
+      "giver": "FALLEN_HERO_OF_THE_HORDE",
+      "prereqs": [
+        "WAR_ON_THE_SHADOWSWORN"
+      ]
     },
     {
       "key": "BLACKMAW_RECLAMATION",
@@ -494,7 +732,9 @@
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/quest=92065",
-        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards",
+        "https://www.wowhead.com/forever/de/quest=92065",
+        "https://foreverdb.net/quest/92065"
       ],
       "side": "BOTH",
       "giver": "GATEKEEPER_RAGEROAR",
@@ -503,7 +743,14 @@
       "minLevel": 47,
       "note": {
         "enUS": "Rewards one of four rings, including Ouroboros Ring and Malefactor’s End. Requires Timbermaw reputation and preceding quest chain; exact gating to be verified."
-      }
+      },
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "prereqs": [
+        "BLACKMAW_COUNTER_OFFENSIVE"
+      ]
     },
     {
       "key": "SAVING_SHARPBEAK",
@@ -514,11 +761,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=2994/saving-sharpbeak"
+        "https://www.wowhead.com/forever/quest=2994/saving-sharpbeak",
+        "https://www.wowhead.com/forever/quest=2994",
+        "https://www.wowhead.com/forever/de/quest=2994",
+        "https://foreverdb.net/quest/2994"
       ],
       "side": "ALLIANCE",
       "minLevel": 40,
-      "level": 51
+      "level": 51,
+      "zone": {
+        "enUS": "The Hinterlands",
+        "deDE": "Hinterland"
+      },
+      "giver": "GRYPHON_MASTER_TALONAXE",
+      "prereqs": [
+        "RETURN_TO_THE_HINTERLANDS"
+      ]
     },
     {
       "key": "BLIND_VENGEANCE",
@@ -529,11 +787,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=97010/blind-vengeance"
+        "https://www.wowhead.com/forever/quest=97010/blind-vengeance",
+        "https://www.wowhead.com/forever/quest=97010",
+        "https://www.wowhead.com/forever/de/quest=97010",
+        "https://foreverdb.net/quest/97010"
       ],
       "side": "BOTH",
       "minLevel": 56,
-      "level": 59
+      "level": 59,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "MAERION_THAELEMACHES",
+      "prereqs": [
+        "MAERIONS_MISERY"
+      ]
     },
     {
       "key": "MAUL_OR_NOTHING",
@@ -544,7 +813,9 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=97271/maul-or-nothing"
+        "https://www.wowhead.com/forever/quest=97271/maul-or-nothing",
+        "https://www.wowhead.com/forever/quest=97271",
+        "https://www.wowhead.com/forever/de/quest=97271"
       ],
       "minLevel": 55,
       "level": 60
@@ -558,7 +829,9 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=89015"
+        "https://www.wowhead.com/forever/quest=89015",
+        "https://www.wowhead.com/forever/de/quest=89015",
+        "https://foreverdb.net/quest/89015"
       ],
       "giver": "BERDUN_CLIFFBREW",
       "level": 56,
@@ -567,7 +840,10 @@
       "zone": {
         "enUS": "Azshara",
         "deDE": "Azshara"
-      }
+      },
+      "prereqs": [
+        "WINTER_FRONTIER_FISHERY"
+      ]
     },
     {
       "key": "DEADLIEST_CATCH_HORDE",
@@ -578,7 +854,9 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=91611"
+        "https://www.wowhead.com/forever/quest=91611",
+        "https://www.wowhead.com/forever/de/quest=91611",
+        "https://foreverdb.net/quest/91611"
       ],
       "level": 56,
       "minLevel": 50,
@@ -586,7 +864,11 @@
       "zone": {
         "enUS": "Azshara",
         "deDE": "Azshara"
-      }
+      },
+      "giver": "KURLL",
+      "prereqs": [
+        "WINTER_FRONTIER_FISHERY_91610"
+      ]
     },
     {
       "key": "DIVINO_MATIC_ROD",
@@ -597,11 +879,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=2768/divino-matic-rod"
+        "https://www.wowhead.com/forever/quest=2768/divino-matic-rod",
+        "https://www.wowhead.com/forever/quest=2768",
+        "https://www.wowhead.com/forever/de/quest=2768",
+        "https://foreverdb.net/quest/2768"
       ],
       "side": "BOTH",
       "minLevel": 40,
-      "level": 47
+      "level": 47,
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "giver": "CHIEF_ENGINEER_BILGEWHIZZLE"
     },
     {
       "key": "THE_ESSENCE_OF_ERANIKUS",
@@ -612,11 +902,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=3373/the-essence-of-eranikus"
+        "https://www.wowhead.com/forever/quest=3373/the-essence-of-eranikus",
+        "https://www.wowhead.com/forever/quest=3373",
+        "https://www.wowhead.com/forever/de/quest=3373",
+        "https://foreverdb.net/quest/3373"
       ],
       "side": "BOTH",
       "minLevel": 48,
-      "level": 55
+      "level": 55,
+      "note": {
+        "enUS": "Use the Essence of Eranikus after defeating the Shade of Eranikus in Sunken Temple.",
+        "deDE": "Benutzt die Essenz des Eranikus nach dem Sieg über Eranikus’ Schemen im Versunkenen Tempel."
+      }
     },
     {
       "key": "UNFINISHED_GORDOK_BUSINESS",
@@ -627,7 +924,10 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=1318/unfinished-gordok-business"
+        "https://www.wowhead.com/forever/quest=1318/unfinished-gordok-business",
+        "https://www.wowhead.com/forever/quest=1318",
+        "https://www.wowhead.com/forever/de/quest=1318",
+        "https://foreverdb.net/quest/1318"
       ],
       "minLevel": 56,
       "level": 60
@@ -641,10 +941,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7703/unfinished-gordok-business"
+        "https://www.wowhead.com/forever/quest=7703/unfinished-gordok-business",
+        "https://www.wowhead.com/forever/quest=7703",
+        "https://www.wowhead.com/forever/de/quest=7703",
+        "https://foreverdb.net/quest/7703"
       ],
       "minLevel": 56,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "CAPTAIN_KROMCRUSH"
     },
     {
       "key": "THE_TREASURE_OF_THE_SHENDRALAR",
@@ -655,10 +963,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7462/the-treasure-of-the-shendralar"
+        "https://www.wowhead.com/forever/quest=7462/the-treasure-of-the-shendralar",
+        "https://www.wowhead.com/forever/quest=7462",
+        "https://www.wowhead.com/forever/de/quest=7462",
+        "https://foreverdb.net/quest/7462"
       ],
       "minLevel": 56,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "SHENDRALAR_ANCIENT",
+      "prereqs": [
+        "THE_MADNESS_WITHIN"
+      ]
     },
     {
       "key": "THE_TREASURE_OF_THE_SHENDRALAR_BOTH",
@@ -669,11 +990,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7877/the-treasure-of-the-shendralar"
+        "https://www.wowhead.com/forever/quest=7877/the-treasure-of-the-shendralar",
+        "https://www.wowhead.com/forever/quest=7877",
+        "https://www.wowhead.com/forever/de/quest=7877",
+        "https://foreverdb.net/quest/7877"
       ],
       "side": "BOTH",
       "minLevel": 56,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "SHENDRALAR_ANCIENT",
+      "prereqs": [
+        "THE_MADNESS_WITHIN"
+      ]
     },
     {
       "key": "JUST_COMPENSATION",
@@ -684,11 +1017,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84164/just-compensation"
+        "https://www.wowhead.com/forever/quest=84164/just-compensation",
+        "https://www.wowhead.com/forever/quest=84164",
+        "https://www.wowhead.com/forever/de/quest=84164",
+        "https://foreverdb.net/quest/84164"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA"
     },
     {
       "key": "JUST_COMPENSATION_HORDE",
@@ -699,11 +1040,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84172/just-compensation"
+        "https://www.wowhead.com/forever/quest=84172/just-compensation",
+        "https://www.wowhead.com/forever/quest=84172",
+        "https://www.wowhead.com/forever/de/quest=84172",
+        "https://foreverdb.net/quest/84172"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR"
     },
     {
       "key": "LETHTENDRIS_WEB_ALLIANCE",
@@ -714,7 +1063,9 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7488"
+        "https://www.wowhead.com/forever/quest=7488",
+        "https://www.wowhead.com/forever/de/quest=7488",
+        "https://foreverdb.net/quest/7488"
       ],
       "giver": "LATRONICUS_MOONSPEAR",
       "level": 57,
@@ -724,7 +1075,10 @@
       "zone": {
         "enUS": "Feralas",
         "deDE": "Feralas"
-      }
+      },
+      "prereqs": [
+        "FEATHERMOON_STRONGHOLD"
+      ]
     },
     {
       "key": "LETHTENDRIS_WEB_HORDE",
@@ -735,7 +1089,9 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7489"
+        "https://www.wowhead.com/forever/quest=7489",
+        "https://www.wowhead.com/forever/de/quest=7489",
+        "https://foreverdb.net/quest/7489"
       ],
       "giver": "TALO_THORNHOOF",
       "level": 57,
@@ -745,7 +1101,10 @@
       "zone": {
         "enUS": "Feralas",
         "deDE": "Feralas"
-      }
+      },
+      "prereqs": [
+        "CAMP_MOJACHE"
+      ]
     },
     {
       "key": "MAPPING_THE_WAY_FORWARD",
@@ -756,11 +1115,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=95925/mapping-the-way-forward"
+        "https://www.wowhead.com/forever/quest=95925/mapping-the-way-forward",
+        "https://www.wowhead.com/forever/quest=95925",
+        "https://www.wowhead.com/forever/de/quest=95925",
+        "https://foreverdb.net/quest/95925"
       ],
       "side": "ALLIANCE",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "CURATOR_THORIUS"
     },
     {
       "key": "THE_DARK_CRYSTAL",
@@ -771,11 +1138,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=95926/the-dark-crystal"
+        "https://www.wowhead.com/forever/quest=95926/the-dark-crystal",
+        "https://www.wowhead.com/forever/quest=95926",
+        "https://www.wowhead.com/forever/de/quest=95926",
+        "https://foreverdb.net/quest/95926"
       ],
       "side": "HORDE",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Undercity",
+        "deDE": "Unterstadt"
+      },
+      "giver": "MASTER_APOTHECARY_FARANELL"
     },
     {
       "key": "CORRUPTION_OF_EARTH_AND_SEED",
@@ -786,11 +1161,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7064/corruption-of-earth-and-seed"
+        "https://www.wowhead.com/forever/quest=7064/corruption-of-earth-and-seed",
+        "https://www.wowhead.com/forever/quest=7064",
+        "https://www.wowhead.com/forever/de/quest=7064",
+        "https://foreverdb.net/quest/7064"
       ],
       "side": "HORDE",
       "minLevel": 45,
-      "level": 51
+      "level": 51,
+      "zone": {
+        "enUS": "Desolace",
+        "deDE": "Desolace"
+      },
+      "giver": "SELENDRA"
     },
     {
       "key": "CORRUPTION_OF_EARTH_AND_SEED_ALLIANCE",
@@ -801,11 +1184,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7065/corruption-of-earth-and-seed"
+        "https://www.wowhead.com/forever/quest=7065/corruption-of-earth-and-seed",
+        "https://www.wowhead.com/forever/quest=7065",
+        "https://www.wowhead.com/forever/de/quest=7065",
+        "https://foreverdb.net/quest/7065"
       ],
       "side": "ALLIANCE",
       "minLevel": 45,
-      "level": 51
+      "level": 51,
+      "zone": {
+        "enUS": "Desolace",
+        "deDE": "Desolace"
+      },
+      "giver": "KEEPER_MARANDIS"
     },
     {
       "key": "THE_AZURE_KEY",
@@ -816,11 +1207,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8236/the-azure-key"
+        "https://www.wowhead.com/forever/quest=8236/the-azure-key",
+        "https://www.wowhead.com/forever/quest=8236",
+        "https://www.wowhead.com/forever/de/quest=8236",
+        "https://foreverdb.net/quest/8236"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 52
+      "level": 52,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "ARCHMAGE_XYLEM",
+      "prereqs": [
+        "ENCODED_FRAGMENTS"
+      ]
     },
     {
       "key": "FALRINS_VENDETTA",
@@ -831,11 +1233,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8949/falrins-vendetta"
+        "https://www.wowhead.com/forever/quest=8949/falrins-vendetta",
+        "https://www.wowhead.com/forever/quest=8949",
+        "https://www.wowhead.com/forever/de/quest=8949",
+        "https://foreverdb.net/quest/8949"
       ],
       "side": "BOTH",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "FALRIN_TREESHAPER",
+      "prereqs": [
+        "ANTHIONS_OLD_FRIEND"
+      ]
     },
     {
       "key": "JUST_COMPENSATION_ALLIANCE",
@@ -846,11 +1259,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84168/just-compensation"
+        "https://www.wowhead.com/forever/quest=84168/just-compensation",
+        "https://www.wowhead.com/forever/quest=84168",
+        "https://www.wowhead.com/forever/de/quest=84168",
+        "https://foreverdb.net/quest/84168"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA"
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84175",
@@ -861,11 +1282,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84175/just-compensation"
+        "https://www.wowhead.com/forever/quest=84175/just-compensation",
+        "https://www.wowhead.com/forever/quest=84175",
+        "https://www.wowhead.com/forever/de/quest=84175",
+        "https://foreverdb.net/quest/84175"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR"
     },
     {
       "key": "ITS_DANGEROUS_TO_GO_ALONE",
@@ -876,11 +1305,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone"
+        "https://www.wowhead.com/forever/quest=3962/its-dangerous-to-go-alone",
+        "https://www.wowhead.com/forever/quest=3962",
+        "https://www.wowhead.com/forever/de/quest=3962",
+        "https://foreverdb.net/quest/3962"
       ],
       "side": "BOTH",
       "minLevel": 47,
-      "level": 56
+      "level": 56,
+      "zone": {
+        "enUS": "Un'Goro Crater",
+        "deDE": "Krater von Un'Goro"
+      },
+      "giver": "LINKEN",
+      "prereqs": [
+        "LINKENS_ADVENTURE"
+      ]
     },
     {
       "key": "THE_PRINCESS_SAVED",
@@ -891,10 +1331,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=4004/the-princess-saved"
+        "https://www.wowhead.com/forever/quest=4004/the-princess-saved",
+        "https://www.wowhead.com/forever/quest=4004",
+        "https://www.wowhead.com/forever/de/quest=4004",
+        "https://foreverdb.net/quest/4004"
       ],
       "minLevel": 48,
-      "level": 60
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "PRINCESS_MOIRA_BRONZEBEARD",
+      "prereqs": [
+        "THE_ROYAL_RESCUE"
+      ]
     },
     {
       "key": "HOLY_BOLOGNA_WHAT_THE_LIGHT_WONT_TELL_YOU",
@@ -905,11 +1357,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7504/holy-bologna-what-the-light-wont-tell-you"
+        "https://www.wowhead.com/forever/quest=7504/holy-bologna-what-the-light-wont-tell-you",
+        "https://www.wowhead.com/forever/quest=7504",
+        "https://www.wowhead.com/forever/de/quest=7504",
+        "https://foreverdb.net/quest/7504"
       ],
       "side": "BOTH",
       "minLevel": 54,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "note": {
+        "enUS": "Use the book Holy Bologna: What the Light Won't Tell You to start, then take it to the Athenaeum in Dire Maul.",
+        "deDE": "Benutzt das Buch „Heiliger Fleischklops: Was das Licht Dir nicht erzählt“ und bringt es zur Bibliothek in Düsterbruch."
+      }
     },
     {
       "key": "BLOOD_OF_MORPHAZ",
@@ -920,11 +1383,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8257/blood-of-morphaz"
+        "https://www.wowhead.com/forever/quest=8257/blood-of-morphaz",
+        "https://www.wowhead.com/forever/quest=8257",
+        "https://www.wowhead.com/forever/de/quest=8257",
+        "https://foreverdb.net/quest/8257"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 52
+      "level": 52,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "OGTINC",
+      "prereqs": [
+        "THE_ICHOR_OF_UNDEATH"
+      ]
     },
     {
       "key": "FROST_SHOCK_AND_YOU",
@@ -935,11 +1409,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7505/frost-shock-and-you"
+        "https://www.wowhead.com/forever/quest=7505/frost-shock-and-you",
+        "https://www.wowhead.com/forever/quest=7505",
+        "https://www.wowhead.com/forever/de/quest=7505",
+        "https://foreverdb.net/quest/7505"
       ],
       "side": "BOTH",
       "minLevel": 54,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "note": {
+        "enUS": "Use the book Frost Shock and You to start, then take it to the Athenaeum in Dire Maul.",
+        "deDE": "Benutzt das Buch „Frostschock und Du“ und bringt es zur Bibliothek in Düsterbruch."
+      }
     },
     {
       "key": "QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON",
@@ -950,11 +1435,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7940/1200-tickets-orb-of-the-darkmoon"
+        "https://www.wowhead.com/forever/quest=7940/1200-tickets-orb-of-the-darkmoon",
+        "https://www.wowhead.com/forever/quest=7940",
+        "https://www.wowhead.com/forever/de/quest=7940",
+        "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
       ],
       "side": "BOTH",
       "minLevel": 55,
-      "level": 60
+      "level": 60,
+      "note": {
+        "enUS": "Gelvas Grimegate offers the reward for 1,200 Darkmoon Prize Tickets. The Faire moves between Elwynn Forest and Mulgore.",
+        "deDE": "Gelvas Grimegate bietet die Belohnung für 1.200 Dunkelmond-Gewinnlose an. Der Jahrmarkt wechselt zwischen dem Wald von Elwynn und Mulgore."
+      }
     },
     {
       "key": "THE_DARKREAVER_MENACE",
@@ -965,11 +1457,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8258/the-darkreaver-menace"
+        "https://www.wowhead.com/forever/quest=8258/the-darkreaver-menace",
+        "https://www.wowhead.com/forever/quest=8258",
+        "https://www.wowhead.com/forever/de/quest=8258",
+        "https://foreverdb.net/quest/8258"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "prereqs": [
+        "MATERIAL_ASSISTANCE"
+      ]
     },
     {
       "key": "THE_DARKREAVER_MENACE_ALLIANCE",
@@ -980,11 +1479,23 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=97169/the-darkreaver-menace"
+        "https://www.wowhead.com/forever/quest=97169/the-darkreaver-menace",
+        "https://www.wowhead.com/forever/quest=97169",
+        "https://www.wowhead.com/forever/de/quest=97169",
+        "https://foreverdb.net/quest/97169"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "groupSize": 5,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "ELDRUN_STORMBREAKER",
+      "prereqs": [
+        "MATERIAL_ASSISTANCE_97168"
+      ]
     },
     {
       "key": "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
@@ -995,12 +1506,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=97447"
+        "https://www.wowhead.com/forever/quest=97447",
+        "https://www.wowhead.com/forever/de/quest=97447",
+        "https://foreverdb.net/quest/97447"
       ],
       "side": "ALLIANCE",
       "note": {
         "enUS": "Shaman variant; full class/faction matrix pending."
-      }
+      },
+      "level": 60,
+      "minLevel": 58,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA",
+      "groupSize": 1
     },
     {
       "key": "THE_LOVE_POTION",
@@ -1011,11 +1532,20 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=4201/the-love-potion"
+        "https://www.wowhead.com/forever/quest=4201/the-love-potion",
+        "https://www.wowhead.com/forever/quest=4201",
+        "https://www.wowhead.com/forever/de/quest=4201",
+        "https://foreverdb.net/quest/4201"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 54
+      "level": 54,
+      "groupSize": 5,
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "MISTRESS_NAGMARA"
     },
     {
       "key": "THE_ARCANISTS_COOKBOOK",
@@ -1026,11 +1556,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7500/the-arcanists-cookbook"
+        "https://www.wowhead.com/forever/quest=7500/the-arcanists-cookbook",
+        "https://www.wowhead.com/forever/quest=7500",
+        "https://www.wowhead.com/forever/de/quest=7500",
+        "https://foreverdb.net/quest/7500"
       ],
       "side": "BOTH",
       "minLevel": 54,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "note": {
+        "enUS": "Use the book The Arcanist's Cookbook to start, then take it to the Athenaeum in Dire Maul.",
+        "deDE": "Benutzt das Buch „Das Arkanistenkochbuch“ und bringt es zur Bibliothek in Düsterbruch."
+      }
     },
     {
       "key": "DESTROY_MORPHAZ",
@@ -1041,11 +1582,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8253/destroy-morphaz"
+        "https://www.wowhead.com/forever/quest=8253/destroy-morphaz",
+        "https://www.wowhead.com/forever/quest=8253",
+        "https://www.wowhead.com/forever/de/quest=8253",
+        "https://foreverdb.net/quest/8253"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 52
+      "level": 52,
+      "prereqs": [
+        "THE_SIRENS_CORAL"
+      ],
+      "giver": "ARCHMAGE_XYLEM",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
     },
     {
       "key": "JUST_COMPENSATION_ALLIANCE_84165",
@@ -1056,11 +1608,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84165/just-compensation"
+        "https://www.wowhead.com/forever/quest=84165/just-compensation",
+        "https://www.wowhead.com/forever/quest=84165",
+        "https://www.wowhead.com/forever/de/quest=84165",
+        "https://foreverdb.net/quest/84165"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA"
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84173",
@@ -1071,11 +1631,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84173/just-compensation"
+        "https://www.wowhead.com/forever/quest=84173/just-compensation",
+        "https://www.wowhead.com/forever/quest=84173",
+        "https://www.wowhead.com/forever/de/quest=84173",
+        "https://foreverdb.net/quest/84173"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR"
     },
     {
       "key": "HARNESSING_SHADOWS",
@@ -1086,11 +1654,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7502/harnessing-shadows"
+        "https://www.wowhead.com/forever/quest=7502/harnessing-shadows",
+        "https://www.wowhead.com/forever/quest=7502",
+        "https://www.wowhead.com/forever/de/quest=7502",
+        "https://foreverdb.net/quest/7502"
       ],
       "side": "BOTH",
       "minLevel": 54,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "note": {
+        "enUS": "Use the book Harnessing Shadows to start, then take it to the Athenaeum in Dire Maul.",
+        "deDE": "Benutzt das Buch „Schatten einspannen“ und bringt es zur Bibliothek in Düsterbruch."
+      }
     },
     {
       "key": "TROLLS_OF_A_FEATHER",
@@ -1101,11 +1680,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8422/trolls-of-a-feather"
+        "https://www.wowhead.com/forever/quest=8422/trolls-of-a-feather",
+        "https://www.wowhead.com/forever/quest=8422",
+        "https://www.wowhead.com/forever/de/quest=8422",
+        "https://foreverdb.net/quest/8422"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 52
+      "level": 52,
+      "zone": {
+        "enUS": "Felwood",
+        "deDE": "Teufelswald"
+      },
+      "giver": "IMPSY",
+      "prereqs": [
+        "THE_WRONG_STUFF"
+      ]
     },
     {
       "key": "WINTERFALL_ACTIVITY",
@@ -1116,11 +1706,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=8464/winterfall-activity"
+        "https://www.wowhead.com/forever/quest=8464/winterfall-activity",
+        "https://www.wowhead.com/forever/quest=8464",
+        "https://www.wowhead.com/forever/de/quest=8464",
+        "https://foreverdb.net/quest/8464"
       ],
       "side": "BOTH",
       "minLevel": 45,
-      "level": 58
+      "level": 58,
+      "zone": {
+        "enUS": "Winterspring",
+        "deDE": "Winterquell"
+      },
+      "giver": "SALFA"
     },
     {
       "key": "JUST_COMPENSATION_ALLIANCE_84169",
@@ -1131,11 +1729,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84169/just-compensation"
+        "https://www.wowhead.com/forever/quest=84169/just-compensation",
+        "https://www.wowhead.com/forever/quest=84169",
+        "https://www.wowhead.com/forever/de/quest=84169",
+        "https://foreverdb.net/quest/84169"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA"
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84177",
@@ -1146,11 +1752,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=84177/just-compensation"
+        "https://www.wowhead.com/forever/quest=84177/just-compensation",
+        "https://www.wowhead.com/forever/quest=84177",
+        "https://www.wowhead.com/forever/de/quest=84177",
+        "https://foreverdb.net/quest/84177"
       ],
       "side": "HORDE",
       "minLevel": 58,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR"
     },
     {
       "key": "SOLDIERS_SOLACE",
@@ -1161,11 +1775,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=96558/soldiers-solace"
+        "https://www.wowhead.com/forever/quest=96558/soldiers-solace",
+        "https://www.wowhead.com/forever/quest=96558",
+        "https://www.wowhead.com/forever/de/quest=96558",
+        "https://foreverdb.net/quest/96558"
       ],
       "side": "BOTH",
       "minLevel": 56,
-      "level": 60
+      "level": 60,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "VETERAN_OF_THE_THIRD_WAR",
+      "prereqs": [
+        "ENDS_MEET"
+      ]
     },
     {
       "key": "DID_YOU_LOSE_THIS",
@@ -1176,11 +1801,19 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=3321/did-you-lose-this"
+        "https://www.wowhead.com/forever/quest=3321/did-you-lose-this",
+        "https://www.wowhead.com/forever/quest=3321",
+        "https://www.wowhead.com/forever/de/quest=3321",
+        "https://foreverdb.net/quest/3321"
       ],
       "side": "BOTH",
       "minLevel": 40,
-      "level": 50
+      "level": 50,
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "giver": "TRENTON_LIGHTHAMMER"
     },
     {
       "key": "HIDDEN_TREASURES",
@@ -1191,11 +1824,22 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5942/hidden-treasures"
+        "https://www.wowhead.com/forever/quest=5942/hidden-treasures",
+        "https://www.wowhead.com/forever/quest=5942",
+        "https://www.wowhead.com/forever/de/quest=5942",
+        "https://foreverdb.net/quest/5942"
       ],
       "side": "BOTH",
       "minLevel": 50,
-      "level": 60
+      "level": 60,
+      "prereqs": [
+        "THE_BATTLE_OF_DARROWSHIRE"
+      ],
+      "giver": "PAMELA_REDPATH",
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      }
     },
     {
       "key": "DARKMOON_BEAST_DECK",
@@ -1206,11 +1850,18 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7907/darkmoon-beast-deck"
+        "https://www.wowhead.com/forever/quest=7907/darkmoon-beast-deck",
+        "https://www.wowhead.com/forever/quest=7907",
+        "https://www.wowhead.com/forever/de/quest=7907",
+        "https://foreverdb.net/quest/7907"
       ],
       "side": "BOTH",
       "minLevel": 1,
-      "level": 55
+      "level": 55,
+      "note": {
+        "enUS": "Use the Beasts Deck to start the quest.",
+        "deDE": "Benutzt das Bestienkartenset, um die Quest zu starten."
+      }
     },
     {
       "key": "JAMMALAN_THE_PROPHET",
@@ -1221,11 +1872,2892 @@
       },
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=1446/jammalan-the-prophet"
+        "https://www.wowhead.com/forever/quest=1446/jammalan-the-prophet",
+        "https://www.wowhead.com/forever/quest=1446",
+        "https://www.wowhead.com/forever/de/quest=1446",
+        "https://foreverdb.net/quest/1446"
       ],
       "side": "BOTH",
       "minLevel": 38,
-      "level": 53
+      "level": 53,
+      "zone": {
+        "enUS": "The Hinterlands",
+        "deDE": "Hinterland"
+      },
+      "giver": "ATALAI_EXILE"
+    },
+    {
+      "key": "BEADS_FOR_BRERUFA",
+      "questId": 93925,
+      "name": {
+        "enUS": "Beads for Brerufa",
+        "deDE": "Perlen für Brerufa"
+      },
+      "level": 57,
+      "minLevel": 54,
+      "side": "BOTH",
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93925",
+        "https://www.wowhead.com/forever/de/quest=93925",
+        "https://www.wowhead.com/forever/quest=93925/beads-for-brerufa"
+      ],
+      "verified": false,
+      "giver": "BRERUFA",
+      "groupSize": 1,
+      "repeatable": true
+    },
+    {
+      "key": "PIX_WEEKLY_BLACKROCK_LEGAL_RECORDS",
+      "questId": 96075,
+      "name": {
+        "enUS": "In Demand - Blackrock Legal Records",
+        "deDE": "Gefragt: Akten vom Blackrock"
+      },
+      "level": 60,
+      "minLevel": 60,
+      "side": "BOTH",
+      "zone": {
+        "enUS": "Stranglethorn Vale",
+        "deDE": "Schlingendorntal"
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/quest=96075",
+        "https://www.wowhead.com/forever/de/quest=96075",
+        "https://www.wowhead.com/forever/news/complete-all-3-blackrock-dungeons-for-new-weekly-gold-quest-384140"
+      ],
+      "verified": false,
+      "giver": "PIX_XIZZIX",
+      "groupSize": 5,
+      "weekly": true,
+      "repeatable": true
+    },
+    {
+      "key": "PIX_WEEKLY_ANCIENT_ELVEN_CURIOSITIES",
+      "questId": 96076,
+      "name": {
+        "enUS": "In Demand - Ancient Elven Curiosities",
+        "deDE": "Gefragt: Uralte Elfenkuriositäten"
+      },
+      "level": 60,
+      "minLevel": 60,
+      "side": "BOTH",
+      "zone": {
+        "enUS": "Stranglethorn Vale",
+        "deDE": "Schlingendorntal"
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/quest=96076",
+        "https://www.wowhead.com/forever/de/quest=96076",
+        "https://www.wowhead.com/forever/quest=96076/in-demand-ancient-elven-curiosities"
+      ],
+      "verified": false,
+      "giver": "PIX_XIZZIX",
+      "groupSize": 5,
+      "weekly": true,
+      "repeatable": true
+    },
+    {
+      "key": "AN_EARNEST_PROPOSITION_HUNTER_A",
+      "questId": 8906,
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8906",
+        "https://www.wowhead.com/forever/de/quest=8906",
+        "https://foreverdb.net/quest/8906",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA",
+      "groupSize": 1
+    },
+    {
+      "key": "AN_EARNEST_PROPOSITION_HUNTER_H",
+      "questId": 8914,
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8914",
+        "https://www.wowhead.com/forever/de/quest=8914",
+        "https://foreverdb.net/quest/8914",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR",
+      "groupSize": 1
+    },
+    {
+      "key": "SCARLET_SUBTERFUGE",
+      "questId": 5862,
+      "name": {
+        "enUS": "Scarlet Subterfuge",
+        "deDE": "Scharlachrote Täuschung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5862",
+        "https://www.wowhead.com/forever/de/quest=5862",
+        "https://foreverdb.net/quest/5862"
+      ],
+      "level": 60,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "MYRANDA_THE_HAG",
+      "prereqs": [
+        "FIND_MYRANDA"
+      ]
+    },
+    {
+      "key": "FIND_MYRANDA",
+      "questId": 5861,
+      "name": {
+        "enUS": "Find Myranda",
+        "deDE": "Myranda suchen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5861",
+        "https://www.wowhead.com/forever/de/quest=5861",
+        "https://foreverdb.net/quest/5861"
+      ],
+      "level": 60,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "TIRION_FORDRING",
+      "prereqs": [
+        "OF_LOVE_AND_FAMILY"
+      ]
+    },
+    {
+      "key": "OF_LOVE_AND_FAMILY",
+      "questId": 5848,
+      "name": {
+        "enUS": "Of Love and Family",
+        "deDE": "Von Liebe und Familie"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5848",
+        "https://www.wowhead.com/forever/de/quest=5848",
+        "https://foreverdb.net/quest/5848"
+      ],
+      "level": 60,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "ARTIST_RENFRAY",
+      "prereqs": [
+        "OF_LOVE_AND_FAMILY_5846"
+      ]
+    },
+    {
+      "key": "OF_LOVE_AND_FAMILY_5846",
+      "questId": 5846,
+      "name": {
+        "enUS": "Of Love and Family",
+        "deDE": "Von Liebe und Familie"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5846",
+        "https://www.wowhead.com/forever/de/quest=5846",
+        "https://foreverdb.net/quest/5846"
+      ],
+      "level": 58,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "TIRION_FORDRING",
+      "prereqs": [
+        "OF_LOST_HONOR"
+      ]
+    },
+    {
+      "key": "OF_LOST_HONOR",
+      "questId": 5845,
+      "name": {
+        "enUS": "Of Lost Honor",
+        "deDE": "Von verlorener Ehre"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5845",
+        "https://www.wowhead.com/forever/de/quest=5845",
+        "https://foreverdb.net/quest/5845"
+      ],
+      "level": 58,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "TIRION_FORDRING",
+      "prereqs": [
+        "OF_FORGOTTEN_MEMORIES"
+      ]
+    },
+    {
+      "key": "OF_FORGOTTEN_MEMORIES",
+      "questId": 5781,
+      "name": {
+        "enUS": "Of Forgotten Memories",
+        "deDE": "Von vergessenen Erinnerungen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5781",
+        "https://www.wowhead.com/forever/de/quest=5781",
+        "https://foreverdb.net/quest/5781"
+      ],
+      "level": 57,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "TIRION_FORDRING",
+      "prereqs": [
+        "REDEMPTION"
+      ]
+    },
+    {
+      "key": "REDEMPTION",
+      "questId": 5742,
+      "name": {
+        "enUS": "Redemption",
+        "deDE": "Erlösung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5742",
+        "https://www.wowhead.com/forever/de/quest=5742",
+        "https://foreverdb.net/quest/5742"
+      ],
+      "level": 56,
+      "minLevel": 52,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "TIRION_FORDRING"
+    },
+    {
+      "key": "ANTHIONS_PARTING_WORDS_HUNTER_A",
+      "questId": 8952,
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8952",
+        "https://www.wowhead.com/forever/de/quest=8952",
+        "https://foreverdb.net/quest/8952",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "ANTHION_HARMON",
+      "groupSize": 1,
+      "prereqs": [
+        "THE_CHALLENGE"
+      ]
+    },
+    {
+      "key": "THE_CHALLENGE",
+      "questId": 9015,
+      "name": {
+        "enUS": "The Challenge",
+        "deDE": "Die Herausforderung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=9015",
+        "https://www.wowhead.com/forever/de/quest=9015",
+        "https://foreverdb.net/quest/9015"
+      ],
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "FALRIN_TREESHAPER",
+      "prereqs": [
+        "THE_INSTIGATORS_ENCHANTMENT"
+      ]
+    },
+    {
+      "key": "THE_INSTIGATORS_ENCHANTMENT",
+      "questId": 8950,
+      "name": {
+        "enUS": "The Instigator's Enchantment",
+        "deDE": "Die Verzauberung des Aufhetzers"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8950",
+        "https://www.wowhead.com/forever/de/quest=8950",
+        "https://foreverdb.net/quest/8950"
+      ],
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "FALRIN_TREESHAPER",
+      "prereqs": [
+        "FALRINS_VENDETTA"
+      ]
+    },
+    {
+      "key": "ANTHIONS_OLD_FRIEND",
+      "questId": 8948,
+      "name": {
+        "enUS": "Anthion's Old Friend",
+        "deDE": "Anthions alter Freund"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8948",
+        "https://www.wowhead.com/forever/de/quest=8948",
+        "https://foreverdb.net/quest/8948"
+      ],
+      "level": 60,
+      "minLevel": 58,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "ANTHIONS_STRANGE_REQUEST"
+      ]
+    },
+    {
+      "key": "ANTHIONS_STRANGE_REQUEST",
+      "questId": 8947,
+      "name": {
+        "enUS": "Anthion's Strange Request",
+        "deDE": "Anthions merkwürdige Anforderung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8947",
+        "https://www.wowhead.com/forever/de/quest=8947",
+        "https://foreverdb.net/quest/8947"
+      ],
+      "level": 60,
+      "minLevel": 58,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "PROOF_OF_LIFE"
+      ]
+    },
+    {
+      "key": "PROOF_OF_LIFE",
+      "questId": 8946,
+      "name": {
+        "enUS": "Proof of Life",
+        "deDE": "Lebensbeweis"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8946",
+        "https://www.wowhead.com/forever/de/quest=8946",
+        "https://foreverdb.net/quest/8946"
+      ],
+      "level": 60,
+      "zone": {
+        "enUS": "Stratholme",
+        "deDE": "Stratholme"
+      },
+      "giver": "YSIDA_HARMON",
+      "prereqs": [
+        "DEAD_MANS_PLEA"
+      ]
+    },
+    {
+      "key": "DEAD_MANS_PLEA",
+      "questId": 8945,
+      "name": {
+        "enUS": "Dead Man's Plea",
+        "deDE": "Die letzte Bitte eines toten Mannes"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8945",
+        "https://www.wowhead.com/forever/de/quest=8945",
+        "https://foreverdb.net/quest/8945"
+      ],
+      "level": 60,
+      "minLevel": 58,
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "ANTHION_HARMON"
+    },
+    {
+      "key": "ANTHIONS_PARTING_WORDS_HUNTER_H",
+      "questId": 9017,
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=9017",
+        "https://www.wowhead.com/forever/de/quest=9017",
+        "https://foreverdb.net/quest/9017",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Eastern Plaguelands",
+        "deDE": "Östliche Pestländer"
+      },
+      "giver": "ANTHION_HARMON",
+      "groupSize": 1,
+      "prereqs": [
+        "THE_CHALLENGE"
+      ]
+    },
+    {
+      "key": "SAVING_THE_BEST_FOR_LAST_HUNTER_A",
+      "questId": 9000,
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=9000",
+        "https://www.wowhead.com/forever/de/quest=9000",
+        "https://foreverdb.net/quest/9000",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "giver": "DELIANA",
+      "groupSize": 1,
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ]
+    },
+    {
+      "key": "BACK_TO_THE_BEGINNING",
+      "questId": 8997,
+      "name": {
+        "enUS": "Back to the Beginning",
+        "deDE": "Zurück zum Anfang"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8997",
+        "https://www.wowhead.com/forever/de/quest=8997",
+        "https://foreverdb.net/quest/8997"
+      ],
+      "level": 60,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "BODLEY",
+      "prereqs": [
+        "RETURN_TO_BODLEY"
+      ]
+    },
+    {
+      "key": "RETURN_TO_BODLEY",
+      "questId": 8996,
+      "name": {
+        "enUS": "Return to Bodley",
+        "deDE": "Rückkehr zu Bodley"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8996",
+        "https://www.wowhead.com/forever/de/quest=8996",
+        "https://foreverdb.net/quest/8996"
+      ],
+      "level": 60,
+      "prereqs": [
+        "MEA_CULPA_LORD_VALTHALAK"
+      ]
+    },
+    {
+      "key": "MEA_CULPA_LORD_VALTHALAK",
+      "questId": 8995,
+      "name": {
+        "enUS": "Mea Culpa, Lord Valthalak",
+        "deDE": "Mea Culpa, Lord Valthalak"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8995",
+        "https://www.wowhead.com/forever/de/quest=8995",
+        "https://foreverdb.net/quest/8995"
+      ],
+      "level": 60,
+      "prereqs": [
+        "FINAL_PREPARATIONS"
+      ]
+    },
+    {
+      "key": "FINAL_PREPARATIONS",
+      "questId": 8994,
+      "name": {
+        "enUS": "Final Preparations",
+        "deDE": "Letzte Vorbereitungen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8994",
+        "https://www.wowhead.com/forever/de/quest=8994",
+        "https://foreverdb.net/quest/8994"
+      ],
+      "level": 60
+    },
+    {
+      "key": "SAVING_THE_BEST_FOR_LAST_HUNTER_H",
+      "questId": 9008,
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=9008",
+        "https://www.wowhead.com/forever/de/quest=9008",
+        "https://foreverdb.net/quest/9008",
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+      ],
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "MOKVAR",
+      "groupSize": 1,
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ]
+    },
+    {
+      "key": "BACK_TO_THE_BEGINNING_8998",
+      "questId": 8998,
+      "name": {
+        "enUS": "Back to the Beginning",
+        "deDE": "Zurück zum Anfang"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8998",
+        "https://www.wowhead.com/forever/de/quest=8998",
+        "https://foreverdb.net/quest/8998"
+      ],
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "BODLEY",
+      "prereqs": [
+        "RETURN_TO_BODLEY"
+      ]
+    },
+    {
+      "key": "DALARAN_ACCESS_A",
+      "questId": 92458,
+      "name": {
+        "enUS": "Heart of Disruption",
+        "deDE": "Das Herz der Störung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92458",
+        "https://www.wowhead.com/forever/de/quest=92458",
+        "https://foreverdb.net/quest/92458",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ],
+      "groupSize": 5,
+      "level": 33,
+      "minLevel": 30,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Silverpine Forest",
+        "deDE": "Silberwald"
+      },
+      "giver": "IMAGE_OF_ARCHMAGE_MODERA",
+      "prereqs": [
+        "AN_ALARMING_REQUEST"
+      ]
+    },
+    {
+      "key": "AN_ALARMING_REQUEST",
+      "questId": 92432,
+      "name": {
+        "enUS": "An Alarming Request",
+        "deDE": "Eine alarmierende Bitte"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92432",
+        "https://www.wowhead.com/forever/de/quest=92432",
+        "https://foreverdb.net/quest/92432"
+      ],
+      "level": 33,
+      "minLevel": 30,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Hillsbrad Foothills",
+        "deDE": "Vorgebirge des Hügellands"
+      },
+      "giver": "EMISSARY_JACQUES",
+      "groupSize": 1
+    },
+    {
+      "key": "DALARAN_ACCESS_H",
+      "questId": 96984,
+      "name": {
+        "enUS": "Heart of Disruption",
+        "deDE": "Das Herz der Störung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=96984",
+        "https://www.wowhead.com/forever/de/quest=96984",
+        "https://foreverdb.net/quest/96984",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ],
+      "groupSize": 5,
+      "level": 33,
+      "minLevel": 24,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Silverpine Forest",
+        "deDE": "Silberwald"
+      },
+      "giver": "IMAGE_OF_ARCHMAGE_MODERA",
+      "prereqs": [
+        "BLOOD_IN_THE_STREETS"
+      ]
+    },
+    {
+      "key": "BLOOD_IN_THE_STREETS",
+      "questId": 92434,
+      "name": {
+        "enUS": "Blood in the Streets",
+        "deDE": "Blut in den Straßen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92434",
+        "https://www.wowhead.com/forever/de/quest=92434",
+        "https://foreverdb.net/quest/92434",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ],
+      "level": 34,
+      "minLevel": 30,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Hillsbrad Foothills",
+        "deDE": "Vorgebirge des Hügellands"
+      },
+      "giver": "MAGUS_WORDEEN_VOIDGLARE",
+      "groupSize": 1,
+      "prereqs": [
+        "DALARAN_PATROLS"
+      ]
+    },
+    {
+      "key": "DALARAN_PATROLS",
+      "questId": 545,
+      "name": {
+        "enUS": "Dalaran Patrols",
+        "deDE": "Patrouillen von Dalaran"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=545",
+        "https://www.wowhead.com/forever/de/quest=545",
+        "https://foreverdb.net/quest/545",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ],
+      "level": 35,
+      "minLevel": 30,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Hillsbrad Foothills",
+        "deDE": "Vorgebirge des Hügellands"
+      },
+      "giver": "MAGUS_WORDEEN_VOIDGLARE",
+      "groupSize": 1,
+      "prereqs": [
+        "PRISON_BREAK_IN",
+        "KEY_TO_THE_CITY"
+      ]
+    },
+    {
+      "key": "PRISON_BREAK_IN",
+      "questId": 544,
+      "name": {
+        "enUS": "Prison Break In",
+        "deDE": "Gefängnis-Einbruch"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=544",
+        "https://www.wowhead.com/forever/de/quest=544",
+        "https://foreverdb.net/quest/544"
+      ],
+      "level": 33,
+      "minLevel": 30,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Hillsbrad Foothills",
+        "deDE": "Vorgebirge des Hügellands"
+      },
+      "giver": "MAGUS_WORDEEN_VOIDGLARE",
+      "groupSize": 1
+    },
+    {
+      "key": "KEY_TO_THE_CITY",
+      "questId": 93680,
+      "name": {
+        "enUS": "Key to the City",
+        "deDE": "Schlüssel zur Stadt"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93680",
+        "https://www.wowhead.com/forever/de/quest=93680",
+        "https://foreverdb.net/quest/93680"
+      ],
+      "level": 33,
+      "minLevel": 30,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Hillsbrad Foothills",
+        "deDE": "Vorgebirge des Hügellands"
+      },
+      "giver": "MAGUS_WORDEEN_VOIDGLARE",
+      "groupSize": 1
+    },
+    {
+      "key": "ONYXIA_ATTUNEMENT_A",
+      "questId": 6502,
+      "name": {
+        "enUS": "Drakefire Amulet",
+        "deDE": "Drachenfeueramulett"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6502",
+        "https://www.wowhead.com/forever/de/quest=6502",
+        "https://foreverdb.net/quest/6502",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 10,
+      "level": 60,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Winterspring",
+        "deDE": "Winterquell"
+      },
+      "giver": "HALEH",
+      "prereqs": [
+        "THE_DRAGONS_EYE"
+      ]
+    },
+    {
+      "key": "THE_DRAGONS_EYE",
+      "questId": 6501,
+      "name": {
+        "enUS": "The Dragon's Eye",
+        "deDE": "Das Großdrachenauge"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6501",
+        "https://www.wowhead.com/forever/de/quest=6501",
+        "https://foreverdb.net/quest/6501",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Complete The Great Masquerade from Reginald Windsor or the alternate version from Squire Rowe.",
+        "deDE": "Schließt „Die große Maskerade“ bei Reginald Windsor oder die alternative Version bei Knappe Rowe ab."
+      },
+      "giver": "HIGHLORD_BOLVAR_FORDRAGON",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      }
+    },
+    {
+      "key": "ONYXIA_ATTUNEMENT_H",
+      "questId": 6602,
+      "name": {
+        "enUS": "Blood of the Black Dragon Champion",
+        "deDE": "Blut des schwarzen Großdrachen-Helden"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6602",
+        "https://www.wowhead.com/forever/de/quest=6602",
+        "https://foreverdb.net/quest/6602",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 10,
+      "level": 60,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Desolace",
+        "deDE": "Desolace"
+      },
+      "giver": "REXXAR",
+      "prereqs": [
+        "ASCENSION"
+      ]
+    },
+    {
+      "key": "ASCENSION",
+      "questId": 6601,
+      "name": {
+        "enUS": "Ascension...",
+        "deDE": "Aufstieg..."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6601",
+        "https://www.wowhead.com/forever/de/quest=6601",
+        "https://foreverdb.net/quest/6601",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "giver": "EMBERSTRIFE",
+      "prereqs": [
+        "THE_TEST_OF_SKULLS_AXTROZ"
+      ]
+    },
+    {
+      "key": "THE_TEST_OF_SKULLS_AXTROZ",
+      "questId": 6585,
+      "name": {
+        "enUS": "The Test of Skulls, Axtroz",
+        "deDE": "Die Prüfung der Schädel, Axtroz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6585",
+        "https://www.wowhead.com/forever/de/quest=6585",
+        "https://foreverdb.net/quest/6585",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "giver": "EMBERSTRIFE",
+      "prereqs": [
+        "THE_TEST_OF_SKULLS_SCRYER",
+        "THE_TEST_OF_SKULLS_SOMNUS",
+        "THE_TEST_OF_SKULLS_CHRONALIS"
+      ]
+    },
+    {
+      "key": "VICTORY_FOR_THE_ALLIANCE",
+      "questId": 7495,
+      "name": {
+        "enUS": "Victory for the Alliance",
+        "deDE": "Sieg für die Allianz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7495",
+        "https://www.wowhead.com/forever/de/quest=7495",
+        "https://foreverdb.net/quest/7495"
+      ],
+      "groupSize": 40,
+      "level": 60,
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Use the Head of Onyxia (18423), looted from Onyxia.",
+        "deDE": "Benutzt den Kopf von Onyxia (18423), den Onyxia fallen lässt."
+      },
+      "prereqs": [
+        "ONYXIA_ATTUNEMENT_A"
+      ]
+    },
+    {
+      "key": "VICTORY_FOR_THE_HORDE",
+      "questId": 7490,
+      "name": {
+        "enUS": "Victory for the Horde",
+        "deDE": "Sieg für die Horde"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7490",
+        "https://www.wowhead.com/forever/de/quest=7490",
+        "https://foreverdb.net/quest/7490"
+      ],
+      "groupSize": 40,
+      "level": 60,
+      "side": "HORDE",
+      "note": {
+        "enUS": "Use the Head of Onyxia (18422), looted from Onyxia.",
+        "deDE": "Benutzt den Kopf von Onyxia (18422), den Onyxia fallen lässt."
+      },
+      "prereqs": [
+        "ONYXIA_ATTUNEMENT_H"
+      ]
+    },
+    {
+      "key": "GENERAL_DRAKKISATHS_COMMAND",
+      "questId": 5089,
+      "name": {
+        "enUS": "General Drakkisath's Command",
+        "deDE": "General Drakkisaths Befehl"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5089",
+        "https://www.wowhead.com/forever/de/quest=5089",
+        "https://foreverdb.net/quest/5089"
+      ],
+      "level": 60,
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Use General Drakkisath's Command, dropped by Overlord Wyrmthalak in Lower Blackrock Spire.",
+        "deDE": "Benutzt General Drakkisaths Befehl von Oberanführer Wyrmthalak in der unteren Blackrockspitze."
+      }
+    },
+    {
+      "key": "BLACKMAW_COUNTER_OFFENSIVE",
+      "questId": 86814,
+      "name": {
+        "enUS": "Blackmaw Counter-Offensive",
+        "deDE": "Der Gegenangriff der Schwarzschlundfurbolgs"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=86814",
+        "https://www.wowhead.com/forever/de/quest=86814",
+        "https://foreverdb.net/quest/86814"
+      ],
+      "level": 55,
+      "minLevel": 47,
+      "zone": {
+        "enUS": "Felwood",
+        "deDE": "Teufelswald"
+      },
+      "giver": "GORN_ONE_EYE",
+      "prereqs": [
+        "CHIEFTAIN_BLOODMAW"
+      ]
+    },
+    {
+      "key": "CHIEFTAIN_BLOODMAW",
+      "questId": 87346,
+      "name": {
+        "enUS": "Chieftain Bloodmaw",
+        "deDE": "Häuptling Blutmagen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=87346",
+        "https://www.wowhead.com/forever/de/quest=87346",
+        "https://foreverdb.net/quest/87346"
+      ],
+      "level": 55,
+      "minLevel": 47,
+      "zone": {
+        "enUS": "Felwood",
+        "deDE": "Teufelswald"
+      },
+      "giver": "GORN_ONE_EYE",
+      "prereqs": [
+        "TIMBERMAW_REINFORCEMENTS"
+      ]
+    },
+    {
+      "key": "TIMBERMAW_REINFORCEMENTS",
+      "questId": 86798,
+      "name": {
+        "enUS": "Timbermaw Reinforcements",
+        "deDE": "Verstärkungen der Holzschlundfurbolgs"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=86798",
+        "https://www.wowhead.com/forever/de/quest=86798",
+        "https://foreverdb.net/quest/86798"
+      ],
+      "level": 55,
+      "minLevel": 47,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "GATEKEEPER_RAGEROAR",
+      "prereqs": [
+        "RETURN_TO_RAGEROAR"
+      ]
+    },
+    {
+      "key": "RETURN_TO_RAGEROAR",
+      "questId": 86797,
+      "name": {
+        "enUS": "Return to Rageroar",
+        "deDE": "Rückkehr zu Donnerschrei"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=86797",
+        "https://www.wowhead.com/forever/de/quest=86797",
+        "https://foreverdb.net/quest/86797"
+      ],
+      "level": 53,
+      "minLevel": 47,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "KORSA"
+    },
+    {
+      "key": "THE_BATTLE_FOR_ALTERAC",
+      "questId": 7142,
+      "name": {
+        "enUS": "The Battle for Alterac",
+        "deDE": "Die Schlacht um Alterac"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7142",
+        "https://www.wowhead.com/forever/de/quest=7142",
+        "https://foreverdb.net/quest/7142"
+      ],
+      "level": 60,
+      "minLevel": 58,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Alterac Mountains",
+        "deDE": "Alteracgebirge"
+      },
+      "giver": "VOGGAH_DEATHGRIP",
+      "prereqs": [
+        "SPEAK_WITH_VOGGAH_DEATHGRIP"
+      ]
+    },
+    {
+      "key": "SPEAK_WITH_VOGGAH_DEATHGRIP",
+      "questId": 7222,
+      "name": {
+        "enUS": "Speak with Voggah Deathgrip",
+        "deDE": "Sprecht mit Voggah Deathgrip"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7222",
+        "https://www.wowhead.com/forever/de/quest=7222",
+        "https://foreverdb.net/quest/7222"
+      ],
+      "level": 60,
+      "side": "HORDE"
+    },
+    {
+      "key": "THE_GREAT_MASQUERADE",
+      "questId": 6403,
+      "name": {
+        "enUS": "The Great Masquerade",
+        "deDE": "Die große Maskerade"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6403",
+        "https://www.wowhead.com/forever/de/quest=6403",
+        "https://foreverdb.net/quest/6403",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "REGINALD_WINDSOR",
+      "prereqs": [
+        "STORMWIND_RENDEZVOUS"
+      ]
+    },
+    {
+      "key": "STORMWIND_RENDEZVOUS",
+      "questId": 6402,
+      "name": {
+        "enUS": "Stormwind Rendezvous",
+        "deDE": "Treffen in Stormwind"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6402",
+        "https://www.wowhead.com/forever/de/quest=6402",
+        "https://foreverdb.net/quest/6402",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "MARSHAL_MAXWELL",
+      "prereqs": [
+        "JAIL_BREAK"
+      ]
+    },
+    {
+      "key": "JAIL_BREAK",
+      "questId": 4322,
+      "name": {
+        "enUS": "Jail Break!",
+        "deDE": "Gefängnisausbruch!"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4322",
+        "https://www.wowhead.com/forever/de/quest=4322",
+        "https://foreverdb.net/quest/4322",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 58,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "MARSHAL_WINDSOR",
+      "prereqs": [
+        "A_SHRED_OF_HOPE"
+      ]
+    },
+    {
+      "key": "A_SHRED_OF_HOPE",
+      "questId": 4282,
+      "name": {
+        "enUS": "A Shred of Hope",
+        "deDE": "Ein Funken Hoffnung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4282",
+        "https://www.wowhead.com/forever/de/quest=4282",
+        "https://foreverdb.net/quest/4282",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 58,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "MARSHAL_WINDSOR",
+      "prereqs": [
+        "A_CRUMPLED_UP_NOTE"
+      ]
+    },
+    {
+      "key": "A_CRUMPLED_UP_NOTE",
+      "questId": 4264,
+      "name": {
+        "enUS": "A Crumpled Up Note",
+        "deDE": "Eine zusammengeknüllte Notiz"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4264",
+        "https://www.wowhead.com/forever/de/quest=4264",
+        "https://foreverdb.net/quest/4264",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 58,
+      "side": "ALLIANCE",
+      "note": {
+        "enUS": "Use the note dropped by enemies in and around Blackrock Depths after Abandoned Hope.",
+        "deDE": "Benutzt die Notiz von Gegnern in und um die Blackrocktiefen nach „Aufgegebene Hoffnung“."
+      },
+      "prereqs": [
+        "ABANDONED_HOPE"
+      ]
+    },
+    {
+      "key": "THE_GREAT_MASQUERADE_99435",
+      "questId": 99435,
+      "name": {
+        "enUS": "The Great Masquerade",
+        "deDE": "Die große Maskerade"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=99435",
+        "https://www.wowhead.com/forever/de/quest=99435",
+        "https://foreverdb.net/quest/99435",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 50,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "SQUIRE_ROWE",
+      "prereqs": [
+        "STORMWIND_RENDEZVOUS"
+      ]
+    },
+    {
+      "key": "THE_BATTLE_OF_ALTERAC",
+      "questId": 7141,
+      "name": {
+        "enUS": "The Battle of Alterac",
+        "deDE": "Die Schlacht um Alterac"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7141",
+        "https://www.wowhead.com/forever/de/quest=7141",
+        "https://foreverdb.net/quest/7141"
+      ],
+      "level": 60,
+      "minLevel": 58,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Alterac Mountains",
+        "deDE": "Alteracgebirge"
+      },
+      "giver": "PROSPECTOR_STONEHEWER",
+      "prereqs": [
+        "SPEAK_WITH_PROSPECTOR_STONEHEWER"
+      ]
+    },
+    {
+      "key": "SPEAK_WITH_PROSPECTOR_STONEHEWER",
+      "questId": 7221,
+      "name": {
+        "enUS": "Speak with Prospector Stonehewer",
+        "deDE": "Sprecht mit Ausgrabungsleiter Stonehewer"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7221",
+        "https://www.wowhead.com/forever/de/quest=7221",
+        "https://foreverdb.net/quest/7221"
+      ],
+      "level": 60,
+      "side": "ALLIANCE"
+    },
+    {
+      "key": "LINKENS_ADVENTURE",
+      "questId": 3961,
+      "name": {
+        "enUS": "Linken's Adventure",
+        "deDE": "Linkens Abenteuer"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3961",
+        "https://www.wowhead.com/forever/de/quest=3961",
+        "https://foreverdb.net/quest/3961"
+      ],
+      "level": 54,
+      "minLevel": 47,
+      "zone": {
+        "enUS": "Un'Goro Crater",
+        "deDE": "Krater von Un'Goro"
+      },
+      "giver": "J_D_COLLIE"
+    },
+    {
+      "key": "THE_ROYAL_RESCUE",
+      "questId": 4003,
+      "name": {
+        "enUS": "The Royal Rescue",
+        "deDE": "Die königliche Rettung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4003",
+        "https://www.wowhead.com/forever/de/quest=4003",
+        "https://foreverdb.net/quest/4003"
+      ],
+      "level": 59,
+      "minLevel": 48,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "THRALL",
+      "prereqs": [
+        "THE_EASTERN_KINGDOMS"
+      ]
+    },
+    {
+      "key": "THE_EASTERN_KINGDOMS",
+      "questId": 4002,
+      "name": {
+        "enUS": "The Eastern Kingdoms",
+        "deDE": "Das östliche Königreich"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4002",
+        "https://www.wowhead.com/forever/de/quest=4002",
+        "https://foreverdb.net/quest/4002"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "THRALL",
+      "prereqs": [
+        "WHAT_IS_GOING_ON"
+      ]
+    },
+    {
+      "key": "WHAT_IS_GOING_ON",
+      "questId": 4001,
+      "name": {
+        "enUS": "What Is Going On?",
+        "deDE": "Was ist los?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4001",
+        "https://www.wowhead.com/forever/de/quest=4001",
+        "https://foreverdb.net/quest/4001"
+      ],
+      "level": 54,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "COMMANDER_GORSHAK",
+      "prereqs": [
+        "WHAT_IS_GOING_ON_3982"
+      ]
+    },
+    {
+      "key": "WHAT_IS_GOING_ON_3982",
+      "questId": 3982,
+      "name": {
+        "enUS": "What Is Going On?",
+        "deDE": "Was ist los?"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3982",
+        "https://www.wowhead.com/forever/de/quest=3982",
+        "https://foreverdb.net/quest/3982"
+      ],
+      "level": 54,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "COMMANDER_GORSHAK",
+      "prereqs": [
+        "COMMANDER_GORSHAK"
+      ]
+    },
+    {
+      "key": "COMMANDER_GORSHAK",
+      "questId": 3981,
+      "name": {
+        "enUS": "Commander Gor'shak",
+        "deDE": "Kommandant Gor'shak"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=3981",
+        "https://www.wowhead.com/forever/de/quest=3981",
+        "https://foreverdb.net/quest/3981"
+      ],
+      "level": 52,
+      "minLevel": 48,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Badlands",
+        "deDE": "Ödland"
+      },
+      "giver": "GALAMAV_THE_MARKSMAN"
+    },
+    {
+      "key": "VEHANS_FALL",
+      "questId": 92833,
+      "name": {
+        "enUS": "Ve'han's Fall",
+        "deDE": "Ve'hans Ende"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92833",
+        "https://www.wowhead.com/forever/de/quest=92833",
+        "https://foreverdb.net/quest/92833"
+      ],
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 54,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "TIALA_WHITEMANE",
+      "prereqs": [
+        "PAYING_BACK_THE_PACT"
+      ]
+    },
+    {
+      "key": "PAYING_BACK_THE_PACT",
+      "questId": 92169,
+      "name": {
+        "enUS": "Paying Back the Pact",
+        "deDE": "Rache am Pakt"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=92169",
+        "https://www.wowhead.com/forever/de/quest=92169",
+        "https://foreverdb.net/quest/92169"
+      ],
+      "level": 59,
+      "minLevel": 54,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "TIALA_WHITEMANE",
+      "prereqs": [
+        "THE_STAFF_OF_THE_MOUNTAIN"
+      ]
+    },
+    {
+      "key": "THE_STAFF_OF_THE_MOUNTAIN",
+      "questId": 90647,
+      "name": {
+        "enUS": "The Staff of the Mountain",
+        "deDE": "Der Stab des Berges"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=90647",
+        "https://www.wowhead.com/forever/de/quest=90647",
+        "https://foreverdb.net/quest/90647"
+      ],
+      "level": 57,
+      "minLevel": 54,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "KETHARAS"
+    },
+    {
+      "key": "WINTER_FRONTIER_FISHERY",
+      "questId": 89228,
+      "name": {
+        "enUS": "Winter Frontier Fishery",
+        "deDE": "Angeln an Winters Schwelle"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=89228",
+        "https://www.wowhead.com/forever/de/quest=89228",
+        "https://foreverdb.net/quest/89228"
+      ],
+      "level": 48,
+      "minLevel": 45,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "BERDUN_CLIFFBREW"
+    },
+    {
+      "key": "WINTER_FRONTIER_FISHERY_91610",
+      "questId": 91610,
+      "name": {
+        "enUS": "Winter Frontier Fishery",
+        "deDE": "Angeln an Winters Schwelle"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=91610",
+        "https://www.wowhead.com/forever/de/quest=91610",
+        "https://foreverdb.net/quest/91610"
+      ],
+      "level": 48,
+      "minLevel": 45,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "KURLL"
+    },
+    {
+      "key": "KRASTINOVS_BAG_OF_HORRORS",
+      "questId": 5515,
+      "name": {
+        "enUS": "Krastinov's Bag of Horrors",
+        "deDE": "Krastinovs Tasche der Schrecken"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5515",
+        "https://www.wowhead.com/forever/de/quest=5515",
+        "https://foreverdb.net/quest/5515"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "EVA_SARKHOFF",
+      "prereqs": [
+        "DOCTOR_THEOLEN_KRASTINOV_THE_BUTCHER"
+      ]
+    },
+    {
+      "key": "DOCTOR_THEOLEN_KRASTINOV_THE_BUTCHER",
+      "questId": 5382,
+      "name": {
+        "enUS": "Doctor Theolen Krastinov, the Butcher",
+        "deDE": "Doktor Theolen Krastinov, der Schlächter"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5382",
+        "https://www.wowhead.com/forever/de/quest=5382",
+        "https://foreverdb.net/quest/5382"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "EVA_SARKHOFF"
+    },
+    {
+      "key": "FEATHERMOON_STRONGHOLD",
+      "questId": 7494,
+      "name": {
+        "enUS": "Feathermoon Stronghold",
+        "deDE": "Die Festung Feathermoon"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7494",
+        "https://www.wowhead.com/forever/de/quest=7494",
+        "https://foreverdb.net/quest/7494"
+      ],
+      "level": 57,
+      "minLevel": 54,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "CRIER_GOODMAN"
+    },
+    {
+      "key": "CAMP_MOJACHE",
+      "questId": 7492,
+      "name": {
+        "enUS": "Camp Mojache",
+        "deDE": "Camp Mojache"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7492",
+        "https://www.wowhead.com/forever/de/quest=7492",
+        "https://foreverdb.net/quest/7492"
+      ],
+      "level": 57,
+      "minLevel": 54,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "WARCALLER_GORLACH"
+    },
+    {
+      "key": "MESSAGE_TO_MAXWELL",
+      "questId": 5002,
+      "name": {
+        "enUS": "Message to Maxwell",
+        "deDE": "Nachricht an Maxwell"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5002",
+        "https://www.wowhead.com/forever/de/quest=5002",
+        "https://foreverdb.net/quest/5002"
+      ],
+      "level": 59,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blackrock Spire",
+        "deDE": "Blackrockspitze"
+      },
+      "giver": "BIJOU",
+      "prereqs": [
+        "BIJOUS_BELONGINGS"
+      ]
+    },
+    {
+      "key": "BIJOUS_BELONGINGS",
+      "questId": 5001,
+      "name": {
+        "enUS": "Bijou's Belongings",
+        "deDE": "Bijous Habseligkeiten"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5001",
+        "https://www.wowhead.com/forever/de/quest=5001",
+        "https://foreverdb.net/quest/5001"
+      ],
+      "level": 59,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blackrock Spire",
+        "deDE": "Blackrockspitze"
+      },
+      "giver": "BIJOU"
+    },
+    {
+      "key": "THE_MADNESS_WITHIN",
+      "questId": 7461,
+      "name": {
+        "enUS": "The Madness Within",
+        "deDE": "Der innere Wahnsinn"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7461",
+        "https://www.wowhead.com/forever/de/quest=7461",
+        "https://foreverdb.net/quest/7461"
+      ],
+      "level": 60,
+      "zone": {
+        "enUS": "Dire Maul",
+        "deDE": "Düsterbruch"
+      },
+      "giver": "SHENDRALAR_ANCIENT"
+    },
+    {
+      "key": "RETURN_TO_THE_HINTERLANDS",
+      "questId": 2993,
+      "name": {
+        "enUS": "Return to the Hinterlands",
+        "deDE": "Rückkehr ins Hinterland"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2993",
+        "https://www.wowhead.com/forever/de/quest=2993",
+        "https://foreverdb.net/quest/2993"
+      ],
+      "level": 47,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blasted Lands",
+        "deDE": "Verwüstete Lande"
+      },
+      "giver": "THADIUS_GRIMSHADE",
+      "prereqs": [
+        "THE_DIVINATION"
+      ]
+    },
+    {
+      "key": "THE_DIVINATION",
+      "questId": 2992,
+      "name": {
+        "enUS": "The Divination",
+        "deDE": "Der Rutengang"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2992",
+        "https://www.wowhead.com/forever/de/quest=2992",
+        "https://foreverdb.net/quest/2992"
+      ],
+      "level": 47,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blasted Lands",
+        "deDE": "Verwüstete Lande"
+      },
+      "giver": "THADIUS_GRIMSHADE",
+      "prereqs": [
+        "NEKRUMS_MEDALLION"
+      ]
+    },
+    {
+      "key": "NEKRUMS_MEDALLION",
+      "questId": 2991,
+      "name": {
+        "enUS": "Nekrum's Medallion",
+        "deDE": "Nekrums Medaillon"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2991",
+        "https://www.wowhead.com/forever/de/quest=2991",
+        "https://foreverdb.net/quest/2991"
+      ],
+      "level": 47,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blasted Lands",
+        "deDE": "Verwüstete Lande"
+      },
+      "giver": "THADIUS_GRIMSHADE",
+      "prereqs": [
+        "THADIUS_GRIMSHADE"
+      ]
+    },
+    {
+      "key": "THADIUS_GRIMSHADE",
+      "questId": 2990,
+      "name": {
+        "enUS": "Thadius Grimshade",
+        "deDE": "Thadius Grimshade"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2990",
+        "https://www.wowhead.com/forever/de/quest=2990",
+        "https://foreverdb.net/quest/2990"
+      ],
+      "level": 47,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "The Hinterlands",
+        "deDE": "Hinterland"
+      },
+      "giver": "GRYPHON_MASTER_TALONAXE",
+      "prereqs": [
+        "THE_ALTAR_OF_ZUL"
+      ]
+    },
+    {
+      "key": "THE_ALTAR_OF_ZUL",
+      "questId": 2989,
+      "name": {
+        "enUS": "The Altar of Zul",
+        "deDE": "Der Altar von Zul"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2989",
+        "https://www.wowhead.com/forever/de/quest=2989",
+        "https://foreverdb.net/quest/2989"
+      ],
+      "level": 48,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "The Hinterlands",
+        "deDE": "Hinterland"
+      },
+      "giver": "GRYPHON_MASTER_TALONAXE",
+      "prereqs": [
+        "WITHERBARK_CAGES"
+      ]
+    },
+    {
+      "key": "WITHERBARK_CAGES",
+      "questId": 2988,
+      "name": {
+        "enUS": "Witherbark Cages",
+        "deDE": "Käfige der Witherbark"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=2988",
+        "https://www.wowhead.com/forever/de/quest=2988",
+        "https://foreverdb.net/quest/2988"
+      ],
+      "level": 45,
+      "minLevel": 40,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "The Hinterlands",
+        "deDE": "Hinterland"
+      },
+      "giver": "GRYPHON_MASTER_TALONAXE"
+    },
+    {
+      "key": "ENDS_MEET",
+      "questId": 93567,
+      "name": {
+        "enUS": "Ends Meet",
+        "deDE": "Das Ende aller Wege"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=93567",
+        "https://www.wowhead.com/forever/de/quest=93567",
+        "https://foreverdb.net/quest/93567"
+      ],
+      "level": 58,
+      "minLevel": 56,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "VETERAN_OF_THE_THIRD_WAR"
+    },
+    {
+      "key": "MAERIONS_MISERY",
+      "questId": 97009,
+      "name": {
+        "enUS": "Maerion's Misery",
+        "deDE": "Maerions Elend"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97009",
+        "https://www.wowhead.com/forever/de/quest=97009",
+        "https://foreverdb.net/quest/97009"
+      ],
+      "level": 59,
+      "minLevel": 56,
+      "zone": {
+        "enUS": "Mount Hyjal",
+        "deDE": "Hyjal"
+      },
+      "giver": "MAERION_THAELEMACHES"
+    },
+    {
+      "key": "CATALOGUE_OF_THE_WAYWARD",
+      "questId": 5164,
+      "name": {
+        "enUS": "Catalogue of the Wayward",
+        "deDE": "Verzeichnis der Abtrünnigen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5164",
+        "https://www.wowhead.com/forever/de/quest=5164",
+        "https://foreverdb.net/quest/5164"
+      ],
+      "level": 60,
+      "minLevel": 57,
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "JEZIBA",
+      "prereqs": [
+        "WRATH_OF_THE_BLUE_FLIGHT"
+      ]
+    },
+    {
+      "key": "WRATH_OF_THE_BLUE_FLIGHT",
+      "questId": 5162,
+      "name": {
+        "enUS": "Wrath of the Blue Flight",
+        "deDE": "Der Zorn des blauen Drachenschwarms"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5162",
+        "https://www.wowhead.com/forever/de/quest=5162",
+        "https://foreverdb.net/quest/5162"
+      ],
+      "level": 60,
+      "minLevel": 57,
+      "zone": {
+        "enUS": "Winterspring",
+        "deDE": "Winterquell"
+      },
+      "giver": "HALEH",
+      "prereqs": [
+        "WRATH_OF_THE_BLUE_FLIGHT_5161"
+      ]
+    },
+    {
+      "key": "WRATH_OF_THE_BLUE_FLIGHT_5161",
+      "questId": 5161,
+      "name": {
+        "enUS": "Wrath of the Blue Flight",
+        "deDE": "Der Zorn des blauen Drachenschwarms"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5161",
+        "https://www.wowhead.com/forever/de/quest=5161",
+        "https://foreverdb.net/quest/5161"
+      ],
+      "level": 60,
+      "minLevel": 57,
+      "zone": {
+        "enUS": "Winterspring",
+        "deDE": "Winterquell"
+      },
+      "giver": "HALEH",
+      "prereqs": [
+        "THE_MATRON_PROTECTORATE"
+      ]
+    },
+    {
+      "key": "THE_MATRON_PROTECTORATE",
+      "questId": 5160,
+      "name": {
+        "enUS": "The Matron Protectorate",
+        "deDE": "Die oberste Beschützerin"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5160",
+        "https://www.wowhead.com/forever/de/quest=5160",
+        "https://foreverdb.net/quest/5160"
+      ],
+      "level": 60,
+      "zone": {
+        "enUS": "Blackrock Spire",
+        "deDE": "Blackrockspitze"
+      },
+      "giver": "AWBEE"
+    },
+    {
+      "key": "THE_SIRENS_CORAL",
+      "questId": 8252,
+      "name": {
+        "enUS": "The Siren's Coral",
+        "deDE": "Die Koralle der Sirenen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8252",
+        "https://www.wowhead.com/forever/de/quest=8252",
+        "https://foreverdb.net/quest/8252"
+      ],
+      "level": 52,
+      "prereqs": [
+        "MAGIC_DUST"
+      ],
+      "giver": "ARCHMAGE_XYLEM",
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      }
+    },
+    {
+      "key": "MAGIC_DUST",
+      "questId": 8251,
+      "name": {
+        "enUS": "Magic Dust",
+        "deDE": "Magischer Staub"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8251",
+        "https://www.wowhead.com/forever/de/quest=8251",
+        "https://foreverdb.net/quest/8251"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "ARCHMAGE_XYLEM"
+    },
+    {
+      "key": "ENCODED_FRAGMENTS",
+      "questId": 8235,
+      "name": {
+        "enUS": "Encoded Fragments",
+        "deDE": "Verschlüsselte Fragmente"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8235",
+        "https://www.wowhead.com/forever/de/quest=8235",
+        "https://foreverdb.net/quest/8235"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "ARCHMAGE_XYLEM",
+      "prereqs": [
+        "SEALED_AZURE_BAG"
+      ]
+    },
+    {
+      "key": "SEALED_AZURE_BAG",
+      "questId": 8234,
+      "name": {
+        "enUS": "Sealed Azure Bag",
+        "deDE": "Die versiegelte azurblaue Tasche"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8234",
+        "https://www.wowhead.com/forever/de/quest=8234",
+        "https://foreverdb.net/quest/8234"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Alterac Mountains",
+        "deDE": "Alteracgebirge"
+      },
+      "giver": "LORD_JORACH_RAVENHOLDT",
+      "prereqs": [
+        "A_SIMPLE_REQUEST"
+      ]
+    },
+    {
+      "key": "A_SIMPLE_REQUEST",
+      "questId": 8233,
+      "name": {
+        "enUS": "A Simple Request",
+        "deDE": "Ein simples Anliegen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8233",
+        "https://www.wowhead.com/forever/de/quest=8233",
+        "https://foreverdb.net/quest/8233"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "OSBORNE_THE_NIGHT_MAN"
+    },
+    {
+      "key": "MATERIAL_ASSISTANCE",
+      "questId": 7667,
+      "name": {
+        "enUS": "Material Assistance",
+        "deDE": "Materielle Unterstützung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=7667",
+        "https://www.wowhead.com/forever/de/quest=7667",
+        "https://foreverdb.net/quest/7667"
+      ],
+      "level": 60
+    },
+    {
+      "key": "MATERIAL_ASSISTANCE_97168",
+      "questId": 97168,
+      "name": {
+        "enUS": "Material Assistance",
+        "deDE": "Materielle Unterstützung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97168",
+        "https://www.wowhead.com/forever/de/quest=97168",
+        "https://foreverdb.net/quest/97168"
+      ],
+      "level": 60,
+      "minLevel": 58
+    },
+    {
+      "key": "WAR_ON_THE_SHADOWSWORN",
+      "questId": 8424,
+      "name": {
+        "enUS": "War on the Shadowsworn",
+        "deDE": "Krieg den Schattenanbetern"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8424",
+        "https://www.wowhead.com/forever/de/quest=8424",
+        "https://foreverdb.net/quest/8424"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Swamp of Sorrows",
+        "deDE": "Sümpfe des Elends"
+      },
+      "giver": "FALLEN_HERO_OF_THE_HORDE",
+      "prereqs": [
+        "WARRIOR_KINSHIP"
+      ]
+    },
+    {
+      "key": "WARRIOR_KINSHIP",
+      "questId": 8423,
+      "name": {
+        "enUS": "Warrior Kinship",
+        "deDE": "Kriegerverwandtschaft"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8423",
+        "https://www.wowhead.com/forever/de/quest=8423",
+        "https://foreverdb.net/quest/8423"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Swamp of Sorrows",
+        "deDE": "Sümpfe des Elends"
+      },
+      "giver": "FALLEN_HERO_OF_THE_HORDE",
+      "prereqs": [
+        "A_TROUBLED_SPIRIT"
+      ]
+    },
+    {
+      "key": "A_TROUBLED_SPIRIT",
+      "questId": 8417,
+      "name": {
+        "enUS": "A Troubled Spirit",
+        "deDE": "Ein geplagter Geist"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8417",
+        "https://www.wowhead.com/forever/de/quest=8417",
+        "https://foreverdb.net/quest/8417"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "WU_SHEN"
+    },
+    {
+      "key": "THE_ICHOR_OF_UNDEATH",
+      "questId": 8256,
+      "name": {
+        "enUS": "The Ichor of Undeath",
+        "deDE": "Sekret des Untodes"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8256",
+        "https://www.wowhead.com/forever/de/quest=8256",
+        "https://foreverdb.net/quest/8256"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "OGTINC",
+      "prereqs": [
+        "OF_COURSERS_WE_KNOW"
+      ]
+    },
+    {
+      "key": "OF_COURSERS_WE_KNOW",
+      "questId": 8255,
+      "name": {
+        "enUS": "Of Coursers We Know",
+        "deDE": "Renner für einen höheren Zweck"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8255",
+        "https://www.wowhead.com/forever/de/quest=8255",
+        "https://foreverdb.net/quest/8255"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Azshara",
+        "deDE": "Azshara"
+      },
+      "giver": "OGTINC",
+      "prereqs": [
+        "CENARION_AID"
+      ]
+    },
+    {
+      "key": "CENARION_AID",
+      "questId": 8254,
+      "name": {
+        "enUS": "Cenarion Aid",
+        "deDE": "Cenarische Hilfe"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8254",
+        "https://www.wowhead.com/forever/de/quest=8254",
+        "https://foreverdb.net/quest/8254"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "BROTHER_JOSHUA"
+    },
+    {
+      "key": "THE_BATTLE_OF_DARROWSHIRE",
+      "questId": 5721,
+      "name": {
+        "enUS": "The Battle of Darrowshire",
+        "deDE": "Die Schlacht um Darrowshire"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5721",
+        "https://www.wowhead.com/forever/de/quest=5721",
+        "https://foreverdb.net/quest/5721"
+      ],
+      "level": 60,
+      "prereqs": [
+        "RETURN_TO_CHROMIE"
+      ]
+    },
+    {
+      "key": "RETURN_TO_CHROMIE",
+      "questId": 5941,
+      "name": {
+        "enUS": "Return to Chromie",
+        "deDE": "Rückkehr zu Chromie"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5941",
+        "https://www.wowhead.com/forever/de/quest=5941",
+        "https://foreverdb.net/quest/5941"
+      ],
+      "level": 60,
+      "prereqs": [
+        "MARAUDERS_OF_DARROWSHIRE"
+      ]
+    },
+    {
+      "key": "MARAUDERS_OF_DARROWSHIRE",
+      "questId": 5206,
+      "name": {
+        "enUS": "Marauders of Darrowshire",
+        "deDE": "Marodeure von Darrowshire"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=5206",
+        "https://www.wowhead.com/forever/de/quest=5206",
+        "https://foreverdb.net/quest/5206"
+      ],
+      "level": 60
+    },
+    {
+      "key": "THE_WRONG_STUFF",
+      "questId": 8421,
+      "name": {
+        "enUS": "The Wrong Stuff",
+        "deDE": "Das richtige Zeug"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8421",
+        "https://www.wowhead.com/forever/de/quest=8421",
+        "https://foreverdb.net/quest/8421"
+      ],
+      "level": 52,
+      "minLevel": 50,
+      "zone": {
+        "enUS": "Felwood",
+        "deDE": "Teufelswald"
+      },
+      "giver": "IMPSY"
+    },
+    {
+      "key": "ABANDONED_HOPE",
+      "questId": 4242,
+      "name": {
+        "enUS": "Abandoned Hope",
+        "deDE": "Verlorene Hoffnung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4242",
+        "https://www.wowhead.com/forever/de/quest=4242",
+        "https://foreverdb.net/quest/4242",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 54,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Blackrock Depths",
+        "deDE": "Blackrocktiefen"
+      },
+      "giver": "MARSHAL_WINDSOR",
+      "prereqs": [
+        "MARSHAL_WINDSOR"
+      ]
+    },
+    {
+      "key": "MARSHAL_WINDSOR",
+      "questId": 4241,
+      "name": {
+        "enUS": "Marshal Windsor",
+        "deDE": "Marshal Windsor"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4241",
+        "https://www.wowhead.com/forever/de/quest=4241",
+        "https://foreverdb.net/quest/4241",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "MARSHAL_MAXWELL",
+      "prereqs": [
+        "THE_TRUE_MASTERS_MAXWELL"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_MAXWELL",
+      "questId": 4224,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4224",
+        "https://www.wowhead.com/forever/de/quest=4224",
+        "https://foreverdb.net/quest/4224",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "MARSHAL_MAXWELL",
+      "prereqs": [
+        "THE_TRUE_MASTERS_SOLOMON_REPLY"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_SOLOMON_REPLY",
+      "questId": 4223,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4223",
+        "https://www.wowhead.com/forever/de/quest=4223",
+        "https://foreverdb.net/quest/4223",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Redridge Mountains",
+        "deDE": "Rotkammgebirge"
+      },
+      "giver": "MAGISTRATE_SOLOMON",
+      "prereqs": [
+        "THE_TRUE_MASTERS_BOLVAR_REPLY"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_BOLVAR_REPLY",
+      "questId": 4186,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4186",
+        "https://www.wowhead.com/forever/de/quest=4186",
+        "https://foreverdb.net/quest/4186",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "HIGHLORD_BOLVAR_FORDRAGON",
+      "prereqs": [
+        "THE_TRUE_MASTERS_BOLVAR"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_BOLVAR",
+      "questId": 4185,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4185",
+        "https://www.wowhead.com/forever/de/quest=4185",
+        "https://foreverdb.net/quest/4185",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Stormwind City",
+        "deDE": "Sturmwind"
+      },
+      "giver": "HIGHLORD_BOLVAR_FORDRAGON",
+      "prereqs": [
+        "THE_TRUE_MASTERS_SOLOMON"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_SOLOMON",
+      "questId": 4184,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4184",
+        "https://www.wowhead.com/forever/de/quest=4184",
+        "https://foreverdb.net/quest/4184",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Redridge Mountains",
+        "deDE": "Rotkammgebirge"
+      },
+      "giver": "MAGISTRATE_SOLOMON",
+      "prereqs": [
+        "THE_TRUE_MASTERS_HELENDIS"
+      ]
+    },
+    {
+      "key": "THE_TRUE_MASTERS_HELENDIS",
+      "questId": 4183,
+      "name": {
+        "enUS": "The True Masters",
+        "deDE": "Die wahren Meister"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4183",
+        "https://www.wowhead.com/forever/de/quest=4183",
+        "https://foreverdb.net/quest/4183",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "HELENDIS_RIVERHORN",
+      "prereqs": [
+        "DRAGONKIN_MENACE"
+      ]
+    },
+    {
+      "key": "DRAGONKIN_MENACE",
+      "questId": 4182,
+      "name": {
+        "enUS": "Dragonkin Menace",
+        "deDE": "Drachkin-Bedrohung"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4182",
+        "https://www.wowhead.com/forever/de/quest=4182",
+        "https://foreverdb.net/quest/4182",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 54,
+      "minLevel": 48,
+      "side": "ALLIANCE",
+      "zone": {
+        "enUS": "Burning Steppes",
+        "deDE": "Brennende Steppe"
+      },
+      "giver": "HELENDIS_RIVERHORN"
+    },
+    {
+      "key": "THE_TEST_OF_SKULLS_SCRYER",
+      "questId": 6582,
+      "name": {
+        "enUS": "The Test of Skulls, Scryer",
+        "deDE": "Die Prüfung der Schädel, Scryer"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6582",
+        "https://www.wowhead.com/forever/de/quest=6582",
+        "https://foreverdb.net/quest/6582",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "giver": "EMBERSTRIFE",
+      "prereqs": [
+        "EMBERSTRIFE"
+      ]
+    },
+    {
+      "key": "EMBERSTRIFE",
+      "questId": 6570,
+      "name": {
+        "enUS": "Emberstrife",
+        "deDE": "Aschenschwinge"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6570",
+        "https://www.wowhead.com/forever/de/quest=6570",
+        "https://foreverdb.net/quest/6570",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "MYRANDA_THE_HAG",
+      "prereqs": [
+        "OCULUS_ILLUSIONS"
+      ]
+    },
+    {
+      "key": "OCULUS_ILLUSIONS",
+      "questId": 6569,
+      "name": {
+        "enUS": "Oculus Illusions",
+        "deDE": "Oculus-Illusionen"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6569",
+        "https://www.wowhead.com/forever/de/quest=6569",
+        "https://foreverdb.net/quest/6569",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 10,
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Western Plaguelands",
+        "deDE": "Westliche Pestländer"
+      },
+      "giver": "MYRANDA_THE_HAG",
+      "prereqs": [
+        "THE_TESTAMENT_OF_REXXAR"
+      ]
+    },
+    {
+      "key": "THE_TESTAMENT_OF_REXXAR",
+      "questId": 6568,
+      "name": {
+        "enUS": "The Testament of Rexxar",
+        "deDE": "Nachricht von Rexxar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6568",
+        "https://www.wowhead.com/forever/de/quest=6568",
+        "https://foreverdb.net/quest/6568",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Desolace",
+        "deDE": "Desolace"
+      },
+      "giver": "REXXAR",
+      "prereqs": [
+        "THE_CHAMPION_OF_THE_HORDE"
+      ]
+    },
+    {
+      "key": "THE_CHAMPION_OF_THE_HORDE",
+      "questId": 6567,
+      "name": {
+        "enUS": "The Champion of the Horde",
+        "deDE": "Der Champion der Horde"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6567",
+        "https://www.wowhead.com/forever/de/quest=6567",
+        "https://foreverdb.net/quest/6567",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "THRALL",
+      "prereqs": [
+        "WHAT_THE_WIND_CARRIES"
+      ]
+    },
+    {
+      "key": "WHAT_THE_WIND_CARRIES",
+      "questId": 6566,
+      "name": {
+        "enUS": "What the Wind Carries",
+        "deDE": "Was der Wind erzählt"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6566",
+        "https://www.wowhead.com/forever/de/quest=6566",
+        "https://foreverdb.net/quest/6566",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "giver": "THRALL",
+      "prereqs": [
+        "ONYXIA_H_FOR_THE_HORDE"
+      ]
+    },
+    {
+      "key": "EITRIGGS_WISDOM",
+      "questId": 4941,
+      "name": {
+        "enUS": "Eitrigg's Wisdom",
+        "deDE": "Eitriggs Weisheit"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=4941",
+        "https://www.wowhead.com/forever/de/quest=4941",
+        "https://foreverdb.net/quest/4941",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Badlands",
+        "deDE": "Ödland"
+      },
+      "giver": "WARLORD_GORETOOTH",
+      "prereqs": [
+        "ONYXIA_H_WARLORDS_COMMAND"
+      ]
+    },
+    {
+      "key": "BLOOD_AND_THUNDER",
+      "questId": 98325,
+      "name": {
+        "enUS": "Blood and Thunder",
+        "deDE": "Blut und Donner"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=98325",
+        "https://www.wowhead.com/forever/de/quest=98325",
+        "https://foreverdb.net/quest/98325",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Badlands",
+        "deDE": "Ödland"
+      },
+      "giver": "WARLORD_GORETOOTH",
+      "groupSize": 1
+    },
+    {
+      "key": "THE_TEST_OF_SKULLS_SOMNUS",
+      "questId": 6583,
+      "name": {
+        "enUS": "The Test of Skulls, Somnus",
+        "deDE": "Die Prüfung der Schädel, Somnus"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6583",
+        "https://www.wowhead.com/forever/de/quest=6583",
+        "https://foreverdb.net/quest/6583",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "giver": "EMBERSTRIFE",
+      "prereqs": [
+        "EMBERSTRIFE"
+      ]
+    },
+    {
+      "key": "THE_TEST_OF_SKULLS_CHRONALIS",
+      "questId": 6584,
+      "name": {
+        "enUS": "The Test of Skulls, Chronalis",
+        "deDE": "Die Prüfung der Schädel, Chronalis"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=6584",
+        "https://www.wowhead.com/forever/de/quest=6584",
+        "https://foreverdb.net/quest/6584",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide"
+      ],
+      "groupSize": 5,
+      "level": 60,
+      "minLevel": 55,
+      "side": "HORDE",
+      "zone": {
+        "enUS": "Dustwallow Marsh",
+        "deDE": "Düstermarschen"
+      },
+      "giver": "EMBERSTRIFE",
+      "prereqs": [
+        "EMBERSTRIFE"
+      ]
     }
   ]
 }

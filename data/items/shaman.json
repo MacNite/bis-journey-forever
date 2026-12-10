@@ -1793,7 +1793,8 @@
         "https://www.wowhead.com/forever/item=19426/orb-of-the-darkmoon",
         "https://www.wowhead.com/forever/de/item=19426/kugel-des-dunkelmonds",
         "https://nether.wowhead.com/forever/de/tooltip/item/19426",
-        "https://foreverdb.net/de/item/19426-orb-of-the-darkmoon"
+        "https://foreverdb.net/de/item/19426-orb-of-the-darkmoon",
+        "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
       ],
       "quality": "EPIC",
       "itemLevel": 65,
@@ -1811,7 +1812,13 @@
         },
         {
           "type": "vendor",
-          "npc": "GELVAS_GRIMEGATE"
+          "npc": "GELVAS_GRIMEGATE",
+          "cost": [
+            {
+              "currency": "DARKMOON_PRIZE_TICKET",
+              "amount": 1200
+            }
+          ]
         }
       ]
     },
