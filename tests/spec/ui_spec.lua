@@ -58,6 +58,16 @@ describe("Main window shell", function()
         assert.is_false(b:IsShown())
     end)
 
+    it("addon icon is the journey map everywhere (TOC, minimap/broker, macro)", function()
+        local icon = ns.Theme.textures.ICON
+        assert.equal("Interface\\Icons\\" .. ns.Theme.textures.ICON_NAME, icon)
+        local f = assert(io.open("BisJourney/BisJourney.toc", "r"))
+        local toc = f:read("*a")
+        f:close()
+        assert.equal(icon, toc:match("## IconTexture: ([^\r\n]+)"))
+        assert.falsy(icon:find("Book", 1, true))
+    end)
+
     it("settings controls build without errors and toggles cycle", function()
         ns.UI:Show("SETTINGS")
         local view = ns.SettingsView

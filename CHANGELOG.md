@@ -5,6 +5,40 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
+## [0.4.0] – 2026-12-10
+
+### Added
+
+- Journey route checklist: every row has a tooltip (mouse-over or controller focus) that explains why the
+  step matters – its note, quest rewards on your lists (rank, build, slot, ✓ when owned), items the quest is
+  needed for, the instance it unlocks, the next quest of the chain, the questline it belongs to – plus
+  level, group size, faction, prerequisites, whether completion is detected automatically, and where the
+  quest starts (quest giver, zone, coordinates). Missing data is named instead of guessed.
+- Map pins from the route checklist: rows whose quest giver or dungeon entrance has coordinates get a
+  "Map" button (also right-click on the row, controller X) that sets a TomTom or Blizzard map pin. Pinned
+  route steps show their reason and a waypoint button on the next-step card.
+- Coordinates without a map ID in the data are placed on the zone the client names
+  (`Compat.FindMapIdByName`), so the waypoint button also appears for quest givers like Thrall or
+  Warlord Goretooth (item detail of the Horde Onyxia-chain rewards).
+- Research prompt D (`docs/research/CHATGPT_RESEARCH_PROMPTS.md`): ChatGPT finds where every quest the
+  builds use starts – quest ID, names, quest giver and coordinates, chains, per-class / per-faction
+  variants – and answers with an importable WORLD bundle. `tools/quest_research_targets.py` lists those
+  quests with what the data already has and what is missing, in batches
+  (`docs/research/quest_targets.md`: 74 quests used, 72 with gaps).
+
+### Changed
+
+- The addon icon is a map (`INV_Misc_Map_01`) instead of a book – minimap button, DataBroker, addon list,
+  addon compartment, window title and the onboarding macro.
+
+### Known gaps
+
+- The quests of the shipped Resto Shaman route have no quest-giver coordinates yet (most have no giver or
+  quest ID at all), so their tooltips say so and no "Map" button appears until the data is researched
+  (Prompt D).
+
+## [0.3.0] – 2026-12-10
+
 ### Fixed
 
 - Boss names where the addon extraction followed one addon against the other two: Krol'dok Stronghold

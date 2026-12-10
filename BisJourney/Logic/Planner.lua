@@ -401,9 +401,10 @@ function Planner:StepForPin(pin)
         for _, e in ipairs(ns.Routes:Expand(active)) do
             if e.key == pin.key then
                 local status = ns.Routes:GetStatus(e)
+                local waypoint = ns.Waypoints and ns.Waypoints.LocationForRouteStep and ns.Waypoints:LocationForRouteStep(e) or nil
                 return { key = "STEP:" .. e.key, kind = "STEP", title = Planner.RouteStepText(e), subtitle = L["STEP_ROUTE"],
                     items = e.step.item and { e.step.item } or {}, effort = 1, score = math.huge, pinned = true, pin = pin,
-                    routeStepKey = e.key, done = status == "DONE" }
+                    routeStepKey = e.key, done = status == "DONE", waypoint = waypoint }
             end
         end
     end

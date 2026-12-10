@@ -63,7 +63,10 @@ Theme.textures = {
     QUESTION = 134400, -- INV_Misc_QuestionMark
     WHITE = "Interface\\Buttons\\WHITE8X8",
     PIN = "Interface\\Minimap\\Tracking\\None",
-    ICON = "Interface\\Icons\\INV_Misc_Book_09",
+    -- Addon icon (minimap button, DataBroker, window title, macro): a parchment map for the "journey".
+    -- Keep in sync with "## IconTexture" in BisJourney.toc (checked by tests/spec/ui_spec.lua).
+    ICON = "Interface\\Icons\\INV_Misc_Map_01",
+    ICON_NAME = "INV_Misc_Map_01", -- file name only (CreateMacro)
 }
 
 local function hex(c)

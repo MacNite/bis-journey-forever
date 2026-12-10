@@ -46,6 +46,10 @@ data/
 * **Localized texts** are objects: `{"enUS": "Living Crown", "deDE": "Lebendige Krone"}` (enUS required).
 * **Unknown ≠ guessed.** Unknown IDs stay `null`; items without a confirmed ID go to the build's
   `pending` list; `verified: true` only after checking the record on Wowhead Forever / in game.
+* **Map pins** (Journey route "Map" button, item detail waypoint) need `x`/`y` (0..1) on an NPC's
+  `location` or an instance's `entrance`. `uiMapId` may stay `null` if `zone` is the zone name the client
+  shows – the addon asks the client for the map. A quest is pinned at its `giver`; route step `note`s and
+  quest `note`s appear in the Journey route tooltip ("why this step").
 
 ## Build file
 
@@ -133,6 +137,10 @@ anywhere exist; reagents exist in the catalog; route include cycles.
 2. `python tools/build_data.py` – fix every ERROR, consider every WARNING.
 3. Commit the JSON **and** the regenerated `BisJourney/Data/Generated/` files together.
 4. In game: `/bis version` shows the data hash; Settings → Data lists invalid item IDs found by the client.
+
+`python tools/quest_research_targets.py --out docs/research/quest_targets.md` lists every quest the builds
+use (route steps, quest rewards on the lists) with what is still missing about where it starts – the input
+for research Prompt D in `docs/research/CHATGPT_RESEARCH_PROMPTS.md`.
 
 `python tools/verify_wowhead.py report` compares the item catalog with Wowhead Forever tooltips (name,
 German name, quality, item level, slot, bind, required level, "Dropped by", recipes) and `apply` writes
