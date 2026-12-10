@@ -708,6 +708,9 @@ def compare(issues, local, field, old, proposals):
     choices = [(source, value) for source, value in proposals if value not in (None, [], {})]
     distinct = {json.dumps(value, sort_keys=True) for _, value in choices}
     selected = old if old not in (None, [], {}) else (choices[0][1] if choices else None)
+    if field == "wing" and old is None and len(distinct) > 1:
+        # A combined encounter table can span wings, but the schema allows one.
+        selected = None
     if len(distinct) > 1 or (old not in (None, [], {}) and any(v != old for _, v in choices)):
         issues.append({"location": local, "field": field, "existing": old,
                        "candidates": choices, "selected": selected})
