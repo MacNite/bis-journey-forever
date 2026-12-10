@@ -79,7 +79,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -105,7 +105,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -132,7 +132,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -158,7 +158,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -209,7 +209,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -372,7 +372,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -399,7 +399,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -452,7 +452,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -468,13 +468,14 @@
         "https://nether.wowhead.com/forever/tooltip/item/11614",
         "https://nether.wowhead.com/forever/de/tooltip/item/11614",
         "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3462",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11268"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11268",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3478"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "BLACKROCK_DEPTHS",
-          "type": "drop"
+          "boss": "PLANS"
         }
       ],
       "unique": false,
@@ -494,13 +495,14 @@
         "https://nether.wowhead.com/forever/tooltip/item/11615",
         "https://nether.wowhead.com/forever/de/tooltip/item/11615",
         "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3463",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11269"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11269",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3479"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "BLACKROCK_DEPTHS",
-          "type": "drop"
+          "boss": "PLANS"
         }
       ],
       "unique": false,
@@ -1797,7 +1799,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -3115,7 +3117,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3233,7 +3235,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "LEATHER",
@@ -3280,9 +3282,9 @@
       "requiredLevel": 52,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "BLACKROCK_DEPTHS",
-          "type": "drop"
+          "boss": "SECRET_SAFE"
         }
       ],
       "unique": false,
@@ -3486,9 +3488,9 @@
       "requiredLevel": 52,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "BLACKROCK_DEPTHS",
-          "type": "drop"
+          "boss": "SECRET_SAFE"
         }
       ],
       "unique": false,
@@ -3812,7 +3814,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3840,7 +3842,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3868,7 +3870,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -3976,7 +3978,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     }
   ]
 }

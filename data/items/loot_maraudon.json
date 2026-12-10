@@ -268,7 +268,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -294,7 +294,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",

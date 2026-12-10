@@ -265,6 +265,7 @@ BOSS_ALIASES = {
     "hallofthanes": {"infurnus": "magmatus"},
     "kroldokstronghold": {"warhandlerashka": "handlerashka", "overlordmugg": "overseermugg"},
     "shapersterrace": {"ravasaurhunters": "izharelandtorrel", "torrelandizharel": "izharelandtorrel"},
+    "diremaul": {"gordoktributechest": "gordoktribute", "tribute": "gordoktribute"},
     "sunkentemple": {"balconyminibosses": "atalaidefenders", "altarbosses": "atalaidefenders",
                      "atalaidefenders": "atalaidefenders"},
     "stratholme": {"jarienandsothos": "sothosandjarien", "sothosandjariensheirlooms": "sothosandjarien"},
@@ -458,8 +459,13 @@ def normalize_journal(raw):
             title = boss["name"]
             items = [item_edge(loot["1"], loot, name=loot.get("2"), quest=bool(loot.get("questItem")))
                      for loot in serial(boss.get("loot", {})) if type(loot.get("1")) is int and loot["1"] > 0]
-            if boss.get("trash"):
-                entry["trash"].extend(items)
+            if boss.get("trash") and not boss.get("lootChest"):
+                plans = {loot["1"] for loot in serial(boss.get("loot", {}))
+                         if loot.get("5") == "Blacksmithing Plans" and type(loot.get("1")) is int}
+                if plans:
+                    entry["bosses"].append(boss_entry("Plans", boss, [i for i in items if i["id"] in plans],
+                                                      wing=wing, kind="CHEST"))
+                entry["trash"].extend(item for item in items if item["id"] not in plans)
                 continue
             matches = encounter_ids.get((name, norm(title)), [])
             for alias in serial(boss.get("aliases", {})):

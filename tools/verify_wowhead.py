@@ -392,13 +392,14 @@ def check_recipe(item_id: int, src: dict[str, Any], payload: dict[str, Any] | No
     return (not problems), "; ".join(problems)
 
 
-def assess_all(cache: Path) -> tuple[dict[Path, dict[str, Any]], list[tuple[Path, dict, dict]]]:
+def assess_all(cache: Path, selection: set[int] | None = None) -> tuple[dict[Path, dict[str, Any]], list[tuple[Path, dict, dict]]]:
     docs = load_items()
     bosses = boss_names()
-    ids = catalog_ids(docs)
+    selected = select_items(docs, selection)
+    ids = catalog_ids(selected)
     tooltips = {i: read_tooltip(cache, "en", i) for i in ids}
     results = []
-    for path, doc in docs.items():
+    for path, doc in selected.items():
         for rec in doc["items"]:
             classic = (read_tooltip(cache, "classic-en", rec["id"]),
                        read_tooltip(cache, "classic-de", rec["id"]))
@@ -408,8 +409,12 @@ def assess_all(cache: Path) -> tuple[dict[Path, dict[str, Any]], list[tuple[Path
     return docs, results
 
 
-def apply_fixes(rec: dict[str, Any], res: dict[str, Any]) -> bool:
+def apply_fixes(rec: dict[str, Any], res: dict[str, Any], confirm_only: bool = False) -> bool:
     """Write a result's corrections into the record. Returns True if anything changed."""
+    if rec.get("verified"):
+        return False
+    if confirm_only and (res["fixes"] or res["sourceFixes"]):
+        return False
     changed = False
     for field, (_, new) in res["fixes"].items():
         if field.startswith("name."):
@@ -502,19 +507,21 @@ def assess_world(t: dict[str, Any], cache: Path) -> dict[str, Any]:
     return res
 
 
-def run_world(cache: Path, candidates_file: Path | None, do_fetch: bool, do_apply: bool) -> int:
+def run_world(cache: Path, candidates_file: Path | None, do_fetch: bool, do_apply: bool,
+              report_file: Path | None = None, confirm_only: bool = False, delay: float = 0.3,
+              kinds: tuple[str, ...] = ("npc", "quest")) -> int:
     world = load_world()
     cand = json.loads(candidates_file.read_text(encoding="utf-8")) if candidates_file else None
-    targets = world_targets(world, cand)
+    targets = [target for target in world_targets(world, cand) if target["kind"] in kinds]
     if do_fetch:
-        for kind in ("npc", "quest"):
-            fetch(cache, sorted({t["id"] for t in targets if t["kind"] == kind}), kind=kind)
+        for kind in kinds:
+            fetch(cache, sorted({t["id"] for t in targets if t["kind"] == kind}), delay=delay, kind=kind)
         zone_ids = set()
         for t in targets:
             tip = read_tooltip(cache, "en", t["id"], t["kind"]) if t["kind"] == "npc" else None
             if tip and (tip.get("map") or {}).get("zone"):
                 zone_ids.add(tip["map"]["zone"])
-        fetch(cache, sorted(zone_ids), kind="zone")
+        fetch(cache, sorted(zone_ids), delay=delay, kind="zone")
     results = [assess_world(t, cache) for t in targets]
     changed = False
     for t, r in zip(targets, results):
@@ -525,13 +532,21 @@ def run_world(cache: Path, candidates_file: Path | None, do_fetch: bool, do_appl
                 print(f"              {p_}")
             for f, (old, new) in r["fixes"].items():
                 print(f"              fix {f}: {old!r} -> {new!r}")
-        if do_apply and r["status"] == "OK":
+        if do_apply and r["status"] == "OK" and not t["rec"].get("verified"):
             rec = t["rec"]
             if r["proposed"]:
                 rec["questId" if t["kind"] == "quest" else "npcId"] = t["id"]
-            for f, (_, new) in r["fixes"].items():
-                rec["name"][f.split(".", 1)[1]] = new
-            changed = changed or r["proposed"] or bool(r["fixes"])
+            changed = changed or r["proposed"]
+            for f, (old, new) in r["fixes"].items():
+                if confirm_only and (old is not None or _placeholder(new)):
+                    continue
+                locale = f.split(".", 1)[1]
+                rec["name"][locale] = new
+                if confirm_only:
+                    url = BASE["de" if locale == "deDE" else "en"].format(t["kind"], t["id"])
+                    if url not in rec.setdefault("refs", []):
+                        rec["refs"].append(url)
+                changed = True
     if do_apply and changed:
         for name, doc in world.items():
             (DATA / "world" / f"{name}.json").write_text(
@@ -539,35 +554,58 @@ def run_world(cache: Path, candidates_file: Path | None, do_fetch: bool, do_appl
     counts: dict[str, int] = {}
     for r in results:
         counts[r["status"]] = counts.get(r["status"], 0) + 1
+    if report_file:
+        report_file.write_text(json.dumps(results, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(counts)
     return 0
+
+
+def select_items(docs, selection):
+    if selection is None:
+        return docs
+    return {path: {"items": [rec for rec in doc["items"] if rec["id"] in selection]}
+            for path, doc in docs.items()}
 
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("command", choices=["fetch", "report", "apply", "world"])
     ap.add_argument("--cache", type=Path, default=ROOT / ".wowhead-cache")
-    ap.add_argument("--json", type=Path, help="report: also write the full result list here")
+    ap.add_argument("--json", type=Path, help="report/world: also write the full result list here")
     ap.add_argument("--candidates", type=Path,
                     help='world: JSON {"bosses": {"INSTANCE/BOSS": npcId}, "npcs": {KEY: npcId}, '
                          '"quests": {KEY: questId}} proposed for null IDs')
     ap.add_argument("--fetch", action="store_true", help="world: download missing tooltips first")
     ap.add_argument("--apply", action="store_true", help="world: write IDs and names that check out")
+    ap.add_argument("--selection", type=Path, help="restrict item operations to a JSON array of item IDs")
+    ap.add_argument("--world-kind", choices=("npc", "quest"), help="restrict world checks to one tooltip kind")
+    ap.add_argument("--delay", type=float, default=0.3, help="seconds between requests, minimum 0.3")
+    ap.add_argument("--forever-only", action="store_true", help="fetch only Forever tooltip locales")
+    ap.add_argument("--confirm-only", action="store_true",
+                    help="preserve populated fields during apply; still confirm exact item matches")
     args = ap.parse_args(argv)
+    if args.delay < 0.3:
+        ap.error("--delay must be at least 0.3 seconds")
 
     if args.command == "world":
-        return run_world(args.cache, args.candidates, args.fetch, args.apply)
+        return run_world(args.cache, args.candidates, args.fetch, args.apply,
+                         args.json, args.confirm_only, args.delay,
+                         (args.world_kind,) if args.world_kind else ("npc", "quest"))
+    selection = set(json.loads(args.selection.read_text(encoding="utf-8"))) if args.selection else None
 
     if args.command == "fetch":
-        ids = catalog_ids(load_items())
-        n = fetch(args.cache, ids)
-        untranslated = [i for i in ids if i < FOREVER_ID_START
-                        and _placeholder(_clean((read_tooltip(args.cache, "de", i) or {}).get("name", "")))]
-        n += fetch(args.cache, untranslated, locales=("classic-en", "classic-de"))
+        ids = catalog_ids(select_items(load_items(), selection))
+        n = fetch(args.cache, ids, delay=args.delay)
+        if not args.forever_only:
+            untranslated = [
+                i for i in ids if i < FOREVER_ID_START
+                and _placeholder(_clean((read_tooltip(args.cache, "de", i) or {}).get("name", "")))
+            ]
+            n += fetch(args.cache, untranslated, delay=args.delay, locales=("classic-en", "classic-de"))
         print(f"fetched {n} tooltip(s) into {args.cache}")
         return 0
 
-    docs, results = assess_all(args.cache)
+    docs, results = assess_all(args.cache, selection)
     counts: dict[str, int] = {}
     for _, rec, res in results:
         counts[res["status"]] = counts.get(res["status"], 0) + 1
@@ -589,7 +627,7 @@ def main(argv: list[str] | None = None) -> int:
 
     touched = set()
     for path, rec, res in results:
-        if apply_fixes(rec, res):
+        if apply_fixes(rec, res, args.confirm_only):
             touched.add(path)
     for path in sorted(touched):
         path.write_text(json.dumps(docs[path], indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

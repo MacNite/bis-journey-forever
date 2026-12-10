@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/restoration.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 60dad332804b
+-- Data version: e1d837d7a19f
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

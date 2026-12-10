@@ -562,7 +562,8 @@
           "key": "RIBBLY_SCREWSPIGOT",
           "kind": "BOSS",
           "name": {
-            "enUS": "Ribbly Screwspigot"
+            "enUS": "Ribbly Screwspigot",
+            "deDE": "Ribbly Screwspigot"
           },
           "npcId": 9543,
           "order": 260,
@@ -570,7 +571,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11129",
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L63",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670",
-            "https://nether.wowhead.com/forever/tooltip/npc/9543"
+            "https://nether.wowhead.com/forever/tooltip/npc/9543",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/9543"
           ],
           "verified": false
         },
@@ -579,7 +581,8 @@
           "key": "PLUGGER_SPAZZRING",
           "kind": "BOSS",
           "name": {
-            "enUS": "Plugger Spazzring"
+            "enUS": "Plugger Spazzring",
+            "deDE": "Plugger Spazzring"
           },
           "npcId": 9499,
           "order": 270,
@@ -588,7 +591,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L64",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670",
-            "https://nether.wowhead.com/forever/tooltip/npc/9499"
+            "https://nether.wowhead.com/forever/tooltip/npc/9499",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/9499"
           ],
           "verified": false
         },
@@ -1788,10 +1792,17 @@
         {
           "key": "GORDOK_TRIBUTE",
           "name": {
-            "enUS": "Gordok Tribute"
+            "enUS": "Gordok Tribute",
+            "deDE": "Tribut"
           },
           "order": 90,
-          "kind": "CHEST"
+          "kind": "CHEST",
+          "wing": "NORTH",
+          "verified": false,
+          "refs": [
+            "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/Locales/constants.de.lua#L317",
+            "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4516"
+          ]
         },
         {
           "key": "HYDROSPAWN",
@@ -1941,23 +1952,6 @@
           "order": 90,
           "kind": "BOSS",
           "npcId": 14308
-        },
-        {
-          "encounterId": null,
-          "key": "TRIBUTE",
-          "kind": "BOSS",
-          "name": {
-            "deDE": "Tribut",
-            "enUS": "Tribute"
-          },
-          "npcId": null,
-          "order": 70,
-          "refs": [
-            "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/Locales/constants.de.lua#L317",
-            "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4516"
-          ],
-          "verified": false,
-          "wing": "NORTH"
         },
         {
           "encounterId": 363,
@@ -2608,7 +2602,8 @@
           "key": "GORALUK_ANVILCRACK",
           "kind": "BOSS",
           "name": {
-            "enUS": "Goraluk Anvilcrack"
+            "enUS": "Goraluk Anvilcrack",
+            "deDE": "Goraluk Hammerbruch"
           },
           "npcId": 10899,
           "order": 210,
@@ -2617,7 +2612,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11553",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L439",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L669",
-            "https://nether.wowhead.com/forever/tooltip/npc/10899"
+            "https://nether.wowhead.com/forever/tooltip/npc/10899",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/10899"
           ],
           "verified": false,
           "wing": "UPPER"
@@ -2692,13 +2688,15 @@
           "key": "GASHER",
           "kind": "BOSS",
           "name": {
-            "enUS": "Gasher"
+            "enUS": "Gasher",
+            "deDE": "Schlitzer"
           },
           "npcId": 5713,
           "order": 10,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7437",
-            "https://nether.wowhead.com/forever/tooltip/npc/5713"
+            "https://nether.wowhead.com/forever/tooltip/npc/5713",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5713"
           ],
           "verified": false
         },
@@ -2707,13 +2705,15 @@
           "key": "HUKKU",
           "kind": "BOSS",
           "name": {
-            "enUS": "Hukku"
+            "enUS": "Hukku",
+            "deDE": "Hukku"
           },
           "npcId": 5715,
           "order": 20,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7453",
-            "https://nether.wowhead.com/forever/tooltip/npc/5715"
+            "https://nether.wowhead.com/forever/tooltip/npc/5715",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5715"
           ],
           "verified": false
         },
@@ -2722,13 +2722,15 @@
           "key": "LORO",
           "kind": "BOSS",
           "name": {
-            "enUS": "Loro"
+            "enUS": "Loro",
+            "deDE": "Loro"
           },
           "npcId": 5714,
           "order": 30,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7469",
-            "https://nether.wowhead.com/forever/tooltip/npc/5714"
+            "https://nether.wowhead.com/forever/tooltip/npc/5714",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5714"
           ],
           "verified": false
         },
@@ -2737,13 +2739,15 @@
           "key": "MIJAN",
           "kind": "BOSS",
           "name": {
-            "enUS": "Mijan"
+            "enUS": "Mijan",
+            "deDE": "Mijan"
           },
           "npcId": 5717,
           "order": 40,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7485",
-            "https://nether.wowhead.com/forever/tooltip/npc/5717"
+            "https://nether.wowhead.com/forever/tooltip/npc/5717",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5717"
           ],
           "verified": false
         },
@@ -2752,13 +2756,15 @@
           "key": "ZOLO",
           "kind": "BOSS",
           "name": {
-            "enUS": "Zolo"
+            "enUS": "Zolo",
+            "deDE": "Zolo"
           },
           "npcId": 5712,
           "order": 50,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7501",
-            "https://nether.wowhead.com/forever/tooltip/npc/5712"
+            "https://nether.wowhead.com/forever/tooltip/npc/5712",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5712"
           ],
           "verified": false
         },
@@ -2767,13 +2773,15 @@
           "key": "ZULLOR",
           "kind": "BOSS",
           "name": {
-            "enUS": "Zul'Lor"
+            "enUS": "Zul'Lor",
+            "deDE": "Zul'Lor"
           },
           "npcId": 5716,
           "order": 60,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7517",
-            "https://nether.wowhead.com/forever/tooltip/npc/5716"
+            "https://nether.wowhead.com/forever/tooltip/npc/5716",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/5716"
           ],
           "verified": false
         },
@@ -3195,13 +3203,15 @@
           "key": "RUUZLU",
           "kind": "BOSS",
           "name": {
-            "enUS": "Ruuzlu"
+            "enUS": "Ruuzlu",
+            "deDE": "Ruuzlu"
           },
           "npcId": 7797,
           "order": 100,
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5260",
-            "https://nether.wowhead.com/forever/tooltip/npc/7797"
+            "https://nether.wowhead.com/forever/tooltip/npc/7797",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/7797"
           ],
           "verified": false
         },
@@ -3351,7 +3361,8 @@
           "key": "OVERSEER_WREX",
           "kind": "BOSS",
           "name": {
-            "enUS": "Overseer Wrex"
+            "enUS": "Overseer Wrex",
+            "deDE": "Aufseher Wrex"
           },
           "npcId": 255391,
           "order": 10,
@@ -3361,7 +3372,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L16",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L681",
-            "https://nether.wowhead.com/forever/tooltip/npc/255391"
+            "https://nether.wowhead.com/forever/tooltip/npc/255391",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/255391"
           ],
           "verified": false
         },
@@ -3370,7 +3382,8 @@
           "key": "TIDEMISTRESS_CAZASS",
           "kind": "BOSS",
           "name": {
-            "enUS": "Tidemistress Ca'zass"
+            "enUS": "Tidemistress Ca'zass",
+            "deDE": "Gezeitenherrin Ca'zass"
           },
           "npcId": 255997,
           "order": 30,
@@ -3380,7 +3393,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L18",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L681",
-            "https://nether.wowhead.com/forever/tooltip/npc/255997"
+            "https://nether.wowhead.com/forever/tooltip/npc/255997",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/255997"
           ],
           "verified": false
         },
@@ -3389,7 +3403,8 @@
           "key": "KATERINA_THE_CLEANER",
           "kind": "BOSS",
           "name": {
-            "enUS": "Katerina the Cleaner"
+            "enUS": "Katerina the Cleaner",
+            "deDE": "Katerina die Aufräumerin"
           },
           "npcId": 257016,
           "order": 40,
@@ -3399,7 +3414,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L20",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L681",
-            "https://nether.wowhead.com/forever/tooltip/npc/257016"
+            "https://nether.wowhead.com/forever/tooltip/npc/257016",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/257016"
           ],
           "verified": false
         }
@@ -3646,7 +3662,8 @@
           "key": "WITHERMAW",
           "kind": "BOSS",
           "name": {
-            "enUS": "Withermaw"
+            "enUS": "Withermaw",
+            "deDE": "Welkschlund"
           },
           "npcId": 247195,
           "order": 10,
@@ -3656,7 +3673,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L42",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L679",
-            "https://nether.wowhead.com/forever/tooltip/npc/247195"
+            "https://nether.wowhead.com/forever/tooltip/npc/247195",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/247195"
           ],
           "verified": false
         },
@@ -3665,7 +3683,8 @@
           "key": "ELDER_SHAMAN_BLOODMANE",
           "kind": "BOSS",
           "name": {
-            "enUS": "Elder Shaman Bloodmane"
+            "enUS": "Elder Shaman Bloodmane",
+            "deDE": "Schamanenältester Bloodmane"
           },
           "npcId": 247209,
           "order": 30,
@@ -3675,7 +3694,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L46",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L679",
-            "https://nether.wowhead.com/forever/tooltip/npc/247209"
+            "https://nether.wowhead.com/forever/tooltip/npc/247209",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/247209"
           ],
           "verified": false
         },
@@ -3722,7 +3742,8 @@
           "key": "UNBOUND_SPIRIT",
           "kind": "BOSS",
           "name": {
-            "enUS": "Unbound Spirit"
+            "enUS": "Unbound Spirit",
+            "deDE": "Ungebundener Geist"
           },
           "npcId": 247231,
           "order": 70,
@@ -3732,7 +3753,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L48",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L679",
-            "https://nether.wowhead.com/forever/tooltip/npc/247231"
+            "https://nether.wowhead.com/forever/tooltip/npc/247231",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/247231"
           ],
           "verified": false
         },
@@ -3781,7 +3803,8 @@
           "key": "MOPES",
           "kind": "RARE",
           "name": {
-            "enUS": "Mopes"
+            "enUS": "Mopes",
+            "deDE": "Miesepeter"
           },
           "npcId": 247412,
           "optional": true,
@@ -3789,7 +3812,8 @@
           "refs": [
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6293",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451",
-            "https://nether.wowhead.com/forever/tooltip/npc/247412"
+            "https://nether.wowhead.com/forever/tooltip/npc/247412",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/247412"
           ],
           "verified": false
         },
@@ -4045,7 +4069,8 @@
           "key": "VENOMRIDGE",
           "kind": "BOSS",
           "name": {
-            "enUS": "Venomridge"
+            "enUS": "Venomridge",
+            "deDE": "Giftkamm"
           },
           "npcId": 261813,
           "order": 20,
@@ -4055,7 +4080,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L228",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L684",
-            "https://nether.wowhead.com/forever/tooltip/npc/261813"
+            "https://nether.wowhead.com/forever/tooltip/npc/261813",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/261813"
           ],
           "verified": false
         },
@@ -4083,7 +4109,8 @@
           "key": "KING_OP",
           "kind": "RARE",
           "name": {
-            "enUS": "King Op"
+            "enUS": "King Op",
+            "deDE": "König Op"
           },
           "npcId": 261993,
           "optional": true,
@@ -4092,7 +4119,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6938",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L684",
-            "https://nether.wowhead.com/forever/tooltip/npc/261993"
+            "https://nether.wowhead.com/forever/tooltip/npc/261993",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/261993"
           ],
           "verified": false
         }
@@ -4915,7 +4943,8 @@
           "key": "LORGUS_JETT",
           "kind": "BOSS",
           "name": {
-            "enUS": "Lorgus Jett"
+            "enUS": "Lorgus Jett",
+            "deDE": "Lorgus Jett"
           },
           "npcId": 12902,
           "order": 40,
@@ -4925,7 +4954,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L25",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L432",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L662",
-            "https://nether.wowhead.com/forever/tooltip/npc/12902"
+            "https://nether.wowhead.com/forever/tooltip/npc/12902",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/12902"
           ],
           "verified": false
         },
@@ -5691,7 +5721,8 @@
           "key": "BAZZALAN",
           "kind": "BOSS",
           "name": {
-            "enUS": "Bazzalan"
+            "enUS": "Bazzalan",
+            "deDE": "Bazzalan"
           },
           "npcId": 11519,
           "order": 40,
@@ -5702,7 +5733,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L143",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675",
-            "https://nether.wowhead.com/forever/tooltip/npc/11519"
+            "https://nether.wowhead.com/forever/tooltip/npc/11519",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/11519"
           ],
           "verified": false
         }
@@ -5915,7 +5947,8 @@
           "key": "ROOGUG",
           "kind": "RARE",
           "name": {
-            "enUS": "Roogug"
+            "enUS": "Roogug",
+            "deDE": "Roogug"
           },
           "npcId": 6168,
           "optional": true,
@@ -5926,7 +5959,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L161",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L661",
-            "https://nether.wowhead.com/forever/tooltip/npc/6168"
+            "https://nether.wowhead.com/forever/tooltip/npc/6168",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/6168"
           ],
           "verified": false
         },
@@ -7259,7 +7293,8 @@
           "key": "PRIMEVAL_ELEMENTAL",
           "kind": "BOSS",
           "name": {
-            "enUS": "Primeval Elemental"
+            "enUS": "Primeval Elemental",
+            "deDE": "Urtümlicher Elementar"
           },
           "npcId": 263886,
           "order": 40,
@@ -7267,7 +7302,8 @@
             "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8028",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L678",
-            "https://nether.wowhead.com/forever/tooltip/npc/263886"
+            "https://nether.wowhead.com/forever/tooltip/npc/263886",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/263886"
           ],
           "verified": false
         },
@@ -7276,7 +7312,8 @@
           "key": "DEATHLESS_MARROW",
           "kind": "BOSS",
           "name": {
-            "enUS": "Deathless Marrow"
+            "enUS": "Deathless Marrow",
+            "deDE": "Unsterbliches Mark"
           },
           "npcId": 260202,
           "order": 50,
@@ -7286,7 +7323,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L289",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L678",
-            "https://nether.wowhead.com/forever/tooltip/npc/260202"
+            "https://nether.wowhead.com/forever/tooltip/npc/260202",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/260202"
           ],
           "verified": false
         },
@@ -7440,7 +7478,8 @@
           "key": "HAMHOCK",
           "kind": "RARE",
           "name": {
-            "enUS": "Hamhock"
+            "enUS": "Hamhock",
+            "deDE": "Hamhock"
           },
           "npcId": 1717,
           "optional": true,
@@ -7451,7 +7490,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L295",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L658",
-            "https://nether.wowhead.com/forever/tooltip/npc/1717"
+            "https://nether.wowhead.com/forever/tooltip/npc/1717",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/1717"
           ],
           "verified": false
         },
@@ -7460,7 +7500,8 @@
           "key": "DEXTREN_WARD",
           "kind": "BOSS",
           "name": {
-            "enUS": "Dextren Ward"
+            "enUS": "Dextren Ward",
+            "deDE": "Dextren Ward"
           },
           "npcId": 1663,
           "order": 40,
@@ -7470,7 +7511,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L296",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L658",
-            "https://nether.wowhead.com/forever/tooltip/npc/1663"
+            "https://nether.wowhead.com/forever/tooltip/npc/1663",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/1663"
           ],
           "verified": false
         },
@@ -7479,7 +7521,8 @@
           "key": "BAZIL_THREDD",
           "kind": "RARE",
           "name": {
-            "enUS": "Bazil Thredd"
+            "enUS": "Bazil Thredd",
+            "deDE": "Bazil Thredd"
           },
           "npcId": 1716,
           "optional": true,
@@ -7490,7 +7533,8 @@
             "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/RunLogEncounters.lua#L297",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428",
             "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L658",
-            "https://nether.wowhead.com/forever/tooltip/npc/1716"
+            "https://nether.wowhead.com/forever/tooltip/npc/1716",
+            "https://nether.wowhead.com/forever/de/tooltip/npc/1716"
           ],
           "verified": false
         },

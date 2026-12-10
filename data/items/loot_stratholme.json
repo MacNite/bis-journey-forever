@@ -14,13 +14,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/12827",
         "https://nether.wowhead.com/forever/de/tooltip/item/12827",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10072"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10072",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5489"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "STRATHOLME",
-          "type": "drop"
+          "boss": "PLANS"
         }
       ],
       "unique": false,
@@ -39,13 +40,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/12830",
         "https://nether.wowhead.com/forever/de/tooltip/item/12830",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10440"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10440",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5490"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "STRATHOLME",
-          "type": "drop"
+          "boss": "PLANS"
         }
       ],
       "unique": false,
@@ -76,7 +78,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -103,7 +105,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -156,7 +158,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -210,7 +212,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -293,7 +295,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -320,7 +322,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -1710,7 +1712,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -1821,7 +1823,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -1851,7 +1853,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -1881,7 +1883,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -1911,7 +1913,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -1971,7 +1973,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -2030,7 +2032,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "LEATHER",
@@ -2060,7 +2062,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2090,7 +2092,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2120,7 +2122,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2150,7 +2152,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2180,7 +2182,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -2850,7 +2852,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -2878,7 +2880,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",

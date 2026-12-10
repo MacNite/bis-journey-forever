@@ -192,7 +192,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -219,7 +219,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -300,7 +300,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -1890,13 +1890,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18414",
         "https://nether.wowhead.com/forever/de/tooltip/item/18414",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9671"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9671",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4456"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -1915,13 +1916,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18415",
         "https://nether.wowhead.com/forever/de/tooltip/item/18415",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9675"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9675",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4460"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -1940,13 +1942,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18416",
         "https://nether.wowhead.com/forever/de/tooltip/item/18416",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9676"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9676",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4461"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -1965,13 +1968,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18417",
         "https://nether.wowhead.com/forever/de/tooltip/item/18417",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9677"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9677",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4462"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -1990,13 +1994,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18418",
         "https://nether.wowhead.com/forever/de/tooltip/item/18418",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9678"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9678",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4463"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2055,7 +2060,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -2356,14 +2361,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18475",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9648"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9648",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4537"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2381,14 +2387,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18476",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9647"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9647",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4539"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2406,14 +2413,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18477",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9650"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9650",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4538"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2431,14 +2439,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18478",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9646"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9646",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4536"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2456,14 +2465,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18479",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9644"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9644",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4534"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2481,14 +2491,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18480",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9645"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9645",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4535"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2506,14 +2517,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18481",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9651"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9651",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4541"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2531,14 +2543,15 @@
       "quality": "UNCOMMON",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18482",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9649"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9649",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4540"
       ],
       "requiredLevel": 55,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -2827,13 +2840,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18514",
         "https://nether.wowhead.com/forever/de/tooltip/item/18514",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9679"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9679",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4464"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2852,13 +2866,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18515",
         "https://nether.wowhead.com/forever/de/tooltip/item/18515",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9680"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9680",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4465"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2877,13 +2892,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18516",
         "https://nether.wowhead.com/forever/de/tooltip/item/18516",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9681"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9681",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4466"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2902,13 +2918,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18517",
         "https://nether.wowhead.com/forever/de/tooltip/item/18517",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9672"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9672",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4457"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2927,13 +2944,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18518",
         "https://nether.wowhead.com/forever/de/tooltip/item/18518",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9673"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9673",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4458"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -2952,13 +2970,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18519",
         "https://nether.wowhead.com/forever/de/tooltip/item/18519",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9674"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9674",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4459"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "KNOT_THIMBLEJACKS_CACHE"
         }
       ],
       "unique": false,
@@ -3060,14 +3079,15 @@
       "quality": "RARE",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18528",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9632"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9632",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4523"
       ],
       "requiredLevel": 56,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -3085,14 +3105,15 @@
       "quality": "RARE",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18529",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9633"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9633",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4528"
       ],
       "requiredLevel": 56,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -3110,14 +3131,15 @@
       "quality": "RARE",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18532",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9640"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9640",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4525"
       ],
       "requiredLevel": 57,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -3135,14 +3157,15 @@
       "quality": "RARE",
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18533",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9636"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9636",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4527"
       ],
       "requiredLevel": 58,
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -3161,13 +3184,14 @@
       "refs": [
         "https://nether.wowhead.com/forever/tooltip/item/18655",
         "https://nether.wowhead.com/forever/de/tooltip/item/18655",
-        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9653"
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9653",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4542"
       ],
       "sources": [
         {
-          "boss": null,
+          "type": "drop",
           "instance": "DIRE_MAUL",
-          "type": "drop"
+          "boss": "GORDOK_TRIBUTE"
         }
       ],
       "unique": false,
@@ -3375,7 +3399,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3561,7 +3585,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3587,7 +3611,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3613,7 +3637,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3641,7 +3665,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     }
   ]
 }

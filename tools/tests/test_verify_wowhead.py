@@ -199,3 +199,22 @@ def test_bag_and_ammunition_tooltips_have_inventory_types():
     assert vw.parse_item_tooltip(bag)["equipLoc"] == "INVTYPE_BAG"
     assert vw.parse_item_tooltip(quiver)["equipLoc"] == "INVTYPE_QUIVER"
     assert vw.parse_item_tooltip(ammo)["equipLoc"] == "INVTYPE_AMMO"
+
+
+def test_confirm_only_preserves_fields_and_requires_exact_match():
+    rec = naglering_record(name={"enUS": "Naglering", "deDE": "Naglring"})
+    res = vw.assess_item(rec, NAGLERING, {"name": "Naglring"}, {}, BOSSES)
+    assert not vw.apply_fixes(rec, res, confirm_only=True)
+    assert rec["verified"] is False
+    rec["sources"][0]["dropChance"] = 22.08
+    res = vw.assess_item(rec, NAGLERING, {"name": "Naglring"}, {}, BOSSES)
+    assert vw.apply_fixes(rec, res, confirm_only=True)
+    assert rec["verified"] is True
+
+
+def test_previously_verified_item_is_immutable():
+    rec = naglering_record(verified=True)
+    res = vw.assess_item(rec, NAGLERING, {"name": "Naglring"}, {}, BOSSES)
+    assert not vw.apply_fixes(rec, res)
+    assert rec["name"]["deDE"] == "[Naglering]"
+    assert rec["sources"][0]["dropChance"] == 20.0

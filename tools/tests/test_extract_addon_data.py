@@ -63,3 +63,21 @@ def test_merger_keeps_existing_keys_and_preserves_ambiguous_runtime_ids():
     assert boss["encounterId"] is None
     assert boss["order"] == 30
     assert result["conflicts"][0]["selected"] == 900002
+
+
+def test_journal_container_with_trash_flag_keeps_its_named_loot():
+    instance = {"level": "10-20", "@": "fixture:1", "bosses": {"1": {
+        "name": "Fixture Chest", "@": "fixture:2", "trash": True, "lootChest": True,
+        "loot": {"1": {"1": 900003, "2": "Test plans", "@": "fixture:3"}},
+    }}}
+    raw = {"namespace": {
+        "ContentLocales": {"deDE": {"dungeons": {}, "bosses": {}}},
+        "RunLogWingGroups": {}, "RUNLOG_ENCOUNTERS": {},
+        "ORDER": {"1": "Fixture Dungeon"}, "DB": {"Fixture Dungeon": instance},
+    }, "maps": {"900001": "Fixture Dungeon", "@": "fixture:4"},
+        "deExtra": {"dungeons": {}}, "shared": {}, "floors": {}}
+    entry, = extract.normalize_journal(raw)["instances"]
+    chest, = entry["bosses"]
+    assert chest["kind"] == "CHEST"
+    assert chest["items"][0]["id"] == 900003
+    assert not entry["trash"]

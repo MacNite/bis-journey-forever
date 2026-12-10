@@ -78,7 +78,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",

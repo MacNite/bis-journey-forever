@@ -331,7 +331,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -495,7 +495,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -548,7 +548,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -575,7 +575,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -603,7 +603,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -631,7 +631,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -1108,7 +1108,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -1917,7 +1917,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -1970,7 +1970,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -1998,7 +1998,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -2052,7 +2052,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -2213,7 +2213,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2243,7 +2243,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2273,7 +2273,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2333,7 +2333,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2363,7 +2363,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2393,7 +2393,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -2568,7 +2568,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -2598,7 +2598,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -2658,7 +2658,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "CLOTH",
@@ -2718,7 +2718,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "LEATHER",
@@ -2875,7 +2875,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2905,7 +2905,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "PLATE",
@@ -2962,7 +2962,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "MAIL",
@@ -3074,7 +3074,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3144,7 +3144,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3542,7 +3542,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3570,7 +3570,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3598,7 +3598,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3701,7 +3701,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3727,7 +3727,7 @@
         }
       ],
       "unique": true,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",
@@ -3789,7 +3789,7 @@
         }
       ],
       "unique": false,
-      "verified": false
+      "verified": true
     },
     {
       "armorType": "NONE",

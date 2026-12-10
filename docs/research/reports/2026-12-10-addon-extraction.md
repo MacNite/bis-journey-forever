@@ -5,7 +5,7 @@
 - [x] Phase 2 · Baseline gap and source agreement
 - [x] Phase 3 · Forever item metadata
 - [x] Phase 4 · WORLD bundles and import
-- [ ] Phase 5 · Wowhead verification
+- [x] Phase 5 · Wowhead verification
 - [ ] Phase 6 · Generated size and refs
 - [ ] Phase 7 · Checks and documentation
 
@@ -237,3 +237,11 @@ Fetched both Forever tooltip locales for 1,819 incoming IDs through the existing
 ## Bundle import checkpoint
 
 Ran a dry run and apply for every one of the 31 WORLD bundles. Neither pass emitted errors, warnings or merge conflicts. `--items-file` placed newly seen IDs in flat `data/items/loot_<instance>.json` files. Shared items retain the file chosen by the first bundle that introduces them. Existing item files retain their established IDs. A comparison with the pre-import snapshot confirmed that all 714 verified items and all existing instance and boss keys survived unchanged at their protected fields. Generated Lua came from `tools/build_data.py`.
+
+## Verification checkpoint
+
+Ran Forever fetch, report and confirmation for 1,715 new or changed items. Wowhead confirmed 351. Another 1,364 had usable tooltip fields with at least one source or field still unconfirmed. The NPC-only world run found 324 matches and 31 name or zone mismatches. The verifier retains populated fields in confirmation mode and the existing verified catalog passed a record-by-record comparison.
+
+The coverage review restored 30 unverified drop locations to their named containers in Dire Maul, Blackrock Depths and Stratholme. DungeonJournal's named chest rows carry both `lootChest` and `trash`. Its blacksmithing plans rows explicitly identify the plans containers. The corrected extractor preserves both types and the item and NPC verification commands were rerun.
+
+The Dire Maul tribute chest uses the existing `GORDOK_TRIBUTE` key and retains its original order. AtlasLoot's shorter name and DungeonJournal's longer chest name both refer to that encounter.

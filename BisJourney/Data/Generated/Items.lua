@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/items/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 60dad332804b
+-- Data version: e1d837d7a19f
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -565,7 +565,7 @@ D.Items = {
       { boss = "RHAHKZOR", dropChance = 32.76, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [888] = {
     armorType = "LEATHER",
@@ -580,7 +580,7 @@ D.Items = {
       { boss = "LADY_SAREVESS", dropChance = 32.88, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [932] = {
     armorType = "NONE",
@@ -741,7 +741,7 @@ D.Items = {
       { boss = "TWILIGHT_LORD_KELRIS", dropChance = 19.08, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [1156] = {
     armorType = "NONE",
@@ -756,7 +756,7 @@ D.Items = {
       { boss = "GILNID", dropChance = 31.91, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [1292] = {
     armorType = "NONE",
@@ -771,7 +771,7 @@ D.Items = {
       { boss = "RAZORCLAW_THE_BUTCHER", dropChance = 29.85, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [1318] = {
     armorType = "NONE",
@@ -1395,7 +1395,7 @@ D.Items = {
       { boss = "SNEEDS_SHREDDER", dropChance = 29.32, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [1943] = {
     armorType = "MAIL",
@@ -1701,7 +1701,7 @@ D.Items = {
       { boss = "SNEEDS_SHREDDER", dropChance = 29.66, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [2205] = {
     armorType = "NONE",
@@ -1776,7 +1776,7 @@ D.Items = {
       { boss = "KAM_DEEPFURY", dropChance = 33.28, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [2292] = {
     armorType = "CLOTH",
@@ -1896,7 +1896,7 @@ D.Items = {
       { boss = "DEATH_SPEAKER_JARGBA", dropChance = 33.38, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [2874] = {
     armorType = "NONE",
@@ -1910,7 +1910,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 43.92, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [2926] = {
     armorType = "NONE",
@@ -1923,7 +1923,7 @@ D.Items = {
       { boss = "BAZIL_THREDD", dropChance = 38.19, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [2941] = {
     armorType = "NONE",
@@ -1938,7 +1938,7 @@ D.Items = {
       { boss = "BRUEGAL_IRONKNUCKLE", dropChance = 31.41, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [2942] = {
     armorType = "NONE",
@@ -1953,7 +1953,7 @@ D.Items = {
       { boss = "BRUEGAL_IRONKNUCKLE", dropChance = 34.62, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [3078] = {
     armorType = "NONE",
@@ -1968,7 +1968,7 @@ D.Items = {
       { boss = "LADY_SAREVESS", dropChance = 30.17, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [3191] = {
     armorType = "NONE",
@@ -1983,7 +1983,7 @@ D.Items = {
       { boss = "COMMANDER_SPRINGVALE", dropChance = 32.92, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [3194] = {
     armorType = "NONE",
@@ -2013,7 +2013,7 @@ D.Items = {
       { boss = "BRUEGAL_IRONKNUCKLE", dropChance = 27.45, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [3230] = {
     armorType = "LEATHER",
@@ -2028,7 +2028,7 @@ D.Items = {
       { boss = "FENRUS_THE_DEVOURER", dropChance = 30.58, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [3413] = {
     armorType = "NONE",
@@ -2158,7 +2158,7 @@ D.Items = {
       { boss = "DEXTREN_WARD", dropChance = 36.91, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [3630] = {
     armorType = "NONE",
@@ -2171,7 +2171,7 @@ D.Items = {
       { boss = "TARGORR_THE_DREAD", dropChance = 32.56, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [3637] = {
     armorType = "NONE",
@@ -2184,7 +2184,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 35.7, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [3640] = {
     armorType = "NONE",
@@ -2197,7 +2197,7 @@ D.Items = {
       { boss = "KAM_DEEPFURY", dropChance = 19.53, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [3748] = {
     armorType = "CLOTH",
@@ -2212,7 +2212,7 @@ D.Items = {
       { boss = "WOLF_MASTER_NANDOS", dropChance = 31.76, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [4236] = {
     armorType = "NONE",
@@ -2300,7 +2300,7 @@ D.Items = {
       { boss = "MEKGINEER_THERMAPLUGG", dropChance = 0.5, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [4412] = {
     armorType = "NONE",
@@ -2326,7 +2326,7 @@ D.Items = {
       { boss = "MEKGINEER_THERMAPLUGG", dropChance = 0.68, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [4414] = {
     armorType = "NONE",
@@ -2435,7 +2435,7 @@ D.Items = {
       { boss = "RHAHKZOR", dropChance = 31.21, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5191] = {
     armorType = "NONE",
@@ -2450,7 +2450,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 20.57, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5192] = {
     armorType = "NONE",
@@ -2465,7 +2465,7 @@ D.Items = {
       { boss = "MR_SMITE", dropChance = 24.63, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [5193] = {
     armorType = "NONE",
@@ -2480,7 +2480,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 20.12, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5194] = {
     armorType = "NONE",
@@ -2495,7 +2495,7 @@ D.Items = {
       { boss = "SNEED", dropChance = 31.07, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5195] = {
     armorType = "CLOTH",
@@ -2510,7 +2510,7 @@ D.Items = {
       { boss = "SNEED", dropChance = 31.55, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5196] = {
     armorType = "NONE",
@@ -2525,7 +2525,7 @@ D.Items = {
       { boss = "MR_SMITE", dropChance = 23.66, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5197] = {
     armorType = "NONE",
@@ -2540,7 +2540,7 @@ D.Items = {
       { boss = "COOKIE", dropChance = 30.76, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5198] = {
     armorType = "NONE",
@@ -2555,7 +2555,7 @@ D.Items = {
       { boss = "COOKIE", dropChance = 28.5, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5199] = {
     armorType = "LEATHER",
@@ -2570,7 +2570,7 @@ D.Items = {
       { boss = "GILNID", dropChance = 30.94, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5200] = {
     armorType = "NONE",
@@ -2585,7 +2585,7 @@ D.Items = {
       { boss = "CAPTAIN_GREENSKIN", dropChance = 31.37, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5201] = {
     armorType = "NONE",
@@ -2600,7 +2600,7 @@ D.Items = {
       { boss = "CAPTAIN_GREENSKIN", dropChance = 31.32, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5202] = {
     armorType = "CLOTH",
@@ -2615,7 +2615,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 19.43, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5243] = {
     armorType = "NONE",
@@ -2630,7 +2630,7 @@ D.Items = {
       { boss = "DEVIATE_FAERIE_DRAGON", dropChance = 39.84, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5254] = {
     armorType = "LEATHER",
@@ -2645,7 +2645,7 @@ D.Items = {
       { boss = "RETHILGORE", dropChance = 28.3, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5404] = {
     armorType = "LEATHER",
@@ -2660,7 +2660,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 26.6, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5442] = {
     armorType = "NONE",
@@ -2688,7 +2688,7 @@ D.Items = {
       { boss = "MINER_JOHNSON", dropChance = 46.18, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5444] = {
     armorType = "NONE",
@@ -2703,7 +2703,7 @@ D.Items = {
       { boss = "MINER_JOHNSON", dropChance = 50.69, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5500] = {
     armorType = "NONE",
@@ -2784,7 +2784,7 @@ D.Items = {
       { boss = "CHARLGA_RAZORFLANK", dropChance = 14.49, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [5793] = {
     armorType = "NONE",
@@ -2797,7 +2797,7 @@ D.Items = {
       { boss = "CHARLGA_RAZORFLANK", dropChance = 38.78, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [5819] = {
     armorType = "MAIL",
@@ -2853,7 +2853,7 @@ D.Items = {
       { boss = "ARUGALS_VOIDWALKER", dropChance = 8.14, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [5970] = {
     armorType = "CLOTH",
@@ -2868,7 +2868,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 18.65, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6037] = {
     armorType = "NONE",
@@ -2908,7 +2908,7 @@ D.Items = {
       { boss = "ARCHMAGE_ARUGAL", dropChance = 29.53, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [6226] = {
     armorType = "CLOTH",
@@ -2923,7 +2923,7 @@ D.Items = {
       { boss = "RAZORCLAW_THE_BUTCHER", dropChance = 30.28, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6283] = {
     armorType = "NONE",
@@ -2951,7 +2951,7 @@ D.Items = {
       { boss = "WOLF_MASTER_NANDOS", dropChance = 31.06, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6318] = {
     armorType = "NONE",
@@ -2966,7 +2966,7 @@ D.Items = {
       { boss = "ODO_THE_BLINDWATCHER", dropChance = 30.21, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6319] = {
     armorType = "LEATHER",
@@ -2981,7 +2981,7 @@ D.Items = {
       { boss = "ODO_THE_BLINDWATCHER", dropChance = 30.65, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6320] = {
     armorType = "NONE",
@@ -2996,7 +2996,7 @@ D.Items = {
       { boss = "COMMANDER_SPRINGVALE", dropChance = 30.77, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6321] = {
     armorType = "NONE",
@@ -3011,7 +3011,7 @@ D.Items = {
       { boss = "BARON_SILVERLAINE", dropChance = 32.32, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [6323] = {
     armorType = "NONE",
@@ -3026,7 +3026,7 @@ D.Items = {
       { boss = "BARON_SILVERLAINE", dropChance = 32.49, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6324] = {
     armorType = "CLOTH",
@@ -3041,7 +3041,7 @@ D.Items = {
       { boss = "ARCHMAGE_ARUGAL", dropChance = 28.85, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6340] = {
     armorType = "NONE",
@@ -3056,7 +3056,7 @@ D.Items = {
       { boss = "FENRUS_THE_DEVOURER", dropChance = 31.01, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6341] = {
     armorType = "NONE",
@@ -3088,7 +3088,7 @@ D.Items = {
       { boss = "ARCHMAGE_ARUGAL", dropChance = 27.98, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6440] = {
     armorType = "NONE",
@@ -3117,7 +3117,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 8.85, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [6447] = {
     armorType = "NONE",
@@ -3132,7 +3132,7 @@ D.Items = {
       { boss = "KRESH", dropChance = 39.22, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6448] = {
     armorType = "NONE",
@@ -3147,7 +3147,7 @@ D.Items = {
       { boss = "SKUM", dropChance = 29.14, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6449] = {
     armorType = "NONE",
@@ -3162,7 +3162,7 @@ D.Items = {
       { boss = "SKUM", dropChance = 29.79, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6459] = {
     armorType = "MAIL",
@@ -3177,7 +3177,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 28.28, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6460] = {
     armorType = "MAIL",
@@ -3192,7 +3192,7 @@ D.Items = {
       { boss = "LORD_COBRAHN", dropChance = 30.46, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6461] = {
     armorType = "CLOTH",
@@ -3207,7 +3207,7 @@ D.Items = {
       { boss = "MUTANUS_THE_DEVOURER", dropChance = 27.68, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6463] = {
     armorType = "NONE",
@@ -3222,7 +3222,7 @@ D.Items = {
       { boss = "MUTANUS_THE_DEVOURER", dropChance = 28.66, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [6465] = {
     armorType = "CLOTH",
@@ -3237,7 +3237,7 @@ D.Items = {
       { boss = "LORD_COBRAHN", dropChance = 30.52, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6469] = {
     armorType = "NONE",
@@ -3252,7 +3252,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 16.46, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6472] = {
     armorType = "NONE",
@@ -3267,7 +3267,7 @@ D.Items = {
       { boss = "LORD_PYTHAS", dropChance = 29.73, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6473] = {
     armorType = "LEATHER",
@@ -3282,7 +3282,7 @@ D.Items = {
       { boss = "LORD_PYTHAS", dropChance = 27.81, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6622] = {
     armorType = "NONE",
@@ -3352,7 +3352,7 @@ D.Items = {
       { boss = "MUTANUS_THE_DEVOURER", dropChance = 28.65, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6629] = {
     armorType = "NONE",
@@ -3367,7 +3367,7 @@ D.Items = {
       { boss = "VERDAN_THE_EVERLIVING", dropChance = 33.08, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6630] = {
     armorType = "NONE",
@@ -3382,7 +3382,7 @@ D.Items = {
       { boss = "VERDAN_THE_EVERLIVING", dropChance = 32.15, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6631] = {
     armorType = "NONE",
@@ -3397,7 +3397,7 @@ D.Items = {
       { boss = "VERDAN_THE_EVERLIVING", dropChance = 31.27, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6632] = {
     armorType = "NONE",
@@ -3412,7 +3412,7 @@ D.Items = {
       { boss = "DEVIATE_FAERIE_DRAGON", dropChance = 44.87, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6633] = {
     armorType = "NONE",
@@ -3427,7 +3427,7 @@ D.Items = {
       { boss = "RAZORCLAW_THE_BUTCHER", dropChance = 29.99, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6641] = {
     armorType = "NONE",
@@ -3472,7 +3472,7 @@ D.Items = {
       { boss = "MEKGINEER_THERMAPLUGG", dropChance = 0.48, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6679] = {
     armorType = "NONE",
@@ -3487,7 +3487,7 @@ D.Items = {
       { boss = "RAZORFEN_SPEARHIDE", dropChance = 64.28, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6681] = {
     armorType = "NONE",
@@ -3502,7 +3502,7 @@ D.Items = {
       { boss = "AGGEM_THORNCURSE", dropChance = 32.63, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6682] = {
     armorType = "CLOTH",
@@ -3517,7 +3517,7 @@ D.Items = {
       { boss = "DEATH_SPEAKER_JARGBA", dropChance = 32.38, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6685] = {
     armorType = "CLOTH",
@@ -3532,7 +3532,7 @@ D.Items = {
       { boss = "DEATH_SPEAKER_JARGBA", dropChance = 31.41, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6686] = {
     armorType = "MAIL",
@@ -3547,7 +3547,7 @@ D.Items = {
       { boss = "OVERLORD_RAMTUSK", dropChance = 29.89, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6687] = {
     armorType = "NONE",
@@ -3562,7 +3562,7 @@ D.Items = {
       { boss = "OVERLORD_RAMTUSK", dropChance = 33.33, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6688] = {
     armorType = "LEATHER",
@@ -3577,7 +3577,7 @@ D.Items = {
       { boss = "EARTHCALLER_HALMGAR", dropChance = 48.46, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6689] = {
     armorType = "NONE",
@@ -3592,7 +3592,7 @@ D.Items = {
       { boss = "EARTHCALLER_HALMGAR", dropChance = 46.15, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6690] = {
     armorType = "LEATHER",
@@ -3622,7 +3622,7 @@ D.Items = {
       { boss = "AGATHELOS_THE_RAGING", dropChance = 33.47, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6692] = {
     armorType = "NONE",
@@ -3652,7 +3652,7 @@ D.Items = {
       { boss = "CHARLGA_RAZORFLANK", dropChance = 30.31, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [6694] = {
     armorType = "NONE",
@@ -3738,7 +3738,7 @@ D.Items = {
       { boss = "ROOGUG", dropChance = 5.56, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6895] = {
     armorType = "NONE",
@@ -3766,7 +3766,7 @@ D.Items = {
       { boss = "OLD_SERRAKIS", dropChance = 31.39, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6902] = {
     armorType = "LEATHER",
@@ -3781,7 +3781,7 @@ D.Items = {
       { boss = "OLD_SERRAKIS", dropChance = 31.9, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6903] = {
     armorType = "CLOTH",
@@ -3796,7 +3796,7 @@ D.Items = {
       { boss = "TWILIGHT_LORD_KELRIS", dropChance = 17.56, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6904] = {
     armorType = "NONE",
@@ -3811,7 +3811,7 @@ D.Items = {
       { boss = "OLD_SERRAKIS", dropChance = 31.71, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6905] = {
     armorType = "NONE",
@@ -3826,7 +3826,7 @@ D.Items = {
       { boss = "GELIHAST", dropChance = 31.6, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6906] = {
     armorType = "MAIL",
@@ -3841,7 +3841,7 @@ D.Items = {
       { boss = "GELIHAST", dropChance = 30.35, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6907] = {
     armorType = "MAIL",
@@ -3856,7 +3856,7 @@ D.Items = {
       { boss = "GHAMOO_RA", dropChance = 31.37, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6908] = {
     armorType = "CLOTH",
@@ -3871,7 +3871,7 @@ D.Items = {
       { boss = "GHAMOO_RA", dropChance = 30.3, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6909] = {
     armorType = "NONE",
@@ -3886,7 +3886,7 @@ D.Items = {
       { boss = "AKUMAI", dropChance = 34.2, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6910] = {
     armorType = "CLOTH",
@@ -3901,7 +3901,7 @@ D.Items = {
       { boss = "AKUMAI", dropChance = 29.82, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [6911] = {
     armorType = "LEATHER",
@@ -3916,7 +3916,7 @@ D.Items = {
       { boss = "AKUMAI", dropChance = 29.47, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7067] = {
     armorType = "NONE",
@@ -4027,7 +4027,7 @@ D.Items = {
       { boss = "MEKGINEER_THERMAPLUGG", dropChance = 0.5, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7230] = {
     armorType = "NONE",
@@ -4042,7 +4042,7 @@ D.Items = {
       { boss = "MR_SMITE", dropChance = 24.14, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7495] = {
     armorType = "NONE",
@@ -4110,7 +4110,7 @@ D.Items = {
       { boss = "GRIMLOK", dropChance = 17.5, instance = "ULDAMAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7671] = {
     armorType = "NONE",
@@ -4136,7 +4136,7 @@ D.Items = {
       { boss = "ARCHAEDAS", dropChance = 16.11, instance = "ULDAMAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7682] = {
     armorType = "NONE",
@@ -4151,7 +4151,7 @@ D.Items = {
       { boss = "INTERROGATOR_VISHAS", dropChance = 30.9, instance = "SCARLET_MONASTERY", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [7683] = {
     armorType = "NONE",
@@ -4166,7 +4166,7 @@ D.Items = {
       { boss = "INTERROGATOR_VISHAS", dropChance = 31.14, instance = "SCARLET_MONASTERY", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7684] = {
     armorType = "CLOTH",
@@ -4526,7 +4526,7 @@ D.Items = {
       { boss = "SCARLET_COMMANDER_MOGRAINE", dropChance = 24.02, instance = "SCARLET_MONASTERY", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [7727] = {
     armorType = "LEATHER",
@@ -4870,7 +4870,7 @@ D.Items = {
       { boss = "OBSIDIAN_SENTINEL", dropChance = 3.42, instance = "ULDAMAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [8146] = {
     armorType = "NONE",
@@ -5405,7 +5405,7 @@ D.Items = {
       { boss = "SERGEANT_BLY", dropChance = 35.54, instance = "ZULFARRAK", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [8623] = {
     armorType = "NONE",
@@ -5434,7 +5434,7 @@ D.Items = {
       { boss = "GAHZRILLA", dropChance = 37.36, instance = "ZULFARRAK", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [8831] = {
     armorType = "NONE",
@@ -5471,7 +5471,7 @@ D.Items = {
       { boss = "HYDROMANCER_VELRATHA", dropChance = 38.95, instance = "ZULFARRAK", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [9243] = {
     armorType = "NONE",
@@ -6268,7 +6268,7 @@ D.Items = {
       { boss = "GRUBBIS", dropChance = 32.61, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9446] = {
     armorType = "NONE",
@@ -6283,7 +6283,7 @@ D.Items = {
       { boss = "ELECTROCUTIONER_6000", dropChance = 31.43, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9447] = {
     armorType = "NONE",
@@ -6328,7 +6328,7 @@ D.Items = {
       { boss = "CROWD_PUMMELER_9_60", dropChance = 32.74, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [9450] = {
     armorType = "LEATHER",
@@ -6343,7 +6343,7 @@ D.Items = {
       { boss = "CROWD_PUMMELER_9_60", dropChance = 31.76, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9452] = {
     armorType = "NONE",
@@ -6358,7 +6358,7 @@ D.Items = {
       { boss = "VISCOUS_FALLOUT", dropChance = 33.02, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9453] = {
     armorType = "NONE",
@@ -6373,7 +6373,7 @@ D.Items = {
       { boss = "VISCOUS_FALLOUT", dropChance = 32.33, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [9454] = {
     armorType = "CLOTH",
@@ -6388,7 +6388,7 @@ D.Items = {
       { boss = "VISCOUS_FALLOUT", dropChance = 31.72, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9455] = {
     armorType = "LEATHER",
@@ -6552,7 +6552,7 @@ D.Items = {
       { boss = "NEKRUM_GUTCHEWER", dropChance = 14.08, instance = "ZULFARRAK", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9473] = {
     armorType = "LEATHER",
@@ -7028,7 +7028,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 29.33, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9740] = {
     armorType = "NONE",
@@ -7041,7 +7041,7 @@ D.Items = {
       { boss = "LORD_PYTHAS", dropChance = 33.92, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [9741] = {
     armorType = "NONE",
@@ -7054,7 +7054,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 42.36, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10019] = {
     armorType = "CLOTH",
@@ -7411,7 +7411,7 @@ D.Items = {
       { boss = "EDWIN_VANCLEEF", dropChance = 20.22, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10400] = {
     armorType = "LEATHER",
@@ -7471,7 +7471,7 @@ D.Items = {
       { boss = "CAPTAIN_GREENSKIN", dropChance = 30.93, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10410] = {
     armorType = "LEATHER",
@@ -7486,7 +7486,7 @@ D.Items = {
       { boss = "LORD_COBRAHN", dropChance = 30.36, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10411] = {
     armorType = "LEATHER",
@@ -7501,7 +7501,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 17.26, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10412] = {
     armorType = "LEATHER",
@@ -7516,7 +7516,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 26.89, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10413] = {
     armorType = "LEATHER",
@@ -7566,7 +7566,7 @@ D.Items = {
       { boss = "AMNENNAR_THE_COLDBRINGER", dropChance = 32.02, instance = "RAZORFEN_DOWNS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [10441] = {
     armorType = "NONE",
@@ -7580,7 +7580,7 @@ D.Items = {
       { boss = "MUTANUS_THE_DEVOURER", dropChance = 61.75, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [10454] = {
     armorType = "NONE",
@@ -8033,7 +8033,7 @@ D.Items = {
       { boss = "HYDROMANCER_VELRATHA", dropChance = 33.22, instance = "ZULFARRAK", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [10663] = {
     armorType = "NONE",
@@ -8901,7 +8901,7 @@ D.Items = {
       { boss = "FINEOUS_DARKVIRE", dropChance = 30.53, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [11084] = {
     armorType = "NONE",
@@ -8958,7 +8958,7 @@ D.Items = {
       { boss = "LADY_SAREVESS", dropChance = 32.67, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11126] = {
     armorType = "NONE",
@@ -8971,7 +8971,7 @@ D.Items = {
       { boss = "LORD_INCENDIUS", dropChance = 11.71, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [11139] = {
     armorType = "NONE",
@@ -8996,7 +8996,7 @@ D.Items = {
       { boss = "PYROMANCER_LOREGRAIN", dropChance = 18.54, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11268] = {
     armorType = "NONE",
@@ -9009,7 +9009,7 @@ D.Items = {
       { boss = "GOLEM_LORD_ARGELMACH", dropChance = 11.66, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [11291] = {
     armorType = "NONE",
@@ -9133,7 +9133,7 @@ D.Items = {
       { boss = "RIBBLY_SCREWSPIGOT", dropChance = 35.09, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11371] = {
     armorType = "NONE",
@@ -9214,7 +9214,7 @@ D.Items = {
       { boss = "GOLEM_LORD_ARGELMACH", dropChance = 11.6, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [11610] = {
     armorType = "NONE",
@@ -9227,7 +9227,7 @@ D.Items = {
       { boss = "GRIZZLE", dropChance = 95.12, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11611] = {
     armorType = "NONE",
@@ -9253,7 +9253,7 @@ D.Items = {
       { boss = "RIBBLY_SCREWSPIGOT", dropChance = 21.47, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11614] = {
     armorType = "NONE",
@@ -9261,9 +9261,9 @@ D.Items = {
     itemLevel = 54,
     name = { deDE = "Pläne: Dunkeleisenpanzer", enUS = "Plans: Dark Iron Mail" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/11614", "https://nether.wowhead.com/forever/de/tooltip/item/11614", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3462", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11268" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/11614", "https://nether.wowhead.com/forever/de/tooltip/item/11614", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3462", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11268", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3478" },
     sources = {
-      { instance = "BLACKROCK_DEPTHS", type = "drop" },
+      { boss = "PLANS", instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -9274,9 +9274,9 @@ D.Items = {
     itemLevel = 56,
     name = { deDE = "Pläne: Dunkeleisenschultern", enUS = "Plans: Dark Iron Shoulders" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/11615", "https://nether.wowhead.com/forever/de/tooltip/item/11615", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3463", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11269" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/11615", "https://nether.wowhead.com/forever/de/tooltip/item/11615", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3463", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11269", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3479" },
     sources = {
-      { instance = "BLACKROCK_DEPTHS", type = "drop" },
+      { boss = "PLANS", instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -10271,7 +10271,7 @@ D.Items = {
       { boss = "LORD_ROCCOR", dropChance = 17.39, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [11814] = {
     armorType = "MAIL",
@@ -11885,7 +11885,7 @@ D.Items = {
       { boss = "WARCHIEF_REND_BLACKHAND", dropChance = 5.28, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [12632] = {
     armorType = "MAIL",
@@ -12274,7 +12274,7 @@ D.Items = {
       { boss = "OVERLORD_WYRMTHALAK", dropChance = 7.01, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [12783] = {
     armorType = "NONE",
@@ -12634,9 +12634,9 @@ D.Items = {
     itemLevel = 57,
     name = { deDE = "Pläne: Beschaulichkeit", enUS = "Plans: Serenity" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/12827", "https://nether.wowhead.com/forever/de/tooltip/item/12827", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10072" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/12827", "https://nether.wowhead.com/forever/de/tooltip/item/12827", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10072", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5489" },
     sources = {
-      { instance = "STRATHOLME", type = "drop" },
+      { boss = "PLANS", instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -12647,9 +12647,9 @@ D.Items = {
     itemLevel = 58,
     name = { deDE = "Pläne: Verderbnis", enUS = "Plans: Corruption" },
     quality = "COMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/12830", "https://nether.wowhead.com/forever/de/tooltip/item/12830", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10440" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/12830", "https://nether.wowhead.com/forever/de/tooltip/item/12830", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10440", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5490" },
     sources = {
-      { instance = "STRATHOLME", type = "drop" },
+      { boss = "PLANS", instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -12665,7 +12665,7 @@ D.Items = {
       { boss = "MALEKI_THE_PALLID", dropChance = 8.29, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12834] = {
     armorType = "NONE",
@@ -12678,7 +12678,7 @@ D.Items = {
       { boss = "GORALUK_ANVILCRACK", dropChance = 5.48, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12835] = {
     armorType = "NONE",
@@ -12691,7 +12691,7 @@ D.Items = {
       { boss = "QUARTERMASTER_ZIGRIS", dropChance = 8.85, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12837] = {
     armorType = "NONE",
@@ -12704,7 +12704,7 @@ D.Items = {
       { boss = "GORALUK_ANVILCRACK", dropChance = 5.39, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12838] = {
     armorType = "NONE",
@@ -12717,7 +12717,7 @@ D.Items = {
       { boss = "BANNOK_GRIMAXE", dropChance = 8.53, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12839] = {
     armorType = "NONE",
@@ -12730,7 +12730,7 @@ D.Items = {
       { boss = "CANNON_MASTER_WILLEY", dropChance = 0.88, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [12845] = {
     armorType = "NONE",
@@ -14487,7 +14487,7 @@ D.Items = {
       { boss = "OVERLORD_WYRMTHALAK", dropChance = 5.79, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13166] = {
     armorType = "PLATE",
@@ -14577,7 +14577,7 @@ D.Items = {
       { boss = "EZRA_GRIMM", dropChance = 23.63, instance = "STRATHOLME", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13173] = {
     armorType = "NONE",
@@ -14912,7 +14912,7 @@ D.Items = {
       { boss = "KRESH", dropChance = 40.41, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13250] = {
     armorType = "NONE",
@@ -14939,7 +14939,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 5.57, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13252] = {
     armorType = "LEATHER",
@@ -15266,7 +15266,7 @@ D.Items = {
       { boss = "BLACK_GUARD_SWORDSMITH", dropChance = 3.83, instance = "STRATHOLME", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13351] = {
     armorType = "NONE",
@@ -15279,7 +15279,7 @@ D.Items = {
       { boss = "CRIMSON_HAMMERSMITH", dropChance = 2.41, instance = "STRATHOLME", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13352] = {
     armorType = "NONE",
@@ -15292,7 +15292,7 @@ D.Items = {
       { boss = "SHADOW_HUNTER_VOSHGAJIN", dropChance = 1.16, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13353] = {
     armorType = "NONE",
@@ -16017,7 +16017,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 8.38, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13502] = {
     armorType = "PLATE",
@@ -16107,7 +16107,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 4.32, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13520] = {
     armorType = "NONE",
@@ -16133,7 +16133,7 @@ D.Items = {
       { boss = "RAS_FROSTWHISPER", dropChance = 4.49, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13522] = {
     armorType = "NONE",
@@ -16149,7 +16149,7 @@ D.Items = {
       { boss = "GYTH", dropChance = 4.65, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [13524] = {
     armorType = "NONE",
@@ -16387,7 +16387,7 @@ D.Items = {
       { boss = "RAS_FROSTWHISPER", dropChance = 1.45, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13725] = {
     armorType = "NONE",
@@ -16400,7 +16400,7 @@ D.Items = {
       { boss = "JANDICE_BAROV", dropChance = 13.07, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [13870] = {
     armorType = "CLOTH",
@@ -17399,7 +17399,7 @@ D.Items = {
       { boss = "TARAGAMAN_THE_HUNGERER", dropChance = 29.66, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14146] = {
     armorType = "CLOTH",
@@ -17482,7 +17482,7 @@ D.Items = {
       { boss = "JERGOSH_THE_INVOKER", dropChance = 30.04, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14148] = {
     armorType = "CLOTH",
@@ -17497,7 +17497,7 @@ D.Items = {
       { boss = "TARAGAMAN_THE_HUNGERER", dropChance = 27.68, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14149] = {
     armorType = "NONE",
@@ -17512,7 +17512,7 @@ D.Items = {
       { boss = "TARAGAMAN_THE_HUNGERER", dropChance = 30.07, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14150] = {
     armorType = "CLOTH",
@@ -17527,7 +17527,7 @@ D.Items = {
       { boss = "JERGOSH_THE_INVOKER", dropChance = 30.97, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14151] = {
     armorType = "NONE",
@@ -17542,7 +17542,7 @@ D.Items = {
       { boss = "JERGOSH_THE_INVOKER", dropChance = 32.65, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14152] = {
     armorType = "CLOTH",
@@ -17868,7 +17868,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 8.58, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [14522] = {
     armorType = "MAIL",
@@ -18003,7 +18003,7 @@ D.Items = {
       { boss = "TARAGAMAN_THE_HUNGERER", dropChance = 53.78, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [14541] = {
     armorType = "NONE",
@@ -19900,7 +19900,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 4.32, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [15733] = {
     armorType = "NONE",
@@ -20140,7 +20140,7 @@ D.Items = {
       { boss = "RAMSTEIN_THE_GORGER", dropChance = 1.29, instance = "STRATHOLME", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [16000] = {
     armorType = "NONE",
@@ -20442,7 +20442,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 6.75, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [16666] = {
     armorType = "MAIL",
@@ -20473,7 +20473,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.03, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16668] = {
     armorType = "MAIL",
@@ -20488,7 +20488,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 10.02, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16669] = {
     armorType = "MAIL",
@@ -20519,7 +20519,7 @@ D.Items = {
       { boss = "HIGHLORD_OMOKK", dropChance = 16.88, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16671] = {
     armorType = "MAIL",
@@ -20550,7 +20550,7 @@ D.Items = {
       { boss = "PYROGUARD_EMBERSEER", dropChance = 18.87, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16673] = {
     armorType = "MAIL",
@@ -20580,7 +20580,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 9.96, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16675] = {
     armorType = "MAIL",
@@ -20595,7 +20595,7 @@ D.Items = {
       { boss = "NERUBENKAN", dropChance = 15.65, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16676] = {
     armorType = "MAIL",
@@ -20610,7 +20610,7 @@ D.Items = {
       { boss = "WAR_MASTER_VOONE", dropChance = 15.08, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16677] = {
     armorType = "MAIL",
@@ -20625,7 +20625,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.56, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16678] = {
     armorType = "MAIL",
@@ -20640,7 +20640,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 9.07, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16679] = {
     armorType = "MAIL",
@@ -20655,7 +20655,7 @@ D.Items = {
       { boss = "OVERLORD_WYRMTHALAK", dropChance = 14.01, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16680] = {
     armorType = "MAIL",
@@ -20701,7 +20701,7 @@ D.Items = {
       { boss = "HEARTHSINGER_FORRESTEN", dropChance = 17.78, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16683] = {
     armorType = "CLOTH",
@@ -20778,7 +20778,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.64, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16687] = {
     armorType = "CLOTH",
@@ -20809,7 +20809,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 10.4, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16689] = {
     armorType = "CLOTH",
@@ -20824,7 +20824,7 @@ D.Items = {
       { boss = "RAS_FROSTWHISPER", dropChance = 17.36, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16690] = {
     armorType = "CLOTH",
@@ -20839,7 +20839,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 10.39, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16691] = {
     armorType = "CLOTH",
@@ -20969,7 +20969,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 10.05, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16699] = {
     armorType = "CLOTH",
@@ -20984,7 +20984,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 9.87, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16700] = {
     armorType = "CLOTH",
@@ -20999,7 +20999,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 9.84, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16701] = {
     armorType = "CLOTH",
@@ -21014,7 +21014,7 @@ D.Items = {
       { boss = "JANDICE_BAROV", dropChance = 17.52, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16702] = {
     armorType = "CLOTH",
@@ -21091,7 +21091,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 10.31, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16707] = {
     armorType = "LEATHER",
@@ -21106,7 +21106,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 10.16, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16708] = {
     armorType = "LEATHER",
@@ -21137,7 +21137,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 9.87, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16710] = {
     armorType = "LEATHER",
@@ -21342,7 +21342,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 9.01, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16720] = {
     armorType = "LEATHER",
@@ -21357,7 +21357,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.34, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16721] = {
     armorType = "LEATHER",
@@ -21439,7 +21439,7 @@ D.Items = {
       { boss = "TIMMY_THE_CRUEL", dropChance = 17.99, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16725] = {
     armorType = "PLATE",
@@ -21475,7 +21475,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 9.92, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16727] = {
     armorType = "PLATE",
@@ -21490,7 +21490,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.07, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16728] = {
     armorType = "PLATE",
@@ -21505,7 +21505,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 8.62, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16729] = {
     armorType = "PLATE",
@@ -21536,7 +21536,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 9.92, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16731] = {
     armorType = "PLATE",
@@ -21551,7 +21551,7 @@ D.Items = {
       { boss = "DARKMASTER_GANDLING", dropChance = 9.91, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16732] = {
     armorType = "PLATE",
@@ -21566,7 +21566,7 @@ D.Items = {
       { boss = "BARON_RIVENDARE", dropChance = 9.36, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16733] = {
     armorType = "PLATE",
@@ -21663,7 +21663,7 @@ D.Items = {
       { boss = "RAMSTEIN_THE_GORGER", dropChance = 15.88, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [16782] = {
     armorType = "NONE",
@@ -21677,7 +21677,7 @@ D.Items = {
       { boss = "BARON_AQUANIS", dropChance = 87.58, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [17008] = {
     armorType = "NONE",
@@ -21691,7 +21691,7 @@ D.Items = {
       { boss = "CHARLGA_RAZORFLANK", dropChance = 38.12, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [17061] = {
     armorType = "NONE",
@@ -21764,7 +21764,7 @@ D.Items = {
       { boss = "PYROGUARD_EMBERSEER", dropChance = 5.11, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [17702] = {
     armorType = "NONE",
@@ -21777,7 +21777,7 @@ D.Items = {
       { boss = "NOXXION", dropChance = 51.46, instance = "MARAUDON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [17703] = {
     armorType = "NONE",
@@ -21790,7 +21790,7 @@ D.Items = {
       { boss = "LORD_VYLETONGUE", dropChance = 48.25, instance = "MARAUDON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [17705] = {
     armorType = "NONE",
@@ -22489,7 +22489,7 @@ D.Items = {
       { boss = "PUSILLIN", dropChance = 38.38, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18267] = {
     armorType = "NONE",
@@ -22502,7 +22502,7 @@ D.Items = {
       { boss = "PUSILLIN", dropChance = 83.44, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18289] = {
     armorType = "NONE",
@@ -22630,7 +22630,7 @@ D.Items = {
       { boss = "HYDROSPAWN", dropChance = 4.05, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18301] = {
     armorType = "NONE",
@@ -24229,9 +24229,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Gürtel des Erzmagiers", enUS = "Pattern: Belt of the Archmage" },
     quality = "EPIC",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18414", "https://nether.wowhead.com/forever/de/tooltip/item/18414", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9671" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18414", "https://nether.wowhead.com/forever/de/tooltip/item/18414", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9671", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4456" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24242,9 +24242,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Teufelsstoffhandschuhe", enUS = "Pattern: Felcloth Gloves" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18415", "https://nether.wowhead.com/forever/de/tooltip/item/18415", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9675" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18415", "https://nether.wowhead.com/forever/de/tooltip/item/18415", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9675", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4460" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24255,9 +24255,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Infernohandschuhe", enUS = "Pattern: Inferno Gloves" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18416", "https://nether.wowhead.com/forever/de/tooltip/item/18416", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9676" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18416", "https://nether.wowhead.com/forever/de/tooltip/item/18416", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9676", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4461" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24268,9 +24268,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Mondstoffhandschuhe", enUS = "Pattern: Mooncloth Gloves" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18417", "https://nether.wowhead.com/forever/de/tooltip/item/18417", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9677" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18417", "https://nether.wowhead.com/forever/de/tooltip/item/18417", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9677", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4462" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24281,9 +24281,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Schutzumhang der Verteidigung", enUS = "Pattern: Cloak of Warding" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18418", "https://nether.wowhead.com/forever/de/tooltip/item/18418", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9678" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18418", "https://nether.wowhead.com/forever/de/tooltip/item/18418", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9678", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4463" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24348,7 +24348,7 @@ D.Items = {
       { boss = "LETHTENDRIS", dropChance = 33.88, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18450] = {
     armorType = "CLOTH",
@@ -24579,10 +24579,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Oddly Magical Belt" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18475", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9648" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18475", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9648", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4537" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24594,10 +24594,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Mud Stained Boots" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18476", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9647" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18476", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9647", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4539" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24609,10 +24609,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Shaggy Leggings" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18477", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9650" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18477", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9650", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4538" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24624,10 +24624,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Hyena Hide Jerkin" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18478", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9646" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18478", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9646", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4536" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24639,10 +24639,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Carrion Scorpid Helm" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18479", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9644" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18479", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9644", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4534" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24654,10 +24654,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Scarab Plate Helm" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18480", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9645" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18480", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9645", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4535" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24669,10 +24669,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Skullcracking Mace" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18481", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9651" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18481", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9651", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4541" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -24684,10 +24684,10 @@ D.Items = {
     itemLevel = 60,
     name = { enUS = "Ogre Toothpick Shooter" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18482", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9649" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18482", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9649", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4540" },
     requiredLevel = 55,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25194,9 +25194,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Gurt der Einsicht", enUS = "Pattern: Girdle of Insight" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18514", "https://nether.wowhead.com/forever/de/tooltip/item/18514", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9679" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18514", "https://nether.wowhead.com/forever/de/tooltip/item/18514", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9679", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4464" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25207,9 +25207,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Mungostiefel", enUS = "Pattern: Mongoose Boots" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18515", "https://nether.wowhead.com/forever/de/tooltip/item/18515", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9680" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18515", "https://nether.wowhead.com/forever/de/tooltip/item/18515", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9680", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4465" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25220,9 +25220,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Armschienen der schnellen Flucht", enUS = "Pattern: Swift Flight Bracers" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18516", "https://nether.wowhead.com/forever/de/tooltip/item/18516", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9681" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18516", "https://nether.wowhead.com/forever/de/tooltip/item/18516", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9681", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4466" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25233,9 +25233,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Chromatischer Umhang", enUS = "Pattern: Chromatic Cloak" },
     quality = "EPIC",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18517", "https://nether.wowhead.com/forever/de/tooltip/item/18517", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9672" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18517", "https://nether.wowhead.com/forever/de/tooltip/item/18517", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9672", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4457" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25246,9 +25246,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Balg der Wildnis", enUS = "Pattern: Hide of the Wild" },
     quality = "EPIC",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18518", "https://nether.wowhead.com/forever/de/tooltip/item/18518", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9673" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18518", "https://nether.wowhead.com/forever/de/tooltip/item/18518", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9673", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4458" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25259,9 +25259,9 @@ D.Items = {
     itemLevel = 62,
     name = { deDE = "Muster: Veränderlicher Umhang", enUS = "Pattern: Shifting Cloak" },
     quality = "EPIC",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18519", "https://nether.wowhead.com/forever/de/tooltip/item/18519", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9674" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18519", "https://nether.wowhead.com/forever/de/tooltip/item/18519", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9674", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4459" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "KNOT_THIMBLEJACKS_CACHE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25398,10 +25398,10 @@ D.Items = {
     itemLevel = 61,
     name = { enUS = "Cyclone Spaulders" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18528", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9632" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18528", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9632", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4523" },
     requiredLevel = 56,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25413,10 +25413,10 @@ D.Items = {
     itemLevel = 61,
     name = { enUS = "Elemental Plate Girdle" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18529", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9633" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18529", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9633", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4528" },
     requiredLevel = 56,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25460,10 +25460,10 @@ D.Items = {
     itemLevel = 62,
     name = { enUS = "Mindsurge Robe" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18532", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9640" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18532", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9640", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4525" },
     requiredLevel = 57,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25475,10 +25475,10 @@ D.Items = {
     itemLevel = 63,
     name = { enUS = "Gordok Bracers of Power" },
     quality = "RARE",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18533", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9636" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18533", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9636", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4527" },
     requiredLevel = 58,
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25567,7 +25567,7 @@ D.Items = {
       { boss = "PLUGGER_SPAZZRING", dropChance = 23.27, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18654] = {
     armorType = "NONE",
@@ -25588,9 +25588,9 @@ D.Items = {
     itemLevel = 55,
     name = { deDE = "Bauplan: Großer Rekombobulator", enUS = "Schematic: Major Recombobulator" },
     quality = "UNCOMMON",
-    refs = { "https://nether.wowhead.com/forever/tooltip/item/18655", "https://nether.wowhead.com/forever/de/tooltip/item/18655", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9653" },
+    refs = { "https://nether.wowhead.com/forever/tooltip/item/18655", "https://nether.wowhead.com/forever/de/tooltip/item/18655", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9653", "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4542" },
     sources = {
-      { instance = "DIRE_MAUL", type = "drop" },
+      { boss = "GORDOK_TRIBUTE", instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -25609,7 +25609,7 @@ D.Items = {
       { boss = "SOLAKAR_FLAMEWREATH", dropChance = 8.94, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [18658] = {
     armorType = "NONE",
@@ -26863,7 +26863,7 @@ D.Items = {
       { boss = "DEATH_KNIGHT_DARKREAVER", dropChance = 4.57, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [18754] = {
     armorType = "PLATE",
@@ -26968,7 +26968,7 @@ D.Items = {
       { boss = "DEATH_KNIGHT_DARKREAVER", dropChance = 22.21, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [18761] = {
     armorType = "NONE",
@@ -27002,7 +27002,7 @@ D.Items = {
       { boss = "DEATH_KNIGHT_DARKREAVER", dropChance = 5.04, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [19044] = {
     armorType = "LEATHER",
@@ -28601,7 +28601,7 @@ D.Items = {
       { boss = "LORD_INCENDIUS", dropChance = 2.89, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [21988] = {
     armorType = "NONE",
@@ -28614,7 +28614,7 @@ D.Items = {
       { boss = "PYROGUARD_EMBERSEER", dropChance = 1.65, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [22046] = {
     armorType = "NONE",
@@ -28689,7 +28689,7 @@ D.Items = {
     refs = { "https://nether.wowhead.com/forever/tooltip/item/22205", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11044" },
     requiredLevel = 52,
     sources = {
-      { instance = "BLACKROCK_DEPTHS", type = "drop" },
+      { boss = "SECRET_SAFE", instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -28970,7 +28970,7 @@ D.Items = {
     refs = { "https://nether.wowhead.com/forever/tooltip/item/22256", "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11046" },
     requiredLevel = 52,
     sources = {
-      { instance = "BLACKROCK_DEPTHS", type = "drop" },
+      { boss = "SECRET_SAFE", instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -29205,7 +29205,7 @@ D.Items = {
       { boss = "MAGISTER_KALENDRIS", dropChance = 18.16, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [22311] = {
     armorType = "CLOTH",
@@ -37020,7 +37020,7 @@ D.Items = {
       { boss = "MOR_GRAYHOOF", dropChance = 16.1, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [249520] = {
     armorType = "NONE",
@@ -37033,7 +37033,7 @@ D.Items = {
       { boss = "PYROGUARD_EMBERSEER", dropChance = 18.62, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [249521] = {
     armorType = "NONE",
@@ -37046,7 +37046,7 @@ D.Items = {
       { boss = "MOTHER_SMOLDERWEB", dropChance = 16.8, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [249523] = {
     armorType = "NONE",
@@ -37088,7 +37088,7 @@ D.Items = {
       { boss = "VARROX_BLEAKHOOF", dropChance = 4.47, instance = "BLACKMAW_HOLD", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [249696] = {
     armorType = "NONE",
@@ -37101,7 +37101,7 @@ D.Items = {
       { boss = "BONESNOUT_THE_UNBROKEN", dropChance = 23.29, instance = "BLACKMAW_HOLD", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [249697] = {
     armorType = "NONE",
@@ -37114,7 +37114,7 @@ D.Items = {
       { boss = "WITHERMAW", dropChance = 21.88, instance = "BLACKMAW_HOLD", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [249726] = {
     armorType = "NONE",
@@ -38730,7 +38730,7 @@ D.Items = {
       { boss = "SHADE_OF_THE_ARCHMAGE", dropChance = 40.27, instance = "CITY_OF_DALARAN", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [252455] = {
     armorType = "LEATHER",
@@ -42448,7 +42448,7 @@ D.Items = {
       { boss = "NARGURK", dropChance = 42.99, instance = "KROLDOK_STRONGHOLD", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [268518] = {
     armorType = "NONE",
@@ -42461,7 +42461,7 @@ D.Items = {
       { boss = "THE_BARON", dropChance = 17.79, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270115] = {
     armorType = "LEATHER",
@@ -42526,7 +42526,7 @@ D.Items = {
       { boss = "FALDRIM_ANVILMAR", dropChance = 33.94, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270228] = {
     armorType = "NONE",
@@ -42541,7 +42541,7 @@ D.Items = {
       { boss = "PLUNDER", dropChance = 34.8, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270229] = {
     armorType = "MAIL",
@@ -42556,7 +42556,7 @@ D.Items = {
       { boss = "PLUNDER", dropChance = 33.23, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270230] = {
     armorType = "MAIL",
@@ -42571,7 +42571,7 @@ D.Items = {
       { boss = "MAGMATUS", dropChance = 31.83, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270231] = {
     armorType = "LEATHER",
@@ -42586,7 +42586,7 @@ D.Items = {
       { boss = "MAGMATUS", dropChance = 32.7, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270256] = {
     armorType = "NONE",
@@ -42601,7 +42601,7 @@ D.Items = {
       { boss = "DURGEN_DIRGEHAMMER", dropChance = 28.59, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270260] = {
     armorType = "LEATHER",
@@ -42616,7 +42616,7 @@ D.Items = {
       { boss = "DURGEN_DIRGEHAMMER", dropChance = 26.41, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270261] = {
     armorType = "CLOTH",
@@ -42631,7 +42631,7 @@ D.Items = {
       { boss = "DURGEN_DIRGEHAMMER", dropChance = 25.55, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [270275] = {
     armorType = "NONE",
@@ -42660,7 +42660,7 @@ D.Items = {
       { boss = "RELIC_GUARDIAN", dropChance = 31.47, instance = "EXCAVATION_SITE_WETLANDS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [270866] = {
     armorType = "NONE",
@@ -42673,7 +42673,7 @@ D.Items = {
       { boss = "RELIC_GUARDIAN", dropChance = 27.99, instance = "EXCAVATION_SITE_WETLANDS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [271095] = {
     armorType = "NONE",
@@ -42688,7 +42688,7 @@ D.Items = {
       { boss = "MAGMATUS", dropChance = 35.46, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271096] = {
     armorType = "CLOTH",
@@ -42703,7 +42703,7 @@ D.Items = {
       { boss = "FALDRIM_ANVILMAR", dropChance = 31.92, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271097] = {
     armorType = "NONE",
@@ -42718,7 +42718,7 @@ D.Items = {
       { boss = "FALDRIM_ANVILMAR", dropChance = 34.19, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271098] = {
     armorType = "MAIL",
@@ -42733,7 +42733,7 @@ D.Items = {
       { boss = "PLUNDER", dropChance = 31.93, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271201] = {
     armorType = "MAIL",
@@ -42748,7 +42748,7 @@ D.Items = {
       { boss = "WITHERFANG", dropChance = 28.65, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271202] = {
     armorType = "LEATHER",
@@ -42763,7 +42763,7 @@ D.Items = {
       { boss = "WITHERFANG", dropChance = 31.75, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271203] = {
     armorType = "NONE",
@@ -42778,7 +42778,7 @@ D.Items = {
       { boss = "WITHERFANG", dropChance = 32.12, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271204] = {
     armorType = "NONE",
@@ -42793,7 +42793,7 @@ D.Items = {
       { boss = "THE_BARON", dropChance = 31.12, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271205] = {
     armorType = "MAIL",
@@ -42808,7 +42808,7 @@ D.Items = {
       { boss = "THE_BARON", dropChance = 29.79, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271206] = {
     armorType = "CLOTH",
@@ -42823,7 +42823,7 @@ D.Items = {
       { boss = "THE_BARON", dropChance = 30.9, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271207] = {
     armorType = "CLOTH",
@@ -42853,7 +42853,7 @@ D.Items = {
       { boss = "THE_ABANDONED", dropChance = 32.87, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271209] = {
     armorType = "MAIL",
@@ -42868,7 +42868,7 @@ D.Items = {
       { boss = "BJORK", dropChance = 32.86, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271210] = {
     armorType = "CLOTH",
@@ -42883,7 +42883,7 @@ D.Items = {
       { boss = "BJORK", dropChance = 32.17, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271211] = {
     armorType = "MAIL",
@@ -42898,7 +42898,7 @@ D.Items = {
       { boss = "VIKTOR_THE_VILE", dropChance = 32, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271212] = {
     armorType = "LEATHER",
@@ -42913,7 +42913,7 @@ D.Items = {
       { boss = "VIKTOR_THE_VILE", dropChance = 32.78, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271213] = {
     armorType = "NONE",
@@ -42928,7 +42928,7 @@ D.Items = {
       { boss = "RATHMAEL", dropChance = 33.84, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271214] = {
     armorType = "CLOTH",
@@ -42958,7 +42958,7 @@ D.Items = {
       { boss = "RATHMAEL", dropChance = 32.91, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271216] = {
     armorType = "NONE",
@@ -42973,7 +42973,7 @@ D.Items = {
       { boss = "THE_ABANDONED", dropChance = 34.33, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271217] = {
     armorType = "NONE",
@@ -42988,7 +42988,7 @@ D.Items = {
       { boss = "BJORK", dropChance = 34.97, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271218] = {
     armorType = "NONE",
@@ -43003,7 +43003,7 @@ D.Items = {
       { boss = "VIKTOR_THE_VILE", dropChance = 35.28, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [271718] = {
     armorType = "MAIL",
@@ -43039,7 +43039,7 @@ D.Items = {
       { boss = "GENERAL_DRAKKISATH", dropChance = 4.27, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272018] = {
     armorType = "NONE",
@@ -43052,7 +43052,7 @@ D.Items = {
       { boss = "OVERLORD_WYRMTHALAK", dropChance = 7.24, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272019] = {
     armorType = "NONE",
@@ -43065,7 +43065,7 @@ D.Items = {
       { boss = "EMPEROR_DAGRAN_THAURISSAN", dropChance = 7.67, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272020] = {
     armorType = "NONE",
@@ -43078,7 +43078,7 @@ D.Items = {
       { boss = "ALZZIN_THE_WILDSHAPER", dropChance = 4.59, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272021] = {
     armorType = "NONE",
@@ -43091,7 +43091,7 @@ D.Items = {
       { boss = "PRINCE_TORTHELDRIN", dropChance = 6.73, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272022] = {
     armorType = "NONE",
@@ -43104,7 +43104,7 @@ D.Items = {
       { boss = "KING_GORDOK", dropChance = 4.97, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [272393] = {
     armorType = "CLOTH",
@@ -43721,7 +43721,7 @@ D.Items = {
       { boss = "OGGLEFLINT", dropChance = 31.42, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [272998] = {
     armorType = "NONE",
@@ -43736,7 +43736,7 @@ D.Items = {
       { boss = "OGGLEFLINT", dropChance = 33.96, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [272999] = {
     armorType = "NONE",
@@ -43751,7 +43751,7 @@ D.Items = {
       { boss = "OGGLEFLINT", dropChance = 31.01, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273003] = {
     armorType = "NONE",
@@ -43766,7 +43766,7 @@ D.Items = {
       { boss = "BAZZALAN", dropChance = 32.58, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273005] = {
     armorType = "NONE",
@@ -43781,7 +43781,7 @@ D.Items = {
       { boss = "BAZZALAN", dropChance = 32.77, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273007] = {
     armorType = "LEATHER",
@@ -43796,7 +43796,7 @@ D.Items = {
       { boss = "BAZZALAN", dropChance = 31.15, instance = "RAGEFIRE_CHASM", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273022] = {
     armorType = "LEATHER",
@@ -44306,7 +44306,7 @@ D.Items = {
       { boss = "KRESH", dropChance = 9.31, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273085] = {
     armorType = "NONE",
@@ -44319,7 +44319,7 @@ D.Items = {
       { boss = "RATHMAEL", dropChance = 7.34, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273086] = {
     armorType = "NONE",
@@ -44332,7 +44332,7 @@ D.Items = {
       { boss = "GILNID", dropChance = 7.07, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273087] = {
     armorType = "NONE",
@@ -44345,7 +44345,7 @@ D.Items = {
       { boss = "LORD_SERPENTIS", dropChance = 6.62, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273088] = {
     armorType = "NONE",
@@ -44360,7 +44360,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 27.18, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273089] = {
     armorType = "CLOTH",
@@ -44375,7 +44375,7 @@ D.Items = {
       { boss = "LORD_PYTHAS", dropChance = 29.05, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273092] = {
     armorType = "NONE",
@@ -44388,7 +44388,7 @@ D.Items = {
       { boss = "SNEED", dropChance = 7.18, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273096] = {
     armorType = "NONE",
@@ -44401,7 +44401,7 @@ D.Items = {
       { boss = "RAZORCLAW_THE_BUTCHER", dropChance = 7.46, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273097] = {
     armorType = "NONE",
@@ -44414,7 +44414,7 @@ D.Items = {
       { boss = "RELIC_GUARDIAN", dropChance = 6.66, instance = "EXCAVATION_SITE_WETLANDS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273098] = {
     armorType = "NONE",
@@ -44427,7 +44427,7 @@ D.Items = {
       { boss = "LADY_ANACONDRA", dropChance = 6.17, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273099] = {
     armorType = "NONE",
@@ -44440,7 +44440,7 @@ D.Items = {
       { boss = "UNSTABLE_SENTINEL", dropChance = 7.23, instance = "CITY_OF_DALARAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273101] = {
     armorType = "NONE",
@@ -44453,7 +44453,7 @@ D.Items = {
       { boss = "SLAVECRUSHER_GROX", dropChance = 4.19, instance = "KROLDOK_STRONGHOLD", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273102] = {
     armorType = "NONE",
@@ -44466,7 +44466,7 @@ D.Items = {
       { boss = "COOKIE", dropChance = 7.15, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273103] = {
     armorType = "NONE",
@@ -44494,7 +44494,7 @@ D.Items = {
       { boss = "COMMANDER_SPRINGVALE", dropChance = 7.67, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273106] = {
     armorType = "NONE",
@@ -44507,7 +44507,7 @@ D.Items = {
       { boss = "SHADETOOTH", dropChance = 6.79, instance = "EXCAVATION_SITE_WETLANDS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273109] = {
     armorType = "NONE",
@@ -44534,7 +44534,7 @@ D.Items = {
       { boss = "RAS_FROSTWHISPER", dropChance = 3.25, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273113] = {
     armorType = "NONE",
@@ -44547,7 +44547,7 @@ D.Items = {
       { boss = "GOLEM_LORD_ARGELMACH", dropChance = 3.61, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273115] = {
     armorType = "NONE",
@@ -44560,7 +44560,7 @@ D.Items = {
       { boss = "QUARTERMASTER_ZIGRIS", dropChance = 4.31, instance = "BLACKROCK_SPIRE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273116] = {
     armorType = "NONE",
@@ -44573,7 +44573,7 @@ D.Items = {
       { boss = "NANAYA", dropChance = 3.81, instance = "SHAPERS_TERRACE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273117] = {
     armorType = "NONE",
@@ -44586,7 +44586,7 @@ D.Items = {
       { boss = "EZRA_GRIMM", dropChance = 4.06, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273118] = {
     armorType = "NONE",
@@ -44599,7 +44599,7 @@ D.Items = {
       { boss = "DOCTOR_THEOLEN_KRASTINOV", dropChance = 3.71, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273119] = {
     armorType = "NONE",
@@ -44612,7 +44612,7 @@ D.Items = {
       { boss = "JAMMALAN_THE_PROPHET", dropChance = 3.12, instance = "SUNKEN_TEMPLE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273120] = {
     armorType = "NONE",
@@ -44625,7 +44625,7 @@ D.Items = {
       { boss = "TENDRIS_WARPWOOD", dropChance = 7.23, instance = "DIRE_MAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273121] = {
     armorType = "NONE",
@@ -44638,7 +44638,7 @@ D.Items = {
       { boss = "VECTUS", dropChance = 3.47, instance = "SCHOLOMANCE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273122] = {
     armorType = "NONE",
@@ -44651,7 +44651,7 @@ D.Items = {
       { boss = "AMBASSADOR_FLAMELASH", dropChance = 3.4, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273124] = {
     armorType = "NONE",
@@ -44664,7 +44664,7 @@ D.Items = {
       { boss = "BARONESS_ANASTARI", dropChance = 6.62, instance = "STRATHOLME", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273137] = {
     armorType = "NONE",
@@ -44679,7 +44679,7 @@ D.Items = {
       { boss = "SKUM", dropChance = 30.9, instance = "WAILING_CAVERNS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273141] = {
     armorType = "NONE",
@@ -44692,7 +44692,7 @@ D.Items = {
       { boss = "GELIHAST", dropChance = 7.09, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273289] = {
     armorType = "CLOTH",
@@ -44707,7 +44707,7 @@ D.Items = {
       { boss = "RHAHKZOR", dropChance = 31.74, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273293] = {
     armorType = "MAIL",
@@ -44722,7 +44722,7 @@ D.Items = {
       { boss = "SNEED", dropChance = 30.67, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273297] = {
     armorType = "NONE",
@@ -44737,7 +44737,7 @@ D.Items = {
       { boss = "GILNID", dropChance = 31.72, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273298] = {
     armorType = "NONE",
@@ -44752,7 +44752,7 @@ D.Items = {
       { boss = "COOKIE", dropChance = 29.13, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273456] = {
     armorType = "NONE",
@@ -44767,7 +44767,7 @@ D.Items = {
       { boss = "RETHILGORE", dropChance = 30.52, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273457] = {
     armorType = "NONE",
@@ -44782,7 +44782,7 @@ D.Items = {
       { boss = "RETHILGORE", dropChance = 29.79, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273637] = {
     armorType = "NONE",
@@ -44797,7 +44797,7 @@ D.Items = {
       { boss = "BARON_SILVERLAINE", dropChance = 32.36, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273643] = {
     armorType = "NONE",
@@ -44812,7 +44812,7 @@ D.Items = {
       { boss = "COMMANDER_SPRINGVALE", dropChance = 32.29, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273645] = {
     armorType = "CLOTH",
@@ -44827,7 +44827,7 @@ D.Items = {
       { boss = "ODO_THE_BLINDWATCHER", dropChance = 32.85, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273646] = {
     armorType = "MAIL",
@@ -44842,7 +44842,7 @@ D.Items = {
       { boss = "FENRUS_THE_DEVOURER", dropChance = 30.23, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273647] = {
     armorType = "LEATHER",
@@ -44857,7 +44857,7 @@ D.Items = {
       { boss = "WOLF_MASTER_NANDOS", dropChance = 27.53, instance = "SHADOWFANG_KEEP", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273804] = {
     armorType = "LEATHER",
@@ -44872,7 +44872,7 @@ D.Items = {
       { boss = "TARGORR_THE_DREAD", dropChance = 28.09, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273805] = {
     armorType = "LEATHER",
@@ -44887,7 +44887,7 @@ D.Items = {
       { boss = "TARGORR_THE_DREAD", dropChance = 29.59, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273806] = {
     armorType = "NONE",
@@ -44902,7 +44902,7 @@ D.Items = {
       { boss = "TARGORR_THE_DREAD", dropChance = 30.55, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273807] = {
     armorType = "LEATHER",
@@ -44917,7 +44917,7 @@ D.Items = {
       { boss = "KAM_DEEPFURY", dropChance = 29.67, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273808] = {
     armorType = "CLOTH",
@@ -44932,7 +44932,7 @@ D.Items = {
       { boss = "KAM_DEEPFURY", dropChance = 27.67, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273809] = {
     armorType = "NONE",
@@ -44947,7 +44947,7 @@ D.Items = {
       { boss = "HAMHOCK", dropChance = 33.36, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273810] = {
     armorType = "MAIL",
@@ -44962,7 +44962,7 @@ D.Items = {
       { boss = "HAMHOCK", dropChance = 27.32, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273811] = {
     armorType = "NONE",
@@ -44977,7 +44977,7 @@ D.Items = {
       { boss = "HAMHOCK", dropChance = 31.14, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273817] = {
     armorType = "NONE",
@@ -44992,7 +44992,7 @@ D.Items = {
       { boss = "DEXTREN_WARD", dropChance = 30.43, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273819] = {
     armorType = "NONE",
@@ -45007,7 +45007,7 @@ D.Items = {
       { boss = "DEXTREN_WARD", dropChance = 28.36, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273820] = {
     armorType = "NONE",
@@ -45022,7 +45022,7 @@ D.Items = {
       { boss = "DEXTREN_WARD", dropChance = 27.63, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273824] = {
     armorType = "LEATHER",
@@ -45037,7 +45037,7 @@ D.Items = {
       { boss = "BAZIL_THREDD", dropChance = 19.65, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273825] = {
     armorType = "NONE",
@@ -45052,7 +45052,7 @@ D.Items = {
       { boss = "BAZIL_THREDD", dropChance = 21.49, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273827] = {
     armorType = "NONE",
@@ -45067,7 +45067,7 @@ D.Items = {
       { boss = "BAZIL_THREDD", dropChance = 23.71, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273829] = {
     armorType = "NONE",
@@ -45082,7 +45082,7 @@ D.Items = {
       { boss = "BAZIL_THREDD", dropChance = 19.3, instance = "THE_STOCKADE", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273839] = {
     armorType = "NONE",
@@ -45097,7 +45097,7 @@ D.Items = {
       { boss = "GHAMOO_RA", dropChance = 31.9, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273840] = {
     armorType = "NONE",
@@ -45112,7 +45112,7 @@ D.Items = {
       { boss = "GELIHAST", dropChance = 31.4, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273841] = {
     armorType = "NONE",
@@ -45127,7 +45127,7 @@ D.Items = {
       { boss = "LORGUS_JETT", dropChance = 37.4, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273842] = {
     armorType = "MAIL",
@@ -45142,7 +45142,7 @@ D.Items = {
       { boss = "LORGUS_JETT", dropChance = 28.46, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273843] = {
     armorType = "NONE",
@@ -45157,7 +45157,7 @@ D.Items = {
       { boss = "LORGUS_JETT", dropChance = 30.45, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273846] = {
     armorType = "MAIL",
@@ -45172,7 +45172,7 @@ D.Items = {
       { boss = "TWILIGHT_LORD_KELRIS", dropChance = 17.87, instance = "BLACKFATHOM_DEEPS", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [273883] = {
     armorType = "NONE",
@@ -45185,7 +45185,7 @@ D.Items = {
       { boss = "TIDEMISTRESS_CAZASS", dropChance = 32.08, instance = "ALCAZ_PRISON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [273884] = {
     armorType = "LEATHER",
@@ -48530,7 +48530,7 @@ D.Items = {
       { boss = "THE_QUESTIONER", dropChance = 26.69, instance = "ALCAZ_PRISON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [274030] = {
     armorType = "NONE",
@@ -48567,7 +48567,7 @@ D.Items = {
       { boss = "GRUBBIS", dropChance = 33.36, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274043] = {
     armorType = "NONE",
@@ -48595,7 +48595,7 @@ D.Items = {
       { boss = "CROWD_PUMMELER_9_60", dropChance = 23.12, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274068] = {
     armorType = "NONE",
@@ -48610,7 +48610,7 @@ D.Items = {
       { boss = "CROWD_PUMMELER_9_60", dropChance = 31.85, instance = "GNOMEREGAN", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274092] = {
     armorType = "NONE",
@@ -48640,7 +48640,7 @@ D.Items = {
       { boss = "ROOGUG", dropChance = 29.82, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274152] = {
     armorType = "NONE",
@@ -48655,7 +48655,7 @@ D.Items = {
       { boss = "ROOGUG", dropChance = 35.18, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [274155] = {
     armorType = "LEATHER",
@@ -48670,7 +48670,7 @@ D.Items = {
       { boss = "ROOGUG", dropChance = 30.04, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274158] = {
     armorType = "NONE",
@@ -48685,7 +48685,7 @@ D.Items = {
       { boss = "AGGEM_THORNCURSE", dropChance = 32.08, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274159] = {
     armorType = "LEATHER",
@@ -48700,7 +48700,7 @@ D.Items = {
       { boss = "AGGEM_THORNCURSE", dropChance = 33.59, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274160] = {
     armorType = "NONE",
@@ -48715,7 +48715,7 @@ D.Items = {
       { boss = "AGATHELOS_THE_RAGING", dropChance = 31.62, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274161] = {
     armorType = "MAIL",
@@ -48730,7 +48730,7 @@ D.Items = {
       { boss = "OVERLORD_RAMTUSK", dropChance = 33.17, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274217] = {
     armorType = "MAIL",
@@ -48761,7 +48761,7 @@ D.Items = {
       { boss = "DURGEN_DIRGEHAMMER", dropChance = 50.23, instance = "HALL_OF_THANES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [274290] = {
     armorType = "NONE",
@@ -48776,7 +48776,7 @@ D.Items = {
       { boss = "INTERROGATOR_VISHAS", dropChance = 32.31, instance = "SCARLET_MONASTERY", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [274291] = {
     armorType = "MAIL",
@@ -49007,7 +49007,7 @@ D.Items = {
       { boss = "CHARLGA_RAZORFLANK", dropChance = 8.47, instance = "RAZORFEN_KRAUL", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [274484] = {
     armorType = "NONE",
@@ -49845,7 +49845,7 @@ D.Items = {
       { boss = "WITHERFANG", dropChance = 24.99, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = false,
-    verified = false,
+    verified = true,
   },
   [275606] = {
     armorType = "CLOTH",
@@ -50844,7 +50844,7 @@ D.Items = {
       { boss = "BLAZEROAR", dropChance = 17.13, instance = "ALCAZ_PRISON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [276893] = {
     armorType = "NONE",
@@ -50857,7 +50857,7 @@ D.Items = {
       { boss = "ELDER_SHAMAN_BLOODMANE", dropChance = 24.32, instance = "BLACKMAW_HOLD", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [277117] = {
     armorType = "MAIL",
@@ -50885,7 +50885,7 @@ D.Items = {
       { boss = "MAGMUS", dropChance = 13.18, instance = "BLACKROCK_DEPTHS", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [277559] = {
     armorType = "NONE",
@@ -54257,7 +54257,7 @@ D.Items = {
       { boss = "THE_BARON", dropChance = 34.69, instance = "RUINS_OF_LORDAERON", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [284079] = {
     armorType = "NONE",
@@ -54344,7 +54344,7 @@ D.Items = {
       { boss = "MR_SMITE", dropChance = 23.63, instance = "THE_DEADMINES", type = "drop" },
     },
     unique = true,
-    verified = false,
+    verified = true,
   },
   [285292] = {
     armorType = "NONE",
