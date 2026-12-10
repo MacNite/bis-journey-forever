@@ -1,0 +1,732 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 250183,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Rezept: Langsam gegarter prähistorischer Raptor",
+        "enUS": "Recipe: Prehistoric Pulled Raptor"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/250183",
+        "https://nether.wowhead.com/forever/de/tooltip/item/250183",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252938,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Blauer Drachenschuppenhelm",
+        "enUS": "Pattern: Blue Dragonscale Helm"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252938",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252938",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6988",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273116,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Arkane Schmiede",
+        "enUS": "Blueprint: Arcane Forge"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273116",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273116",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8505",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6935",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "sources": [
+        {
+          "boss": "NANAYA",
+          "dropChance": 3.81,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 280009,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Titanosaur Scale Pendant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280009",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8434",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6630",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "TITANOSAUR",
+          "dropChance": 49.34,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 280011,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Deeproar Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280011",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8435",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6632",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "TITANOSAUR",
+          "dropChance": 51.05,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 280013,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Frostfang Mail Vest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280013",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8494",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6916",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "RAVASAUR_HUNTERS",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 280014,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Raptorscale Bulwark"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280014",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8493",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6915",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "RAVASAUR_HUNTERS",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 280015,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Venomvessel Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280015",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8442",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6653",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "VENOMRIDGE",
+          "dropChance": 33.98,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 280016,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Spiderchitin Wrap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280016",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8444",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6666",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "VENOMRIDGE",
+          "dropChance": 29.06,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 280017,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Octoclaw Chain Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280017",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8443",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6655",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "VENOMRIDGE",
+          "dropChance": 28.28,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 280019,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Dinofrill Casque"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280019",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8452",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6708",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "THUNDERHOOF",
+          "dropChance": 32.11,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 280021,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Tooth of the Matriarch"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280021",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8460",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6749",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "DIREHORN_MATRIARCH",
+          "dropChance": 32.82,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 280023,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Nanaya's Control Spire"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280023",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8501",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6928",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "NANAYA",
+          "dropChance": 31.18,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 280025,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Leggings of Curation"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280025",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8502",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6930",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "NANAYA",
+          "dropChance": 31.43,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 280026,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Albinofur Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280026",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8480",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6828",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6860",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6959",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "KING_OP",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        },
+        {
+          "boss": "SNOWTALON",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        },
+        {
+          "boss": "VITRIX",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 280029,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Cinderedge Crescent"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280029",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8466",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6768",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6872",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "CINDER",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        },
+        {
+          "boss": "VITRIX",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 280045,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Regal Direhorn Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280045",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8458",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6726",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "DIREHORN_MATRIARCH",
+          "dropChance": 32.49,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 287037,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Shaper's Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287037",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8512",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6970",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 287038,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Naturopathy Footpads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287038",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8515",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6994",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 287039,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Tattered Explorer's Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287039",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8516",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6995",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 287041,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Time-Forgotten Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287041",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8518",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6997",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 287042,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Pauldrons of the Stone Guardian"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287042",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6998",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 287043,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Predaceous Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287043",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8519",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6999",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 287044,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Predator's Shroud"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287044",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8513",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6984",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 287045,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Ancient Mattock"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287045",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8514",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6985",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 287046,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Pylon Poker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287046",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8520",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7000",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

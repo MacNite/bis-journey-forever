@@ -2581,7 +2581,11 @@
         "https://www.wowhead.com/forever/item=280012/talon-of-torrel",
         "https://www.wowhead.com/forever/de/item=280012/talon-of-torrel",
         "https://nether.wowhead.com/forever/de/tooltip/item/280012",
-        "https://foreverdb.net/item/280012-talon-of-torrel"
+        "https://foreverdb.net/item/280012-talon-of-torrel",
+        "https://nether.wowhead.com/forever/tooltip/item/280012",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8495",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6918",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
       ],
       "quality": "RARE",
       "itemLevel": 63,
@@ -2597,6 +2601,11 @@
           "text": {
             "enUS": "Drops from Tor'Rel."
           }
+        },
+        {
+          "boss": "RAVASAUR_HUNTERS",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
         }
       ]
     },
@@ -2612,7 +2621,11 @@
         "https://nether.wowhead.com/forever/de/tooltip/item/280078",
         "https://foreverdb.net/item/280078-apprentices-protective-treads",
         "https://foreverbis.net/rogue/assassination/alliance/",
-        "https://foreverbis.net/rogue/assassination/horde/"
+        "https://foreverbis.net/rogue/assassination/horde/",
+        "https://nether.wowhead.com/forever/tooltip/item/280078",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8411",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6242",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
       ],
       "quality": "RARE",
       "itemLevel": 57,
@@ -2629,6 +2642,12 @@
             "enUS": "Drops from Gortek the Apprentice.",
             "deDE": "Beute von Gortek der Lehrling."
           }
+        },
+        {
+          "boss": "GORTEK_THE_APPRENTICE",
+          "dropChance": 44.32,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
         }
       ]
     },
@@ -2645,7 +2664,11 @@
         "https://foreverdb.net/item/287026-escape-plan",
         "https://foreverbis.net/rogue/assassination/alliance/",
         "https://foreverbis.net/rogue/assassination/horde/",
-        "https://foreverbis.net/rogue/subtlety/alliance/"
+        "https://foreverbis.net/rogue/subtlety/alliance/",
+        "https://nether.wowhead.com/forever/tooltip/item/287026",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8270",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6020",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
       ],
       "quality": "RARE",
       "itemLevel": 54,
@@ -2662,6 +2685,11 @@
             "enUS": "Creature drop recorded in WoW Forever. The creature is unidentified.",
             "deDE": "Kreaturenbeute in WoW Forever. Die Kreatur ist noch nicht identifiziert."
           }
+        },
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
         }
       ]
     }

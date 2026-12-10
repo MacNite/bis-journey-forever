@@ -1,0 +1,3138 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 12827,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Pläne: Beschaulichkeit",
+        "enUS": "Plans: Serenity"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12827",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12827",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10072",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5489"
+      ],
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "PLANS"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 12830,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Pläne: Verderbnis",
+        "enUS": "Plans: Corruption"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12830",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12830",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10440",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5490"
+      ],
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "STRATHOLME",
+          "boss": "PLANS"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 12833,
+      "itemLevel": 63,
+      "name": {
+        "deDE": "Pläne: Hammer der Titanen",
+        "enUS": "Plans: Hammer of the Titans"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12833",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12833",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5391",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10331"
+      ],
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 8.29,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 12839,
+      "itemLevel": 63,
+      "name": {
+        "deDE": "Pläne: Herzsucher",
+        "enUS": "Plans: Heartseeker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12839",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12839",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5227",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9981"
+      ],
+      "sources": [
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 0.88,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 12845,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Medaillon des Glaubens",
+        "enUS": "Medallion of Faith"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12845",
+        "https://nether.wowhead.com/forever/de/tooltip/item/12845",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L250",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5183",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9914"
+      ],
+      "sources": [
+        {
+          "boss": "MALOR_THE_ZEALOUS",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13172,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Grimms Toller Tabak",
+        "enUS": "Grimm's Premium Tobacco"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13172",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13172",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9866"
+      ],
+      "sources": [
+        {
+          "boss": "EZRA_GRIMM",
+          "dropChance": 23.63,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 13250,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kopf von Balnazzar",
+        "enUS": "Head of Balnazzar"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13250",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13250",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5271",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13251,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kopf von Baron Rivendare",
+        "enUS": "Head of Baron Rivendare"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13251",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13251",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10395",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 5.57,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13344,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Dracorian Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13344",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5428",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10375",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 14.35,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 13345,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Seal of Rivendare"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13345",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5430",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10385",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 14.76,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13350,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Insignien der schwarzen Wache",
+        "enUS": "Insignia of the Black Guard"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13350",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13350",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10312",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "sources": [
+        {
+          "boss": "BLACK_GUARD_SWORDSMITH",
+          "dropChance": 3.83,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13351,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Purpurrote Hammerschmiedschürze",
+        "enUS": "Crimson Hammersmith's Apron"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13351",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13351",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9961",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "sources": [
+        {
+          "boss": "CRIMSON_HAMMERSMITH",
+          "dropChance": 2.41,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 13359,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Crown of Tyranny"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13359",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5260",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10006",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 13361,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Skullforge Reaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13361",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5434",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10381",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 8.03,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 13372,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Slavedriver's Cane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13372",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5409",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10356",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 10.78,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 13374,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Soulstealer Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13374",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5405",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10358",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 10.49,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 13375,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Crest of Retribution"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13375",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5408",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10359",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 11.09,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 13376,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Royal Tribunal Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13376",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5284",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10341",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "MAGISTRATE_BARTHILAS",
+          "dropChance": 14.42,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_AMMO",
+      "id": 13377,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Miniature Cannon Balls"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13377",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5224",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9974",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 84.87,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 13380,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Willey's Portable Howitzer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13380",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5223",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9971",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 16.9,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 13383,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Woollies of the Prancing Minstrel"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13383",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5120",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9841",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "HEARTHSINGER_FORRESTEN",
+          "dropChance": 18.86,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 13384,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Rainbow Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13384",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5119",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9840",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "HEARTHSINGER_FORRESTEN",
+          "dropChance": 17.88,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 13385,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Tome of Knowledge"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13385",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5243",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9994",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ARCHIVIST_GALFORD",
+          "dropChance": 18.99,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 13386,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Archivist Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13386",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5240",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9991",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ARCHIVIST_GALFORD",
+          "dropChance": 18.82,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 13387,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Foresight Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13387",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5241",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9990",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ARCHIVIST_GALFORD",
+          "dropChance": 18.27,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 13388,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "The Postmaster's Tunic"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13388",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5149",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9931",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "POSTMASTER_MALOWN",
+          "dropChance": 20.07,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 13389,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "The Postmaster's Trousers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13389",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5150",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9932",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "POSTMASTER_MALOWN",
+          "dropChance": 16.14,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 13390,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "The Postmaster's Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13390",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5148",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9936",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "POSTMASTER_MALOWN",
+          "dropChance": 5.02,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 13391,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "The Postmaster's Treads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13391",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5151",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9933",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "POSTMASTER_MALOWN",
+          "dropChance": 14.5,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 13392,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "The Postmaster's Seal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13392",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5152",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9930",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "POSTMASTER_MALOWN",
+          "dropChance": 18.65,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 13394,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Skul's Cold Embrace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13394",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5071",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9826",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "SKUL",
+          "dropChance": 32.86,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13395,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Skul's Fingerbone Claws"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13395",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5070",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9828",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "SKUL",
+          "dropChance": 37.12,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONOFFHAND",
+      "id": 13399,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Gargoyle Shredder Talons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13399",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5304",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10248",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "STONESPINE",
+          "dropChance": 31.25,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 13401,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "The Cruel Hand of Timmy"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13401",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5169",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9896",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TIMMY_THE_CRUEL",
+          "dropChance": 19.24,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 13402,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Timmy's Galoshes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13402",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5168",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9895",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TIMMY_THE_CRUEL",
+          "dropChance": 17.85,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 13403,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Grimgore Noose"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13403",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5167",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9897",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TIMMY_THE_CRUEL",
+          "dropChance": 18.62,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 13405,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Wailing Nightbane Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13405",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5135",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9877",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_UNFORGIVEN",
+          "dropChance": 17.88,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 13408,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Soul Breaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13408",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5137",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9879",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_UNFORGIVEN",
+          "dropChance": 17.11,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 13409,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Tearfall Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13409",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5136",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9880",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_UNFORGIVEN",
+          "dropChance": 16.99,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 13505,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Runeblade of Baron Rivendare"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13505",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5422",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10398",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 0.06,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 13515,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Ramstein's Lightning Bolts"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13515",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5407",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10360",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 12.22,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 13520,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Rezept: Fläschchen mit destillierter Weisheit",
+        "enUS": "Recipe: Flask of Distilled Wisdom"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13520",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13520",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5270",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10016"
+      ],
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 13524,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Skull of Burning Shadows"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13524",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5384",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10323",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 17.64,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13525,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Darkbind Fingers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13525",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5387",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10327",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 10.85,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 13526,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Flamescarred Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13526",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5388",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10328",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 10.54,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 13527,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Lavawalker Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13527",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5389",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10329",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 11.53,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 13528,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Twilight Void Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13528",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5386",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10330",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 10.21,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 13529,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Husk of Nerub'enkan"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13529",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5364",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10259",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 17.45,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 13530,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Fangdrip Runners"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13530",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5368",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10266",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 10.11,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 13531,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Crypt Stalker Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13531",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5367",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10267",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 10.32,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13532,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Darkspinner Claws"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13532",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5366",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10268",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 10.38,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 13533,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Acid-etched Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13533",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5365",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10269",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 10.42,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 13534,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Banshee Finger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13534",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5320",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10279",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 16.5,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 13535,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Coldtouch Phantom Wraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13535",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5322",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10285",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 10.22,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 13537,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Chillhide Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13537",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5323",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10286",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 9.69,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 13538,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Windshrieker Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13538",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5321",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10287",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 9.89,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13539,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Banshee's Touch"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13539",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5324",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10288",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 10.31,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 14495,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Muster: Geisterzwirnhose",
+        "enUS": "Pattern: Ghostweave Pants"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14495",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14495",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5473",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10436",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 14512,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Trachten des wahren Glaubens",
+        "enUS": "Pattern: Truefaith Vestments"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14512",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14512",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5258",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10015"
+      ],
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15768,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Tückischer Ledergürtel",
+        "enUS": "Pattern: Wicked Leather Belt"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15768",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15768",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5475",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10437",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15777,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Runenverzierte Lederschultern",
+        "enUS": "Pattern: Runic Leather Shoulders"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15777",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15777",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5474",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10067",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 15880,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kopf von Ramstein dem Verschlinger",
+        "enUS": "Head of Ramstein the Gorger"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15880",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15880",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 1.29,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16052,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Bauplan: Modularer Stimmenverstärker",
+        "enUS": "Schematic: Voice Amplification Modulator"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16052",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16052",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5477",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10069",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16248,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Formel: Waffe - Unheilige Waffe",
+        "enUS": "Formula: Enchant Weapon - Unholy Weapon"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16248",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16248",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5472",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10435",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16249,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Formel: Zweihandwaffe - Erhebliche Intelligenz",
+        "enUS": "Formula: Enchant 2H Weapon - Major Intellect"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16249",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16249",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5471",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10066",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16668,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Kilt der Elemente",
+        "enUS": "Kilt of Elements"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16668",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16668",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5441",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10390",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 10.02,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 16675,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Bestienjägerstiefel",
+        "enUS": "Beaststalker's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16675",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16675",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5360",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10261",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 15.65,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16678,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Bestienjägerhose",
+        "enUS": "Beaststalker's Pants"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16678",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16678",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5440",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10386",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.07,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 16682,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Stiefel des Magisters",
+        "enUS": "Magister's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16682",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16682",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5117",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9842",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "HEARTHSINGER_FORRESTEN",
+          "dropChance": 17.78,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 16697,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Armschienen des Gläubigen",
+        "enUS": "Devout Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16697",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16697",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5450",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10051",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10419",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16699,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Gamaschen der Furcht",
+        "enUS": "Dreadmist Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16699",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16699",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5437",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10391",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.87,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 16704,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Sandalen der Furcht",
+        "enUS": "Dreadmist Sandals"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16704",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16704",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5316",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10278",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16709,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Hose der Schattenkunst",
+        "enUS": "Shadowcraft Pants"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16709",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16709",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5438",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10389",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.87,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16719,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Kilt des Wildherzens",
+        "enUS": "Wildheart Kilt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16719",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16719",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5439",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10392",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.01,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 16724,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Stulpen des Lichts",
+        "enUS": "Lightforge Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16724",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16724",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5165",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9898",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "TIMMY_THE_CRUEL",
+          "dropChance": 17.99,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16728,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Beinplatten des Lichts",
+        "enUS": "Lightforge Legplates"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16728",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16728",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5442",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10393",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 8.62,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 16732,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Beinplatten der Ehre",
+        "enUS": "Legplates of Valor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16732",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16732",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5443",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10394",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 9.36,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 16737,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Stulpen der Ehre",
+        "enUS": "Gauntlets of Valor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16737",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5403",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10355",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "RAMSTEIN_THE_GORGER",
+          "dropChance": 15.88,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 17061,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Juno's Shadow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17061",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5466",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10065",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10434",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18658,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Ultrablendender Schattenreflektor",
+        "enUS": "Schematic: Ultra-Flash Shadow Reflector"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18658",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18658",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5476",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10068",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18718,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Grand Crusader's Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18718",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5261",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10007",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18720,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Shroud of the Nathrezim"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18720",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5263",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10008",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BALNAZZAR",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 18728,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Anastari Heirloom"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18728",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5317",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10280",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 16.22,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 18729,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Screeching Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18729",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5319",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10282",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 16.48,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18730,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Shadowy Laced Handwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18730",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5318",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10281",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 17.47,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18734,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Pale Moon Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18734",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5382",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10324",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 18.4,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18735,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Maleki's Footwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18735",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5383",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10325",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 16.88,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18737,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Bone Slicing Hatchet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5385",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10321",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MALEKI_THE_PALLID",
+          "dropChance": 18.4,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18739,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Chitinous Plate Legguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18739",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5362",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10263",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 17.59,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18740,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Thuzadin Sash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18740",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5361",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10264",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "NERUBENKAN",
+          "dropChance": 17.32,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18744,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Plaguebat Fur Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18744",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5468",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10064",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10433",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18745,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Sacred Cloth Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18745",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5469",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10060",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10429",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        },
+        {
+          "boss": "MALOR_THE_ZEALOUS",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 22301,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Ironweave Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22301",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5526",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10034",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "SOTHOS_AND_JARIENS_HEIRLOOMS",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 22406,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Redemption"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22406",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5226",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9980",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 17.3,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 22407,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Helm of the New Moon"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22407",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5217",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9975",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "dropChance": 17.35,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 22410,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Gauntlets of Deftness"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22410",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5429",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10383",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 17.13,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 22412,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Thuzadin Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22412",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5424",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10374",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "BARON_RIVENDARE",
+          "dropChance": 17.98,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 249524,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Formel: Armschiene - Überragende Beweglichkeit",
+        "enUS": "Formula: Enchant Bracer - Superior Agility"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/249524",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249524",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5479",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252937,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Rote Drachenschuppengamaschen",
+        "enUS": "Pattern: Red Dragonscale Leggings"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252937",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252937",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5480",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254140,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Bodenlose Reagenzientasche",
+        "enUS": "Pattern: Bottomless Reagent Bag"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254140",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254140",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5481",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 264230,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: SAF-T-Notzerfetzer: Everlook",
+        "enUS": "Schematic: SAF-T Emergency Ripper: Everlook"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/264230",
+        "https://nether.wowhead.com/forever/de/tooltip/item/264230",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273117,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Werkbank des Anarchisten",
+        "enUS": "Blueprint: Anarchist's Workbench"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273117",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273117",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5100",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9868",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "sources": [
+        {
+          "boss": "EZRA_GRIMM",
+          "dropChance": 4.06,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273124,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Webstuhl",
+        "enUS": "Blueprint: Loom"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273124",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273124",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5327",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10289",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "sources": [
+        {
+          "boss": "BARONESS_ANASTARI",
+          "dropChance": 6.62,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 276394,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Luxurious Smoking Jacket"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276394",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5102",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9865",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "EZRA_GRIMM",
+          "dropChance": 28.34,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 276395,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Grimm's Packing Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276395",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5103",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9864",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "EZRA_GRIMM",
+          "dropChance": 27.79,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 276397,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Hand of the Zealous"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276397",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5185",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9913",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "MALOR_THE_ZEALOUS",
+          "dropChance": 32.75,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 276398,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Scarlet Malice"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276398",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5186",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9910",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "MALOR_THE_ZEALOUS",
+          "dropChance": 31.41,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 276399,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Plate of the Scarlet Bastion"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276399",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5187",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9911",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "MALOR_THE_ZEALOUS",
+          "dropChance": 31.41,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 276403,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Scarlet Bonebreaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276403",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5202",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9957",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "CRIMSON_HAMMERSMITH",
+          "dropChance": 32.76,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 276419,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Lightcrest Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276419",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5204",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9959",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "CRIMSON_HAMMERSMITH",
+          "dropChance": 31.49,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 276455,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Swordsmith Mitts"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276455",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5347",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10310",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BLACK_GUARD_SWORDSMITH",
+          "dropChance": 31.54,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 276456,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Plague Defiled Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276456",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5348",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10309",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L442"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BLACK_GUARD_SWORDSMITH",
+          "dropChance": 31.86,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

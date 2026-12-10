@@ -1,0 +1,1479 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_BAG",
+      "id": 932,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Satteltaschen für ein Teufelsross",
+        "enUS": "Fel Steed Saddlebags"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/932",
+        "https://nether.wowhead.com/forever/de/tooltip/item/932",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L725",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1473",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1292,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Schlächterbeil",
+        "enUS": "Butcher's Cleaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1292",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1292",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L756",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1501",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": "RAZORCLAW_THE_BUTCHER",
+          "dropChance": 29.85,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1318,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Nachthäscher",
+        "enUS": "Night Reaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1318",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1318",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L878",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1609",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1482,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Klinge von Shadowfang",
+        "enUS": "Shadowfang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1482",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1482",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L875",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1607",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1483,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Gesichtzerkracher",
+        "enUS": "Face Smasher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1483",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1483",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L877",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1602",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1484,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Hexenstock",
+        "enUS": "Witching Stave"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1484",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1484",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L881",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1610",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 1489,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Düsternishüllenrüstung",
+        "enUS": "Gloomshroud Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1489",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1489",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L872",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1600",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1935,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Assassinenklinge",
+        "enUS": "Assassin's Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1935",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1935",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L876",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1608",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 1974,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Geiststoß-Armschienen",
+        "enUS": "Mindthrust Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1974",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1974",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L873",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1601",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 2205,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Dämmerbringer",
+        "enUS": "Duskbringer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2205",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2205",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L880",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1604",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 2292,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Nekrologie-Roben",
+        "enUS": "Necrology Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2292",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2292",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L871",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1603",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 2807,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Guillotinenaxt",
+        "enUS": "Guillotine Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2807",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2807",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L874",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1605",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 3191,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Gekrümmte Kriegsaxt",
+        "enUS": "Arced War Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3191",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3191",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L787",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1527",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "COMMANDER_SPRINGVALE",
+          "dropChance": 32.92,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 3194,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Schwarze Bosheit",
+        "enUS": "Black Malice"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3194",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3194",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L879",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1606",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 3230,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Schwarzwolf-Armschienen",
+        "enUS": "Black Wolf Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3230",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3230",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L836",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1568",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "FENRUS_THE_DEVOURER",
+          "dropChance": 30.58,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 3748,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Felinen-Mantel",
+        "enUS": "Feline Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3748",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3748",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L849",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1578",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "WOLF_MASTER_NANDOS",
+          "dropChance": 31.76,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 5254,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Unverwüstliche Schiftung",
+        "enUS": "Rugged Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5254",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5254",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L711",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1452",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "RETHILGORE",
+          "dropChance": 28.3,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 5442,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Arugals Kopf",
+        "enUS": "Head of Arugal"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5442",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5442",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L657"
+      ],
+      "sources": [
+        {
+          "boss": "ARCHMAGE_ARUGAL",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 5943,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Riss-Armschienen",
+        "enUS": "Rift Bracers"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5943",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5943",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L825",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1559"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": "ARUGALS_VOIDWALKER",
+          "dropChance": 8.14,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6220,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Meteorsplitter",
+        "enUS": "Meteor Shard"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6220",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6220",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L864",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1590",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L657"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "ARCHMAGE_ARUGAL",
+          "dropChance": 29.53,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6226,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Blutige Schürze",
+        "enUS": "Bloody Apron"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6226",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6226",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L757",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1502",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "RAZORCLAW_THE_BUTCHER",
+          "dropChance": 30.28,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 6283,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Das Buch von Ur",
+        "enUS": "The Book of Ur"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6283",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6283",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L931"
+      ],
+      "sources": [
+        {
+          "boss": "THE_BOOK_OF_UR",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 6314,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Wolfmeister Cape",
+        "enUS": "Wolfmaster Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6314",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6314",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L850",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1579",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "WOLF_MASTER_NANDOS",
+          "dropChance": 31.06,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6318,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Odos Leystab",
+        "enUS": "Odo's Ley Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6318",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6318",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L800",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1538",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "ODO_THE_BLINDWATCHER",
+          "dropChance": 30.21,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 6319,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Gurt des Blindsehers",
+        "enUS": "Girdle of the Blindwatcher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6319",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6319",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L801",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1539",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "ODO_THE_BLINDWATCHER",
+          "dropChance": 30.65,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 6320,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Wappen des Kommandanten",
+        "enUS": "Commander's Crest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6320",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6320",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L785",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1526",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "COMMANDER_SPRINGVALE",
+          "dropChance": 30.77,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 6321,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Silverlaines Familiensiegel",
+        "enUS": "Silverlaine's Family Seal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6321",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6321",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L769",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1516",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "BARON_SILVERLAINE",
+          "dropChance": 32.32,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 6323,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Szepter des Barons",
+        "enUS": "Baron's Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6323",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6323",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L770",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1517",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "BARON_SILVERLAINE",
+          "dropChance": 32.49,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6324,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Robe von Arugal",
+        "enUS": "Robes of Arugal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6324",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6324",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L862",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1588",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L657"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "ARCHMAGE_ARUGAL",
+          "dropChance": 28.85,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 6340,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Fenrus' Balg",
+        "enUS": "Fenrus' Hide"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6340",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6340",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L835",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1567",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "FENRUS_THE_DEVOURER",
+          "dropChance": 31.01,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 6341,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Unheimliche Stalllaterne",
+        "enUS": "Eerie Stable Lantern"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6341",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6341",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L724",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L786",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1472",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1530",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L4"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "COMMANDER_SPRINGVALE",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 6392,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Gürtel von Arugal",
+        "enUS": "Belt of Arugal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6392",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6392",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L863",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1589",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L657"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "ARCHMAGE_ARUGAL",
+          "dropChance": 27.98,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6633,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Schlächterschnitzler",
+        "enUS": "Butcher's Slicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6633",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6633",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L758",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1503",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "RAZORCLAW_THE_BUTCHER",
+          "dropChance": 29.99,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 6895,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Jordans Schmiedehammer",
+        "enUS": "Jordan's Smithing Hammer"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6895",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6895",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L923"
+      ],
+      "sources": [
+        {
+          "boss": "JORDANS_SMITHING_HAMMER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251341,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Kettenhemd des Gardisten",
+        "enUS": "Plans: Guard's Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251341",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251341",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L727",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1474",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251364,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Kreuzfahrers",
+        "enUS": "Plans: Crusader's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251364",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251364",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L730",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1477",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L524",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L555",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805"
+      ],
+      "sources": [
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "RHAHKZOR",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "SNEED",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253902,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane makellose Robe",
+        "enUS": "Pattern: Filigreed Pristine Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253902",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253902",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L738",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1480",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L556",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805"
+      ],
+      "sources": [
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "SNEED",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253904,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane Seidenrobe",
+        "enUS": "Pattern: Filigreed Silky Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253904",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253904",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L739",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1481",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L587",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253912,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane glänzende Robe",
+        "enUS": "Pattern: Filigreed Shining Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253912",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253912",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L743",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1485",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L662",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832"
+      ],
+      "sources": [
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "COOKIE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273096,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Gerbrahmen",
+        "enUS": "Blueprint: Tanning Rack"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273096",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273096",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L759",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1504",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "sources": [
+        {
+          "boss": "RAZORCLAW_THE_BUTCHER",
+          "dropChance": 7.46,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273105,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Toxinstudie",
+        "enUS": "Blueprint: Toxin Study"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273105",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273105",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L790",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1529",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "sources": [
+        {
+          "boss": "COMMANDER_SPRINGVALE",
+          "dropChance": 7.67,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273456,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Klauen des Zellwärters",
+        "enUS": "Cell Keeper's Claws"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273456",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273456",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L713",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1454",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "RETHILGORE",
+          "dropChance": 30.52,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 273457,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Zaubererhalsband",
+        "enUS": "Sorcerer Collar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273457",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273457",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L714",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1453",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "RETHILGORE",
+          "dropChance": 29.79,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273637,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Klinge von Silverlaine",
+        "enUS": "Blade of Silverlaine"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273637",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273637",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L772",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1518",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "BARON_SILVERLAINE",
+          "dropChance": 32.36,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 273643,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Worgenbann-Talisman",
+        "enUS": "Worgenbane Talisman"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273643",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273643",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L789",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1528",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "COMMANDER_SPRINGVALE",
+          "dropChance": 32.29,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 273645,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Sicht des Blindsehers",
+        "enUS": "Blindwatcher's Sight"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273645",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273645",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L803",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1540",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "ODO_THE_BLINDWATCHER",
+          "dropChance": 32.85,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 273646,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Halbgefressene Stiefel",
+        "enUS": "Half-Eaten Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273646",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273646",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L838",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1569",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "FENRUS_THE_DEVOURER",
+          "dropChance": 30.23,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 273647,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Worgpelzgamaschen",
+        "enUS": "Worgpelt Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273647",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273647",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L852",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1580",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "WOLF_MASTER_NANDOS",
+          "dropChance": 27.53,
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "MAGE"
+      ],
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 276631,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Kaltflammensäbel",
+        "enUS": "Coldflame Saber"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276631",
+        "https://nether.wowhead.com/forever/de/tooltip/item/276631",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L775"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "BARON_SILVERLAINE",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

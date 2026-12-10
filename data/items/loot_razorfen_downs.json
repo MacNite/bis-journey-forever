@@ -1,0 +1,2482 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 10420,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Schädel des Kältebringers",
+        "enUS": "Skull of the Coldbringer"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10420",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10420",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 32.02,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 10567,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Quillshooter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10567",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2084",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4259",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10570,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Manslayer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10570",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2086",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4261",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10571,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Ebony Boneclub"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10571",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2085",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4260",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "classes": [
+        "MAGE"
+      ],
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 10572,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Freezing Shard"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10572",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2083",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4258",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10573,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Boneslasher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10573",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2087",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4262",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 10574,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Corpseshroud"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10574",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2077",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4252",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10578,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Thoughtcast Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10578",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2081",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4256",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10581,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Death's Head Vestment"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10581",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2078",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4253",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10582,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Briar Tredders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10582",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2082",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4257",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10583,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Quillward Harness"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10583",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2079",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4254",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10584,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Stormgale Fists"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10584",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2080",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4255",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L13"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10758,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "X'caliboar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10758",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2040",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4200",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "RAGGLESNOUT",
+          "dropChance": 37.36,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10760,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Swine Fists"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10760",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2067",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4104",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "dropChance": 34.06,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10761,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Coldrage Dagger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10761",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2053",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4223",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 31.46,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10762,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Robes of the Lich"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10762",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2051",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4219",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 28.87,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 10763,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Icemetal Barbute"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10763",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2050",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4220",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 29.54,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10764,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Deathchill Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10764",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2052",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4221",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 27.84,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10765,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Bonefingers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10765",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2054",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4222",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 26.17,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 10766,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Plaguerot Sprig"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10766",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2066",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4105",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "dropChance": 30.77,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 10767,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Savage Boar's Guard"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10767",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2039",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4201",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "RAGGLESNOUT",
+          "dropChance": 29.77,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10768,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Boar Champion's Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10768",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2038",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4202",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "RAGGLESNOUT",
+          "dropChance": 29.05,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 10769,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Glowing Eye of Mordresh"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10769",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2012",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4135",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "dropChance": 32.83,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 10770,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Mordresh's Lifeless Skull"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10770",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2014",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4134",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "dropChance": 32.96,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10771,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Deathmage Sash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10771",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2013",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4136",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "dropChance": 32.34,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10772,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Glutton's Cleaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10772",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2025",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4164",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "dropChance": 32.33,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 10774,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Fleshhide Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10774",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2024",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4165",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "dropChance": 31.82,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10775,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Carapace of Tuten'kash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10775",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2001",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4075",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "TUTENKASH",
+          "dropChance": 31.6,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 10776,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Silky Spider Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10776",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2000",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4074",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "TUTENKASH",
+          "dropChance": 33.67,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10777,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Arachnid Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10777",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2002",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4076",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L666"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "TUTENKASH",
+          "dropChance": 32.56,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251398,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Pläne: Stiefel des Offiziers",
+        "enUS": "Plans: Officer's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251398",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251398",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4078",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4114",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4150",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4182",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4240",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3547",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3679",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3866",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3899",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3932"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251399,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Pläne: Stiefel der Schildwache",
+        "enUS": "Plans: Sentinel's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251399",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251399",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4092",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4124",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4152",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4203",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3548",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3680",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3867",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3900",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3933",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5146",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5257"
+      ],
+      "sources": [
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "DUSTWRAITH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SERGEANT_BLY",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251400,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Plans: Stiefel der Wacht",
+        "enUS": "Plans: Warder's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251400",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251400",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4093",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4125",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4155",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4184",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4235",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3549",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3681",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3868",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3901",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3934",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4659",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5100",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5147",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5232"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SERGEANT_BLY",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "ZERILLIS",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251401,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Pläne: Stiefel des Präfekten",
+        "enUS": "Plans: Prefect's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251401",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251401",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4086",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4115",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4151",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4183",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4234",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3550",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3682",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3869",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3902",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3935"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251402,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Pläne: Stiefel des Rechtsprechers",
+        "enUS": "Plans: Justicar's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251402",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251402",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4081",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4141",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4167",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4228",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3551",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3683",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3870",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3903",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3936",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4683",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5148"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "GALGANN_FIREHAMMER",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "SERGEANT_BLY",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252843,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Lederschuhe des Streuners",
+        "enUS": "Pattern: Prowler's Leather Shoes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252843",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252843",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4089",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4121",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4140",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4171",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4208",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4232",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3552",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3684",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3871",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3904",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3937"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252844,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Lederschuhe des Schleichers",
+        "enUS": "Pattern: Skulker's Leather Shoes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252844",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252844",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4084",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4116",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4178",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3553",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3685",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3872",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3905",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3938"
+      ],
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252845,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Lederschuhe des Aufsehers",
+        "enUS": "Pattern: Warden's Leather Shoes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252845",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252845",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4091",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4111",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4149",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4174",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4210",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4233",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3554",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3686",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3873",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3906",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3939"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252846,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Lederschuhe des Himmelsrufers",
+        "enUS": "Pattern: Skycaller's Leather Shoes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252846",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252846",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4085",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4123",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4154",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4169",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4238",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3555",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3687",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3874",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3907",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3940"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252847,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Lederschuhe des Heilers",
+        "enUS": "Pattern: Mender's Leather Shoes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252847",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252847",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4088",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4119",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4143",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4176",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4231",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3556",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3688",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3875",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3908",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3941"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252896,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Panzerstiefel des Pirschers",
+        "enUS": "Pattern: Stalker's Mail Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252896",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252896",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4087",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4118",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4146",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4173",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4227",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3557",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3689",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3876",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3909",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3942",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4627",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5144"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "SERGEANT_BLY",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252897,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Panzerstiefel des Himmelsrufers",
+        "enUS": "Pattern: Skycaller's Mail Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252897",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252897",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4117",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4148",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4172",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4205",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4239",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3558",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3690",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3877",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3910"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252898,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Panzerstiefel des Scharmützlers",
+        "enUS": "Pattern: Skirmisher's Mail Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252898",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252898",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4122",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4145",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4209",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4237",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3559",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3691",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3878",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3911",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3943"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252899,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Panzerstiefel des Heilers",
+        "enUS": "Pattern: Mender's Mail Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252899",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252899",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4120",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4181",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4207",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4226",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3560",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3692",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3879",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3912",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3944"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254038,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Vergoldete Kordel",
+        "enUS": "Pattern: Gilded Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254038",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254038",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4082",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4110",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4153",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4170",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4206",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3561",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3693",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3880",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3913"
+      ],
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "RAGGLESNOUT",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254040,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Schäumende Kordel",
+        "enUS": "Pattern: Frothing Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254040",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254040",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4080",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4113",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4142",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4236",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3562",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3694",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3881",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3914",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3945"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254042,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Feurige Kordel",
+        "enUS": "Pattern: Fiery Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254042",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254042",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4079",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4109",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4139",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4179",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4230",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3563",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3695",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3882",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3915",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3946"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254044,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Schwarze Kordel",
+        "enUS": "Pattern: Black Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254044",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254044",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4112",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4138",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4175",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4229",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3564",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3696",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3916",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3947"
+      ],
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254046,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Goldene Kordel",
+        "enUS": "Pattern: Golden Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254046",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254046",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4083",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4147",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4180",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3565",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3697",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3883",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3917",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3948"
+      ],
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254048,
+      "itemLevel": 45,
+      "name": {
+        "deDE": "Muster: Strahlende Kordel",
+        "enUS": "Pattern: Radiant Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254048",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254048",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4090",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4144",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4177",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3566",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3698",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3884",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3918",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3949"
+      ],
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "MORDRESH_FIRE_EYE",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "TUTENKASH",
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCANIST_DOAN",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 274380,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Decaying Flesh Bands"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274380",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2069",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4107",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "PLAGUEMAW_THE_ROTTING",
+          "dropChance": 32.97,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274381,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Coldbringer Spine"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274381",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2056",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4224",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "AMNENNAR_THE_COLDBRINGER",
+          "dropChance": 27.09,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 274385,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Abomination Chain"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274385",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2027",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4166",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L436"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "GLUTTON",
+          "dropChance": 33.41,
+          "instance": "RAZORFEN_DOWNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

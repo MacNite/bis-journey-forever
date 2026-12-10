@@ -31,3 +31,7 @@ data/inbox/*.md
 
 # copied into the addon folder at packaging time
 BisJourney/LICENSE
+
+# Local addon research sources and extracted scratch data
+docs/source/*/
+data/inbox/extracted/

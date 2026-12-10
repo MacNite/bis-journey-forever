@@ -6386,7 +6386,11 @@
         "https://www.wowhead.com/forever/item=274432/stone-keeper-spire",
         "https://www.wowhead.com/forever/de/item=274432/stone-keeper-spire",
         "https://nether.wowhead.com/forever/de/tooltip/item/274432",
-        "https://foreverdb.net/item/274432-stone-keeper-spire"
+        "https://foreverdb.net/item/274432-stone-keeper-spire",
+        "https://nether.wowhead.com/forever/tooltip/item/274432",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2258",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4706",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
       ],
       "quality": "RARE",
       "itemLevel": 49,
@@ -6402,6 +6406,12 @@
           "text": {
             "enUS": "Drops from Archaedas."
           }
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "dropChance": 31.57,
+          "instance": "ULDAMAN",
+          "type": "drop"
         }
       ]
     },
@@ -6731,7 +6741,11 @@
         "https://foreverdb.net/item/287040-dinosaur-hide-belt",
         "https://foreverbis.net/druid/feral-bear/alliance/",
         "https://foreverbis.net/druid/feral-bear/horde/",
-        "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot"
+        "https://www.icy-veins.com/wow-forever/feral-druid-melee-dps-and-tank-pve-gear-best-in-slot",
+        "https://nether.wowhead.com/forever/tooltip/item/287040",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8517",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6996",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L26"
       ],
       "quality": "RARE",
       "itemLevel": 61,
@@ -6748,6 +6762,11 @@
             "enUS": "Acquisition in WoW Forever is unconfirmed.",
             "deDE": "Die Herkunft in WoW Forever ist unbestätigt."
           }
+        },
+        {
+          "boss": null,
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
         }
       ]
     }

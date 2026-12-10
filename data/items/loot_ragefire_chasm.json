@@ -1,0 +1,836 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 14145,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Verfluchte Teufelsklinge",
+        "enUS": "Cursed Felblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14145",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14145",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L296",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1292",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "dropChance": 29.66,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 14147,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Höhlenbewohner-Armschienen",
+        "enUS": "Cavedweller Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14147",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14147",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L312",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1305",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "JERGOSH_THE_INVOKER",
+          "dropChance": 30.04,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 14148,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Kristallene Manschetten",
+        "enUS": "Crystalline Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14148",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14148",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L295",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1291",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "dropChance": 27.68,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 14149,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Unterirdisches Cape",
+        "enUS": "Subterranean Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14149",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14149",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L294",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1290",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "dropChance": 30.07,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14150,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Robe der Hervorrufung",
+        "enUS": "Robe of Evocation"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14150",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14150",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L311",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1304",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "JERGOSH_THE_INVOKER",
+          "dropChance": 30.97,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 14151,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Singende Klinge",
+        "enUS": "Chanting Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14151",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14151",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L313",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1306",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "JERGOSH_THE_INVOKER",
+          "dropChance": 32.65,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 14540,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Herz von Taragaman dem Hungerleider",
+        "enUS": "Taragaman the Hungerer's Heart"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14540",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14540",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L675"
+      ],
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "dropChance": 53.78,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251360,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Veteranen",
+        "enUS": "Plans: Veteran's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251360",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251360",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L315",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1307",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L554",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L658",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832"
+      ],
+      "sources": [
+        {
+          "boss": "JERGOSH_THE_INVOKER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "COOKIE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "SNEED",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251361,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Gardisten",
+        "enUS": "Plans: Guard's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251361",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251361",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L298",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1293",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805"
+      ],
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "SNEED",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251362,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Beschützers",
+        "enUS": "Plans: Protector's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251362",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251362",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L299",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1294",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L728",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1475",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L523",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L605",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816"
+      ],
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "MR_SMITE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "RHAHKZOR",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251363,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Akolythen",
+        "enUS": "Plans: Acolyte's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251363",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251363",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L300",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1295",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L729",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1476",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "sources": [
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "RHAHKZOR",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252780,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Totemikerlederhandschuhe",
+        "enUS": "Pattern: Totemic Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252780",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252780",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L345",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1319",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L585",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L607",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816"
+      ],
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "MR_SMITE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252781,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederhandschuhe des Sturmreiters",
+        "enUS": "Pattern: Stormrider's Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252781",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252781",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L330",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1281",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L733",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1478",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L608",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L486",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L358"
+      ],
+      "sources": [
+        {
+          "boss": "OGGLEFLINT",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "MR_SMITE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "DEVIATE_FAERIE_DRAGON",
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252782,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederhandschuhe der Weisheit",
+        "enUS": "Pattern: Wisdom's Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252782",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252782",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L301",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L331",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L346",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1282",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1296",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1320",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L734",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1479",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L586",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L609",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L259"
+      ],
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "OGGLEFLINT",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "TARAGAMAN_THE_HUNGERER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "MR_SMITE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_COBRAHN",
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253906,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane Flammenrobe",
+        "enUS": "Pattern: Filigreed Flame Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253906",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253906",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L316",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1308",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L740",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1482",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L525",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L588",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "JERGOSH_THE_INVOKER",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "RHAHKZOR",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253908,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane Schattenrobe",
+        "enUS": "Pattern: Filigreed Shadow Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253908",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253908",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L347",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1321",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L741",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1483",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_COBRAHN",
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 253910,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Filigrane Perlenrobe",
+        "enUS": "Pattern: Filigreed Pearly Gown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/253910",
+        "https://nether.wowhead.com/forever/de/tooltip/item/253910",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L348",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1322",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L742",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1484",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L661",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832"
+      ],
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        },
+        {
+          "boss": "FEL_STEED_SHADOW_CHARGER",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        },
+        {
+          "boss": "COOKIE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 272996,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Troggzepter",
+        "enUS": "Trogg Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272996",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272996",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L327",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1279",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "OGGLEFLINT",
+          "dropChance": 31.42,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 272998,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Knochenschlagring",
+        "enUS": "Bone Knuckles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272998",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272998",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L328",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1280",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "OGGLEFLINT",
+          "dropChance": 33.96,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 272999,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Barbarische Armbrust",
+        "enUS": "Barbaric Crossbow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272999",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272999",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L329",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1278",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "OGGLEFLINT",
+          "dropChance": 31.01,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273003,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Sengender Dolch",
+        "enUS": "Searing Dagger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273003",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273003",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L342",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1316",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "dropChance": 32.58,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 273005,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Satyrnhaut-Umhang",
+        "enUS": "Satyrskin Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273005",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273005",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L343",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1318",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "dropChance": 32.77,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 273007,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Abgrundläufer",
+        "enUS": "Chasm Walkers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273007",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273007",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L344",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1317",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L447"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "BAZZALAN",
+          "dropChance": 31.15,
+          "instance": "RAGEFIRE_CHASM",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    }
+  ]
+}

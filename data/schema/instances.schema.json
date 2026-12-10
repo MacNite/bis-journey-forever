@@ -72,6 +72,8 @@
         "subzones": { "description": "Subzone texts (GetSubZoneText) of the boss area, used as 'approaching boss' hint.", "$ref": "common.schema.json#/$defs/localizedStringList" },
         "uiMapId": { "description": "Instance floor uiMapID the boss is on.", "$ref": "common.schema.json#/$defs/nullableGameId" },
         "optional": { "type": "boolean" },
+        "verified": { "type": "boolean" },
+        "refs": { "$ref": "common.schema.json#/$defs/refs" },
         "note": { "$ref": "common.schema.json#/$defs/localizedString" }
       },
       "required": ["key", "name", "order"],

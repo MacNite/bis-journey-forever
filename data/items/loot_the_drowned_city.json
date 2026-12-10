@@ -1,0 +1,995 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 271718,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Linken's Boots of Iron"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271718",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/SharedLoot.lua#L52",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": "CAPTAIN_DREADRISE",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "DEATHLESS_MARROW",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "GILL",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "MINLOTH_THE_SERPENT",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "PRIMEVAL_ELEMENTAL",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "PYROMANCER_BRAXTON",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "UMBRA",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "VARTAKA",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        },
+        {
+          "boss": "ZULALAI",
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 274598,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Bloodslash Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274598",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8008",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ZULALAI",
+          "dropChance": 33.57,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 274599,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Oathbound Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274599",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8009",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ZULALAI",
+          "dropChance": 33.86,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 274600,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Berserker Shackles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274600",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8010",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ZULALAI",
+          "dropChance": 32.56,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274601,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Harpoon of Command"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274601",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8039",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "VARTAKA",
+          "dropChance": 33.43,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 274602,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Brinebelly Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274602",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8040",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "VARTAKA",
+          "dropChance": 32.52,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 274603,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Dreadfrost Saber"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274603",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8023",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "CAPTAIN_DREADRISE",
+          "dropChance": 34.43,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 274604,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Frosty Blunderbuss"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274604",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8024",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "CAPTAIN_DREADRISE",
+          "dropChance": 32.23,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 274605,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Briny Sash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274605",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8025",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "CAPTAIN_DREADRISE",
+          "dropChance": 33.24,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274606,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Bloodspine Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274606",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8047",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "DEATHLESS_MARROW",
+          "dropChance": 27.69,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 274607,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Viscera Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274607",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8048",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "DEATHLESS_MARROW",
+          "dropChance": 29.01,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 274608,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Maw of Min'loth"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274608",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8055",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "MINLOTH_THE_SERPENT",
+          "dropChance": 32.84,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 274609,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Serpentbane Crown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274609",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8056",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "MINLOTH_THE_SERPENT",
+          "dropChance": 34.1,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 274610,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Ritual-Binder's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274610",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8057",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "MINLOTH_THE_SERPENT",
+          "dropChance": 33.01,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 274611,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Robe of the Drowned"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274611",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8031",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "PRIMEVAL_ELEMENTAL",
+          "dropChance": 32.54,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 274612,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Waterlogged Burial Shroud"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274612",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8032",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "PRIMEVAL_ELEMENTAL",
+          "dropChance": 32.76,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 274613,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Priestess Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274613",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8041",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "VARTAKA",
+          "dropChance": 33.93,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 274614,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Knucklebone Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274614",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8049",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": "DEATHLESS_MARROW",
+          "dropChance": 31.56,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 274615,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Heart of the Primeval"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274615",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8033",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "PRIMEVAL_ELEMENTAL",
+          "dropChance": 34.67,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 286646,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Gill's Gills"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286646",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8016",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5527",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "GILL",
+          "dropChance": 51.82,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 286649,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Tidebound Dagger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286649",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8017",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5528",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "GILL",
+          "dropChance": 48.18,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 286650,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Pyromancer's Baton"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286650",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8064",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5551",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "PYROMANCER_BRAXTON",
+          "dropChance": 52.07,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 286651,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Flamestarter's Signet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286651",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8065",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5552",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "PYROMANCER_BRAXTON",
+          "dropChance": 47.93,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 286658,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Umbral Scaled Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286658",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8072",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5539",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "UMBRA",
+          "dropChance": 46.35,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 286662,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Deep-Dweller's Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286662",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8073",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5538",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L450"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "UMBRA",
+          "dropChance": 53.65,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 286997,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Depth-Risen Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286997",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8081",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5571",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 286998,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Deep Flora Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286998",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8082",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5577",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 286999,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Deathcrawler's Chest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286999",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8083",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5578",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 287000,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Skin-Flayed Footguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287000",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8084",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5579",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 287001,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Waterlogged Shoulderpads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287001",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8085",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5580",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 287002,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Risen Sentry's Links"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287002",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8086",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5569",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 287003,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Corroded Handguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287003",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8087",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5581",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 287004,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Touch of the Depths"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287004",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8088",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5582",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 287005,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Sword of Dismemberment"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287005",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8089",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5574",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 287006,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Resurged Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287006",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8090",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5583",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L21"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DROWNED_CITY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

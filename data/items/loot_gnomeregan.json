@@ -1,0 +1,1420 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4408,
+      "itemLevel": 15,
+      "name": {
+        "deDE": "Bauplan: Mechanisches Eichhörnchen",
+        "enUS": "Schematic: Mechanical Squirrel"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4408",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4408",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2677"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4409,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Bauplan: Kleine Zephyriumladung",
+        "enUS": "Schematic: Small Seaforium Charge"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4409",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4409",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2678"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4410,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Bauplan: Schattenschutzbrille",
+        "enUS": "Schematic: Shadow Goggles"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4410",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4410",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2679"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4411,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Flammendeflektor",
+        "enUS": "Schematic: Flame Deflector"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4411",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4411",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1361",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2680"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 0.5,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4412,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Bauplan: Mondsichtgewehr",
+        "enUS": "Schematic: Moonsight Rifle"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4412",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4412",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2681"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4413,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Bauplan: Diskombobulatorstrahl",
+        "enUS": "Schematic: Discombobulator Ray"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4413",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4413",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1359",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2682"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 0.68,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4414,
+      "itemLevel": 33,
+      "name": {
+        "deDE": "Bauplan: Tragbarer bronzener Mörser",
+        "enUS": "Schematic: Portable Bronze Mortar"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4414",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4414",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2683"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4415,
+      "itemLevel": 37,
+      "name": {
+        "deDE": "Bauplan: Handwerkermonokel",
+        "enUS": "Schematic: Craftsman's Monocle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4415",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4415",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1357",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2684"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4416,
+      "itemLevel": 39,
+      "name": {
+        "deDE": "Bauplan: Goblin-Landmine",
+        "enUS": "Schematic: Goblin Land Mine"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4416",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4416",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2685"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 4417,
+      "itemLevel": 40,
+      "name": {
+        "deDE": "Bauplan: Große Zephyriumladung",
+        "enUS": "Schematic: Large Seaforium Charge"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4417",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4417",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2686"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 6672,
+      "itemLevel": 37,
+      "name": {
+        "deDE": "Bauplan: Blitzstrahlbombe",
+        "enUS": "Schematic: Flash Bomb"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6672",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6672",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2687"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 0.48,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 6716,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Bauplan: EZ-Thro-Dynamit",
+        "enUS": "Schematic: EZ-Thro Dynamite"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6716",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6716",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2688"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 7192,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Bauplan: Goblin-Raketenstiefel",
+        "enUS": "Schematic: Goblin Rocket Boots"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7192",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7192",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2689"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 0.5,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 7560,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Gnomen-Universalfernbedienung",
+        "enUS": "Schematic: Gnomish Universal Remote"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7560",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7560",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2691"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 7742,
+      "itemLevel": 40,
+      "name": {
+        "deDE": "Bauplan: Gnomisches Verbergungsgerät",
+        "enUS": "Schematic: Gnomish Cloaking Device"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7742",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7742",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1363",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2690"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9280,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Gelbe Lochkarte",
+        "enUS": "Yellow Punch Card"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9280",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9280",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1390"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9281,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Rote Lochkarte",
+        "enUS": "Red Punch Card"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9281",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9281",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1392"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9282,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Blaue Lochkarte",
+        "enUS": "Blue Punch Card"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9282",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9282",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1391"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9316,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Prismalochkarte",
+        "enUS": "Prismatic Punch Card"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9316",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9316",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1393"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 9326,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Schmutzverkrusteter Ring",
+        "enUS": "Grime-Encrusted Ring"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9326",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9326",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1388"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 9445,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Grubbis' Pfoten",
+        "enUS": "Grubbis Paws"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9445",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9445",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1288",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2554",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "GRUBBIS",
+          "dropChance": 32.61,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 9446,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Elektrokutionatorbein",
+        "enUS": "Electrocutioner Leg"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9446",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9446",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1314",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2613",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "ELECTROCUTIONER_6000",
+          "dropChance": 31.43,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 9447,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Electrocutioner Lagnut"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9447",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1313",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2614",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "ELECTROCUTIONER_6000",
+          "dropChance": 29.55,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9448,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Spidertank Oilrag"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9448",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1315",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2615",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "ELECTROCUTIONER_6000",
+          "dropChance": 28.45,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9449,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Handlicher Meuteverprügler",
+        "enUS": "Manual Crowd Pummeler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9449",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9449",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1326",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2642",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "CROWD_PUMMELER_9_60",
+          "dropChance": 32.74,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 9450,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Gnombot-Betriebs-Stiefel",
+        "enUS": "Gnomebot Operating Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9450",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9450",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1327",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2643",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "CROWD_PUMMELER_9_60",
+          "dropChance": 31.76,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9452,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Hydrokrückstock",
+        "enUS": "Hydrocane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9452",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9452",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1303",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2583",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "VISCOUS_FALLOUT",
+          "dropChance": 33.02,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9453,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Toxinvergelter",
+        "enUS": "Toxic Revenger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9453",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9453",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1302",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2584",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "VISCOUS_FALLOUT",
+          "dropChance": 32.33,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 9454,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Säurengänger",
+        "enUS": "Acidic Walkers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9454",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9454",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1301",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2585",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "VISCOUS_FALLOUT",
+          "dropChance": 31.72,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9455,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Emissary Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9455",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1341",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2718",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "DARK_IRON_AMBASSADOR",
+          "dropChance": 35.8,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9456,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Glass Shooter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9456",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1342",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2719",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "DARK_IRON_AMBASSADOR",
+          "dropChance": 31.56,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 9457,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Royal Diplomatic Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9457",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1343",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2720",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "DARK_IRON_AMBASSADOR",
+          "dropChance": 28.51,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 9458,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Thermaplugg's Central Core"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9458",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1355",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 22.87,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9459,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Thermaplugg's Left Arm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9459",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1356",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2673",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 23.43,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 9461,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Charged Gear"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9461",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1354",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2674",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 23.86,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9485,
+      "itemLevel": 30,
+      "name": {
+        "enUS": "Vibroblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9485",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1378",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2744",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9486,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Superaufgeladene Streitaxt",
+        "enUS": "Supercharger Battle Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9486",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9486",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1380",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2746",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9487,
+      "itemLevel": 29,
+      "name": {
+        "enUS": "Hi-Tech Supergun"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9487",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1377",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2743",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9488,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Oszillierender Servohammer",
+        "enUS": "Oscillating Power Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9488",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9488",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1379",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2745",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9489,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Gyromatic Icemaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9489",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1382",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2748",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9490,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Gizmotronisches Megahackbeil",
+        "enUS": "Gizmotron Megachopper"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9490",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9490",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1381",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2747",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 9491,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Hotshot Pilot's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9491",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1374",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2740",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9492,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Electromagnetic Gigaflux Reactivator"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9492",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1353",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2675",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L664"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "dropChance": 22.33,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 9508,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Mechbuilder's Overalls"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9508",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1373",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2739",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9509,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Petroleumpfützen-Gamaschen",
+        "enUS": "Petrolspill Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9509",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9509",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1375",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2741",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 9510,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Caverndeep Trudgers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9510",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1376",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2742",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L11"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 11827,
+      "itemLevel": 40,
+      "name": {
+        "deDE": "Bauplan: Lil' Smoky",
+        "enUS": "Schematic: Lil' Smoky"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11827",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11827",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1383"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 11828,
+      "itemLevel": 41,
+      "name": {
+        "deDE": "Bauplan: Winzige wandelnde Bombe",
+        "enUS": "Schematic: Pet Bombling"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11828",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11828",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1365"
+      ],
+      "sources": [
+        {
+          "boss": "MEKGINEER_THERMAPLUGG",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 274042,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Gürtel der Betrügereien",
+        "enUS": "Skullduggery Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274042",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274042",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1291",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2556",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "GRUBBIS",
+          "dropChance": 33.36,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 274043,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Irradiated Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274043",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1290",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2555",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "GRUBBIS",
+          "dropChance": 32.62,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 274049,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Bauplan: 9-60 Batteriepack",
+        "enUS": "Schematic: 9-60 Battery Pack"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274049",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274049",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1330",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2646",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "sources": [
+        {
+          "boss": "CROWD_PUMMELER_9_60",
+          "dropChance": 23.12,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 274068,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Thermapluggs Ehrenmedaille",
+        "enUS": "Thermaplugg Medal of Honor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274068",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274068",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1329",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2644",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L434"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "CROWD_PUMMELER_9_60",
+          "dropChance": 31.85,
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 17064,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Shard of the Scale"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17064",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8748"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "dropChance": 5.79,
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 17068,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Deathbringer"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17068",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8749"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "dropChance": 5.85,
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 17075,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Vis'kag the Bloodletter"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17075",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8750"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "dropChance": 5.72,
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278548,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Sash of the Broodmother"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278548",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8751"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 278549,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Bracers of Royal Authority"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278549",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8752"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 278550,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Regent's Veil"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278550",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8753"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 278551,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Matron's Call"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278551",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8754"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278552,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Grips of Influence"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278552",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8755"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278553,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Prestor's Stride"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278553",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8756"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "HUNTER",
+        "MAGE",
+        "DRUID"
+      ],
+      "id": 279031,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbter Helm des Wächters",
+        "enUS": "Corrupted Helm of the Warden"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279031",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279031",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8757"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "PALADIN",
+        "ROGUE",
+        "PRIEST"
+      ],
+      "id": 279032,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbter Helm der Schildwache",
+        "enUS": "Corrupted Helm of the Sentinel"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279032",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279032",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8758"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "WARRIOR",
+        "SHAMAN",
+        "WARLOCK"
+      ],
+      "id": 279033,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbter Helm des Vorboten",
+        "enUS": "Corrupted Helm of the Harbinger"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279033",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279033",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8759"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ONYXIA",
+          "instance": "ONYXIAS_LAIR",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

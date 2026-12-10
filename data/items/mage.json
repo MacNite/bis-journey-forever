@@ -2909,7 +2909,13 @@
         "https://nether.wowhead.com/forever/de/tooltip/item/280031",
         "https://foreverdb.net/item/280031-sparklance-wand",
         "https://foreverbis.net/mage/arcane/alliance/",
-        "https://foreverbis.net/mage/arcane/horde/"
+        "https://foreverbis.net/mage/arcane/horde/",
+        "https://nether.wowhead.com/forever/tooltip/item/280031",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8473",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8486",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6799",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6861",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L456"
       ],
       "quality": "RARE",
       "itemLevel": 63,
@@ -2926,6 +2932,16 @@
             "enUS": "Creature drop recorded in WoW Forever. The creature is unidentified.",
             "deDE": "Kreaturenbeute in WoW Forever. Die Kreatur ist noch nicht identifiziert."
           }
+        },
+        {
+          "boss": "BOLT",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
+        },
+        {
+          "boss": "VITRIX",
+          "instance": "SHAPERS_TERRACE",
+          "type": "drop"
         }
       ]
     }

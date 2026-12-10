@@ -5,6 +5,16 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
+### Added
+
+- Loot browser coverage for 28 Forever dungeons and encounter rosters for the three launch raids.
+  The catalog includes 1,705 new equipment, quest, recipe and token records with sourced loot locations.
+- A re-runnable addon extraction workflow and per-instance WORLD bundle import destination.
+
+### Changed
+
+- Generated Lua omits research references. The JSON catalog retains source provenance.
+
 ## [0.1.0] – 2026-12-09
 
 First release. All milestones M1–M10 are implemented; `v1.0.0` follows after the in-game checks (M0

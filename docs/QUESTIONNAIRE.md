@@ -58,6 +58,7 @@ Additional fixed requirements from the original brief:
    Answer:
 3. **Leveling gear** – Leveling milestone lists (e.g. 40/50)?
    Default: Out of scope for v1.0 (phases are data-driven, so a `LEVELING_50` phase can be added later without code changes).
+   The loot browser covers all live Forever dungeons. BiS lists remain at level 60.
    Answer:
 4. **Hardcore / self-found** – Any special mode (no auction house, no trading)?
    Default: No special mode. A filter "hide auction-house/BoE-only sources" exists in the loot browser.

@@ -1,0 +1,1074 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 249692,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Varrox Bleichhufs Kopf",
+        "enUS": "Head of Varrox Bleakhoof"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/249692",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249692",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "sources": [
+        {
+          "boss": "VARROX_BLEAKHOOF",
+          "dropChance": 4.47,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 249696,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Hauer der Ungebrochenen",
+        "enUS": "Tusks of the Unbroken"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/249696",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249696",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "sources": [
+        {
+          "boss": "BONESNOUT_THE_UNBROKEN",
+          "dropChance": 23.29,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 249697,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Klauen des großen Bären",
+        "enUS": "Claws of the Great Bear"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/249697",
+        "https://nether.wowhead.com/forever/de/tooltip/item/249697",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "sources": [
+        {
+          "boss": "WITHERMAW",
+          "dropChance": 21.88,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251453,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Pläne: Erretterbrustplatte",
+        "enUS": "Plans: Breastplate of Salvation"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251453",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251453",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8391",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6521",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252893,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Tunika der Holzschlundfeste",
+        "enUS": "Pattern: Timbermaw Tunic"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252893",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252893",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8403",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6570",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 264231,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: EZ- und SAF-Feldtransporter: Hyjalgipfel",
+        "enUS": "Schematic: EZ and SAF Field Transporter: Mt. Hyjal"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/264231",
+        "https://nether.wowhead.com/forever/de/tooltip/item/264231",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8402",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 276893,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Ritualtotem des Schwarzschlunds",
+        "enUS": "Blackmaw Ritual Totem"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276893",
+        "https://nether.wowhead.com/forever/de/tooltip/item/276893",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "sources": [
+        {
+          "boss": "ELDER_SHAMAN_BLOODMANE",
+          "dropChance": 24.32,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 280056,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Flameslash Crescent"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280056",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8349",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6144",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "IMPAAN_THE_IMPRISONER",
+          "dropChance": 33.03,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 280058,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Impish Chain Hood"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280058",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8351",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6157",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "IMPAAN_THE_IMPRISONER",
+          "dropChance": 30.5,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 280060,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Lucky Shovelnose Tuft"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280060",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8335",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6187",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "BONESNOUT_THE_UNBROKEN",
+          "dropChance": 32.24,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 280062,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Cloak of the Fleshborer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280062",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8326",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6327",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "WITHERMAW",
+          "dropChance": 32.3,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 280064,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Withering Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280064",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8328",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6343",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "WITHERMAW",
+          "dropChance": 28.8,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 280066,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Trousers of the Ebon Giant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280066",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8366",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6400",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BLACKMAW_BEHEMOTH",
+          "dropChance": 32.02,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 280067,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Blackmaw Chain Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280067",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8367",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6411",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "BLACKMAW_BEHEMOTH",
+          "dropChance": 30.19,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 280068,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Bloody Claws of Attack"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280068",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8381",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6381",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ELDER_SHAMAN_BLOODMANE",
+          "dropChance": 31.0,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 280069,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Shamanic Wristguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280069",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8383",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6370",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ELDER_SHAMAN_BLOODMANE",
+          "dropChance": 21.96,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 280070,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Veilpiercer Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280070",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8382",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6358",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ELDER_SHAMAN_BLOODMANE",
+          "dropChance": 23.75,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 280071,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Flamebreak Talisman"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280071",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8357",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6452",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "UNBOUND_SPIRIT",
+          "dropChance": 32.83,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 280072,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cowl of Dark Ambition"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280072",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8358",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6429",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "UNBOUND_SPIRIT",
+          "dropChance": 30.94,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 280073,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Burnished Pridescales"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280073",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8359",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6440",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "UNBOUND_SPIRIT",
+          "dropChance": 32.71,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 280074,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Scalding Flamehoof"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280074",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8373",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6485",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "VARROX_BLEAKHOOF",
+          "dropChance": 32.4,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 280075,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Bleak Eye Shoulderplates"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280075",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8374",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6474",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "VARROX_BLEAKHOOF",
+          "dropChance": 30.85,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 280076,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Horns of Varrox"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280076",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8375",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6463",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "VARROX_BLEAKHOOF",
+          "dropChance": 31.62,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 280077,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Fist of Revelation"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280077",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8410",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6240",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "GORTEK_THE_APPRENTICE",
+          "dropChance": 51.89,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 280079,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Lunarlight Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280079",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8342",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6220",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "MOONTOUCHED_WANDERER",
+          "dropChance": 47.03,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 280080,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Claymore of Two Moons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280080",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8343",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6209",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "MOONTOUCHED_WANDERER",
+          "dropChance": 50.26,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 280081,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Sad-Sack Sandals"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280081",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6306",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "MOPES",
+          "dropChance": 37.1,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 280082,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Staff of Sorrow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280082",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6305",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "MOPES",
+          "dropChance": 61.29,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 280083,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Truesight Rifle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280083",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6289",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "SABELLA_NO_EYES",
+          "dropChance": 48.94,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 280084,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Furbolg Rib Protector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280084",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6290",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "SABELLA_NO_EYES",
+          "dropChance": 48.51,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 280085,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Tunnelweb Pincer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280085",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8418",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6263",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "TUNNELWEB_MATRIARCH",
+          "dropChance": 47.25,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 280086,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Octofinger Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280086",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8419",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6274",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "TUNNELWEB_MATRIARCH",
+          "dropChance": 49.77,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 287028,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Tormented Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287028",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8393",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6541",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 287029,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Nature Guardian's Legguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287029",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8394",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6566",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 287030,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Blackmaw Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287030",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8395",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6567",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 287031,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Spearfisher's Waders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287031",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8398",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6577",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 287032,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Den Champion's Binding"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287032",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8390",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6507",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 287035,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Demon Worshipper's Necklace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287035",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8399",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6578",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 287036,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Satyr's Touch"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287036",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8397",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6553",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

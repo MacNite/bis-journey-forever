@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/paladin/holy.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 2569c9f2204e
+-- Data version: e1d837d7a19f
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

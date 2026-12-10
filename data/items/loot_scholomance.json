@@ -1,0 +1,2920 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 2801,
+      "itemLevel": 64,
+      "name": {
+        "deDE": "Klinge von Hanna",
+        "enUS": "Blade of Hanna"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2801",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2801",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 59,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 13398,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Boots of the Shrieker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13398",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4966",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8269",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 12.48,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 13501,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Rezept: Erheblicher Manatrank",
+        "enUS": "Recipe: Major Mana Potion"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13501",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13501",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4972",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8281"
+      ],
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 8.38,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 13521,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Rezept: Fläschchen mit oberster Macht",
+        "enUS": "Recipe: Flask of Supreme Power"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13521",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13521",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4708",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8034"
+      ],
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 4.49,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13626,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Menschlicher Kopf von Ras Frostraunen",
+        "enUS": "Human Head of Ras Frostwhisper"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13626",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13626",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 1.45,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 13725,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Krastinovs Tasche der Schrecken",
+        "enUS": "Krastinov's Bag of Horrors"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13725",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13725",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 13.07,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 13920,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Gesunde Großdrachenschuppe",
+        "enUS": "Healthy Dragon Scale"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13920",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13920",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5002"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 13944,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Tombstone Breastplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13944",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4963",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8271",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 12.15,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 13952,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Iceblade Hacker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13952",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4706",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8025",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 14.45,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 13953,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Silent Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13953",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4969",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8272",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 12.82,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 13955,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Stoneform Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13955",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4595",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7952",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 22.61,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 13957,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Gargoyle Slashers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13957",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4597",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7950",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 18.48,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 13983,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Gravestone War Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13983",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4601",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7954",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 24.14,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 14024,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Frightalon"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14024",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4600",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7949",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "KIRTONOS_THE_HERALD",
+          "dropChance": 23.55,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14340,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Freezing Lich Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14340",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4698",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8026",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 14.21,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 14487,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Bonechill Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14487",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4707",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8021",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 15.49,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 14502,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Frostbite Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14502",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4701",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8022",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 14.69,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 14514,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Robe der Leere",
+        "enUS": "Pattern: Robe of the Void"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14514",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14514",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4953",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8280"
+      ],
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 8.58,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 14522,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Maelstrom Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14522",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4702",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8027",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 13.74,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 14528,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Rattlecage Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14528",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4635",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7979",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RATTLEGORE",
+          "dropChance": 12.77,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 14531,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Frightskull Shaft"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14531",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4636",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7980",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "RATTLEGORE",
+          "dropChance": 12.92,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14536,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Bonebrace Hauberk"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14536",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4993",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8354",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 14537,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Corpselight Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14537",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4634",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7981",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RATTLEGORE",
+          "dropChance": 12.86,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 14538,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Deadwalker Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14538",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4632",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7982",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RATTLEGORE",
+          "dropChance": 12.36,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 14541,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Barovian Family Sword"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14541",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4617",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7965",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 11.97,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 14545,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Ghostloom Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14545",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4615",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7964",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 12.69,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 14576,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Ebon Hilt of Marduk"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14576",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4664",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7993",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "MARDUK_BLACKPOOL",
+          "dropChance": 3.86,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 14577,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Skullsmoke Pants"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14577",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4679",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8006",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "VECTUS",
+          "dropChance": 2.92,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14611,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Bloodmail Hauberk"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14611",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4727",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4766",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4806",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4844",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4882",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4919",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8051",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8088",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8125",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8161",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8197",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8232",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 14614,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Bloodmail Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14614",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4734",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4773",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4813",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4851",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4889",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4926",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8048",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8085",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8122",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8158",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8194",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8229",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14626,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Necropile Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14626",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4725",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4764",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4804",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4842",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4880",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4917",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8071",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8108",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8145",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8181",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8217",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8252",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 14629,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Necropile Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14629",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4729",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4768",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4808",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4846",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4884",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4921",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8068",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8105",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8142",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8178",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8214",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8249",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 14631,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Necropile Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14631",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4741",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4780",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4820",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4858",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4896",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4933",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8067",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8104",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8141",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8177",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8213",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8248",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 14632,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Necropile Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14632",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4736",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4775",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4815",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4853",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4891",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4928",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8069",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8106",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8143",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8179",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8215",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8250",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 14633,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Necropile Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14633",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4724",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4763",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4803",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4841",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4879",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4916",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8070",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8107",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8144",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8180",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8216",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8251",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 14636,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cadaverous Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14636",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4733",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4772",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4812",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4850",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4888",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4925",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8055",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8092",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8129",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8165",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8201",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8236",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14637,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cadaverous Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14637",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4726",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4765",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4805",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4843",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4881",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4918",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8054",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8091",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8128",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8164",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8200",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8235",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 14638,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cadaverous Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14638",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4776",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4816",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4854",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4892",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4929",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8057",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8094",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8131",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8167",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8203",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8238",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15773,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Muster: Tückische Lederrüstung",
+        "enUS": "Pattern: Wicked Leather Armor"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15773",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15773",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5000",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8358",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15776,
+      "itemLevel": 61,
+      "name": {
+        "deDE": "Muster: Runenverzierte Lederrüstung",
+        "enUS": "Pattern: Runic Leather Armor"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15776",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15776",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5001",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8357",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16254,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Formel: Waffe - Lebensdiebstahl",
+        "enUS": "Formula: Enchant Weapon - Lifestealing"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16254",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16254",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4998",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8355",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16255,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Formel: Zweihandwaffe - Erhebliche Willenskraft",
+        "enUS": "Formula: Enchant 2H Weapon - Major Spirit"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16255",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16255",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4999",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8356",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16667,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Helmkappe der Elemente",
+        "enUS": "Coif of Elements"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16667",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16667",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4960",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8277",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.03,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 16671,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Bindungen der Elemente",
+        "enUS": "Bindings of Elements"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16671",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16671",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4984",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8346",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5456",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10055",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10423",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16677,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Bestienjägerkappe",
+        "enUS": "Beaststalker's Cap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16677",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16677",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4959",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8261",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.56,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 16684,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Handschuhe des Magisters",
+        "enUS": "Magister's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16684",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16684",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4760",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8080",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16686,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Krone des Magisters",
+        "enUS": "Magister's Crown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16686",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16686",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4955",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8262",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.64,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 16689,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Mantel des Magisters",
+        "enUS": "Magister's Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16689",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16689",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4696",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8020",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 17.36,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16698,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Maske der Furcht",
+        "enUS": "Dreadmist Mask"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16698",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16698",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4956",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8264",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 10.05,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 16701,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Mantel der Furcht",
+        "enUS": "Dreadmist Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16701",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16701",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4611",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7963",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 17.52,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 16702,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Gürtel der Furcht",
+        "enUS": "Dreadmist Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16702",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16702",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4980",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8342",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5452",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10050",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10418",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 16705,
+      "itemLevel": 59,
+      "name": {
+        "deDE": "Wickeltücher der Furcht",
+        "enUS": "Dreadmist Wraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16705",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16705",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4801",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8118",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16707,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Kappe der Schattenkunst",
+        "enUS": "Shadowcraft Cap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16707",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16707",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4957",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8267",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 10.16,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 16714,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Armschienen des Wildherzens",
+        "enUS": "Wildheart Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16714",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16714",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4982",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8343",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5454",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10052",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10420",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L18"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": null,
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16720,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Kutte des Wildherzens",
+        "enUS": "Wildheart Cowl"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16720",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16720",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4958",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8266",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.34,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 16722,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Armschienen des Lichts",
+        "enUS": "Lightforge Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16722",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16722",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4877",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4985",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8190",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8347",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16727,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Helm des Lichts",
+        "enUS": "Lightforge Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16727",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16727",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4961",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8278",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.07,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 16731,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Helm der Ehre",
+        "enUS": "Helm of Valor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16731",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16731",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4962",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8263",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "dropChance": 9.91,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18682,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Ghoul Skin Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18682",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4738",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4777",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4817",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4855",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4893",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4930",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8065",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8102",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8139",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8175",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8211",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8246",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18683,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Hammer of the Vesper"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18683",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4749",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4788",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4828",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4866",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4904",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4941",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8066",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8103",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8140",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8176",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8212",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8247",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18684,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Dimly Opalescent Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18684",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4745",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4784",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4824",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4862",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4900",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4937",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8064",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8101",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8138",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8174",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8210",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8245",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "INSTRUCTOR_MALICIA",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LADY_ILLUCIA_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ALEXEI_BAROV",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_RAVENIAN",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18689,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Phantasmal Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18689",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4613",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7968",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 12.84,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18693,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Shivery Handwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18693",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4699",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8029",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 14.54,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18694,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Shadowy Mail Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18694",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4703",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8023",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 14.84,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 18695,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Spellbound Tome"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18695",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4704",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8033",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 15.58,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 18696,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Intricately Runed Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18696",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4705",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8024",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 15.35,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18697,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Coldstone Slippers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18697",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4996",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8348",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18698,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Tattered Leather Hood"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18698",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4991",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8349",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18699,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Icy Tomb Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18699",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4992",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8350",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18702,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Belt of the Ordained"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18702",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4995",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8353",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "classes": [
+        "PALADIN"
+      ],
+      "id": 18749,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Verlorene Seele des Streitrosses",
+        "enUS": "Charger's Lost Soul"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18749",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18749",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8303"
+      ],
+      "sources": [
+        {
+          "boss": "DEATH_KNIGHT_DARKREAVER",
+          "dropChance": 4.57,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18758,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Specter's Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18758",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4651",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8299"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DEATH_KNIGHT_DARKREAVER",
+          "dropChance": 26.58,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18759,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Malicious Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18759",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4652",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8300"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DEATH_KNIGHT_DARKREAVER",
+          "dropChance": 25.64,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18760,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Nekromantisches Band",
+        "enUS": "Necromantic Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18760",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18760",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4649",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8301"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "DEATH_KNIGHT_DARKREAVER",
+          "dropChance": 22.21,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 18880,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Schattensichels Kopf",
+        "enUS": "Darkreaver's Head"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18880",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18880",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8304"
+      ],
+      "sources": [
+        {
+          "boss": "DEATH_KNIGHT_DARKREAVER",
+          "dropChance": 5.04,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_BAG",
+      "id": 20400,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kürbistasche",
+        "enUS": "Pumpkin Bag"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20400",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20400",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 22303,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Ironweave Pants"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22303",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5030",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8323",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "KORMOK",
+          "dropChance": 21.56,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 22326,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Amalgam's Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22326",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5031",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8324",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "KORMOK",
+          "dropChance": 21.55,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 22394,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Staff of Metanoia"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22394",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4618",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7969",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "JANDICE_BAROV",
+          "dropChance": 12.45,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 249523,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Formula: Enchant 2H Weapon - Strength"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/249523",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5004",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252940,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Makellose Skorpidgamaschen",
+        "enUS": "Pattern: Pristine Scorpid Leggings"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252940",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252940",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L5005",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8359",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 264229,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: EZ-Thro-Feldtransporter: Gadgetzan",
+        "enUS": "Schematic: EZ-Thro Field Transporter: Gadgetzan"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/264229",
+        "https://nether.wowhead.com/forever/de/tooltip/item/264229",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L17"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273112,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Alchemielaboratorium",
+        "enUS": "Blueprint: Alchemy Laboratory"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273112",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273112",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4710",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8035",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "sources": [
+        {
+          "boss": "RAS_FROSTWHISPER",
+          "dropChance": 3.25,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273118,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Labor des Seuchenarztes",
+        "enUS": "Blueprint: Plague Doctor's Laboratory"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273118",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273118",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4790",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8109",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "sources": [
+        {
+          "boss": "DOCTOR_THEOLEN_KRASTINOV",
+          "dropChance": 3.71,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273121,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Nähmaschine",
+        "enUS": "Blueprint: Sewing Machine"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273121",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273121",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4681",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8011",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "sources": [
+        {
+          "boss": "VECTUS",
+          "dropChance": 3.47,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 276069,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Gravetoll Gavel"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276069",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4666",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7996",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L441"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "MARDUK_BLACKPOOL",
+          "dropChance": 3.62,
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

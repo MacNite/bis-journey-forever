@@ -1,0 +1,530 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 278555,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Deepscar Knucklebreaker"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278555",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8673"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "CHILLHOWL",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278611,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Legguards of Bitter Cold"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278611",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8674"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "CHILLHOWL",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 278657,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Deepwell Armguards"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278657",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8675"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "CHILLHOWL",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 278664,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Gallowsbough"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278664",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8681"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 278668,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "The Tangleclaw"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278668",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8692"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 278669,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Blackmaw Chopper"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278669",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8693"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278914,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Crystalheart Skullcap"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278914",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8708"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "AMETHRAX",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278918,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Gemcutter's Grips"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278918",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8709"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "AMETHRAX",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278920,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Talusguard Legplates"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278920",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8710"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "AMETHRAX",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 278921,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Ring of Violet Diamonds"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278921",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8711"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "AMETHRAX",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278934,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Dreadspun Legwraps"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278934",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8682"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278936,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Mask of the Dreadmother"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278936",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8683"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278938,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Venomclasp Gauntlets"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278938",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8684"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 278939,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "The Hanging Thread"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278939",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8685"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278942,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Gravesilk Mantle"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278942",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8686"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KHALITH_THE_DREADSPINNER",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278958,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Greatbear Legguards"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278958",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8694"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278960,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Crown of the Blackmaw"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278960",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8695"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 278962,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Omenfur Pelt"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278962",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8696"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RELIC",
+      "id": 278963,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Totem of Elders"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278963",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8697"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ELDER_TANGLECLAW",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 278992,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Barrow Bastion"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278992",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8733"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 279493,
+      "itemLevel": 75,
+      "name": {
+        "enUS": "Chillhowl's Dominion"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279493",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8672"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "CHILLHOWL",
+          "instance": "BARROW_DEEPS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

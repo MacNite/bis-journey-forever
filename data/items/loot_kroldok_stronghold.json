@@ -1,0 +1,937 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 267086,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Auge von Mugg",
+        "enUS": "Eye of Mugg"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/267086",
+        "https://nether.wowhead.com/forever/de/tooltip/item/267086",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8151",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "sources": [
+        {
+          "boss": "OVERSEER_MUGG",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 267104,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Twilightfoliant",
+        "enUS": "Tome of Twilight"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/267104",
+        "https://nether.wowhead.com/forever/de/tooltip/item/267104",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8141",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "sources": [
+        {
+          "boss": "NARGURK",
+          "dropChance": 42.99,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273101,
+      "itemLevel": 40,
+      "name": {
+        "deDE": "Bauplan: Expertenlagerfeuer",
+        "enUS": "Blueprint: Expert Campfire"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273101",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273101",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8108",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5772",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "sources": [
+        {
+          "boss": "SLAVECRUSHER_GROX",
+          "dropChance": 4.19,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 274995,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Slavecrusher Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274995",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8105",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5770",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SLAVECRUSHER_GROX",
+          "dropChance": 35.22,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 274996,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Resistance Breaker Spaulder"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274996",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8106",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5768",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SLAVECRUSHER_GROX",
+          "dropChance": 31.02,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 274997,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Chain of Binding"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274997",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8107",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5769",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SLAVECRUSHER_GROX",
+          "dropChance": 33.03,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 274998,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Shadowlight Athame"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274998",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8114",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5781",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "TWILIGHT_COMMANDER_ZARMOK",
+          "dropChance": 33.27,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 274999,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Shadecaster's Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274999",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8115",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5782",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "TWILIGHT_COMMANDER_ZARMOK",
+          "dropChance": 31.78,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 275000,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Zarmok's Plated Signet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275000",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8116",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5780",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "TWILIGHT_COMMANDER_ZARMOK",
+          "dropChance": 33.38,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 275001,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Bloodied Gutslicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275001",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8122",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5791",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "HANDLER_ASHKA",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 275002,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "War Handler's Gaze"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275002",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8123",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5792",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "HANDLER_ASHKA",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 275003,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Worgbinder's Treads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275003",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8124",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5793",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "HANDLER_ASHKA",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 275004,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Chain of the Corruptor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275004",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8138",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5801",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "NARGURK",
+          "dropChance": 34.47,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 275005,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Krol'dok Warplate Chest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275005",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8139",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5802",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "NARGURK",
+          "dropChance": 26.7,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 275006,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Krol'dok Warplate Helmet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275006",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8140",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5803",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "NARGURK",
+          "dropChance": 27.77,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 275007,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Mugg's Jabber"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275007",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8147",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5837",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "OVERSEER_MUGG",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 275008,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Mugg's Crosser"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275008",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8148",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5838",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "OVERSEER_MUGG",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 275009,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Emblem of Slamming"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275009",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8149",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5836",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "OVERSEER_MUGG",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 275010,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Strongly Scented Hood"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275010",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8150",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5839",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "OVERSEER_MUGG",
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 279857,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Kroog's Backscratcher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279857",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8158",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "KROOG",
+          "dropChance": 48.28,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 279863,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Black Horn Necklace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279863",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8159",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5826",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "KROOG",
+          "dropChance": 50.86,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 286428,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Band of Bossman"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286428",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8130",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5813",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "BOSSMAN_TOOF",
+          "dropChance": 31.72,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 286429,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Big-Belly Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286429",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8131",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5812",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "BOSSMAN_TOOF",
+          "dropChance": 32.41,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 286430,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Toofbreaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286430",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8132",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L457"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "BOSSMAN_TOOF",
+          "dropChance": 35.86,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 287007,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Stretched Footpads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287007",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8171",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5857",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 287008,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Ogre Magi's Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287008",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8172",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5851",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 287009,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Twilight Enforcer's Legs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287009",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8173",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5859",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 287010,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Outrider's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287010",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8174",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5855",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 287011,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Guise of Battle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287011",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8175",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5860",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 287012,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Krol'dok Warplate Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287012",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8169",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5853",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 287013,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Krol'dok Warplate Legplates"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287013",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8170",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5854",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 287014,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Krol'dok Warplate Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287014",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8167",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5852",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 287015,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Supreme Smasher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287015",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8176",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5861",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 287016,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Shadow-Seer Orb"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287016",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8177",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5862",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L27"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "KROLDOK_STRONGHOLD",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

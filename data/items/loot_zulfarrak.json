@@ -1,0 +1,1581 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 862,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Runed Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/862",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2524"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 2040,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Troll Protector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2040",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2527"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5616,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Gutwrencher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5616",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2528"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 6440,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Brainlash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6440",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2525"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 8548,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Wünschel-mato-Rute",
+        "enUS": "Divino-matic Rod"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8548",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8548",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2452",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5140"
+      ],
+      "sources": [
+        {
+          "boss": "SERGEANT_BLY",
+          "dropChance": 35.54,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 8623,
+      "itemLevel": 43,
+      "name": {
+        "deDE": "OOX-17/TN-Notsignalgeber",
+        "enUS": "OOX-17/TN Distress Beacon"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8623",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8623",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 8707,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Gahz'rillas elektrisierte Schuppe",
+        "enUS": "Gahz'rilla's Electrified Scale"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8707",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8707",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "sources": [
+        {
+          "boss": "GAHZRILLA",
+          "dropChance": 37.36,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9234,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Tiara der Tiefen",
+        "enUS": "Tiara of the Deep"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9234",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9234",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2467",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "dropChance": 38.95,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 9243,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Shriveled Heart"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9243",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9379,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Sang'thraze the Deflector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9379",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2349",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5023",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "ANTUSUL",
+          "dropChance": 10.36,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9467,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Gahz'rilla Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9467",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2483",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5198",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "GAHZRILLA",
+          "dropChance": 31.88,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9470,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Bad Mojo Mask"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9470",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2417",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5109",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "dropChance": 21.88,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9471,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Nekrums Medaillon",
+        "enUS": "Nekrum's Medallion"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9471",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9471",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2403",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "sources": [
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "dropChance": 14.08,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 9473,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Jinxed Hoodoo Skin"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9473",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2418",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5110",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "dropChance": 23.88,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9474,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Jinxed Hoodoo Kilt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9474",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2419",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5111",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "dropChance": 23.25,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9475,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Diabolic Skiver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9475",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2420",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5112",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "dropChance": 24.64,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 9476,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Big Bad Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9476",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2496",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5295",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "dropChance": 24.65,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9477,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "The Chief's Enforcer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9477",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2498",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5296",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "dropChance": 29.19,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 9478,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Ripsaw"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9478",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2497",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5297",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "dropChance": 30.22,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9479,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Embrace of the Lycan"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9479",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2495",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5298",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9480,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Eyegouger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9480",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2531"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9481,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "The Minotaur"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9481",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2530"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9482,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Witch Doctor's Cane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9482",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2532"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9483,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Flaming Incinerator"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9483",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2526"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9484,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Spellshock Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9484",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5026"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9511,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Bloodletter Scalpel"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9511",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5273"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 9512,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Blackmetal Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9512",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2522"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9523,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Trollaushärter",
+        "enUS": "Troll Temper"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9523",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9523",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2376"
+      ],
+      "sources": [
+        {
+          "boss": "SANDARR_DUNEREAVER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 9640,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Vice Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9640",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2346",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5018",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "ANTUSUL",
+          "dropChance": 23.68,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 9641,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Lifeblood Amulet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9641",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2347",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5020",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "ANTUSUL",
+          "dropChance": 26.85,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 10660,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Erste Mosh'aru-Schrifttafel",
+        "enUS": "First Mosh'aru Tablet"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10660",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10660",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2360",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "sources": [
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 10661,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zweite Mosh'aru-Schrifttafel",
+        "enUS": "Second Mosh'aru Tablet"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10661",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10661",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2468",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "dropChance": 33.22,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": true
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11086,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Jang'thraze the Protector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11086",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2499",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5301",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L668"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "dropChance": 10.53,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 12469,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Mutilator"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12469",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5255",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "DUSTWRAITH",
+          "dropChance": 49.24,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 12470,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Sandstalker Ankleguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12470",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2513",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5230",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "ZERILLIS",
+          "dropChance": 44.73,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 12471,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Desertwalker Cane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12471",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2431",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5254",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "DUSTWRAITH",
+          "dropChance": 41.97,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18082,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Zum'rah's Vexing Cane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18082",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2389",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5043",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18083,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Jumanza Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18083",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2390",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5044",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 274638,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Sandfury Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274638",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2362",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4995",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "dropChance": 29.45,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 274639,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Sacrificial Chain Vest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274639",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2363",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4984",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "dropChance": 29.39,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 274641,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Theka's Last Breath"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274641",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2364",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4975",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "dropChance": 33.49,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 274642,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Blood Ritual Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274642",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2392",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5046",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 274643,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Gutcutter Hatchet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274643",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2405",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5096",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "dropChance": 30.11,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 274644,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Undying Headdress"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274644",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2406",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5075",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "dropChance": 30.25,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 274645,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Desert Ziggurat Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274645",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2407",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5086",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "dropChance": 28.91,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 274646,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Arch of the Covenant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274646",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2454",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5130"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "SERGEANT_BLY",
+          "dropChance": 31.03,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 274647,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Farraki Kris"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274647",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2455",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5131"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "SERGEANT_BLY",
+          "dropChance": 31.06,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 274648,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "The Desert Rose"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274648",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2456",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5132"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "SERGEANT_BLY",
+          "dropChance": 31.32,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 274651,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Zealot Plate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274651",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2470",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5171",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "dropChance": 29.49,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 274652,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Wall of Water"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274652",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2471",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5180",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "dropChance": 28.37,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 274653,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Deep Ritual Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274653",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2472",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5159",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "HYDROMANCER_VELRATHA",
+          "dropChance": 28.08,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274654,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Sandfury Guillotine"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274654",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5270"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "RUUZLU",
+          "dropChance": 34.64,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 274655,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Peacekeeper Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274655",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5271"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "RUUZLU",
+          "dropChance": 27.65,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 274657,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Hydra Leather Legs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274657",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2485",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5200",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": "GAHZRILLA",
+          "dropChance": 29.49,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 274658,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Dune Hacker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274658",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2515",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5219",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "ZERILLIS",
+          "dropChance": 46.92,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 274659,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Bloodsand Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274659",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2378",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5244",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "SANDARR_DUNEREAVER",
+          "dropChance": 45.32,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 274660,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Sandarr's Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274660",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2379",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5243",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L438"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "SANDARR_DUNEREAVER",
+          "dropChance": 47.96,
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}
