@@ -3,7 +3,7 @@
     Read-only access to the generated tables in ns.Data (Meta.lua, World.lua, Items.lua, Builds/*.lua).
     Builds indexes once at OnInitialize: item -> sources, instance/boss -> items, quest -> items, npc -> items,
     faction -> items, profession -> items, reagent -> crafted items, item -> build usage, instanceId / encounterId
-    lookups. All other modules use this API, never ns.Data directly. ns.Data is never mutated.
+    lookups, quest relations (items needing a quest, follow-up quests, instances a quest unlocks). All other modules use this API, never ns.Data directly. ns.Data is never mutated.
 
     Missing game IDs (instanceId, encounterId, questId, …) are normal while research is ongoing:
     every lookup returns nil for them and callers degrade gracefully.
@@ -66,6 +66,9 @@ function DataAPI:BuildIndexes()
         sources = {}, -- itemId -> normalized sources (lazy)
         byInstance = {}, -- instanceKey -> { [bossKey|_TRASH] = {ids} }
         byQuest = {},
+        byRequiredQuest = {}, -- questKey -> item ids whose source (or recipe source) needs the quest done
+        questFollowUps = {}, -- questKey -> quest keys listing it in `prereqs`
+        unlockedBy = {}, -- questKey -> instance keys with `attunement` = questKey
         byNpc = {},
         byFaction = {},
         byProfession = {},
@@ -82,6 +85,9 @@ function DataAPI:BuildIndexes()
     for key, inst in pairs(data.Instances or {}) do
         if type(inst.instanceId) == "number" then
             idx.instanceById[inst.instanceId] = key
+        end
+        if inst.attunement then
+            pushUnique(idx.unlockedBy, inst.attunement, key)
         end
         local bosses = {}
         idx.bossByKey[key] = bosses
@@ -119,6 +125,16 @@ function DataAPI:BuildIndexes()
         if req and req.reputation and req.reputation.faction then
             pushUnique(idx.byFaction, req.reputation.faction, itemId)
         end
+        if req and req.quest then
+            pushUnique(idx.byRequiredQuest, req.quest, itemId)
+        end
+        if t == "craft" and src.recipe then
+            for _, rs in ipairs(src.recipe.sources or {}) do
+                if rs.requires and rs.requires.quest then
+                    pushUnique(idx.byRequiredQuest, rs.requires.quest, itemId)
+                end
+            end
+        end
     end
 
     for itemId, item in pairs(data.Items or {}) do
@@ -126,7 +142,17 @@ function DataAPI:BuildIndexes()
             indexSource(itemId, src)
         end
     end
-    for _, map in ipairs({ idx.byQuest, idx.byNpc, idx.byFaction, idx.byProfession, idx.reagentUsers }) do
+    for key, quest in pairs(data.Quests or {}) do
+        for _, pre in ipairs(quest.prereqs or {}) do
+            pushUnique(idx.questFollowUps, pre, key)
+        end
+    end
+    for _, map in ipairs({ idx.unlockedBy, idx.questFollowUps }) do
+        for _, list in pairs(map) do
+            table.sort(list)
+        end
+    end
+    for _, map in ipairs({ idx.byQuest, idx.byRequiredQuest, idx.byNpc, idx.byFaction, idx.byProfession, idx.reagentUsers }) do
         for _, list in pairs(map) do
             sortedIds(list)
         end
@@ -492,6 +518,21 @@ end
 
 function DataAPI:GetItemsForQuest(questKey)
     return I().byQuest[questKey] or {}
+end
+
+--- Item ids with a source (or recipe source) that requires `questKey` to be completed first.
+function DataAPI:GetItemsRequiringQuest(questKey)
+    return I().byRequiredQuest[questKey] or {}
+end
+
+--- Quest keys that list `questKey` as a prerequisite (next quests of a chain), sorted.
+function DataAPI:GetQuestFollowUps(questKey)
+    return I().questFollowUps[questKey] or {}
+end
+
+--- Instance keys whose attunement is `questKey`, sorted.
+function DataAPI:GetInstancesUnlockedBy(questKey)
+    return I().unlockedBy[questKey] or {}
 end
 
 function DataAPI:GetItemsForNpc(npcKey)

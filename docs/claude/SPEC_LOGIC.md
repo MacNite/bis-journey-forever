@@ -63,6 +63,9 @@ All other modules read data **only** through this API.
 | `GetItemsForInstance(instanceKey)` | `{ [bossKey or "_TRASH"] = {ids} }` |
 | `GetItemsForQuest(questKey)`, `GetItemsForNpc(npcKey)`, `GetItemsForFaction(factionKey)`, `GetItemsForProfession(prof)` | id lists |
 | `GetReagentUsers(reagentId)` | crafted item ids using this reagent |
+| `GetItemsRequiringQuest(questKey)` | item ids whose source (or recipe source) has `requires.quest = questKey` |
+| `GetQuestFollowUps(questKey)` | quest keys listing `questKey` in `prereqs` (next quests of a chain), sorted |
+| `GetInstancesUnlockedBy(questKey)` | instance keys whose `attunement` is `questKey`, sorted |
 | `GetBuildUsage(itemId)` | `{ {build=, phase=, slot=, rank=}, ... }` from **base data** (custom lists are added by `Builds`) |
 
 Indexes are built **once** in `DataAPI:OnInitialize` (single pass over items and builds), then
@@ -109,7 +112,7 @@ Required wrappers (extend the skeleton):
 | Currency | `GetCurrencyAmount(currencyRecord)` | GOLD → `GetMoney()/10000`; CURRENCY → `C_CurrencyInfo.GetCurrencyInfo(id).quantity`; ITEM → `GetItemCount(itemId, true)`; UNKNOWN → nil |
 | Quests | `IsQuestCompleted(questId)`, `IsOnQuest(questId)`, `GetQuestTitle(questId)` | `C_QuestLog.*` |
 | Instances | `GetInstanceInfo()` → `{ name, instanceType, difficultyId, maxPlayers, instanceId }` (secret-safe), `GetSubZone()`, `GetPlayerMapId()`, `GetSavedInstances()` normalized list incl. encounters | |
-| Map | `SetUserWaypoint(uiMapId, x, y)`, `CanSetUserWaypoint(uiMapId)` | `C_Map` + `UiMapPoint` + `C_SuperTrack` |
+| Map | `SetUserWaypoint(uiMapId, x, y)`, `CanSetUserWaypoint(uiMapId)`, `GetMapName(uiMapId)`, `FindMapIdByName(name)` | `C_Map` + `UiMapPoint` + `C_SuperTrack`; `FindMapIdByName` builds a name → uiMapID index once from `C_Map.GetMapChildrenInfo(root, nil, true)` (root = walk up `parentMapID` from the player's map or `GetFallbackWorldMapID`), zone maps (`Enum.UIMapType.Zone`) win over other types with the same name, "Subzone, Zone" also tries the part after the comma; used for data points with coordinates but no `uiMapId` (no IDs are guessed) |
 | Time | `GetSecondsUntilWeeklyReset()`, `GetServerTime()` | |
 | Tooltip | `AddItemTooltipPostCall(fn)` | `TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Item, ...)`; fallback `GameTooltip:HookScript("OnTooltipSetItem")` |
 | Settings | `RegisterSettingsCategory(frame, name)` | `Settings.RegisterCanvasLayoutCategory` + `Settings.RegisterAddOnCategory`; fallback `InterfaceOptions_AddCategory` |
@@ -325,6 +328,13 @@ fires `BJ_PLAN_CHANGED`.
   (obtained), TASK (manual).
 * Manual tick/untick for every step (`char.routeDone[key] = true|false` overrides detection).
 * `Routes:GetProgress(buildKey)` = done / non-optional steps.
+* `Routes:Explain(entry, charKey?)` – why a step matters and where it starts, from the data only (checklist
+  tooltip, next-step card): step `note`, the shared route it belongs to (`entry.parentRoute`) or, for a
+  ROUTE group, its route description; QUEST: rewards on the selected builds' lists (`{item, uses, owned}`,
+  plus a count of other rewards), list items that need the quest first (`requires.quest`), instances it
+  unlocks (`attunement`), follow-up quests (`prereqs` of other quests), its own prerequisites with
+  detected state, the quest and giver records, `questIdKnown`; INSTANCE: items left; REPUTATION: the
+  faction record (how to farm); ITEM: the item's uses.
 
 ---
 

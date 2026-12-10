@@ -10,6 +10,9 @@
       Routes:SetManual(key, value|nil) / Routes:Toggle(entry)
       Routes:GetProgress(buildKey) → done, total, percent  (non-optional, non-group steps)
       Routes:GetOpenSteps(buildKey) → entries with status ~= DONE in route order
+      Routes:Explain(entry, charKey?) → why the step matters and where it starts (checklist tooltip):
+          { note, route, rewards, otherRewards, neededFor, unlocks, followUps, prereqs, quest, giver,
+            questIdKnown, itemsLeft, faction, items, description }
 
     Spec: docs/claude/SPEC_LOGIC.md §9
 ]]
@@ -25,18 +28,18 @@ function Routes:Invalidate()
     expandCache = {}
 end
 
-local function expandSteps(steps, prefix, depth, out, stack, groupKey)
+local function expandSteps(steps, prefix, depth, out, stack, groupKey, parentRoute)
     for _, step in ipairs(steps or {}) do
         local key = prefix .. step.key
         if step.type == "ROUTE" then
             local route = ns.DataAPI:GetRoute(step.route)
             if route and not stack[step.route] then
                 local entry = { key = key, type = "ROUTE", step = step, depth = depth, group = true, route = route,
-                    groupKey = groupKey, optional = step.optional }
+                    groupKey = groupKey, optional = step.optional, parentRoute = parentRoute }
                 out[#out + 1] = entry
                 stack[step.route] = true
                 local first = #out + 1
-                expandSteps(route.steps, step.route .. "/", depth + 1, out, stack, key)
+                expandSteps(route.steps, step.route .. "/", depth + 1, out, stack, key, route)
                 stack[step.route] = nil
                 entry.children = #out - first + 1
                 entry.childList = {}
@@ -45,7 +48,8 @@ local function expandSteps(steps, prefix, depth, out, stack, groupKey)
                 end
             end
         else
-            out[#out + 1] = { key = key, type = step.type, step = step, depth = depth, groupKey = groupKey, optional = step.optional }
+            out[#out + 1] = { key = key, type = step.type, step = step, depth = depth, groupKey = groupKey, optional = step.optional,
+                parentRoute = parentRoute }
         end
     end
     return out
@@ -210,6 +214,83 @@ function Routes:GetOpenSteps(buildKey, charKey)
         if not e.group and self:GetStatus(e, charKey) ~= "DONE" then
             out[#out + 1] = e
         end
+    end
+    return out
+end
+
+-- ---------------------------------------------------------------------------
+-- Explanation (route checklist tooltip)
+-- ---------------------------------------------------------------------------
+
+--- List uses of an item by the character's selected builds ({ build, phase, slot, rank }), deduplicated by
+--- build + slot + rank (the same ring in two phases is one line).
+local function selectedUses(itemId, charKey)
+    local out, seen = {}, {}
+    for _, u in ipairs(ns.Builds:GetUsage(itemId)) do
+        local id = u.build .. ":" .. u.slot .. ":" .. tostring(u.rank)
+        if not seen[id] and ns.Builds:IsSelected(u.build, charKey) then
+            seen[id] = true
+            out[#out + 1] = { build = u.build, phase = u.phase, slot = u.slot, rank = u.rank }
+        end
+    end
+    return out
+end
+
+local function listItems(ids, charKey)
+    local used, other = {}, 0
+    for _, id in ipairs(ids or {}) do
+        local uses = selectedUses(id, charKey)
+        if #uses > 0 then
+            used[#used + 1] = { item = id, uses = uses, owned = ns.Inventory:IsObtained(id, charKey) == true }
+        else
+            other = other + 1
+        end
+    end
+    return used, other
+end
+
+local function questDone(questKey, charKey)
+    local q = ns.DataAPI:GetQuest(questKey)
+    if not q or type(q.questId) ~= "number" or (charKey and charKey ~= ns.charKey) then
+        return nil
+    end
+    return Compat.IsQuestCompleted(q.questId)
+end
+
+--- Why a route step matters and where it starts. Only data the library has – every field may be missing.
+---   note         step note (localized table)            route      shared route the step belongs to
+---   rewards      { {item, uses, owned} } quest rewards on the selected builds' lists; otherRewards = count of the rest
+---   neededFor    { {item, uses, owned} } list items whose source needs this quest first
+---   unlocks      instance keys this quest is the attunement of
+---   followUps    quest keys that continue the chain     prereqs    { {key, done = true|false|nil} }
+---   quest, giver data records; questIdKnown = completion can be detected
+---   itemsLeft    INSTANCE: missing list items that drop there; faction = REPUTATION faction record
+---   items        ITEM: { {item, uses, owned} } for the step's item; description = ROUTE group: its route's text
+function Routes:Explain(entry, charKey)
+    local s = entry and entry.step or {}
+    local out = { note = s.note, route = entry and entry.parentRoute }
+    local t = entry and entry.type
+    if entry and entry.group and entry.route then
+        out.description = entry.route.description
+    elseif t == "QUEST" and s.quest then
+        local q = ns.DataAPI:GetQuest(s.quest)
+        out.quest = q
+        out.questIdKnown = q ~= nil and type(q.questId) == "number"
+        out.giver = q and q.giver and ns.DataAPI:GetNpc(q.giver) or nil
+        out.rewards, out.otherRewards = listItems(ns.DataAPI:GetItemsForQuest(s.quest), charKey)
+        out.neededFor = listItems(ns.DataAPI:GetItemsRequiringQuest(s.quest), charKey)
+        out.unlocks = ns.DataAPI:GetInstancesUnlockedBy(s.quest)
+        out.followUps = ns.DataAPI:GetQuestFollowUps(s.quest)
+        out.prereqs = {}
+        for _, key in ipairs(q and q.prereqs or {}) do
+            out.prereqs[#out.prereqs + 1] = { key = key, done = questDone(key, charKey) }
+        end
+    elseif t == "INSTANCE" and s.instance then
+        out.itemsLeft = self:ItemsLeftInInstance(s.instance, charKey)
+    elseif t == "REPUTATION" and s.faction then
+        out.faction = ns.DataAPI:GetFaction(s.faction)
+    elseif t == "ITEM" and s.item then
+        out.items = listItems({ s.item }, charKey)
     end
     return out
 end

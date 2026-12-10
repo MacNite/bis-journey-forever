@@ -741,6 +741,82 @@ function Compat.GetMapName(uiMapId)
     return type(info) == "table" and Safe(info.name) or nil
 end
 
+-- Zone name → uiMapID, for data points that have coordinates but no uiMapId yet (data/README: never guess
+-- IDs – the client answers instead). Built once from the map tree: start at the player's map (or the
+-- client's fallback world map), walk up to the root, list every descendant. Zone maps win over other map
+-- types with the same name. Names are compared case-insensitively.
+local mapNameIndex
+
+local function mapKey(name)
+    return type(name) == "string" and name:lower():gsub("^%s+", ""):gsub("%s+$", "") or nil
+end
+
+local function buildMapNameIndex()
+    local getInfo = api("C_Map", "GetMapInfo", nil)
+    local getChildren = api("C_Map", "GetMapChildrenInfo", nil)
+    if not getInfo or not getChildren then
+        return nil
+    end
+    local start = Compat.GetPlayerMapId() or try(api("C_Map", "GetFallbackWorldMapID", nil))
+    if type(start) ~= "number" then
+        return nil
+    end
+    local root, guard = start, 0
+    while guard < 20 do
+        guard = guard + 1
+        local info = try(getInfo, root)
+        local parent = type(info) == "table" and Safe(info.parentMapID)
+        if type(parent) ~= "number" or parent == 0 or parent == root then
+            break
+        end
+        root = parent
+    end
+    local children = try(getChildren, root, nil, true)
+    if type(children) ~= "table" then
+        return nil
+    end
+    local enum = G.Enum and G.Enum.UIMapType
+    local zoneType = enum and enum.Zone
+    local index, isZone = {}, {}
+    for _, info in ipairs(children) do
+        local key = type(info) == "table" and mapKey(Safe(info.name))
+        local id = key and Safe(info.mapID)
+        if key and key ~= "" and type(id) == "number" then
+            local zone = zoneType ~= nil and Safe(info.mapType) == zoneType
+            if index[key] == nil or (zone and not isZone[key]) then
+                index[key] = id
+                isZone[key] = zone
+            end
+        end
+    end
+    return index
+end
+
+--- uiMapID of a zone by its (localized) name, or nil. "Subzone, Zone" also tries the part after the comma.
+function Compat.FindMapIdByName(name)
+    local key = mapKey(name)
+    if not key or key == "" then
+        return nil
+    end
+    if not mapNameIndex then
+        mapNameIndex = buildMapNameIndex()
+        if not mapNameIndex then
+            return nil -- API missing or no map yet: try again next time
+        end
+    end
+    local id = mapNameIndex[key]
+    if not id then
+        local outer = key:match(",%s*([^,]+)$")
+        id = outer and mapNameIndex[mapKey(outer)]
+    end
+    return id
+end
+
+--- Tests / map data reload.
+function Compat.ResetMapNameIndex()
+    mapNameIndex = nil
+end
+
 function Compat.RequestRaidInfo()
     try(G.RequestRaidInfo)
 end

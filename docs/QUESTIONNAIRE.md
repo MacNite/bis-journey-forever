@@ -261,3 +261,7 @@ Additional fixed requirements from the original brief:
 60. **Export content** – exports contain custom lists, build selection, phase and pinned goals, never
     owned items, alts or character names. OK, or should progress be exportable too?
     Answer:
+61. **Route checklist clicks** – left-click / A ticks a route step (as before); right-click / X sets a map
+    pin at the quest giver or dungeon entrance when the data has coordinates (also the new "Map" button).
+    Hovering / focusing a row shows why the step matters and where it starts. OK?
+    Answer:

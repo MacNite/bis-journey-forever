@@ -112,6 +112,8 @@ Run these in the WoW Forever client and record the results in this file (section
 /dump INVSLOT_RANGED, GetInventoryItemID("player", 18)   -- relic/totem slot
 /dump GetInstanceInfo()                            -- inside BRD/Strat/...: note the 8th value (instanceID)
 /dump C_Map.GetBestMapForUnit("player"), GetSubZoneText()
+/dump C_Map.GetMapChildrenInfo ~= nil, C_Map.GetFallbackWorldMapID and C_Map.GetFallbackWorldMapID()
+/dump BisJourney.Compat.FindMapIdByName(GetZoneText())   -- expect the current zone's uiMapID (route "Map" pins)
 /dump UnitGUID("target"), issecretvalue(UnitGUID("target"))   -- target a boss inside an instance
 /dump C_Item.GetItemInfoInstant(252561)            -- Living Crown: equipLoc, icon
 /dump C_CurrencyInfo.GetCurrencyInfo(<id>)         -- find the Reals currency id, or C_Item.GetItemCount(<itemId>, true)
@@ -120,7 +122,11 @@ Run these in the WoW Forever client and record the results in this file (section
 
 Also check: does the addon list show BiS Journey as up to date (not "out of date")? Does the Addon
 Compartment (minimap addon menu) exist? Does `/bis` print the status line? Does a key binding under
-AddOns → BiS Journey accept a gamepad button?
+AddOns → BiS Journey accept a gamepad button? Do the minimap button, the addon list and the compartment
+show the map icon (`INV_Misc_Map_01`, not a green square)? Journey → route checklist: does hovering a quest
+row show the explanation tooltip, and does "Map" / right-click on a row with coordinates put a Blizzard map
+pin with the super-track arrow? (The shipped Resto Shaman route has no quest-giver or entrance coordinates
+yet, so no row shows "Map" until the data gains them.)
 
 ## 6. Verified results
 

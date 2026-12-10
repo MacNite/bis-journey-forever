@@ -267,7 +267,7 @@ function Onboarding:CreateMacro()
     if type(numGlobal) == "number" and numGlobal >= max then
         return false, "FULL"
     end
-    local ok = pcall(CreateMacro, "BiS Journey", "INV_Misc_Book_09", "/bis", nil)
+    local ok = pcall(CreateMacro, "BiS Journey", Theme.textures.ICON_NAME, "/bis", nil)
     if not ok then
         return false, "API"
     end

@@ -229,6 +229,16 @@ Fixes for the code audit in `docs/code-audit.md` (regression specs in `tests/spe
 - [ ] Other focus targets below 32 px (toast buttons 22–24 px, several 26–30 px buttons) – needs a layout pass in game.
 - [ ] Data gaps from the audit (raid-phase ranks, NPC / entrance coordinates, encounter IDs) – research, not code.
 
+### Maintainer feedback (2026-12-10)
+Regression specs in `tests/spec/route_explain_spec.lua` and `tests/spec/ui_spec.lua`.
+- [x] Addon icon is a map (`INV_Misc_Map_01`) instead of a book: minimap button, DataBroker, TOC, window, macro.
+- [x] Route checklist tooltip: why the step matters (`Routes:Explain`), quest facts, where the quest starts.
+- [x] Map pin for route quests / instances with coordinates ("Map" button, right-click, controller X);
+      coordinates without `uiMapId` are placed by zone name (`Compat.FindMapIdByName`).
+- [ ] *Data:* quest givers / coordinates / quest IDs for the route quests (Dalaran access, Onyxia attunement,
+      T0.5 chain) and dungeon entrances – research, not code; the tooltip says what is still missing.
+- [ ] *In game:* icon renders, zone-name lookup, map pin + super-track arrow (checklist §5 of the client notes).
+
 ---
 
 ## 5. `tools/import_bundle.py` specification (M1)

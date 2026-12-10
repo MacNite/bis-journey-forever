@@ -46,6 +46,10 @@ data/
 * **Localized texts** are objects: `{"enUS": "Living Crown", "deDE": "Lebendige Krone"}` (enUS required).
 * **Unknown ≠ guessed.** Unknown IDs stay `null`; items without a confirmed ID go to the build's
   `pending` list; `verified: true` only after checking the record on Wowhead Forever / in game.
+* **Map pins** (Journey route "Map" button, item detail waypoint) need `x`/`y` (0..1) on an NPC's
+  `location` or an instance's `entrance`. `uiMapId` may stay `null` if `zone` is the zone name the client
+  shows – the addon asks the client for the map. A quest is pinned at its `giver`; route step `note`s and
+  quest `note`s appear in the Journey route tooltip ("why this step").
 
 ## Build file
 

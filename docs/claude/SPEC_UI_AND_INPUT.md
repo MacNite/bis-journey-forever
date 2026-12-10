@@ -133,6 +133,15 @@ bar and items per standing. Instance view is the same data the toast uses (§9).
   Move up/down buttons; controller: Y on a pinned goal opens a small action list).
 * **Route checklist** (right column): curated route of the active build with included shared routes
   collapsible, auto-detected states (✓ / open / manual), manual tick, route progress %.
+  Every row has a tooltip (mouse-over; controller focus shows it too) built from `Routes:Explain`:
+  *Why this step* (note, rewards on your lists with rank/build/slot and ✓ when owned, "needed first for",
+  "unlocks access to", "leads to the quest", how to farm, "part of" the shared route; fallback "step of the
+  curated route … (no further reason in the data yet)"), *Quest* (level range, group size, faction-only,
+  quest note, prerequisites, whether completion is detected or must be ticked) and *Where it starts*
+  (quest giver, zone and coordinates – or which of them the data does not have yet). Rows whose quest
+  giver / instance entrance has coordinates get a **Map** button; right-click on the row and controller X
+  do the same (left-click / A still ticks). Up-next and pinned rows of route steps share the tooltip; the
+  next-step card of a pinned route step shows its first two reasons and a waypoint button.
 * **Preparation**: enchants and consumables of the build (if present in data).
 * Progress summary for every selected build (bars).
 
@@ -209,6 +218,8 @@ in combat or inside an instance (then a one-line chat hint + minimap button puls
 
 ## 10. Minimap, DataBroker, Addon Compartment (`UI/Minimap.lua`)
 
+* Icon: `Theme.textures.ICON` = `Interface\Icons\INV_Misc_Map_01` (a parchment map – "journey"), the same
+  in the TOC `IconTexture`, the window title and the onboarding macro (maintainer feedback 2026-12-10).
 * LibDataBroker object `"BisJourney"` (type `data source`): icon, `text = Planner:GetBrokerText()`,
   `OnClick` (left: toggle window, right: Journey/next step, shift-left: settings), `OnTooltipShow`
   (progress per selected build + next 3 steps).
@@ -252,7 +263,11 @@ Also: Tankadin ◇ Protection · Holybro ⚑ Holy (+1)
 persistent=false })`) if loaded and provider allows → else Blizzard user waypoint
 (`C_Map.CanSetUserWaypointOnMap`, `C_Map.SetUserWaypoint(UiMapPoint.CreateFromCoordinates(...))`,
 `C_SuperTrack.SetSuperTrackedUserWaypoint(true)`) → else chat "Zone 43.2, 84.1".
-Missing coordinates → button disabled with tooltip "No coordinates in the data yet".
+Missing coordinates → button disabled with tooltip "No coordinates in the data yet" (route checklist: no
+Map button; the row tooltip says which part of the location is missing).
+Locations: vendor NPC, quest giver (`Waypoints:LocationForRouteStep` for QUEST route steps), instance
+entrance. A point with `x`/`y` but `uiMapId = null` is placed on the map whose localized name equals its
+`zone` (`Compat.FindMapIdByName`; the quest's `zone` stands in when the giver has none); no match → no pin.
 
 ---
 

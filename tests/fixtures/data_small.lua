@@ -40,7 +40,7 @@ D.Instances = {
         },
     },
     FAKE_RAID = {
-        key = "FAKE_RAID", instanceId = 990002, type = "RAID", size = 20, name = L("Fake Summit"),
+        key = "FAKE_RAID", instanceId = 990002, type = "RAID", size = 20, name = L("Fake Summit"), attunement = "ATTUNE",
         bosses = {
             { key = "RAID_BOSS_1", name = L("Raid One"), order = 10, encounterId = 990201 },
             { key = "RAID_BOSS_2", name = L("Raid Two"), order = 20, encounterId = 990202 },
@@ -62,11 +62,14 @@ D.Instances = {
 
 D.Quests = {
     SOLO_QUEST = { key = "SOLO_QUEST", questId = 990401, name = L("Solo Quest"), groupSize = 1, zone = L("Fake Zone"), giver = "QUEST_GIVER" },
-    GROUP_QUEST = { key = "GROUP_QUEST", questId = 990402, name = L("Group Quest"), groupSize = 5 },
+    GROUP_QUEST = { key = "GROUP_QUEST", questId = 990402, name = L("Group Quest"), groupSize = 5, prereqs = { "ATTUNE" } },
     RAID_QUEST = { key = "RAID_QUEST", name = L("Raid Quest"), groupSize = 20 }, -- no questId
     ATTUNE = { key = "ATTUNE", questId = 990404, name = L("Attunement") },
     HORDE_QUEST = { key = "HORDE_QUEST", questId = 990405, name = L("Horde Quest"), groupSize = 1, side = "HORDE" },
     WEEKLY_Q = { key = "WEEKLY_Q", questId = 990406, name = L("Weekly Quest"), weekly = true },
+    ZONE_QUEST = { key = "ZONE_QUEST", name = L("Zone Quest"), giver = "ZONE_GIVER", level = 60, minLevel = 55, side = "HORDE",
+                   note = L("Elite escort") }, -- giver with coordinates but no uiMapId
+    BARE_QUEST = { key = "BARE_QUEST", name = L("Bare Quest"), zone = L("Fake Zone") }, -- no giver, no id
 }
 
 D.Npcs = {
@@ -75,6 +78,8 @@ D.Npcs = {
     VENDOR_TOKEN = { key = "VENDOR_TOKEN", kind = "VENDOR", name = L("Token Vendor") }, -- no coordinates
     QUEST_GIVER = { key = "QUEST_GIVER", kind = "QUEST_GIVER", name = L("Quest Giver"),
                     location = { uiMapId = 990501, x = 0.1, y = 0.2 } },
+    ZONE_GIVER = { key = "ZONE_GIVER", kind = "QUEST_GIVER", name = L("Zone Giver"),
+                   location = { uiMapId = nil, x = 0.3, y = 0.7, zone = L("Fake Zone") } },
 }
 
 D.Factions = {

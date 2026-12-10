@@ -3,7 +3,9 @@
     Left: next-step card (title, subtitle, item icons, actions), up next (Planner), easy wins (effort ≤ 2),
     pinned goals (move up/down, unpin), preparation (enchants, consumables), progress of every selected build.
     Right: route checklist of the active build (shared routes collapsible, ✓ / open / manual, manual tick,
-    route progress).
+    route progress). Every row has a tooltip (mouse-over / controller focus) explaining why the step matters
+    (Routes:Explain) and where a quest starts; rows with a known location get a "Map" button (also
+    right-click / controller X) that sets a map pin via Waypoints.
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §5
 ]]
@@ -66,10 +68,25 @@ local function newBuilder(panel, width)
         if not btn then
             btn = Theme.CreateButton(self.panel.child, "", 120, 26)
             btn.label:SetFontObject("GameFontHighlightSmall")
-            btn:SetScript("OnClick", function(s) if s.bjAction then s.bjAction(s) end end)
+            btn:SetScript("OnClick", function(s, button)
+                if button == "RightButton" and s.bjSecondary then
+                    s.bjSecondary(s)
+                elseif s.bjAction then
+                    s.bjAction(s)
+                end
+            end)
+            -- tooltip on mouse-over; the FocusManager calls OnEnter/OnLeave for controller focus too
+            btn:SetScript("OnEnter", function(s) if s.bjTooltip then s.bjTooltip(s) end end)
+            btn:SetScript("OnLeave", function(s)
+                local tip = _G.GameTooltip
+                if s.bjTooltip and tip and tip:GetOwner() == s then
+                    tip:Hide()
+                end
+            end)
             ns.FocusManager:Register(btn, {
                 context = "MAIN", scrollList = self.panel,
                 onActivate = function(s) if s.bjAction then s.bjAction(s) end end,
+                onSecondary = function(s) if s.bjSecondary then s.bjSecondary(s) end end,
                 onTertiary = function(s) if s.bjPin then s.bjPin(s) end end,
             })
             self.buttons[self.nb] = btn
@@ -79,7 +96,8 @@ local function newBuilder(panel, width)
         btn:SetSize(w or 120, 26)
         btn:SetLabel(text)
         btn:SetEnabledState(true)
-        btn.bjAction, btn.bjPin = action, nil
+        btn.bjAction, btn.bjPin, btn.bjSecondary, btn.bjTooltip = action, nil, nil, nil
+        btn.bjRouteEntry, btn.bjMapFor = nil, nil
         btn.bjScrollY = self.y
         btn:Show()
         if advance ~= false then
@@ -87,9 +105,9 @@ local function newBuilder(panel, width)
         end
         return btn
     end
-    --- Left-aligned text button (checklist / list row).
-    function b:Row(text, action, indent)
-        local btn = self:Button(text, action, indent or 0, self.width - 24 - (indent or 0))
+    --- Left-aligned text button (checklist / list row). `w` defaults to the full width; `advance` as in Button.
+    function b:Row(text, action, indent, w, advance)
+        local btn = self:Button(text, action, indent or 0, w or (self.width - 24 - (indent or 0)), advance)
         btn.label:ClearAllPoints()
         btn.label:SetPoint("LEFT", btn, "LEFT", 6, 0)
         btn.label:SetPoint("RIGHT", btn, "RIGHT", -4, 0)
@@ -191,6 +209,189 @@ local function setWaypoint(step)
 end
 
 -- ---------------------------------------------------------------------------
+-- Route step explanation (tooltip of the checklist rows, reasons on the card)
+-- ---------------------------------------------------------------------------
+
+local MAP_BUTTON_W = 54
+
+local function itemName(id)
+    return ns.ItemCache:GetName(id) or ns.DataAPI:GetItemDisplayName(id) or ("#" .. tostring(id))
+end
+
+local function usageText(rec)
+    local parts = {}
+    for i, u in ipairs(rec.uses) do
+        if i > 2 then
+            parts[#parts + 1] = "…"
+            break
+        end
+        parts[#parts + 1] = ns.Format.UsageLine(u)
+    end
+    local text = itemName(rec.item) .. " – " .. table.concat(parts, ", ")
+    if rec.owned then
+        text = text .. " " .. Theme.StatusMarkup("OWNED")
+    end
+    return text
+end
+
+--- Location of a route entry for a map pin, or nil.
+local function routeLocation(entry)
+    if not entry or entry.group or not (ns.Waypoints and ns.Waypoints.LocationForRouteStep) then
+        return nil
+    end
+    return ns.Waypoints:LocationForRouteStep(entry)
+end
+View.RouteLocation = routeLocation
+
+--- "Why this step" lines of a route entry (plain text, most specific first).
+function View.RouteReasons(entry)
+    local ex = ns.Routes:Explain(entry)
+    local out = {}
+    if ex.description then
+        out[#out + 1] = Util.Loc(ex.description)
+    end
+    if ex.note then
+        out[#out + 1] = Util.Loc(ex.note)
+    end
+    for i, rec in ipairs(ex.rewards or {}) do
+        if i > 5 then
+            break
+        end
+        out[#out + 1] = L["ROUTE_TIP_REWARD"]:format(usageText(rec))
+    end
+    if (ex.otherRewards or 0) > 0 and #(ex.rewards or {}) > 0 then
+        out[#out + 1] = L["ROUTE_TIP_REWARD_OTHER"]:format(ex.otherRewards)
+    end
+    for i, rec in ipairs(ex.neededFor or {}) do
+        if i > 5 then
+            break
+        end
+        out[#out + 1] = L["ROUTE_TIP_NEEDED_FOR"]:format(usageText(rec))
+    end
+    for _, rec in ipairs(ex.items or {}) do
+        out[#out + 1] = usageText(rec)
+    end
+    for _, key in ipairs(ex.unlocks or {}) do
+        out[#out + 1] = L["ROUTE_TIP_UNLOCKS"]:format(ns.Format.InstanceName(key))
+    end
+    for _, key in ipairs(ex.followUps or {}) do
+        out[#out + 1] = L["ROUTE_TIP_LEADS_TO"]:format(ns.Format.QuestName(key))
+    end
+    if ex.itemsLeft and ex.itemsLeft > 0 then
+        out[#out + 1] = L["ROUTE_TIP_INSTANCE_ITEMS"]:format(ex.itemsLeft)
+    end
+    if ex.faction and ex.faction.howToFarm then
+        out[#out + 1] = L["ROUTE_TIP_HOW_TO_FARM"]:format(Util.Loc(ex.faction.howToFarm))
+    end
+    if ex.route then
+        local desc = ex.route.description and Util.Loc(ex.route.description)
+        local name = Util.Loc(ex.route.name) or ""
+        out[#out + 1] = L["ROUTE_TIP_PART_OF"]:format(desc and (name .. " – " .. desc) or name)
+    end
+    if #out == 0 then
+        out[#out + 1] = L["ROUTE_TIP_ROUTE_ONLY"]:format(ns.Format.BuildFullName(ns.Builds:GetActive()))
+    end
+    return out, ex
+end
+
+local function coordsText(zone, x, y)
+    if type(x) == "number" and type(y) == "number" then
+        return L["ROUTE_TIP_COORDS"]:format(zone or "?", x * 100, y * 100)
+    end
+    return zone and L["ROUTE_TIP_NO_COORDS"]:format(zone) or L["ROUTE_TIP_NO_POSITION"]
+end
+
+--- Fill a GameTooltip-like object (AddLine) with the explanation of a route entry.
+function View.FillRouteTooltip(tip, entry)
+    local function add(text, color)
+        tip:AddLine(color and Theme.Color(text, color) or text, 1, 1, 1, true)
+    end
+    add(ns.Planner.RouteStepText(entry), "TEXT")
+    local reasons, ex = View.RouteReasons(entry)
+    if not entry.group then
+        add(L["ROUTE_TIP_WHY"], "HEADER")
+    end
+    for _, line in ipairs(reasons) do
+        add(line)
+    end
+    local q = ex.quest
+    if q then
+        add(" ")
+        add(L["ROUTE_TIP_QUEST"], "HEADER")
+        local facts = {}
+        if q.level and q.minLevel and q.minLevel < q.level then
+            facts[#facts + 1] = L["ROUTE_TIP_LEVEL_RANGE"]:format(q.level, q.minLevel)
+        elseif q.level or q.minLevel then
+            facts[#facts + 1] = L["REQ_LEVEL"]:format(q.level or q.minLevel)
+        end
+        if q.groupSize then
+            facts[#facts + 1] = ns.Format.GroupSize(q.groupSize)
+        end
+        if q.side == "ALLIANCE" or q.side == "HORDE" then
+            facts[#facts + 1] = L["SIDE_" .. q.side]
+        end
+        if #facts > 0 then
+            add((table.concat(facts, " · "):gsub("^%l", string.upper)))
+        end
+        if q.note then
+            add(Util.Loc(q.note), "DIM")
+        end
+        for _, pre in ipairs(ex.prereqs or {}) do
+            local mark = pre.done == true and (" " .. Theme.StatusMarkup("OWNED")) or ""
+            add(L["ROUTE_TIP_REQUIRES"]:format(ns.Format.QuestName(pre.key)) .. mark)
+        end
+        add(ex.questIdKnown and L["ROUTE_TIP_DETECTED"] or L["ROUTE_TIP_NO_QUEST_ID"], "DIM")
+
+        add(" ")
+        add(L["ROUTE_TIP_START"], "HEADER")
+        local giver = ex.giver
+        local point = giver and giver.location or {}
+        local zone = (point.zone and Util.Loc(point.zone)) or (q.zone and Util.Loc(q.zone))
+        if giver then
+            add(L["ROUTE_TIP_GIVER"]:format(Util.Loc(giver.name) or "?"))
+            add(coordsText(zone, point.x, point.y))
+        else
+            add(L["ROUTE_TIP_NO_GIVER"], "DIM")
+            if zone then
+                add(L["ROUTE_TIP_ZONE"]:format(zone))
+            end
+        end
+    elseif entry.type == "INSTANCE" then
+        local inst = ns.DataAPI:GetInstance(entry.step.instance)
+        local point = inst and inst.entrance
+        if point and type(point.x) == "number" then
+            add(L["ROUTE_TIP_ENTRANCE"]:format(coordsText(point.zone and Util.Loc(point.zone), point.x, point.y)))
+        end
+    end
+    add(" ")
+    add(entry.group and L["ROUTE_TIP_CLICK_GROUP"] or L["ROUTE_TIP_CLICK"], "EASY")
+    if routeLocation(entry) then
+        add(L["ROUTE_TIP_MAP"], "EASY")
+    end
+end
+
+local function showRouteTooltip(owner, entry)
+    local tip = _G.GameTooltip
+    if not (tip and entry) then
+        return
+    end
+    tip:SetOwner(owner, "ANCHOR_LEFT")
+    View.FillRouteTooltip(tip, entry)
+    tip:Show()
+end
+View.ShowRouteTooltip = showRouteTooltip
+
+--- Route entry of the active build by key (for planner STEP steps).
+local function routeEntry(key)
+    for _, e in ipairs(ns.Routes:Expand(ns.Builds:GetActive())) do
+        if e.key == key then
+            return e
+        end
+    end
+    return nil
+end
+
+-- ---------------------------------------------------------------------------
 -- Frames
 -- ---------------------------------------------------------------------------
 
@@ -217,6 +418,13 @@ function View:RenderCard(b, step)
     b:Text(step.subtitle or "", "GameFontHighlightSmall", 6, "DIM")
     if step.routeStepKey then
         b:Text(L["STEP_ROUTE"], "GameFontDisableSmall", 6)
+        local entry = routeEntry(step.routeStepKey)
+        if entry then
+            local reasons = View.RouteReasons(entry)
+            for i = 1, math.min(2, #reasons) do
+                b:Text(reasons[i], "GameFontHighlightSmall", 6)
+            end
+        end
     end
     b:Items(step.items or {}, 6)
     local x = 6
@@ -262,6 +470,10 @@ function View:RenderLeft()
         if pin then
             btn.bjPin = function() ns.Planner:TogglePin(pin) end
         end
+        local entry = s.routeStepKey and routeEntry(s.routeStepKey)
+        if entry then
+            btn.bjTooltip = function(owner) showRouteTooltip(owner, entry) end
+        end
     end
 
     b:Header(L["JOURNEY_EASY"])
@@ -289,6 +501,10 @@ function View:RenderLeft()
         local rowW = b.width - 24 - 3 * 64
         local btn = b:Button(title, function() if s then View:FocusStep(s) end end, 0, rowW, false)
         btn.label:SetJustifyH("LEFT")
+        local entry = s and s.routeStepKey and routeEntry(s.routeStepKey)
+        if entry then
+            btn.bjTooltip = function(owner) showRouteTooltip(owner, entry) end
+        end
         b:Button(L["BTN_UP"], function() ns.Planner:MovePin(i, -1) end, rowW + 4, 60, false)
         b:Button(L["BTN_DOWN"], function() ns.Planner:MovePin(i, 1) end, rowW + 68, 60, false)
         b:Button("X", function() ns.Planner:TogglePin(pin) end, rowW + 132, 60)
@@ -366,15 +582,29 @@ function View:RenderRight()
             if #extra > 0 then
                 text = text .. " " .. Theme.Color("(" .. table.concat(extra, ", ") .. ")", STATUS_MARK[status] == "OWNED" and "DIM" or "DIM")
             end
-            local btn = b:Row(mark .. " " .. text, function()
+            local function action()
                 if e.group then
                     collapsed[e.key] = not collapsed[e.key]
                     View:Refresh()
                 else
                     ns.Routes:Toggle(e)
                 end
-            end, e.depth * 14)
+            end
+            local indent = e.depth * 14
+            local loc = routeLocation(e)
+            local btn
+            if loc then
+                local rowW = b.width - 24 - indent - MAP_BUTTON_W - 4
+                btn = b:Row(mark .. " " .. text, action, indent, rowW, false)
+                local mapBtn = b:Button(L["BTN_MAP"], function() ns.Waypoints:Set(loc) end, indent + rowW + 4, MAP_BUTTON_W)
+                mapBtn.bjTooltip = function(owner) showRouteTooltip(owner, e) end
+                mapBtn.bjMapFor = e
+                btn.bjSecondary = function() ns.Waypoints:Set(loc) end
+            else
+                btn = b:Row(mark .. " " .. text, action, indent)
+            end
             btn.bjRouteEntry = e
+            btn.bjTooltip = function(owner) showRouteTooltip(owner, e) end
             btn.bjPin = not e.group and function() ns.Planner:TogglePin({ type = "STEP", key = e.key }) end or nil
         end
     end
@@ -417,7 +647,14 @@ function View:GetHints(focus)
             { button = "PAD4", label = L["HINT_PIN"] },
         }
     elseif focus and focus.bjRouteEntry then
-        return { { button = "PAD1", label = L["HINT_TICK"] }, { button = "PAD4", label = L["HINT_PIN"] } }
+        local hints = { { button = "PAD1", label = L["HINT_TICK"] } }
+        if focus.bjSecondary then
+            hints[#hints + 1] = { button = "PAD3", label = L["HINT_MAP_PIN"] }
+        end
+        hints[#hints + 1] = { button = "PAD4", label = L["HINT_PIN"] }
+        return hints
+    elseif focus and focus.bjMapFor then
+        return { { button = "PAD1", label = L["HINT_MAP_PIN"] } }
     end
     return { { button = "PAD1", label = L["HINT_SELECT"] } }
 end
