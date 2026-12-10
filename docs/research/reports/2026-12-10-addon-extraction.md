@@ -4,7 +4,7 @@
 - [x] Phase 1 · Extractor and synthetic tests
 - [x] Phase 2 · Baseline gap and source agreement
 - [x] Phase 3 · Forever item metadata
-- [ ] Phase 4 · WORLD bundles and import
+- [x] Phase 4 · WORLD bundles and import
 - [ ] Phase 5 · Wowhead verification
 - [ ] Phase 6 · Generated size and refs
 - [ ] Phase 7 · Checks and documentation
@@ -233,3 +233,7 @@ The gap tool writes `gap.md`, `gap-details.json` and `drop-conflicts.json` to `d
 ## Item metadata checkpoint
 
 Fetched both Forever tooltip locales for 1,819 incoming IDs through the existing verifier cache with a 0.3-second delay. Classified 1,705 candidates in scope, including 1,302 equipment pieces, 263 recipes, 131 quest items and 9 tokens. Set or quest classification can also use an explicit AtlasLoot token or quest objective annotation. Six candidates had no usable tooltip and remain unresolved. The remaining 108 candidates fall outside the requested item scope. German names come from the Forever tooltip when available, and printed class restrictions come from the enUS tooltip.
+
+## Bundle import checkpoint
+
+Ran a dry run and apply for every one of the 31 WORLD bundles. Neither pass emitted errors, warnings or merge conflicts. `--items-file` placed newly seen IDs in flat `data/items/loot_<instance>.json` files. Shared items retain the file chosen by the first bundle that introduces them. Existing item files retain their established IDs. A comparison with the pre-import snapshot confirmed that all 714 verified items and all existing instance and boss keys survived unchanged at their protected fields. Generated Lua came from `tools/build_data.py`.

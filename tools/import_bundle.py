@@ -183,10 +183,11 @@ def changed_fields(old: dict, new: dict) -> list[str]:
 class Merger:
     """Applies one bundle to a (temporary) data directory held in memory."""
 
-    def __init__(self, data_dir: Path, bundle: dict, prefer: bool):
+    def __init__(self, data_dir: Path, bundle: dict, prefer: bool, items_file: str | None = None):
         self.data_dir = data_dir
         self.bundle = bundle
         self.prefer = prefer
+        self.items_file = items_file
         self.log = MergeLog()
         self.docs: dict[str, Any] = {}
         self.original: dict[str, str | None] = {}
@@ -248,11 +249,14 @@ class Merger:
         new_rel = "items/items.json"
         if cls and (self.data_dir / "items" / f"{cls.lower()}.json").exists():
             new_rel = f"items/{cls.lower()}.json"
+        if self.items_file:
+            new_rel = f"items/{self.items_file}"
+        index = self.item_index()
         touched_files = set()
         for item in items:
             iid = item["id"]
             label = f"item {iid} ({name_of(item)})"
-            loc = self.item_index().get(iid)
+            loc = index.get(iid)
             if loc:
                 rel, idx = loc
                 old = self.doc(rel)["items"][idx]
@@ -264,7 +268,9 @@ class Merger:
             else:
                 rel = new_rel
                 doc = self.doc(rel, {"$schema": "../schema/items.schema.json", "items": []})
-                doc.setdefault("items", []).append(copy.deepcopy(item))
+                rows = doc.setdefault("items", [])
+                index[iid] = (rel, len(rows))
+                rows.append(copy.deepcopy(item))
                 touched_files.add(rel)
                 self.log.added.append(f"{label} -> data/{rel}")
             if iid not in self.touched_items:
@@ -525,7 +531,11 @@ def build_report(bundle_path: Path, bundle: dict, merger: Merger, changed: list[
 # --------------------------------------------------------------------------- #
 # Main
 # --------------------------------------------------------------------------- #
-def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_path: Path | None = None) -> int:
+def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_path: Path | None = None,
+        items_file: str | None = None) -> int:
+    if items_file is not None and not re.fullmatch(r"[a-zA-Z0-9_][a-zA-Z0-9_.-]*\.json", items_file):
+        print("ERROR   --items-file must be a JSON filename within data/items/")
+        return 2
     data_dir = bd.DATA
     try:
         text = bundle_path.read_text(encoding="utf-8")
@@ -553,7 +563,7 @@ def run(bundle_path: Path, dry_run: bool = False, prefer: bool = False, report_p
     with tempfile.TemporaryDirectory(prefix="bis_import_") as tmp:
         tmp_data = Path(tmp) / "data"
         shutil.copytree(data_dir, tmp_data, ignore=shutil.ignore_patterns("inbox", "__pycache__"))
-        merger = Merger(tmp_data, bundle, prefer)
+        merger = Merger(tmp_data, bundle, prefer, items_file)
         log = merger.run()
         changed = merger.write()
         lib, diag = validate_dir(tmp_data)
@@ -639,8 +649,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--dry-run", action="store_true", help="validate the merge and print the report; write nothing to data/")
     ap.add_argument("--prefer-bundle", action="store_true", help="on conflicting values take the bundle's value")
     ap.add_argument("--report", type=Path, default=None, help="report path (default: data/inbox/<name>.report.md)")
+    ap.add_argument("--items-file", help="JSON filename under data/items/ for new item IDs")
     args = ap.parse_args(argv)
-    return run(args.bundle, dry_run=args.dry_run, prefer=args.prefer_bundle, report_path=args.report)
+    return run(args.bundle, dry_run=args.dry_run, prefer=args.prefer_bundle,
+               report_path=args.report, items_file=args.items_file)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,393 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 270227,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Ephemerer Halsreif",
+        "enUS": "Ephemeral Choker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270227",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270227",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7746",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L100",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "FALDRIM_ANVILMAR",
+          "dropChance": 33.94,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 270228,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Golemherzstab",
+        "enUS": "Golemheart Stave"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270228",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270228",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7762",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L121",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "PLUNDER",
+          "dropChance": 34.8,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 270229,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Treter des Golembeschützers",
+        "enUS": "Treads of the Protector Golem"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270229",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270229",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7763",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L123",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "PLUNDER",
+          "dropChance": 33.23,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 270230,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Leuchtsteingurt",
+        "enUS": "Kindlegem Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270230",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270230",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7754",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L111",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "MAGMATUS",
+          "dropChance": 31.83,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 270231,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Handschutz der Flammenfaust",
+        "enUS": "Flamefist Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270231",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270231",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7755",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L112",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "MAGMATUS",
+          "dropChance": 32.7,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 270256,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Durgens Sichelkopfaxt",
+        "enUS": "Durgen's Crescent Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270256",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270256",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7770",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L131",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "DURGEN_DIRGEHAMMER",
+          "dropChance": 28.59,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 270260,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Düsterhammergamaschen",
+        "enUS": "Direhammer Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270260",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270260",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7771",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L132",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "DURGEN_DIRGEHAMMER",
+          "dropChance": 26.41,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 270261,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Robe des in Ungnade gefallenen Thans",
+        "enUS": "Robes of the Disgraced Thane"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270261",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270261",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7772",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L133",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "DURGEN_DIRGEHAMMER",
+          "dropChance": 25.55,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 271095,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Fangzahn von Magmatus",
+        "enUS": "Fang of Magmatus"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271095",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271095",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7756",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L113",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "MAGMATUS",
+          "dropChance": 35.46,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 271096,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Ätherlichtschienen",
+        "enUS": "Aetherwisp Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271096",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271096",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7747",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L101",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "FALDRIM_ANVILMAR",
+          "dropChance": 31.92,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 271097,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Gespenstertuch",
+        "enUS": "Spiritwraith Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271097",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271097",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7748",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L102",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "FALDRIM_ANVILMAR",
+          "dropChance": 34.19,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 271098,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Golembrustschutz",
+        "enUS": "Golemguard Chest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271098",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271098",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7764",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L122",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": "PLUNDER",
+          "dropChance": 31.93,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 274286,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Durgen Dirgehammers Kopf",
+        "enUS": "Durgen Dirgehammer's Head"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274286",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274286",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7773",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L134",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L459"
+      ],
+      "sources": [
+        {
+          "boss": "DURGEN_DIRGEHAMMER",
+          "dropChance": 50.23,
+          "instance": "HALL_OF_THANES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    }
+  ]
+}

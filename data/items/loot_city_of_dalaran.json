@@ -1,0 +1,1043 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 251961,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Arkanpartikel",
+        "enUS": "Arcane Mote"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251961",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251961",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7977"
+      ],
+      "sources": [
+        {
+          "boss": "SHADE_OF_THE_ARCHMAGE",
+          "dropChance": 40.27,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 273031,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Runemender's Seal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273031",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7923",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2266",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANE_ANOMALY",
+          "dropChance": 33.12,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 273032,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Bonebinder's Signet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273032",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7915",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2253",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "ATREXIS_THE_GRAVE_KNIGHT",
+          "dropChance": 35.31,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 273033,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Gravespike Repeater"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273033",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7916",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2255",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "ATREXIS_THE_GRAVE_KNIGHT",
+          "dropChance": 29.8,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 273034,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Ephemeral Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273034",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7924",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2265",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANE_ANOMALY",
+          "dropChance": 33.74,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 273035,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Mana-Warped Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273035",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7925",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2267",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANE_ANOMALY",
+          "dropChance": 33.08,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 273036,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Graveweave Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273036",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7917",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2254",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "ATREXIS_THE_GRAVE_KNIGHT",
+          "dropChance": 35.0,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 273037,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Felbough Arm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273037",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7956",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2277",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "FEL_ANCIENT",
+          "dropChance": 34.26,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 273038,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Garb of Fallen Felbark"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273038",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7957",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2279",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "FEL_ANCIENT",
+          "dropChance": 34.29,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 273039,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Blightleaf Rope"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273039",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7958",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2278",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "FEL_ANCIENT",
+          "dropChance": 31.42,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 273040,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Spine of the Devourer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273040",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7948",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2301",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "MANA_DEVOURER",
+          "dropChance": 33.32,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 273041,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Slitherwrap Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273041",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7949",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2299",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "MANA_DEVOURER",
+          "dropChance": 33.59,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 273042,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Manascale Treads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273042",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7950",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2302",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "MANA_DEVOURER",
+          "dropChance": 33.08,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 273043,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Wand of Mana Concentration"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273043",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7931",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2312",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANIC_ENIGMA",
+          "dropChance": 30.66,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 273044,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Violet Sorcerer's Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273044",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7932",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2311",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANIC_ENIGMA",
+          "dropChance": 33.53,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 273045,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Drape of Shifting Energy"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273045",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7933",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2310",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "ARCANIC_ENIGMA",
+          "dropChance": 35.8,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 273046,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Guardian's Dualblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273046",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7939",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2288",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "UNSTABLE_SENTINEL",
+          "dropChance": 34.78,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 273047,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Unstable Crystalline Shoulderpads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273047",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7940",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2289",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "UNSTABLE_SENTINEL",
+          "dropChance": 32.15,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 273048,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Refractory Scaleguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273048",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7941",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2290",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "UNSTABLE_SENTINEL",
+          "dropChance": 31.29,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 273049,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Archmagister's Faceted Pendant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273049",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7973",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2338",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "SHADE_OF_THE_ARCHMAGE",
+          "dropChance": 33.45,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 273051,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Violet Sorcerer's Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273051",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7974",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2339",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "SHADE_OF_THE_ARCHMAGE",
+          "dropChance": 30.53,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 273052,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ponderous Orb"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273052",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7975",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2335",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "SHADE_OF_THE_ARCHMAGE",
+          "dropChance": 31.0,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273053,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Tendonscraper Dagger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273053",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7965",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2326",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "LYN_THE_IGNORED",
+          "dropChance": 37.2,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 273054,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Cartilage Shapers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273054",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7966",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2325",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "LYN_THE_IGNORED",
+          "dropChance": 32.51,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 273055,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Bonepile Gaze"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273055",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7967",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2324",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "LYN_THE_IGNORED",
+          "dropChance": 30.35,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273099,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Spinnrad",
+        "enUS": "Blueprint: Spinning Wheel"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273099",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273099",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7942",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2291",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449"
+      ],
+      "sources": [
+        {
+          "boss": "UNSTABLE_SENTINEL",
+          "dropChance": 7.23,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273103,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Arkaner Wiederverwerter",
+        "enUS": "Blueprint: Arcane Salvager"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273103",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273103",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7976",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2340",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L449",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1514",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3018",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7826",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "sources": [
+        {
+          "boss": "SHADE_OF_THE_ARCHMAGE",
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "RATHMAEL",
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 286987,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Violet Sorcerer's Sandals"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286987",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7984",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2347",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 286988,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Violet Sorcerer's Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286988",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7986",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2349",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 286989,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Violet Sorcerer's Wraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286989",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7985",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2348",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 286990,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Arcane Remnant Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286990",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7987",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2355",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 286991,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Roused Nature Footwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286991",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7988",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2356",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 286992,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Construct's Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286992",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7989",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2357",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 286993,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Suffused Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286993",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7990",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2358",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 286994,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Tattered Kirin Tor Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286994",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7991",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2359",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 286995,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Guardian's Emblem"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286995",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7992",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2351",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 286996,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "City Guard's Tarnished Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286996",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7993",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2360",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L20"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "CITY_OF_DALARAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

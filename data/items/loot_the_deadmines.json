@@ -1,0 +1,1887 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 872,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Steinschneider",
+        "enUS": "Rockslicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/872",
+        "https://nether.wowhead.com/forever/de/tooltip/item/872",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L519",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "RHAHKZOR",
+          "dropChance": 32.76,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 1156,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Reich mit Juwelen besetzter Ring",
+        "enUS": "Lavishly Jeweled Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1156",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1156",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L579",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "GILNID",
+          "dropChance": 31.91,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1925,
+      "itemLevel": 16,
+      "name": {
+        "deDE": "Rapier der Defias",
+        "enUS": "Defias Rapier"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1925",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1925",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 11,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1926,
+      "itemLevel": 15,
+      "name": {
+        "deDE": "Beschwerter Prügel",
+        "enUS": "Weighted Sap"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1926",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1926",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 10,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1927,
+      "itemLevel": 15,
+      "name": {
+        "deDE": "Todesminen-Spaltbeil",
+        "enUS": "Deadmines Cleaver"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1927",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1927",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 10,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1928,
+      "itemLevel": 16,
+      "name": {
+        "deDE": "Magierstab der Defias",
+        "enUS": "Defias Mage Staff"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1928",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1928",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 11,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 1929,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Seidendurchwirkte Beinkleider",
+        "enUS": "Silk-threaded Trousers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1929",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1929",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L683",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L846",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 1930,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Steinmetz-Umhang",
+        "enUS": "Stonemason Cloak"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1930",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1930",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 1934,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Steinmetz-Beinkleider",
+        "enUS": "Stonemason Trousers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1934",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1934",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L684",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L847",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1936,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Goblin-Schraubendreher",
+        "enUS": "Goblin Screwdriver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1936",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1936",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L685",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L848",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1937,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Kreissäge",
+        "enUS": "Buzz Saw"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1937",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1937",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L566",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L795"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "SNEEDS_SHREDDER",
+          "dropChance": 29.32,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 1943,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Goblin-Panzergamaschen",
+        "enUS": "Goblin Mail Leggings"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1943",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1943",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L850",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 14,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 1944,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Metallarbeit-Handschuhe",
+        "enUS": "Metalworking Gloves"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1944",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1944",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 1945,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Holzarbeit-Handschuhe",
+        "enUS": "Woodworking Gloves"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1945",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1945",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 13,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 1951,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Schwarzmeerentersäbel",
+        "enUS": "Blackwater Cutlass"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1951",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1951",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L682",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L845",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 14,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1958,
+      "itemLevel": 17,
+      "name": {
+        "deDE": "Versteinerter Schienbeinknochen",
+        "enUS": "Petrified Shinbone"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1958",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1958",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 12,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1959,
+      "itemLevel": 17,
+      "name": {
+        "deDE": "Kalteisenhacke",
+        "enUS": "Cold Iron Pick"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1959",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1959",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 12,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 2169,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Sauserklinge",
+        "enUS": "Buzzer Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2169",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2169",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L567",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L795"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "SNEEDS_SHREDDER",
+          "dropChance": 29.66,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 2874,
+      "itemLevel": 16,
+      "name": {
+        "deDE": "Ein nie abgeschickter Brief",
+        "enUS": "An Unsent Letter"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2874",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2874",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L635",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 43.92,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 3637,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Van Cleefs Kopf",
+        "enUS": "Head of VanCleef"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3637",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3637",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 35.7,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 4676,
+      "itemLevel": 17,
+      "name": {
+        "deDE": "Skelettstulpen",
+        "enUS": "Skeletal Gauntlets"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4676",
+        "https://nether.wowhead.com/forever/de/tooltip/item/4676",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 12,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 5187,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Rhahk'Zors Hammer",
+        "enUS": "Rhahk'Zor's Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5187",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5187",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L520",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "RHAHKZOR",
+          "dropChance": 31.21,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5191,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Grausamer Widerhaken",
+        "enUS": "Cruel Barb"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5191",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5191",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L634",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 20.57,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5192,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Diebesklinge",
+        "enUS": "Thief's Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5192",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5192",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L601",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "MR_SMITE",
+          "dropChance": 24.63,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 5193,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Cape der Bruderschaft",
+        "enUS": "Cape of the Brotherhood"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5193",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5193",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L631",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 20.12,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 5194,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Zuchtmeisteraxt",
+        "enUS": "Taskmaster Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5194",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5194",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L548",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "SNEED",
+          "dropChance": 31.07,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 5195,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Goldgesprenkelte Handschuhe",
+        "enUS": "Gold-flecked Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5195",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5195",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L549",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "SNEED",
+          "dropChance": 31.55,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5196,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Smites Häscher",
+        "enUS": "Smite's Reaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5196",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5196",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L602",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "MR_SMITE",
+          "dropChance": 23.66,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5197,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Cookies Fleischklopfer",
+        "enUS": "Cookie's Tenderizer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5197",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5197",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L654",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "dropChance": 30.76,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 5198,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Cookies Rührerrute",
+        "enUS": "Cookie's Stirring Rod"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5198",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5198",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L653",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "dropChance": 28.5,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 5199,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Verhüttungs-Hose",
+        "enUS": "Smelting Pants"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5199",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5199",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L580",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "GILNID",
+          "dropChance": 30.94,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 5200,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Durchdringharpune",
+        "enUS": "Impaling Harpoon"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5200",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5200",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L621",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L821",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L659"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "CAPTAIN_GREENSKIN",
+          "dropChance": 31.37,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 5201,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Glutsteinstab",
+        "enUS": "Emberstone Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5201",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5201",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L619",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L821",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L659"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "CAPTAIN_GREENSKIN",
+          "dropChance": 31.32,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 5202,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Korsarenüberhemd",
+        "enUS": "Corsair's Overshirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5202",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5202",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L632",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 19.43,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 5443,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Vergoldeter Rundschild",
+        "enUS": "Gold-plated Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5443",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5443",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L536",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L788",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L659"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "MINER_JOHNSON",
+          "dropChance": 46.18,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 5444,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Minenarbeitercape",
+        "enUS": "Miner's Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5444",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5444",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L537",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L788",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L659"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "MINER_JOHNSON",
+          "dropChance": 50.69,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 5786,
+      "itemLevel": 18,
+      "name": {
+        "deDE": "Muster: Murlocschuppengürtel",
+        "enUS": "Pattern: Murloc Scale Belt"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5786",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5786",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 5787,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Muster: Murlocschuppenbrustplatte",
+        "enUS": "Pattern: Murloc Scale Breastplate"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5787",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5787",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7230,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Smites mächtiger Hammer",
+        "enUS": "Smite's Mighty Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7230",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7230",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L600",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "MR_SMITE",
+          "dropChance": 24.14,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10399,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Geschwärzte Rüstung der Defias",
+        "enUS": "Blackened Defias Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10399",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10399",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L633",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L827",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "EDWIN_VANCLEEF",
+          "dropChance": 20.22,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10400,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Geschwärzte Gamaschen der Defias",
+        "enUS": "Blackened Defias Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10400",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10400",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L681",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L844",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 14,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10401,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Geschwärzte Handschuhe der Defias",
+        "enUS": "Blackened Defias Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10401",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10401",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L680",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L843",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 14,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10402,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Geschwärzte Stiefel der Defias",
+        "enUS": "Blackened Defias Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10402",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10402",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L679",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L842",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L6"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10403,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Geschwärzter Gürtel der Defias",
+        "enUS": "Blackened Defias Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10403",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10403",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L620",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L821",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L659"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "CAPTAIN_GREENSKIN",
+          "dropChance": 30.93,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251340,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Kettenhemd des Veteranen",
+        "enUS": "Plans: Veteran's Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251340",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251340",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251342,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Kettenhemd des Beschützers",
+        "enUS": "Plans: Protector's Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251342",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251342",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251343,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Kettenhemd des Akolythen",
+        "enUS": "Plans: Acolyte's Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251343",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251343",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251344,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Pläne: Kettenhemd des Kreuzfahrers",
+        "enUS": "Plans: Crusader's Chain Shirt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251344",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251344",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252771,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederrüstung des Grubenkämpfers",
+        "enUS": "Pattern: Brawler's Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252771",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252771",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252772,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederrüstung des Fallenstellers",
+        "enUS": "Pattern: Trapper's Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252772",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252772",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252773,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederrüstung des Verteidigers",
+        "enUS": "Pattern: Defender's Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252773",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252773",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252774,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Totemikerlederrüstung",
+        "enUS": "Pattern: Totemic Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252774",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252774",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252775,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederrüstung des Sturmreiters",
+        "enUS": "Pattern: Stormrider's Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252775",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252775",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252776,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederrüstung der Weisheit",
+        "enUS": "Pattern: Wisdom's Leather Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252776",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252776",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252777,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederhandschuhe des Grubenkämpfers",
+        "enUS": "Pattern: Brawler's Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252777",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252777",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L583",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252778,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederhandschuhe des Fallenstellers",
+        "enUS": "Pattern: Trapper's Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252778",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252778",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L584",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L659",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "GILNID",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_COBRAHN",
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 252779,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Muster: Lederhandschuhe des Verteidigers",
+        "enUS": "Pattern: Defender's Leather Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252779",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252779",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L606",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L660",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832"
+      ],
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "MR_SMITE",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273086,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Amboss",
+        "enUS": "Blueprint: Anvil"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273086",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273086",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L589",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "sources": [
+        {
+          "boss": "GILNID",
+          "dropChance": 7.07,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273092,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Reparaturbot",
+        "enUS": "Blueprint: Repair Bot"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273092",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273092",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L553",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "sources": [
+        {
+          "boss": "SNEED",
+          "dropChance": 7.18,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273102,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Krümels Festmahl",
+        "enUS": "Blueprint: Cookie's Feast"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273102",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273102",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L663",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "dropChance": 7.15,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 273289,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Ogerlendenschurz",
+        "enUS": "Ogre Loincloth"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273289",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273289",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L522",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L783",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "RHAHKZOR",
+          "dropChance": 31.74,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 273293,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Bandsägen-Gelenkbänder",
+        "enUS": "Bandsaw Wristbands"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273293",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273293",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L552",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L805",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "SNEED",
+          "dropChance": 30.67,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273297,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Goblinhammer",
+        "enUS": "Goblin Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273297",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273297",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L582",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L811",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "GILNID",
+          "dropChance": 31.72,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 273298,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Lookies Handfernrohr",
+        "enUS": "Lookie's Spyglass"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273298",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273298",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L657",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L832",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "COOKIE",
+          "dropChance": 29.13,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 284715,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Band des Ersten Maats",
+        "enUS": "First Mate Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/284715",
+        "https://nether.wowhead.com/forever/de/tooltip/item/284715",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L604",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L816",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "MR_SMITE",
+          "dropChance": 23.63,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 285292,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Stumpfes Sägeblatt",
+        "enUS": "Dull Sawblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/285292",
+        "https://nether.wowhead.com/forever/de/tooltip/item/285292",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L551",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L568",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L795",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L429"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "SNEED",
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        },
+        {
+          "boss": "SNEEDS_SHREDDER",
+          "dropChance": 28.29,
+          "instance": "THE_DEADMINES",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

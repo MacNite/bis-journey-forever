@@ -1,0 +1,3982 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_QUIVER",
+      "id": 2662,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Ribbly's Quiver"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2662",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11137",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "dropChance": 20.47,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_QUIVER",
+      "id": 2663,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Ribbly's Bandolier"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2663",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11138",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "dropChance": 21.27,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 10999,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Ironfel",
+        "enUS": "Ironfel"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10999",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10999",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "FINEOUS_DARKVIRE",
+          "dropChance": 30.53,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11126,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Schrifttafel von Kurniya",
+        "enUS": "Tablet of Kurniya"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11126",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11126",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 11.71,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11207,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Formel: Waffe - Feurige Waffe",
+        "enUS": "Formula: Enchant Weapon - Fiery Weapon"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11207",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11207",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3142",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10995"
+      ],
+      "sources": [
+        {
+          "boss": "PYROMANCER_LOREGRAIN",
+          "dropChance": 18.54,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11268,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Argelmachs Kopf",
+        "enUS": "Head of Argelmach"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11268",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11268",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "sources": [
+        {
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "dropChance": 11.66,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11312,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Verlorenes Donnerbräurezept",
+        "enUS": "Lost Thunderbrew Recipe"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11312",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11312",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "HURLEY_BLACKBREATH",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11313,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Ribblys Kopf",
+        "enUS": "Ribbly's Head"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11313",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11313",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "dropChance": 35.09,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 11446,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Eine zusammengeknüllte Notiz",
+        "enUS": "A Crumpled Up Note"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11446",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11446",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "BAELGAR",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "FINEOUS_DARKVIRE",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "GENERAL_ANGERFORGE",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "HIGH_INTERROGATOR_GERSTAHN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "HOUNDMASTER_GREBMAR",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "HURLEY_BLACKBREATH",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_INCENDIUS",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "LORD_ROCCOR",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "MAGMUS",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "PHALANX",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "PLUGGER_SPAZZRING",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "PRINCESS_MOIRA_BRONZEBEARD",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "PYROMANCER_LOREGRAIN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "WARDER_STILGISS",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11464,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Marshal Windsors verlorene Informationen",
+        "enUS": "Marshal Windsor's Lost Information"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11464",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11464",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "GENERAL_ANGERFORGE",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 11465,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Marshal Windsors verlorene Informationen",
+        "enUS": "Marshal Windsor's Lost Information"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11465",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11465",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "sources": [
+        {
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "dropChance": 11.6,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11610,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Pläne: Dunkeleisenpulverisierer",
+        "enUS": "Plans: Dark Iron Pulverizer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11610",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11610",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3066",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10907"
+      ],
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 95.12,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11611,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Pläne: Dunkeleisenzerreißer",
+        "enUS": "Plans: Dark Iron Sunderer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11611",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11611",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3461",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11267",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11612,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Pläne: Dunkeleisenplatte",
+        "enUS": "Plans: Dark Iron Plate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11612",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11612",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11139"
+      ],
+      "sources": [
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "dropChance": 21.47,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 11614,
+      "itemLevel": 54,
+      "name": {
+        "deDE": "Pläne: Dunkeleisenpanzer",
+        "enUS": "Plans: Dark Iron Mail"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11614",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11614",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3462",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11268"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 11615,
+      "itemLevel": 56,
+      "name": {
+        "deDE": "Pläne: Dunkeleisenschultern",
+        "enUS": "Plans: Dark Iron Shoulders"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11615",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11615",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3463",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11269"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11624,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Kentic Amice"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11624",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3018",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10847",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "HIGH_INTERROGATOR_GERSTAHN",
+          "dropChance": 23.89,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 11625,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Enthralled Sphere"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11625",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3020",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10848",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "HIGH_INTERROGATOR_GERSTAHN",
+          "dropChance": 22.99,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 11627,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Fleetfoot Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11627",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3033",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10873",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_GREBMAR",
+          "dropChance": 22.61,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 11628,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Houndmaster's Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11628",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3034",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10875",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_GREBMAR",
+          "dropChance": 24.86,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 11629,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Houndmaster's Rifle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11629",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3035",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10876",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_GREBMAR",
+          "dropChance": 24.76,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "equipLoc": "INVTYPE_AMMO",
+      "id": 11630,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Rockshard Pellets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11630",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3004",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10863",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "LORD_ROCCOR",
+          "dropChance": 87.49,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 11631,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Stoneshell Guard"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11631",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3002",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10860",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "LORD_ROCCOR",
+          "dropChance": 23.44,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11632,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Earthslag Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11632",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3001",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10859",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "LORD_ROCCOR",
+          "dropChance": 22.78,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11633,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Spiderfang Carapace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11633",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3122",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10960"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "HEDRUM_THE_CREEPER",
+          "dropChance": 24.36,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 11634,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Silkweb Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11634",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3123",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10961"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "HEDRUM_THE_CREEPER",
+          "dropChance": 24.46,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 11635,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Hookfang Shanker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11635",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3124",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10962"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "HEDRUM_THE_CREEPER",
+          "dropChance": 25.35,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 11665,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Ogreseer Fists"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11665",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3094",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10933"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "OKTHOR_THE_BREAKER",
+          "dropChance": 22.8,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 11675,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Shadefiend Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11675",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3110",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10946"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "ANUBSHIAH",
+          "dropChance": 21.53,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 11677,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Graverot Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11677",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3109",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10947"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "ANUBSHIAH",
+          "dropChance": 25.26,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11678,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Carapace of Anub'shiah"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11678",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3108",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10948"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "ANUBSHIAH",
+          "dropChance": 25.7,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 11679,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Rubicund Armguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11679",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3081",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10918"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "EVISCERATOR",
+          "dropChance": 23.39,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11685,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Splinthide Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11685",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3080",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10919"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "EVISCERATOR",
+          "dropChance": 25.24,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 11686,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Girdle of Beastial Fury"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11686",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3082",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10920"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "EVISCERATOR",
+          "dropChance": 25.47,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11702,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Grizzle's Skinner"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11702",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3065",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10901"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 19.45,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 11703,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Stonewall Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11703",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3063",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10902"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 19.2,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11722,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Dregmetal Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11722",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3062",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10903"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 20.71,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 11728,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Savage Gladiator Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11728",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3096",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10935"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "OKTHOR_THE_BREAKER",
+          "dropChance": 25.61,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 11729,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Savage Gladiator Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11729",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3125",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10963"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "HEDRUM_THE_CREEPER",
+          "dropChance": 24.7,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 11730,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Savage Gladiator Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11730",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3083",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10921"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "EVISCERATOR",
+          "dropChance": 23.12,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 11731,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Savage Gladiator Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11731",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3111",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10949"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "ANUBSHIAH",
+          "dropChance": 25.79,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 11735,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Ragefury Eyepatch"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11735",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11111",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "HURLEY_BLACKBREATH",
+          "dropChance": 23.52,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_BAG",
+      "id": 11742,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Wayfarer's Knapsack"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11742",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11136",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "RIBBLY_SCREWSPIGOT",
+          "dropChance": 21.48,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 11744,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Bloodfist"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11744",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3331",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11121",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PHALANX",
+          "dropChance": 23.73,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 11745,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Fists of Phalanx"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11745",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3330",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11120",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PHALANX",
+          "dropChance": 23.02,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11747,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Flamestrider Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11747",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3138",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10991",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "PYROMANCER_LOREGRAIN",
+          "dropChance": 23.01,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 11749,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Searingscale Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11749",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3139",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10993",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "PYROMANCER_LOREGRAIN",
+          "dropChance": 23.07,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11750,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Kindling Stave"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11750",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3141",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10994",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "PYROMANCER_LOREGRAIN",
+          "dropChance": 25.31,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 11764,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Cinderhide Armsplints"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11764",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3235",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11056",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 23.58,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 11765,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Pyremail Wristguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11765",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3236",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11057",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 23.53,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 11766,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Flameweave Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11766",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3234",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11058",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 22.87,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 11767,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Emberplate Armguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11767",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3237",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11059",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 23.01,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11784,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Arbiter's Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11784",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3180",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11025",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "WARDER_STILGISS",
+          "dropChance": 24.35,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 11785,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Rock Golem Bulwark"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11785",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3366",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11177"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "PANZOR_THE_INVINCIBLE",
+          "dropChance": 27.25,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11786,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Stone of the Earth"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11786",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3367",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11176"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PANZOR_THE_INVINCIBLE",
+          "dropChance": 22.92,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 11802,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Lavacrest Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11802",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3251",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11069",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "BAELGAR",
+          "dropChance": 21.32,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11803,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Force of Magma"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11803",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3253",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11070",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "BAELGAR",
+          "dropChance": 22.47,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11805,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Rubidium Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11805",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3252",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11071",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "BAELGAR",
+          "dropChance": 21.11,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 11807,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Sash of the Burning Heart"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11807",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3250",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11072",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "BAELGAR",
+          "dropChance": 20.68,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 11808,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Circle of Flame"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11808",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3345",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11164",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "dropChance": 0.89,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11809,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Flame Wrath"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11809",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3349",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11162",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "dropChance": 23.01,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 11812,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Cape of the Fire Salamander"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11812",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3346",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11160",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "dropChance": 22.89,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11813,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Formel: Rauchendes Herz des Berges",
+        "enUS": "Formula: Smoking Heart of the Mountain"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11813",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11813",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3005",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10864"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_ROCCOR",
+          "dropChance": 17.39,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 11814,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Molten Fists"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11814",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3347",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11161",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "dropChance": 23.09,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11816,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Angerforge's Battle Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11816",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3268",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11081",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "GENERAL_ANGERFORGE",
+          "dropChance": 16.73,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11817,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Lord General's Sword"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11817",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3267",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11084",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "GENERAL_ANGERFORGE",
+          "dropChance": 18.42,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11820,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Royal Decorated Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11820",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3264",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11082",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "GENERAL_ANGERFORGE",
+          "dropChance": 16.83,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 11824,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Cyclopean Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11824",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3097",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10934"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "OKTHOR_THE_BREAKER",
+          "dropChance": 25.86,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 11839,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Chief Architect's Monocle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11839",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3219",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11006",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "FINEOUS_DARKVIRE",
+          "dropChance": 23.27,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11842,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Lead Surveyor's Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11842",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3221",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11005",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "FINEOUS_DARKVIRE",
+          "dropChance": 21.64,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11920,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Wraith Scythe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11920",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11187",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11921,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Impervious Giant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11921",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11188",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11922,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Blood-Etched Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11922",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11189",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 11923,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "The Hammer of Grace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11923",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11192",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11924,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Robes of the Royal Crown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11924",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3429",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11236",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.58,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 11925,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Ghostshroud"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11925",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11193",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 11926,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Deathdealer Breastplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11926",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11190",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 11927,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Legplates of the Eternal Guardian"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11927",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11191",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 11929,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Haunting Specter Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11929",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11194",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "THE_SEVEN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 11930,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "The Emperor's New Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11930",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3428",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11238",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.9,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11931,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Dreadforge Retaliator"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11931",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3435",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11239",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.48,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 11932,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Guiding Stave of Wisdom"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11932",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3436",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11240",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 17.58,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 11934,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Emperor's Seal"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11934",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3432",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11242",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.84,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 11935,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Magmus Stone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11935",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3398",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11203",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "MAGMUS",
+          "dropChance": 17.51,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 11945,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Dunkeleisenring",
+        "enUS": "Dark Iron Ring"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11945",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11945",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3161"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DARK_COFFER",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 11946,
+      "itemLevel": 52,
+      "name": {
+        "deDE": "Feueropalhalskette",
+        "enUS": "Fire Opal Necklace"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11946",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11946",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3162"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "DARK_COFFER",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 12527,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Ribsplitter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12527",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3454",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11261",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 12528,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "The Judge's Gavel"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12528",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3457",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11264",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 12531,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Searing Needle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12531",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3455",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11263",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 12532,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Spire of the Stoneshaper"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12532",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3458",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11265",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 12535,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Doomforged Straightedge"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12535",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3456",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11262",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 12542,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Funeral Pyre Vestment"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12542",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3449",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11254",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 12546,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Aristocratic Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12546",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3450",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11255",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 12547,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Mar Alom's Grip"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12547",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3452",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11257",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 12549,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Braincage"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12549",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3446",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11253",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 12550,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Runed Golem Shackles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12550",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3451",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11256",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 12551,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Stoneshield Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12551",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3448",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11259",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 12552,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Blisterbane Wrap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12552",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3447",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11260",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 12556,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "High Priestess Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12556",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3414",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11224",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "PRINCESS_MOIRA_BRONZEBEARD",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 12557,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Ebonsteel Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12557",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3412",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11225",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "PRINCESS_MOIRA_BRONZEBEARD",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 12791,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Barman Shanker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12791",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11149",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "PLUGGER_SPAZZRING",
+          "dropChance": 25.15,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 12793,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Mixologist's Tunic"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12793",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11148",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "PLUGGER_SPAZZRING",
+          "dropChance": 24.4,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 13483,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Rezept: Feuer zu Erde transmutieren",
+        "enUS": "Recipe: Transmute Fire to Earth"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13483",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13483",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3313"
+      ],
+      "sources": [
+        {
+          "boss": "GUZZLER",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15759,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Muster: Schwarze Drachenschuppenbrustplatte",
+        "enUS": "Pattern: Black Dragonscale Breastplate"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15759",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15759",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3314"
+      ],
+      "sources": [
+        {
+          "boss": "GUZZLER",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15770,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Schwarze Drachenschuppenschultern",
+        "enUS": "Pattern: Black Dragonscale Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15770",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15770",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3460",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15781,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Schwarze Drachenschuppengamaschen",
+        "enUS": "Pattern: Black Dragonscale Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15781",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15781",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3459",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16048,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Bauplan: Dunkeleisengewehr",
+        "enUS": "Schematic: Dark Iron Rifle"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16048",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16048",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3464",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11271",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16049,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Bauplan: Dunkeleisenbombe",
+        "enUS": "Schematic: Dark Iron Bomb"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16049",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16049",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3466",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11270",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16053,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Bauplan: Schutzbrille des Meisteringenieurs",
+        "enUS": "Schematic: Master Engineer's Goggles"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16053",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16053",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3465",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11273",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18043,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Coal Miner Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18043",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11109",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "HURLEY_BLACKBREATH",
+          "dropChance": 20.83,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18592,
+      "itemLevel": 63,
+      "name": {
+        "deDE": "Pläne: Sulfuronhammer",
+        "enUS": "Plans: Sulfuron Hammer"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18592",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18592",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3303"
+      ],
+      "sources": [
+        {
+          "boss": "GUZZLER",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18653,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Bauplan: Goblin-Überbrückungskabel XL",
+        "enUS": "Schematic: Goblin Jumper Cables XL"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18653",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18653",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11151"
+      ],
+      "sources": [
+        {
+          "boss": "PLUGGER_SPAZZRING",
+          "dropChance": 23.27,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18654,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Bauplan: Gnomischer Alarm-O-Bot",
+        "enUS": "Schematic: Gnomish Alarm-O-Bot"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18654",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18654",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3467",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11272",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18661,
+      "itemLevel": 52,
+      "name": {
+        "deDE": "Bauplan: Weltvergrößerer",
+        "enUS": "Schematic: World Enlarger"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18661",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18661",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3468",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11274",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 21524,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Rote Wintermütze",
+        "enUS": "Red Winter Hat"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/21524",
+        "https://nether.wowhead.com/forever/de/tooltip/item/21524",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L669",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "WAR_MASTER_VOONE",
+          "instance": "BLACKROCK_SPIRE",
+          "type": "drop"
+        },
+        {
+          "boss": "CANNON_MASTER_WILLEY",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 21987,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Incendius' Pyrophor",
+        "enUS": "Incendicite of Incendius"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/21987",
+        "https://nether.wowhead.com/forever/de/tooltip/item/21987",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_INCENDIUS",
+          "dropChance": 2.89,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 22204,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Wristguards of Renown"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22204",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3430",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11243",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 18.17,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 22205,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Black Steel Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22205",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11044"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 22206,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Roter Rosenstrauß",
+        "enUS": "Bouquet of Red Roses"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22206",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22206",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L673"
+      ],
+      "sources": [
+        {
+          "boss": "PRINCESS_MOIRA_BRONZEBEARD",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "ILLYANNA_RAVENOAK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "LOREKEEPER_POLKELT",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHIVIST_GALFORD",
+          "instance": "STRATHOLME",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 22208,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Lavastone Hammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22208",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3401",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11204",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "MAGMUS",
+          "dropChance": 19.35,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 22212,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Golem Fitted Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22212",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3329",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11122",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PHALANX",
+          "dropChance": 23.08,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 22223,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Foreman's Head Protector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22223",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3220",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11007",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "FINEOUS_DARKVIRE",
+          "dropChance": 21.27,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 22242,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Verek's Leash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22242",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3192"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "VEREK",
+          "dropChance": 31.69,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 22245,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Soot Encrusted Footwear"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22245",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3364",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11178"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PANZOR_THE_INVINCIBLE",
+          "dropChance": 28.35,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 22256,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Mana Shaping Handwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22256",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11046"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 22257,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Bloodclot Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22257",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3050",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10888"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "GOROSH_THE_DERVISH",
+          "dropChance": 34.08,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 22266,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Flarethorn"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22266",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3051",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10889"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "GOROSH_THE_DERVISH",
+          "dropChance": 29.6,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 22270,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Entrenching Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22270",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3064",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10904"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 18.36,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 22271,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Leggings of Frenzied Magic"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22271",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3049",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10890"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "GOROSH_THE_DERVISH",
+          "dropChance": 26.56,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 22275,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Firemoss Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22275",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11110",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L670"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "HURLEY_BLACKBREATH",
+          "dropChance": 20.91,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 22305,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Ironweave Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22305",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3490",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10980",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "RING_OF_LAW",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "THELDREN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 22317,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Lefty's Brass Knuckle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22317",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3493",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10981",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "RING_OF_LAW",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "THELDREN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 22318,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Malgen's Long Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22318",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3492",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10982",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "RING_OF_LAW",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "THELDREN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 22330,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Shroud of Arcane Mastery"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22330",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3491",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10979",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "RING_OF_LAW",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        },
+        {
+          "boss": "THELDREN",
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251467,
+      "itemLevel": 57,
+      "name": {
+        "deDE": "Pläne: Thoriumstangenaxt",
+        "enUS": "Plans: Thorium Poleaxe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251467",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251467",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3470",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L16"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 272019,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bronzebeards Ehevertrag",
+        "enUS": "Bronzebeard Wedding Contract"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272019",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272019",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3439"
+      ],
+      "sources": [
+        {
+          "boss": "EMPEROR_DAGRAN_THAURISSAN",
+          "dropChance": 7.67,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273113,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Meisterschmiede",
+        "enUS": "Blueprint: Master Forge"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273113",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273113",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3285",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11098",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "sources": [
+        {
+          "boss": "GOLEM_LORD_ARGELMACH",
+          "dropChance": 3.61,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273122,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Geschmolzene Gießerei",
+        "enUS": "Blueprint: Molten Foundry"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273122",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273122",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3352",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11165",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "sources": [
+        {
+          "boss": "AMBASSADOR_FLAMELASH",
+          "dropChance": 3.4,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 276877,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Brewmancer Nightcap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276877",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11150",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "PLUGGER_SPAZZRING",
+          "dropChance": 23.29,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 276879,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Backroom Bulwark"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276879",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3334",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11126",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L440"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "PHALANX",
+          "dropChance": 23.03,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 277117,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Savage Gladiator Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/277117",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L3069",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L10906"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "GRIZZLE",
+          "dropChance": 19.02,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 277129,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Fragment der Feuerlande",
+        "enUS": "Fragment of the Firelands"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/277129",
+        "https://nether.wowhead.com/forever/de/tooltip/item/277129",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L11210"
+      ],
+      "sources": [
+        {
+          "boss": "MAGMUS",
+          "dropChance": 13.18,
+          "instance": "BLACKROCK_DEPTHS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    }
+  ]
+}

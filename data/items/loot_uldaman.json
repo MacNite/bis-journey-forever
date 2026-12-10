@@ -1,0 +1,1790 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 5824,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Schrifttafel des Willens",
+        "enUS": "Tablet of Will"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5824",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5824",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2321"
+      ],
+      "sources": [
+        {
+          "boss": "TABLET_OF_WILL",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 7666,
+      "itemLevel": 37,
+      "name": {
+        "deDE": "Zerrissene Halskette",
+        "enUS": "Shattered Necklace"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7666",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7666",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2275"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 7669,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zerrissene Halskette-Rubin",
+        "enUS": "Shattered Necklace Ruby"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7669",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7669",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2313"
+      ],
+      "sources": [
+        {
+          "boss": "SHADOWFORGE_CACHE",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 7670,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zerrissene Halskette-Saphir",
+        "enUS": "Shattered Necklace Sapphire"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7670",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7670",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2244",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "sources": [
+        {
+          "boss": "GRIMLOK",
+          "dropChance": 17.5,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 7671,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zerrissene Halskette-Topas",
+        "enUS": "Shattered Necklace Topaz"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7671",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7671",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2305"
+      ],
+      "sources": [
+        {
+          "boss": "CONSPICUOUS_URN",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 7672,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zerrissene Halskette-Kraftquelle",
+        "enUS": "Shattered Necklace Power Source"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7672",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "sources": [
+        {
+          "boss": "ARCHAEDAS",
+          "dropChance": 16.11,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 8053,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Obsidiankraftquelle",
+        "enUS": "Obsidian Power Source"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8053",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8053",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2200",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "sources": [
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "dropChance": 3.42,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9381,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Earthen Rod"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9381",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2277",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4739",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9383,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Obsidian Cleaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9383",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2286",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4738",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9384,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Stonevault Shiv"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9384",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2281",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4741",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9386,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Excavator's Brand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9386",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2282",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4740",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 9387,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Revelosh's Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9387",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2175",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4607",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "REVELOSH",
+          "dropChance": 22.86,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9388,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Revelosh's Armguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9388",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2173",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4606",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "REVELOSH",
+          "dropChance": 24.35,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 9389,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Revelosh's Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9389",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2172",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4605",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "REVELOSH",
+          "dropChance": 22.65,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 9390,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Revelosh's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9390",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2174",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4608",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "REVELOSH",
+          "dropChance": 22.65,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "classes": [
+        "WARRIOR"
+      ],
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9391,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "The Shoveler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9391",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2289",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4736",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9392,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Annealed Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9392",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2284",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4737",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 9393,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Beacon of Hope"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9393",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2274",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4728",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9394,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Horned Viking Helmet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9394",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2136",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4621",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "ERIC_THE_SWIFT",
+          "dropChance": 43.51,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9396,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Legguards of the Vault"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9396",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2273",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4727",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 9397,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Energy Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9397",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2269",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4744",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 9398,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Worn Running Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9398",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2137",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4620",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "ERIC_THE_SWIFT",
+          "dropChance": 40.64,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "equipLoc": "INVTYPE_AMMO",
+      "id": 9399,
+      "itemLevel": 40,
+      "name": {
+        "enUS": "Precision Arrow"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9399",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2149",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4624",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 35,
+      "sources": [
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 9400,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Baelog's Shortbow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9400",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2150",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4618",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9401,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Nordic Longshank"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9401",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2148",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4619",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 9403,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Battered Viking Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9403",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2161",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4622",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "OLAF",
+          "dropChance": 44.25,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 9404,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Olaf's All Purpose Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9404",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2160",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4623",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "OLAF",
+          "dropChance": 45.11,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "THE_LOST_DWARVES",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 9406,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Spirewind Fetter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9406",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2270",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4746",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9407,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Stoneweaver Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9407",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2187",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4636",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "IRONAYA",
+          "dropChance": 29.13,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9408,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Ironshod Bludgeon"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9408",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2188",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4638",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "IRONAYA",
+          "dropChance": 28.17,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9409,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Ironaya's Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9409",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2186",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4637",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "IRONAYA",
+          "dropChance": 29.18,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 9410,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Cragfists"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9410",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2215",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4668",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "ANCIENT_STONE_KEEPER",
+          "dropChance": 31.88,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 9411,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Rockshard Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9411",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2216",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4669",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "ANCIENT_STONE_KEEPER",
+          "dropChance": 31.51,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9412,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Galgann's Fireblaster"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9412",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2229",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4682",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GALGANN_FIREHAMMER",
+          "dropChance": 22.85,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9413,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "The Rockpounder"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9413",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2255",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4704",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "ARCHAEDAS",
+          "dropChance": 29.27,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 9414,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Oilskin Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9414",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2243",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4693",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GRIMLOK",
+          "dropChance": 30.75,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 9415,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Grimlok's Tribal Vestments"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9415",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2241",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4692",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GRIMLOK",
+          "dropChance": 30.47,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9416,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Grimlok's Charge"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9416",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2242",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4694",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GRIMLOK",
+          "dropChance": 33.5,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9418,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Stoneslayer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9418",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2256",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4705",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": "ARCHAEDAS",
+          "dropChance": 31.96,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 9419,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Galgann's Firehammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9419",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2231",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4681",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GALGANN_FIREHAMMER",
+          "dropChance": 24.94,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9420,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Adventurer's Pith Helmet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9420",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2267",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4745",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 9422,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Shadowforge Bushmaster"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9422",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2279",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4733",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9423,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "The Jackhammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9423",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2288",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4735",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9424,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Ginn-su Sword"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9424",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2285",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4730",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 9425,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Pendulum of Doom"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9425",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2287",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4725"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 9426,
+      "itemLevel": 41,
+      "name": {
+        "enUS": "Monolithic Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9426",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2278",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4732",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 36,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9427,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Stonevault Bonebreaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9427",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2283",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4731",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9428,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Unearthed Bands"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9428",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2271",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4747",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9429,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Miner's Hat of the Deep"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9429",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2266",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4729",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 9430,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Spaulders of a Lost Age"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9430",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2268",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4742",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 9431,
+      "itemLevel": 43,
+      "name": {
+        "enUS": "Papal Fez"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9431",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2265",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4726",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 38,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 9432,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Skullplate Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9432",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2272",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4743",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 9465,
+      "itemLevel": 45,
+      "name": {
+        "enUS": "Digmaster 5000"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9465",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2280",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4734",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 11118,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Archaedic Stone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11118",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2254",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4703",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "ARCHAEDAS",
+          "dropChance": 93.84,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 11310,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Flameseer Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11310",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2228",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4680",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GALGANN_FIREHAMMER",
+          "dropChance": 22.48,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 11311,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Emberscale Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11311",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2230",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4679",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L663"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": "GALGANN_FIREHAMMER",
+          "dropChance": 26.08,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252870,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Lederstulpen des Himmelsrufers",
+        "enUS": "Pattern: Skycaller's Leather Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252870",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252870",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4713",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5032",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5062",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5280"
+      ],
+      "sources": [
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 264213,
+      "itemLevel": 40,
+      "name": {
+        "deDE": "Bauplan: EZ-Thro-Granate",
+        "enUS": "Schematic: EZ-Thro Grenade"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/264213",
+        "https://nether.wowhead.com/forever/de/tooltip/item/264213",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L10"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 274425,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "White Obsidian Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274425",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2202",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4657",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "dropChance": 26.45,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 274428,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Dark Golem Breastplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274428",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2203",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4656",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "dropChance": 26.74,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274430,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Rock Sentinel Slicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274430",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2204",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4655",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "dropChance": 27.67,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274431,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Sandstorm Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274431",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2218",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4670",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": "ANCIENT_STONE_KEEPER",
+          "dropChance": 32.62,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274484,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Axe of Inevitable Ruin"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274484",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2190",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4642",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "IRONAYA",
+          "dropChance": 10.87,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274485,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Axe of Lingering Dread"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274485",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2205",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4658",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L433"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "OBSIDIAN_SENTINEL",
+          "dropChance": 10.16,
+          "instance": "ULDAMAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

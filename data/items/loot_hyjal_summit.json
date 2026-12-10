@@ -1,0 +1,1522 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 278202,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Dreampiercer"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278202",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8539"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278203,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Moonwoven Leggings"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278203",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8540"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278204,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Wildkeeper's Cord"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278204",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8541"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278205,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Longwatch Handguards"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278205",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8542"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278206,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Dreamcaller's Visage"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278206",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8543"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278207,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Ironoak Breastplate"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278207",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8544"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 278208,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Seed of Eternity"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278208",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8545"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 278209,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Bandalar's Grasp"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278209",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8546"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 278210,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Moonwake Bands"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278210",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8547"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 278211,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Grovewalker Treads"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278211",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8548"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278212,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Mantle of the Greatstag"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278212",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8549"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 278226,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Wand of Forgotten Wails"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278226",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8572"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 278227,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Dreadmire Hatchet"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278227",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8573"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 278228,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Halberd of Regret"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278228",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8593"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278299,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Robe of Veiled Stars"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278299",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8628"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278302,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Crown of the Crescent Hunt"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278302",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8629"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278303,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Shattering Star Girdle"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278303",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8630"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 278304,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Prism of Duality"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278304",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8631"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 278305,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Wand of Pale Light"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278305",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8632"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 278306,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Moonstep Slippers"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278306",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8633"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278309,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Starfall Leggings"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278309",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8634"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "ANARA_CHILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278413,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Mirewoven Mitts"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278413",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8574"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278414,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Miststalker Leggings"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278414",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8575"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278416,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Belt of Faded Steps"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278416",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8576"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278417,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Helm of the Murkwatch"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278417",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8577"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278418,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Suffocating Gauntlets"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278418",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8578"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 278419,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Old Gloomlurker Eye"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278419",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8579"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278420,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Robe of Unseen Whispers"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278420",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8580"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278421,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Spaulders of Lost Paths"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278421",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8581"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278422,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Gloomhide Chestguard"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278422",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8582"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278424,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Girdle of the Drowned"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278424",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8583"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278425,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Patient Terror Pauldrons"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278425",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8584"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 278426,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Gloomrunner's Ring"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278426",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8585"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 278428,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Cincture of Possession"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278428",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8594"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278430,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Rothide Handguards"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278430",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8595"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278431,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Pauldrons of the Hollow God"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278431",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8596"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278432,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Helm of the Empty Vessel"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278432",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8597"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 278433,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Loop of Lingering Echoes"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278433",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8598"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 278434,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Specterskin Bracers"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278434",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8599"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 278435,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Bands of the Abyss"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278435",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8600"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 278436,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Leggings of Borrowed Flesh"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278436",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8601"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 278438,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Soulwake Gauntlets"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278438",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8602"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 278439,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Monolith Sabatons"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278439",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8603"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RELIC",
+      "id": 278440,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Totem of The Undergrove"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278440",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8604"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 278442,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Sunken Spaulders"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278442",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8605"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278449,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Tunic of the Restless"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278449",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8613"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KATHRIS_THE_HAUNTED",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 278450,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Phantomspeaker Mask"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278450",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8614"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KATHRIS_THE_HAUNTED",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 278504,
+      "itemLevel": 75,
+      "name": {
+        "enUS": "Gharalis' Nightmare"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278504",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8592"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 278509,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Vest of the Lightless Sky"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278509",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8550"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 278514,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Shroud of Bygone Thrones"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278514",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8586"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "OLD_GLOOMLURKER",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 278519,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Votive Ring"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/278519",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8551"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "BANDALAR",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "HUNTER",
+        "MAGE",
+        "DRUID"
+      ],
+      "id": 279028,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Schulterstücke des Wächters",
+        "enUS": "Corrupted Pauldrons of the Warden"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279028",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279028",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8615"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KATHRIS_THE_HAUNTED",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "PALADIN",
+        "ROGUE",
+        "PRIEST"
+      ],
+      "id": 279029,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Schulterstücke der Schildwache",
+        "enUS": "Corrupted Pauldrons of the Sentinel"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279029",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279029",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8616"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KATHRIS_THE_HAUNTED",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "WARRIOR",
+        "SHAMAN",
+        "WARLOCK"
+      ],
+      "id": 279030,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Schulterstücke des Vorboten",
+        "enUS": "Corrupted Pauldrons of the Harbinger"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279030",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279030",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8617"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "KATHRIS_THE_HAUNTED",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "HUNTER",
+        "MAGE",
+        "DRUID"
+      ],
+      "id": 279040,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Stiefel des Wächters",
+        "enUS": "Corrupted Boots of the Warden"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279040",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279040",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8640"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "TRACKER_STILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "PALADIN",
+        "ROGUE",
+        "PRIEST"
+      ],
+      "id": 279041,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Stiefel der Schildwache",
+        "enUS": "Corrupted Boots of the Sentinel"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279041",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279041",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8641"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "TRACKER_STILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "WARRIOR",
+        "SHAMAN",
+        "WARLOCK"
+      ],
+      "id": 279042,
+      "isReagent": true,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Verderbte Stiefel des Vorboten",
+        "enUS": "Corrupted Boots of the Harbinger"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279042",
+        "https://nether.wowhead.com/forever/de/tooltip/item/279042",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8642"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "TRACKER_STILLWIND",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 279491,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Stagspeaker Sash"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/279491",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8606"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 280206,
+      "itemLevel": 65,
+      "name": {
+        "enUS": "Abysswalker Greathammer"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280206",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8607"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "GHARALIS_THE_ABYSSAL",
+          "instance": "HYJAL_SUMMIT",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

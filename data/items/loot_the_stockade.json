@@ -1,0 +1,737 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 1076,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Renegatenring der Defias",
+        "enUS": "Defias Renegade Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1076",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1076",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1252",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1891",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L5"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 2280,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Kams Wanderstecken",
+        "enUS": "Kam's Walking Stick"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2280",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2280",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1150",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1742",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": "KAM_DEEPFURY",
+          "dropChance": 33.28,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 2926,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kopf von Bazil Thredd",
+        "enUS": "Head of Bazil Thredd"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2926",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2926",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "sources": [
+        {
+          "boss": "BAZIL_THREDD",
+          "dropChance": 38.19,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 2941,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Knastschenkel",
+        "enUS": "Prison Shank"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2941",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2941",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1171",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1866",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "BRUEGAL_IRONKNUCKLE",
+          "dropChance": 31.41,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 2942,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Eisenschlagring",
+        "enUS": "Iron Knuckles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2942",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2942",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1172",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1867",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "BRUEGAL_IRONKNUCKLE",
+          "dropChance": 34.62,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 3228,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Aufgebrochene Handschellen",
+        "enUS": "Jimmied Handcuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3228",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3228",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1170",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1865",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "BRUEGAL_IRONKNUCKLE",
+          "dropChance": 27.45,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 3628,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Hand von Dextren Ward",
+        "enUS": "Hand of Dextren Ward"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3628",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3628",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "sources": [
+        {
+          "boss": "DEXTREN_WARD",
+          "dropChance": 36.91,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 3630,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Targorrs Kopf",
+        "enUS": "Head of Targorr"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3630",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3630",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "sources": [
+        {
+          "boss": "TARGORR_THE_DREAD",
+          "dropChance": 32.56,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 3640,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Deepfurys Kopf",
+        "enUS": "Head of Deepfury"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3640",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3640",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "sources": [
+        {
+          "boss": "KAM_DEEPFURY",
+          "dropChance": 19.53,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 273804,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Henkermantel",
+        "enUS": "Executioner Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273804",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273804",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1184",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1713",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "TARGORR_THE_DREAD",
+          "dropChance": 28.09,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 273805,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Blackrockharnisch",
+        "enUS": "Blackrock Harness"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273805",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273805",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1185",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1712",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "TARGORR_THE_DREAD",
+          "dropChance": 29.59,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 273806,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Ring der dunklen Horde",
+        "enUS": "Dark Horde Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273806",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273806",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1186",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1714",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": "TARGORR_THE_DREAD",
+          "dropChance": 30.55,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 273807,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Gurt der Zerstörung",
+        "enUS": "Demolition Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273807",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273807",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1151",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1743",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": "KAM_DEEPFURY",
+          "dropChance": 29.67,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 273808,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Brückenbrecherbindungen",
+        "enUS": "Bridgebreaker Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273808",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273808",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1157",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1744",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": "KAM_DEEPFURY",
+          "dropChance": 27.67,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273809,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Hamhocks Spaltbeil",
+        "enUS": "Hamhock's Cleaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273809",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273809",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1201",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1772",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "HAMHOCK",
+          "dropChance": 33.36,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 273810,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Ogerhandschutz",
+        "enUS": "Ogre Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273810",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273810",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1202",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1773",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "HAMHOCK",
+          "dropChance": 27.32,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 273811,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Zweckentfremdeter Ständer",
+        "enUS": "Repurposed Rack"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273811",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273811",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1203",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1774",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "HAMHOCK",
+          "dropChance": 31.14,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 273817,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Schaufel des Grabräubers",
+        "enUS": "Graverobber's Shovel"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273817",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273817",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1236",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1801",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "DEXTREN_WARD",
+          "dropChance": 30.43,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 273819,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Knochenschnitter",
+        "enUS": "Boneslicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273819",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273819",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1237",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1802",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "DEXTREN_WARD",
+          "dropChance": 28.36,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 273820,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Nachtschleicherring",
+        "enUS": "Nightskulker Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273820",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273820",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1235",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1803",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": "DEXTREN_WARD",
+          "dropChance": 27.63,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 273824,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Ausbrecher der Defias",
+        "enUS": "Defias Jailbreakers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273824",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273824",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1217",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1834",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "BAZIL_THREDD",
+          "dropChance": 19.65,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 273825,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Roter Wollmantel",
+        "enUS": "Red Wool Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273825",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273825",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1218",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1835",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "BAZIL_THREDD",
+          "dropChance": 21.49,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 273827,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Schuldeneintreiber",
+        "enUS": "Debt Collector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273827",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273827",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1219",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1833",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "BAZIL_THREDD",
+          "dropChance": 23.71,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 273829,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Verborgene Handarmbrust",
+        "enUS": "Concealed Hand Crossbow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273829",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273829",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1220",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1836",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L428"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "BAZIL_THREDD",
+          "dropChance": 19.3,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 274092,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Geschärftes Besteck",
+        "enUS": "Sharpened Cutlery"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274092",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274092",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1254",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1890",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L5"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "THE_STOCKADE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

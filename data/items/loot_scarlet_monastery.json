@@ -1,0 +1,2034 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 1992,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Swampchill Fetish"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1992",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1783",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1854",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1947",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3593",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3731",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3980",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 2262,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Mark of Kern"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2262",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1667",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1784",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1855",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1948",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3582",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3718",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3967",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 3456,
+      "itemLevel": 30,
+      "name": {
+        "enUS": "Dog Whistle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3456",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1751",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3507",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_LOKSEY",
+          "dropChance": 24.6,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 5756,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Sliverblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5756",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1791",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1862",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1955",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3324",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3577",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3713",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3962",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 5819,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Sunblaze Coif"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5819",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1662",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1775",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1847",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1939",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3322",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3575",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3711",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3960",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 7495,
+      "itemLevel": 44,
+      "name": {
+        "deDE": "Hauptmanns-Rundschild",
+        "enUS": "Captain's Buckler"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7495",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7495",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1931"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 7682,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Quälerschüreisen",
+        "enUS": "Torturing Poker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7682",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7682",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1590",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3177",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "INTERROGATOR_VISHAS",
+          "dropChance": 30.9,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 7683,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Blutiger Messingschlagring",
+        "enUS": "Bloody Brass Knuckles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7683",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7683",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1591",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3178",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "INTERROGATOR_VISHAS",
+          "dropChance": 31.14,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 7684,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Bloodmage Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7684",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1650",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3291",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "BLOODMAGE_THALNOS",
+          "dropChance": 33.04,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 7685,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Orb of the Forgotten Seer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7685",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1649",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3290",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": "BLOODMAGE_THALNOS",
+          "dropChance": 31.59,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 7686,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ironspine's Eye"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7686",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1638",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3264",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "IRONSPINE",
+          "dropChance": 30.12,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 7687,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ironspine's Fist"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7687",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1637",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3263",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "IRONSPINE",
+          "dropChance": 33.93,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 7688,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ironspine's Ribcage"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7688",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1636",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3262",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "IRONSPINE",
+          "dropChance": 33.21,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7689,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Morbid Dawn"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7689",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1624",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3240",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "FALLEN_CHAMPION",
+          "dropChance": 33.01,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 7690,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ebon Vise"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7690",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1623",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3239",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "FALLEN_CHAMPION",
+          "dropChance": 35.67,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 7691,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Embalmed Shroud"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7691",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1622",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3238",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "FALLEN_CHAMPION",
+          "dropChance": 27.77,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 7708,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Necrotic Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7708",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1608",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3210",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "AZSHIR_THE_SLEEPLESS",
+          "dropChance": 27.71,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 7709,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Blighted Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7709",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1607",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3209",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "AZSHIR_THE_SLEEPLESS",
+          "dropChance": 31.77,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7710,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Loksey's Training Stick"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7710",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1749",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3508",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_LOKSEY",
+          "dropChance": 33.07,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 7711,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Robe of Doan"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7711",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1765",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3542",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 31.19,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 7712,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Mantle of Doan"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7712",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1764",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3541",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 31.19,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7713,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Illusionary Rod"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7713",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1763",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3539",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 30.2,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 7714,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Hypnotic Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7714",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1762",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3538",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 29.37,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7717,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Ravager"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7717",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1838",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3674",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HEROD",
+          "dropChance": 25.08,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 7718,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Herod's Shoulder"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7718",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1836",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3672",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HEROD",
+          "dropChance": 24.8,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 7719,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Raging Berserker's Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7719",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1835",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3673",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HEROD",
+          "dropChance": 24.09,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 7720,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Whitemane's Chapeau"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7720",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1927",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3928",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "dropChance": 31.71,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 7721,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Hand of Righteousness"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7721",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1929",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3929",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "dropChance": 32.87,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 7722,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Triune Amulet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7722",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1928",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3927",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "dropChance": 32.17,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7723,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Mograine's Might"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7723",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1917",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3895",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "dropChance": 24.87,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 7724,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Gauntlets of Divinity"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7724",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1914",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3894",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "dropChance": 25.01,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 7726,
+      "itemLevel": 44,
+      "name": {
+        "deDE": "Aegis des Scharlachroten Kommandanten",
+        "enUS": "Aegis of the Scarlet Commander"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7726",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7726",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1916",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3893",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "dropChance": 24.02,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 7727,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Wachmann-Schulterstücke",
+        "enUS": "Watchman Pauldrons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7727",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7727",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1663",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1777",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1849",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1941",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3328",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3583",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3719",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3968",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 7728,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Beguiler Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7728",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1664",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1778",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1850",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1942",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3329",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3584",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3720",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3969",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 7729,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Chesterfall Musket"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7729",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1669",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1786",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1857",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1950",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3330",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3585",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3721",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3970",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7730,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Kobaltzermalmer",
+        "enUS": "Cobalt Crusher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7730",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7730",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1675",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1795",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1866",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1959",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3323",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3576",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3712",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3961",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 7731,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Ghostshard Talisman"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7731",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1609",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3211",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "AZSHIR_THE_SLEEPLESS",
+          "dropChance": 33.46,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 7736,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Fight Club"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7736",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1792",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1863",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1956",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3586",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3722",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3971",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 7752,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Dreamslayer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7752",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1671",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1788",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1859",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1952",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7753,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Bloodspiller"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7753",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1674",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1794",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1865",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1958",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3331",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3587",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3723",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3972",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 7754,
+      "itemLevel": 30,
+      "name": {
+        "enUS": "Harbinger Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7754",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1665",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1781",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1852",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1945",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 7755,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Flintrock Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7755",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1776",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1848",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1940",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3588",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3724",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3973",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 7756,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Dog Training Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7756",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1750",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3506",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_LOKSEY",
+          "dropChance": 31.72,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7757,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Windweaver Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7757",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1797",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1867",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1961",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3578",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3714",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3963",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 7758,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Ruthless Shiv"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7758",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1796",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1872",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1960",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3725",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3974",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 7759,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Archon Chestpiece"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7759",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1779",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1851",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1943",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3589",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3726",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3975",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 7760,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Warchief Kilt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7760",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1780",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1873",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1944",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3727",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3976",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 7761,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Steelclaw Reaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7761",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1670",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1787",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1858",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1951",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3325",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3579",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3715",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3964",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 7786,
+      "itemLevel": 30,
+      "name": {
+        "enUS": "Headsplitter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7786",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1673",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1790",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1861",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1954",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 7787,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Resplendent Guardian"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7787",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1668",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1785",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1856",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1949",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3326",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3580",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3716",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3965",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 8157,
+      "itemLevel": 42,
+      "name": {
+        "deDE": "Tjoster-Brustplatte",
+        "enUS": "Jouster's Chestplate"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8157",
+        "https://nether.wowhead.com/forever/de/tooltip/item/8157",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1932"
+      ],
+      "requiredLevel": 40,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_WHITEMANE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 8225,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Tainted Pierce"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8225",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1793",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1864",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1957",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3590",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3728",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3977",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 8226,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "The Butcher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/8226",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1672",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1789",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1860",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1953",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3332",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3591",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3729",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3978",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10328,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Scarlet Chestpiece"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10328",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1676",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1962",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3957",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10329,
+      "itemLevel": 37,
+      "name": {
+        "enUS": "Scarlet Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10329",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1677",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1869",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1964",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3709",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 32,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10330,
+      "itemLevel": 44,
+      "name": {
+        "enUS": "Scarlet Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10330",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1837",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1915",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3675",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3896",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 39,
+      "sources": [
+        {
+          "boss": "HEROD",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        },
+        {
+          "boss": "SCARLET_COMMANDER_MOGRAINE",
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10331,
+      "itemLevel": 38,
+      "name": {
+        "enUS": "Scarlet Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10331",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1679",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1963",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3958",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 33,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10332,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Scarlet Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10332",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1666",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1782",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1853",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1946",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3321",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3574",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3710",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3959",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 10333,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Scarlet Wristguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10333",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1680",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1868",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3320",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 19507,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Inquisitor's Shawl"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/19507",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1902",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3861",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "dropChance": 31.26,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 19508,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Branded Leather Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/19508",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1903",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3862",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "dropChance": 33.19,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 19509,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Dusty Mail Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/19509",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1904",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3863",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L667"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HIGH_INQUISITOR_FAIRBANKS",
+          "dropChance": 34.48,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 255730,
+      "itemLevel": 58,
+      "name": {
+        "deDE": "Handbuch: Chirurgische Abschnürbinde",
+        "enUS": "Manual: Surgical Tourniquet"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/255730",
+        "https://nether.wowhead.com/forever/de/tooltip/item/255730",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3708",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L14"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 274290,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Rundschild des Schmerzschreiters",
+        "enUS": "Painwalker Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274290",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274290",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1595",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3179",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "INTERROGATOR_VISHAS",
+          "dropChance": 32.31,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 274291,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Polished Skullcap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274291",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1654",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3292",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "BLOODMAGE_THALNOS",
+          "dropChance": 33.38,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 274292,
+      "itemLevel": 36,
+      "name": {
+        "enUS": "Houndmaster Boomerang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274292",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3509",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "HOUNDMASTER_LOKSEY",
+          "dropChance": 28.25,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 274293,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Spellsever Crossbow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274293",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1768",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3540",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 29.48,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 274294,
+      "itemLevel": 39,
+      "name": {
+        "enUS": "Library Walkers"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274294",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1766",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3543",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 34,
+      "sources": [
+        {
+          "boss": "ARCANIST_DOAN",
+          "dropChance": 29.79,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 274295,
+      "itemLevel": 42,
+      "name": {
+        "enUS": "Band of Crimson Light"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274295",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1840",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3676",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L437"
+      ],
+      "requiredLevel": 37,
+      "sources": [
+        {
+          "boss": "HEROD",
+          "dropChance": 24.26,
+          "instance": "SCARLET_MONASTERY",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    }
+  ]
+}

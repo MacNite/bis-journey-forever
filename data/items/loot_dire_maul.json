@@ -1,0 +1,3647 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 7091,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Muster: Handschuhe des wahren Glaubens",
+        "enUS": "Pattern: Truefaith Gloves"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/7091",
+        "https://nether.wowhead.com/forever/de/tooltip/item/7091",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8879",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2587"
+      ],
+      "sources": [
+        {
+          "boss": "HYDROSPAWN",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "VISCOUS_FALLOUT",
+          "instance": "GNOMEREGAN",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11732,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband des Nachsinnens",
+        "enUS": "Libram of Rumination"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11732",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11732",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L63",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L269"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11733,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband der Konstitution",
+        "enUS": "Libram of Constitution"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11733",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11733",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L59",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L267"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11734,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband der Hartnäckigkeit",
+        "enUS": "Libram of Tenacity"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11734",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11734",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L64",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L270"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11736,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband der Widerstandsfähigkeit",
+        "enUS": "Libram of Resilience"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11736",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11736",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L62",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L268"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 11737,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband der Gier",
+        "enUS": "Libram of Voracity"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/11737",
+        "https://nether.wowhead.com/forever/de/tooltip/item/11737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L65",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L271"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 18261,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Buch der Zauberformeln",
+        "enUS": "Book of Incantations"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18261",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18261",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4080",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "PUSILLIN",
+          "dropChance": 38.38,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18267,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Rezept: Runn Tum Knolle Surprise",
+        "enUS": "Recipe: Runn Tum Tuber Surprise"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18267",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18267",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4075",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8849"
+      ],
+      "sources": [
+        {
+          "boss": "PUSILLIN",
+          "dropChance": 83.44,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18295,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Phasing Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18295",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4157",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8953",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18298,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Unbridled Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18298",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4156",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8952",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 18299,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Hydrobrutessenz",
+        "enUS": "Hydrospawn Essence"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18299",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18299",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4111",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "HYDROSPAWN",
+          "dropChance": 4.05,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18301,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Lethtendris's Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18301",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4123",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8891",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "dropChance": 23.54,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18302,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Band of Vigor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18302",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4124",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8893",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "dropChance": 23.87,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18305,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Breakwater Legguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18305",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4108",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8877",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "HYDROSPAWN",
+          "dropChance": 19.11,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18306,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Gloves of Shadowy Mist"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18306",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4094",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8864",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "ZEVRIM_THORNHOOF",
+          "dropChance": 18.15,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18308,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Clever Hat"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18308",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4093",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8863",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "ZEVRIM_THORNHOOF",
+          "dropChance": 18.44,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18310,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Fiendish Machete"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18310",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4145",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8904",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 16.0,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18311,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Quel'dorai Channeling Rod"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18311",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4122",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8889",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "dropChance": 24.9,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18312,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Energized Chestplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18312",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4139",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8905",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 17.35,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18313,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Helm of Awareness"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18313",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4091",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8858",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "ZEVRIM_THORNHOOF",
+          "dropChance": 19.4,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18318,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Merciful Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18318",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4143",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8908",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 16.87,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18319,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Fervent Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18319",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4090",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8861",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "ZEVRIM_THORNHOOF",
+          "dropChance": 19.4,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18320,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Demondash Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18320",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4079",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8848",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "PUSILLIN",
+          "dropChance": 19.07,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 18321,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Energetic Rod"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18321",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4144",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8909",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 18.08,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18324,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Waveslicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18324",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4106",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8875",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "HYDROSPAWN",
+          "dropChance": 19.74,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18325,
+      "itemLevel": 58,
+      "name": {
+        "enUS": "Felhide Cap"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18325",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4121",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8888",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 53,
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "dropChance": 22.72,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18326,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Razor Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18326",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4141",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8910",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 17.54,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18328,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Shadewood Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18328",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4138",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8912",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 17.38,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18332,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband der Schnelligkeit",
+        "enUS": "Libram of Rapidity"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18332",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18332",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L61",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L266",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4160",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4308",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4552"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18333,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband des Fokus",
+        "enUS": "Libram of Focus"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18333",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18333",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L58",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L264",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4158",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4306",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4550"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18334,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Buchband des Schutzes",
+        "enUS": "Libram of Protection"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18334",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18334",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic/Data/Token.lua#L60",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L265",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4159",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4307",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4551"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18337,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Orphic Bracers"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18337",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18338,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Wand of Arcane Potency"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18338",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4305",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9203",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18339,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Eidolon Cloak"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18339",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 18340,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Eidolon Talisman"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18340",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4303",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9202",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18343,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Petrified Band"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18343",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 59,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18344,
+      "itemLevel": 59,
+      "name": {
+        "enUS": "Stonebark Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18344",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4304",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9204",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18345,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Murmuring Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18345",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4257",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9105",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TSUZEE",
+          "dropChance": 36.71,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18346,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Threadbare Trousers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18346",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4256",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9106",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TSUZEE",
+          "dropChance": 38.5,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18347,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Well Balanced Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18347",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4226",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9133",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ILLYANNA_RAVENOAK",
+          "dropChance": 22.66,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18351,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Magically Sealed Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18351",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4241",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9120",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "MAGISTER_KALENDRIS",
+          "dropChance": 18.57,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 18352,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Petrified Bark Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18352",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4209",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9090",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "TENDRIS_WARPWOOD",
+          "dropChance": 24.23,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18353,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Stoneflower Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18353",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4210",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9092",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "TENDRIS_WARPWOOD",
+          "dropChance": 22.96,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "classes": [
+        "WARLOCK"
+      ],
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 18354,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Pimgib's Collar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18354",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4126",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8894",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "ROGUE"
+      ],
+      "id": 18356,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Garona: Eine Studie über Heimlichkeit und Verrat",
+        "enUS": "Garona: A Study on Stealth and Treachery"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18356",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18356",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L257"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "WARRIOR"
+      ],
+      "id": 18357,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Kodex der Verteidigung",
+        "enUS": "Codex of Defense"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18357",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18357",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L262"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "MAGE"
+      ],
+      "id": 18358,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Das Arkanistenkochbuch",
+        "enUS": "The Arcanist's Cookbook"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18358",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18358",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L255"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "PALADIN"
+      ],
+      "id": 18359,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Vom Licht und wie man es schwingt",
+        "enUS": "The Light and How to Swing It"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18359",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18359",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L261"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "WARLOCK"
+      ],
+      "id": 18360,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Schatten einspannen",
+        "enUS": "Harnessing Shadows"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18360",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18360",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L256"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "HUNTER"
+      ],
+      "id": 18361,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Das größte Volk von Jägern",
+        "enUS": "The Greatest Race of Hunters"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18361",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18361",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L259"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "PRIEST"
+      ],
+      "id": 18362,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Heiliger Fleischklops: Was das Licht Dir nicht erzählt",
+        "enUS": "Holy Bologna: What the Light Won't Tell You"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18362",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18362",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L254"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "SHAMAN"
+      ],
+      "id": 18363,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Frostschock und Du",
+        "enUS": "Frost Shock and You"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18363",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18363",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L260"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "DRUID"
+      ],
+      "id": 18364,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Der Smaragdgrüne Traum",
+        "enUS": "The Emerald Dream"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18364",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18364",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L258"
+      ],
+      "requiredLevel": 54,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 18370,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Vigilance Charm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18370",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4276",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9152",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "IMMOLTHAR",
+          "dropChance": 18.93,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18373,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Chestplate of Tranquility"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18373",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4288",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9193",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 19.87,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18374,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Flamescarred Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18374",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4237",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9115",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "MAGISTER_KALENDRIS",
+          "dropChance": 19.34,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18376,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Timeworn Mace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18376",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4295",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9190",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 18.1,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18379,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Odious Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18379",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4275",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9144",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "IMMOLTHAR",
+          "dropChance": 16.68,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18382,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Fluctuating Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18382",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4287",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9184",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 16.48,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18384,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Bile-etched Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18384",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4269",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9148",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "IMMOLTHAR",
+          "dropChance": 19.24,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 18387,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Brightspark Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18387",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4255",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9103",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "TSUZEE",
+          "dropChance": 21.36,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18388,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Stoneshatter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18388",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4293",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9192",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 18.97,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18390,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Tanglemoss Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18390",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4208",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9088",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "TENDRIS_WARPWOOD",
+          "dropChance": 22.01,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18394,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Demon Howl Wristguards"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18394",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4272",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9150",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "IMMOLTHAR",
+          "dropChance": 19.68,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 18396,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Mind Carver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18396",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4294",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9188",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 20.23,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 18397,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Elder Magus Pendant"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18397",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4238",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9116",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "MAGISTER_KALENDRIS",
+          "dropChance": 19.34,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "classes": [
+        "WARRIOR",
+        "PALADIN"
+      ],
+      "id": 18401,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Nostros Kompendium des Drachentötens",
+        "enUS": "Nostro's Compendium of Dragon Slaying"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18401",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18401",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 60,
+      "sources": [
+        {
+          "boss": "HYDROSPAWN",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18414,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Gürtel des Erzmagiers",
+        "enUS": "Pattern: Belt of the Archmage"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18414",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18414",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9671"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18415,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Teufelsstoffhandschuhe",
+        "enUS": "Pattern: Felcloth Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18415",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18415",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9675"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18416,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Infernohandschuhe",
+        "enUS": "Pattern: Inferno Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18416",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18416",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9676"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18417,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Mondstoffhandschuhe",
+        "enUS": "Pattern: Mooncloth Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18417",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18417",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9677"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18418,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Schutzumhang der Verteidigung",
+        "enUS": "Pattern: Cloak of Warding"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18418",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18418",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9678"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 18425,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Kreeg's Mug"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18425",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4398",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9534",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "STOMPER_KREEG",
+          "dropChance": 66.76,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 18426,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Lethtendris' Netz",
+        "enUS": "Lethtendris's Web"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18426",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18426",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4127",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "LETHTENDRIS",
+          "dropChance": 33.88,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18450,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Robe of Combustion"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18450",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4379",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4414",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4439",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9518",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9549",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9571",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18451,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Hyena Hide Belt"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18451",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4382",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4417",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4442",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9519",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9550",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9572",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18459,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Gallant's Wristguards"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18459",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4381",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4416",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4441",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9521",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9552",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9574",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18460,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Unsophisticated Hand Cannon"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18460",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4386",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4421",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4446",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9522",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9553",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9575",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18462,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Jagged Bone Fist"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18462",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4383",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4418",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4443",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9523",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9554",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9576",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18463,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Ogre Pocket Knife"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18463",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4384",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4419",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4444",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9524",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9555",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9577",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 18464,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Gordok Nose Ring"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18464",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4385",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4420",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4445",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9525",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9556",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9578",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_FENGUS",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18475,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Oddly Magical Belt"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18475",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9648"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18476,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Mud Stained Boots"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18476",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9647"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 18477,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Shaggy Leggings"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18477",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9650"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18478,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Hyena Hide Jerkin"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18478",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9646"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18479,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Carrion Scorpid Helm"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18479",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9644"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18480,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Scarab Plate Helm"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18480",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9645"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18481,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Skullcracking Mace"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18481",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9651"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 18482,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Ogre Toothpick Shooter"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18482",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9649"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18483,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Mana Channeling Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18483",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4492",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9599",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CHORUSH_THE_OBSERVER",
+          "dropChance": 40.66,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18484,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cho'Rush's Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18484",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4494",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9600",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CHORUSH_THE_OBSERVER",
+          "dropChance": 44.43,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 18485,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Observer's Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18485",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4493",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9601",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "CHORUSH_THE_OBSERVER",
+          "dropChance": 45.05,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18493,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Bulky Iron Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18493",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4375",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4435",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9513",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9566",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 18496,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Heliotrope Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18496",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4376",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4436",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9514",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9567",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 18498,
+      "itemLevel": 60,
+      "name": {
+        "enUS": "Hedgecutter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18498",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4378",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4438",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9516",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9569",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 55,
+      "sources": [
+        {
+          "boss": "GUARD_MOLDAR",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "GUARD_SLIPKIK",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 18502,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Monstrous Glaive"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18502",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4481",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9589",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "CAPTAIN_KROMCRUSH",
+          "dropChance": 26.67,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18503,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Kromcrush's Chestplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18503",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4478",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9587",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "CAPTAIN_KROMCRUSH",
+          "dropChance": 17.89,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18505,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Mugger's Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18505",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4479",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9590",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "CAPTAIN_KROMCRUSH",
+          "dropChance": 26.18,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18514,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Gurt der Einsicht",
+        "enUS": "Pattern: Girdle of Insight"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18514",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18514",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9679"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18515,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Mungostiefel",
+        "enUS": "Pattern: Mongoose Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18515",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18515",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9680"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 18516,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Armschienen der schnellen Flucht",
+        "enUS": "Pattern: Swift Flight Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18516",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18516",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9681"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18517,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Chromatischer Umhang",
+        "enUS": "Pattern: Chromatic Cloak"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18517",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18517",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9672"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18518,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Balg der Wildnis",
+        "enUS": "Pattern: Hide of the Wild"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18518",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18518",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9673"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18519,
+      "itemLevel": 62,
+      "name": {
+        "deDE": "Muster: Veränderlicher Umhang",
+        "enUS": "Pattern: Shifting Cloak"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18519",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18519",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9674"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 18521,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Grimy Metal Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18521",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4508",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9615",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "KING_GORDOK",
+          "dropChance": 22.95,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 18523,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Brightly Glowing Stone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18523",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4510",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9618",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "KING_GORDOK",
+          "dropChance": 23.24,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 18526,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Crown of the Ogre King"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18526",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4504",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9611",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": "KING_GORDOK",
+          "dropChance": 22.18,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18528,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Cyclone Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18528",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9632"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 18529,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Elemental Plate Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18529",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9633"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 18532,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Mindsurge Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18532",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9640"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18533,
+      "itemLevel": 63,
+      "name": {
+        "enUS": "Gordok Bracers of Power"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18533",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9636"
+      ],
+      "requiredLevel": 58,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 18655,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Bauplan: Großer Rekombobulator",
+        "enUS": "Schematic: Major Recombobulator"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18655",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18655",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9653"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 18754,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Fel Hardened Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18754",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4345",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9174",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "LORD_HELNURATH",
+          "dropChance": 25.35,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 18755,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Xorothian Firestick"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18755",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4346",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9172",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "LORD_HELNURATH",
+          "dropChance": 20.42,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 18756,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Dreadguard's Protector"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18756",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4347",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9173",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "LORD_HELNURATH",
+          "dropChance": 28.87,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 18757,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Diabolic Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18757",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4344",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9175",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L676"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "LORD_HELNURATH",
+          "dropChance": 24.65,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 21525,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Grüne Wintermütze",
+        "enUS": "Green Winter Hat"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/21525",
+        "https://nether.wowhead.com/forever/de/tooltip/item/21525",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L672"
+      ],
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        },
+        {
+          "boss": "DARKMASTER_GANDLING",
+          "instance": "SCHOLOMANCE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "classes": [
+        "PRIEST",
+        "MAGE",
+        "WARLOCK"
+      ],
+      "equipLoc": "INVTYPE_HAND",
+      "id": 22304,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Ironweave Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22304",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4173",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8933",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ISALIEN",
+          "dropChance": 19.83,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 22309,
+      "itemLevel": 65,
+      "name": {
+        "deDE": "Muster: Große Verzauberertasche",
+        "enUS": "Pattern: Big Bag of Enchantment"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22309",
+        "https://nether.wowhead.com/forever/de/tooltip/item/22309",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4242",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9121"
+      ],
+      "sources": [
+        {
+          "boss": "MAGISTER_KALENDRIS",
+          "dropChance": 18.16,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 22314,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Huntsman's Harpoon"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22314",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4178",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8930",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ISALIEN",
+          "dropChance": 18.08,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RELIC",
+      "id": 22345,
+      "itemLevel": 62,
+      "name": {
+        "enUS": "Totem of Tides"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22345",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4176",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8935",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 57,
+      "sources": [
+        {
+          "boss": "ISALIEN",
+          "dropChance": 14.16,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 22472,
+      "itemLevel": 61,
+      "name": {
+        "enUS": "Boots of Ferocity"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/22472",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4174",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8931",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "requiredLevel": 56,
+      "sources": [
+        {
+          "boss": "ISALIEN",
+          "dropChance": 12.83,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251452,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Pläne: Märtyrerbeinplatten",
+        "enUS": "Plans: Martyr's Legplates"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251452",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251452",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9694",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252891,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Lebendige Krone",
+        "enUS": "Pattern: Living Crown"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252891",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252891",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252894,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Muster: Kriegsbärenhelm",
+        "enUS": "Pattern: Warbear Helm"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252894",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252894",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L19"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 272020,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Teufelsrankensamen",
+        "enUS": "Felvine Seed"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272020",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272020",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "ALZZIN_THE_WILDSHAPER",
+          "dropChance": 4.59,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 272021,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Uraltes Andenken",
+        "enUS": "Ancient Memento"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272021",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272021",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "PRINCE_TORTHELDRIN",
+          "dropChance": 6.73,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 272022,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Erdsteindiamantring für den kleinen Finger",
+        "enUS": "Earthstone Diamond Pinky Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/272022",
+        "https://nether.wowhead.com/forever/de/tooltip/item/272022",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "KING_GORDOK",
+          "dropChance": 4.97,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273120,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Saatenkreuzer",
+        "enUS": "Blueprint: Seed Hybridizer"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273120",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273120",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L4212",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L9093",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L448"
+      ],
+      "sources": [
+        {
+          "boss": "TENDRIS_WARPWOOD",
+          "dropChance": 7.23,
+          "instance": "DIRE_MAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

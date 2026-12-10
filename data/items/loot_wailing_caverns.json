@@ -1,0 +1,1060 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 5243,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Feuerrülpser",
+        "enUS": "Firebelcher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5243",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5243",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L483",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L356",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "DEVIATE_FAERIE_DRAGON",
+          "dropChance": 39.84,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 5404,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Schlangen-Schultern",
+        "enUS": "Serpent's Shoulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5404",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5404",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L390",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L268",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 26.6,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 5970,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Schlangen-Handschuhe",
+        "enUS": "Serpent Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5970",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5970",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L444",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L317",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 18.65,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_BAG",
+      "id": 6446,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Natternhauttasche",
+        "enUS": "Snakeskin Bag"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6446",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6446",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L391",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L269",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 8.85,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 6447,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Abgenutzter Schildkrötenpanzer-Schild",
+        "enUS": "Worn Turtle Shell Shield"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6447",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6447",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L404",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L281",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "KRESH",
+          "dropChance": 39.22,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6448,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Schwanzstachel",
+        "enUS": "Tail Spike"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6448",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6448",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L431",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L305",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "SKUM",
+          "dropChance": 29.14,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 6449,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Leuchtender Echsenschuppenumhang",
+        "enUS": "Glowing Lizardscale Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6449",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6449",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L430",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L304",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "SKUM",
+          "dropChance": 29.79,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 6459,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Wilde Treter",
+        "enUS": "Savage Trodders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6459",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6459",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L446",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L319",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 28.28,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 6460,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Kobrahns Griff",
+        "enUS": "Cobrahn's Grasp"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6460",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6460",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L375",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L255",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LORD_COBRAHN",
+          "dropChance": 30.46,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 6461,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Schleimüberzogene Polster",
+        "enUS": "Slime-encrusted Pads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6461",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6461",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L469",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L343",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L660"
+      ],
+      "requiredLevel": 20,
+      "sources": [
+        {
+          "boss": "MUTANUS_THE_DEVOURER",
+          "dropChance": 27.68,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 6463,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Deepfathom-Ring",
+        "enUS": "Deep Fathom Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6463",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6463",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L471",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L345",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L660"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "MUTANUS_THE_DEVOURER",
+          "dropChance": 28.66,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6465,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Robe der Mokassin",
+        "enUS": "Robe of the Moccasin"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6465",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6465",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L377",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L257",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LORD_COBRAHN",
+          "dropChance": 30.52,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 6469,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Giftschlag",
+        "enUS": "Venomstrike"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6469",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6469",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L443",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L316",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 16.46,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6472,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Stechviper",
+        "enUS": "Stinging Viper"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6472",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6472",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L417",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L290",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "LORD_PYTHAS",
+          "dropChance": 29.73,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6473,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Rüstung des Giftzahns",
+        "enUS": "Armor of the Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6473",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6473",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L418",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L291",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "LORD_PYTHAS",
+          "dropChance": 27.81,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6627,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Mutantenschuppenbrustplatte",
+        "enUS": "Mutant Scale Breastplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6627",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6627",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L470",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L344",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L660"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "MUTANUS_THE_DEVOURER",
+          "dropChance": 28.65,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 6629,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Sporen-Cape",
+        "enUS": "Sporid Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6629",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6629",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L458",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L333",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "VERDAN_THE_EVERLIVING",
+          "dropChance": 33.08,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 6630,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Samenwolken-Rundschild",
+        "enUS": "Seedcloud Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6630",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6630",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L456",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L331",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "VERDAN_THE_EVERLIVING",
+          "dropChance": 32.15,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6631,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Lebendige Wurzel",
+        "enUS": "Living Root"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6631",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6631",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L457",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L332",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "VERDAN_THE_EVERLIVING",
+          "dropChance": 31.27,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 6632,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Siechschuppenumhang",
+        "enUS": "Feyscale Cloak"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6632",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6632",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L484",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L357",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "DEVIATE_FAERIE_DRAGON",
+          "dropChance": 44.87,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9738,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Edelstein von Kobrahn",
+        "enUS": "Gem of Cobrahn"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9738",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9738",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_COBRAHN",
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9739,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Edelstein von Anacondra",
+        "enUS": "Gem of Anacondra"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9739",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9739",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 29.33,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9740,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Edelstein von Pythas",
+        "enUS": "Gem of Pythas"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9740",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9740",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_PYTHAS",
+          "dropChance": 33.92,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 9741,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Edelstein von Serpentis",
+        "enUS": "Gem of Serpentis"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/9741",
+        "https://nether.wowhead.com/forever/de/tooltip/item/9741",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 42.36,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10410,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Gamaschen des Giftzahns",
+        "enUS": "Leggings of the Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10410",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10410",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L376",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L256",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LORD_COBRAHN",
+          "dropChance": 30.36,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10411,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Fußpolster des Giftzahns",
+        "enUS": "Footpads of the Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10411",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10411",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L445",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L318",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 17.26,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10412,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Gürtel des Giftzahns",
+        "enUS": "Belt of the Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10412",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10412",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L389",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L267",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 26.89,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10413,
+      "itemLevel": 19,
+      "name": {
+        "deDE": "Handschuhe des Giftzahns",
+        "enUS": "Gloves of the Fang"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10413",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10413",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L493",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L370",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L7"
+      ],
+      "requiredLevel": 14,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 10441,
+      "itemLevel": 15,
+      "name": {
+        "deDE": "Leuchtender Splitter",
+        "enUS": "Glowing Shard"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10441",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10441",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L472",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L217",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L346",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L660"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "MUTANUS_THE_DEVOURER",
+          "dropChance": 61.75,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 13245,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Kreshs Rücken",
+        "enUS": "Kresh's Back"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/13245",
+        "https://nether.wowhead.com/forever/de/tooltip/item/13245",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L403",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L280",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": "KRESH",
+          "dropChance": 40.41,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 273084,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Umhang der einsiedlerischen Glückseligkeit",
+        "enUS": "Cloak of Hermitic Bliss"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273084",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273084",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L406",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L282",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "KRESH",
+          "dropChance": 9.31,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273087,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Lagerfeuer des Gesellen",
+        "enUS": "Blueprint: Journeyman Campfire"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273087",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273087",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L321",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_SERPENTIS",
+          "dropChance": 6.62,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 273088,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Schlangenaugenkaleidoskop",
+        "enUS": "Snake Eye Kaleidoscope"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273088",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273088",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L393",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L270",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 27.18,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 273089,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Schlitterkordel",
+        "enUS": "Slither Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273089",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273089",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L420",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L292",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "LORD_PYTHAS",
+          "dropChance": 29.05,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273098,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Leitfaden",
+        "enUS": "Blueprint: Field Guide"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273098",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273098",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L272",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "sources": [
+        {
+          "boss": "LADY_ANACONDRA",
+          "dropChance": 6.17,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 273137,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Skums Eimer",
+        "enUS": "Skum's Bucket"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273137",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273137",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L433",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L306",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L430"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "SKUM",
+          "dropChance": 30.9,
+          "instance": "WAILING_CAVERNS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

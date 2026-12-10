@@ -8382,7 +8382,11 @@
         "https://www.wowhead.com/forever/de/item=280063/bloodfur-bulwark",
         "https://nether.wowhead.com/forever/de/tooltip/item/280063",
         "https://foreverdb.net/item/280063-bloodfur-bulwark",
-        "https://jessirocks.tv/guide/wow-forever-schutz-krieger-bis/"
+        "https://jessirocks.tv/guide/wow-forever-schutz-krieger-bis/",
+        "https://nether.wowhead.com/forever/tooltip/item/280063",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8327",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6315",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
       ],
       "quality": "RARE",
       "itemLevel": 60,
@@ -8399,6 +8403,12 @@
             "enUS": "Drops from Withermaw.",
             "deDE": "Beute von Welkschlund."
           }
+        },
+        {
+          "boss": "WITHERMAW",
+          "dropChance": 29.09,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
         }
       ]
     },
@@ -8444,7 +8454,11 @@
         "https://www.wowhead.com/forever/item=287033/furbolg-berserkers-boots",
         "https://www.wowhead.com/forever/de/item=287033/furbolg-berserkers-boots",
         "https://nether.wowhead.com/forever/de/tooltip/item/287033",
-        "https://foreverdb.net/item/287033-furbolg-berserkers-boots"
+        "https://foreverdb.net/item/287033-furbolg-berserkers-boots",
+        "https://nether.wowhead.com/forever/tooltip/item/287033",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8396",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6568",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
       ],
       "quality": "RARE",
       "itemLevel": 58,
@@ -8458,6 +8472,11 @@
         {
           "type": "world",
           "auctionHouse": true
+        },
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
         }
       ]
     },

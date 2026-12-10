@@ -1,0 +1,1159 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 776,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Blutrache",
+        "enUS": "Vendetta"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/776",
+        "https://nether.wowhead.com/forever/de/tooltip/item/776",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1556",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3100",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 1488,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Avenger's Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1488",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1551",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3109",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 1727,
+      "itemLevel": 28,
+      "name": {
+        "enUS": "Sword of Decay"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1727",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1555",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3101",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1975,
+      "itemLevel": 28,
+      "name": {
+        "enUS": "Pysan's Old Greatsword"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1975",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1558",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3102",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 23,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 1976,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Schlackenhammer",
+        "enUS": "Slaghammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1976",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1976",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1557",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3103",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 1978,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Wolfklauen-Handschuhe",
+        "enUS": "Wolfclaw Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/1978",
+        "https://nether.wowhead.com/forever/de/tooltip/item/1978",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1553",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3105",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 2039,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Flachlandring",
+        "enUS": "Plains Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2039",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2039",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1554",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3108",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 2264,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Mantel der Diebe",
+        "enUS": "Mantle of Thieves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2264",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2264",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1550",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3106",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 2549,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Stab des Schemen",
+        "enUS": "Staff of the Shade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2549",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2549",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1559",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3104",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 2816,
+      "itemLevel": 33,
+      "name": {
+        "deDE": "Todessprecherszepter",
+        "enUS": "Death Speaker Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/2816",
+        "https://nether.wowhead.com/forever/de/tooltip/item/2816",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1434",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2927",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L661"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "DEATH_SPEAKER_JARGBA",
+          "dropChance": 33.38,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 3569,
+      "itemLevel": 26,
+      "name": {
+        "deDE": "Vikarsrobe",
+        "enUS": "Vicar's Robe"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/3569",
+        "https://nether.wowhead.com/forever/de/tooltip/item/3569",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 21,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 4438,
+      "itemLevel": 30,
+      "name": {
+        "enUS": "Pugilist Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/4438",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1552",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3107",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L8"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 5792,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Razorflanks Medaillon",
+        "enUS": "Razorflank's Medallion"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5792",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5792",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 14.49,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 5793,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Razorflanks Herz",
+        "enUS": "Razorflank's Heart"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/5793",
+        "https://nether.wowhead.com/forever/de/tooltip/item/5793",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 38.78,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6679,
+      "itemLevel": 29,
+      "name": {
+        "deDE": "Rüstungsstecher",
+        "enUS": "Armor Piercer"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6679",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6679",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1466",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 24,
+      "sources": [
+        {
+          "boss": "RAZORFEN_SPEARHIDE",
+          "dropChance": 64.28,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6681,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Dornenstachel",
+        "enUS": "Thornspike"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6681",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6681",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1418",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2898",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "AGGEM_THORNCURSE",
+          "dropChance": 32.63,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6682,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Todessprecher-Roben",
+        "enUS": "Death Speaker Robes"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6682",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6682",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1436",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2929",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L661"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "DEATH_SPEAKER_JARGBA",
+          "dropChance": 32.38,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 6685,
+      "itemLevel": 32,
+      "name": {
+        "deDE": "Todessprecher-Mantel",
+        "enUS": "Death Speaker Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6685",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6685",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1435",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2928",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L661"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "DEATH_SPEAKER_JARGBA",
+          "dropChance": 31.41,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 6686,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Hauerhelm",
+        "enUS": "Tusken Helm"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6686",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6686",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1449",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2956",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "OVERLORD_RAMTUSK",
+          "dropChance": 29.89,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6687,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Leichenmacher",
+        "enUS": "Corpsemaker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6687",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6687",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1448",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2955",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "OVERLORD_RAMTUSK",
+          "dropChance": 33.33,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 6688,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Whisperwindkopfputz",
+        "enUS": "Whisperwind Headdress"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6688",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6688",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1526",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3082",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "EARTHCALLER_HALMGAR",
+          "dropChance": 48.46,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6689,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Windgeiststab",
+        "enUS": "Wind Spirit Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6689",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6689",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1525",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3081",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "EARTHCALLER_HALMGAR",
+          "dropChance": 46.15,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 6690,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Ferine Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6690",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1477",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2986",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "AGATHELOS_THE_RAGING",
+          "dropChance": 30.98,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 6691,
+      "itemLevel": 35,
+      "name": {
+        "deDE": "Keilerhauer",
+        "enUS": "Swinetusk Shank"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6691",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6691",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1476",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2985",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "AGATHELOS_THE_RAGING",
+          "dropChance": 33.47,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 6692,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Pronged Reaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6692",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1508",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3017",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 30.75,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 6693,
+      "itemLevel": 35,
+      "name": {
+        "deDE": "Agammagans Umklammerung",
+        "enUS": "Agamaggan's Clutch"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6693",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6693",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1506",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3015",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 30.31,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 6694,
+      "itemLevel": 35,
+      "name": {
+        "enUS": "Heart of Agamaggan"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6694",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1507",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3016",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 29.84,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 6695,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Stygian Bone Amulet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6695",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1494",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3054",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "BLIND_HUNTER",
+          "dropChance": 33.7,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 6696,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Nightstalker Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6696",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1496",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3056",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "BLIND_HUNTER",
+          "dropChance": 26.17,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 6697,
+      "itemLevel": 34,
+      "name": {
+        "enUS": "Batwing Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6697",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1495",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3055",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "BLIND_HUNTER",
+          "dropChance": 32.5,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 6841,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Phiole mit Phlogiston",
+        "enUS": "Vial of Phlogiston"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6841",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6841",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2869"
+      ],
+      "sources": [
+        {
+          "boss": "ROOGUG",
+          "dropChance": 5.56,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 17008,
+      "itemLevel": 28,
+      "name": {
+        "deDE": "Kleine Rolle",
+        "enUS": "Small Scroll"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17008",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17008",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1513",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2849",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3019",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 38.12,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 274149,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Dornenwirkertuch",
+        "enUS": "Thornweaver Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274149",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274149",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1541",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2867",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "ROOGUG",
+          "dropChance": 29.82,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 274152,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Roogugs abgetrennter Kopf",
+        "enUS": "Roogug's Severed Head"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274152",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274152",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1540",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2868",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "ROOGUG",
+          "dropChance": 35.18,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 274155,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Geomantenkopfputz",
+        "enUS": "Geomancer Headdress"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274155",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274155",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1542",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2866",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 25,
+      "sources": [
+        {
+          "boss": "ROOGUG",
+          "dropChance": 30.04,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 274158,
+      "itemLevel": 31,
+      "name": {
+        "deDE": "Wirbelsäule des Todespropheten",
+        "enUS": "Death Prophet Spine"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274158",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274158",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1423",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2899",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "AGGEM_THORNCURSE",
+          "dropChance": 32.08,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 274159,
+      "itemLevel": 33,
+      "name": {
+        "deDE": "Dornverfluchter Handschutz",
+        "enUS": "Thorncursed Grips"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274159",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274159",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1422",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2900",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": "AGGEM_THORNCURSE",
+          "dropChance": 33.59,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 274160,
+      "itemLevel": 36,
+      "name": {
+        "deDE": "Wurfaxt des Stachelwüters",
+        "enUS": "Quilrager Throwing Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274160",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274160",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1482",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2987",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 31,
+      "sources": [
+        {
+          "boss": "AGATHELOS_THE_RAGING",
+          "dropChance": 31.62,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 274161,
+      "itemLevel": 34,
+      "name": {
+        "deDE": "Panzergamaschen des Stachelfürsten",
+        "enUS": "Quillord Mail Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274161",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274161",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L1454",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2957",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L431"
+      ],
+      "requiredLevel": 29,
+      "sources": [
+        {
+          "boss": "OVERLORD_RAMTUSK",
+          "dropChance": 33.17,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "classes": [
+        "SHAMAN"
+      ],
+      "id": 274463,
+      "itemLevel": 30,
+      "name": {
+        "deDE": "Zerfledderte Notiz",
+        "enUS": "Tattered Note"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274463",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274463",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L3020"
+      ],
+      "requiredLevel": 30,
+      "sources": [
+        {
+          "boss": "CHARLGA_RAZORFLANK",
+          "dropChance": 8.47,
+          "instance": "RAZORFEN_KRAUL",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    }
+  ]
+}

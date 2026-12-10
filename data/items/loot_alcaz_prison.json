@@ -1,0 +1,667 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 273883,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Ca'zass' Kopf",
+        "enUS": "Ca'zass's Head"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273883",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273883",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5952",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "sources": [
+        {
+          "boss": "TIDEMISTRESS_CAZASS",
+          "dropChance": 32.08,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 274029,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Verzierter Fesselschlüssel",
+        "enUS": "Ornate Shackle Key"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/274029",
+        "https://nether.wowhead.com/forever/de/tooltip/item/274029",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8253",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5930",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "sources": [
+        {
+          "boss": "THE_QUESTIONER",
+          "dropChance": 26.69,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 276732,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Alcaz Willcrusher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276732",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8226",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5919",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "OVERSEER_WREX",
+          "dropChance": 33.83,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 276733,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Grips of Control"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276733",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8227",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5908",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "OVERSEER_WREX",
+          "dropChance": 30.64,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 276734,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Wrex's Pinky Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276734",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8228",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5918",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "OVERSEER_WREX",
+          "dropChance": 32.01,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 276735,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Tidesong Wand"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276735",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8218",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5939",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "TIDEMISTRESS_CAZASS",
+          "dropChance": 30.52,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 276736,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Seascale Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276736",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8219",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5950",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "TIDEMISTRESS_CAZASS",
+          "dropChance": 29.77,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 276737,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Cloak of the Tidemistress"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8220",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5951",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "TIDEMISTRESS_CAZASS",
+          "dropChance": 32.68,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 276738,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Katerina's Shanker"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276738",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8234",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5971",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "KATERINA_THE_CLEANER",
+          "dropChance": 35.21,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 276739,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Cutthroat Chestguard"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276739",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8235",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5961",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "KATERINA_THE_CLEANER",
+          "dropChance": 31.51,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 276740,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Sentimental Locket"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276740",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8236",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5972",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "KATERINA_THE_CLEANER",
+          "dropChance": 32.65,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 276741,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Defias Enforcer's Shoulderpads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276741",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8250",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5929",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "THE_QUESTIONER",
+          "dropChance": 31.35,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 276742,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Girdle of Extracted Answers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276742",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8251",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5927",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "THE_QUESTIONER",
+          "dropChance": 29.74,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 276745,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Beastbond Robe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276745",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8243",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5983",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "BLAZEROAR",
+          "dropChance": 32.78,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 276890,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Zarlas Tagebuch",
+        "enUS": "Zarla's Journal"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/276890",
+        "https://nether.wowhead.com/forever/de/tooltip/item/276890",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8244",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5985",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L453"
+      ],
+      "sources": [
+        {
+          "boss": "BLAZEROAR",
+          "dropChance": 17.13,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 287017,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Chaplain's Mitre"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287017",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8265",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6011",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 287018,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Compound Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287018",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8264",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6008",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 287019,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Defias Enforcer's Mask"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287019",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8263",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6006",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 287020,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Defias Enforcer's Chest"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287020",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8260",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6007",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 287021,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Defias Enforcer's Prowlers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287021",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8262",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6005",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 287022,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Spaulders of Containment"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287022",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8266",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6012",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 287023,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Iron-Wrought Cuffs"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287023",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8267",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6013",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 287024,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Mark of Captivity"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287024",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8268",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6014",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 287025,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Enchantresses' Spire"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287025",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8269",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6015",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L23"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "ALCAZ_PRISON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

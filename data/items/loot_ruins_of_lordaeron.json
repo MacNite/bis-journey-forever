@@ -1,0 +1,861 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 6641,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Spukklinge",
+        "enUS": "Haunting Blade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6641",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6641",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7833",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L603",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L815",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1549",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "LORDAERON_CAPTAIN",
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        },
+        {
+          "boss": "DEATHSWORN_CAPTAIN",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 6642,
+      "itemLevel": 27,
+      "name": {
+        "deDE": "Phantom-Rüstung",
+        "enUS": "Phantom Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6642",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6642",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7832",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L604",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L814",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L1548",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L427"
+      ],
+      "requiredLevel": 22,
+      "sources": [
+        {
+          "boss": "LORDAERON_CAPTAIN",
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        },
+        {
+          "boss": "DEATHSWORN_CAPTAIN",
+          "instance": "SHADOWFANG_KEEP",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 268518,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Kopf des Barons",
+        "enUS": "Head of the Baron"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/268518",
+        "https://nether.wowhead.com/forever/de/tooltip/item/268518",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7791",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "sources": [
+        {
+          "boss": "THE_BARON",
+          "dropChance": 17.79,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 271201,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Atrophischer Gurt",
+        "enUS": "Atrophic Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271201",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271201",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7797",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L548",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "WITHERFANG",
+          "dropChance": 28.65,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 271202,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Welkbissarmschienen",
+        "enUS": "Witherbite Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271202",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271202",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7798",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L549",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "WITHERFANG",
+          "dropChance": 31.75,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 271203,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Segmentiertes Spinnenbein",
+        "enUS": "Segmented Spider Leg"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271203",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271203",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7799",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L550",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "WITHERFANG",
+          "dropChance": 32.12,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 271204,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Fleischhakenschlitzer",
+        "enUS": "Meathook Slicer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271204",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271204",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7788",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L538",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "THE_BARON",
+          "dropChance": 31.12,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 271205,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Monstrositätenknochen",
+        "enUS": "Abomination Bones"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271205",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271205",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7789",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L539",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "THE_BARON",
+          "dropChance": 29.79,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 271206,
+      "itemLevel": 20,
+      "name": {
+        "deDE": "Monstrositätenhautreste",
+        "enUS": "Leftover Abomination Skin"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271206",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271206",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7790",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L540",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "THE_BARON",
+          "dropChance": 30.9,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 271207,
+      "itemLevel": 22,
+      "name": {
+        "enUS": "Rotmender's Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271207",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7806",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L570",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "THE_ABANDONED",
+          "dropChance": 32.78,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 271208,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Griff der Angst",
+        "enUS": "Grip of Fear"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271208",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271208",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7807",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L571",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "THE_ABANDONED",
+          "dropChance": 32.87,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 271209,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Knochenrostgamaschen",
+        "enUS": "Bonerust Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271209",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271209",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7814",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L580",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "BJORK",
+          "dropChance": 32.86,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 271210,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Hauerwickelgürtel",
+        "enUS": "Tuskwrap Belt"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271210",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271210",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7815",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L581",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "BJORK",
+          "dropChance": 32.17,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 271211,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Übelgänger",
+        "enUS": "Vilewalkers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271211",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271211",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7839",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L560",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "VIKTOR_THE_VILE",
+          "dropChance": 32.0,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 271212,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Blutige Brustwickel",
+        "enUS": "Bloodied Chestwraps"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271212",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271212",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7840",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L561",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "VIKTOR_THE_VILE",
+          "dropChance": 32.78,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 271213,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Rath'maels Spiegel",
+        "enUS": "Mirror of Rath'mael"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271213",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271213",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7822",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L590",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "RATHMAEL",
+          "dropChance": 33.84,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 271214,
+      "itemLevel": 24,
+      "name": {
+        "enUS": "Rotmender's Treads"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271214",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7823",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L591",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "RATHMAEL",
+          "dropChance": 32.54,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 271215,
+      "itemLevel": 24,
+      "name": {
+        "deDE": "Frostspitzenstab",
+        "enUS": "Coldspire Staff"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271215",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271215",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7824",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L592",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 19,
+      "sources": [
+        {
+          "boss": "RATHMAEL",
+          "dropChance": 32.91,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 271216,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Szepter des Verlasseneren",
+        "enUS": "Scepter of the Abandoned"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271216",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271216",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7808",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L572",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "THE_ABANDONED",
+          "dropChance": 34.33,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 271217,
+      "itemLevel": 21,
+      "name": {
+        "deDE": "Leichenhacker",
+        "enUS": "Corpse Chopper"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271217",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271217",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7816",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L582",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": "BJORK",
+          "dropChance": 34.97,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 271218,
+      "itemLevel": 22,
+      "name": {
+        "deDE": "Ekelblutkrummsäbel",
+        "enUS": "Vileblood Scimitar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/271218",
+        "https://nether.wowhead.com/forever/de/tooltip/item/271218",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7841",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L562",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": "VIKTOR_THE_VILE",
+          "dropChance": 35.28,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273085,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Gärbehälter",
+        "enUS": "Blueprint: Fermenter"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273085",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273085",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7825",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L593",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "sources": [
+        {
+          "boss": "RATHMAEL",
+          "dropChance": 7.34,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 275443,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Hochgiftiger Erreger",
+        "enUS": "Highly Toxic Strain"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275443",
+        "https://nether.wowhead.com/forever/de/tooltip/item/275443",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7800"
+      ],
+      "sources": [
+        {
+          "boss": "WITHERFANG",
+          "dropChance": 24.99,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 280438,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Monströser Kopf",
+        "enUS": "Abominable Head"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/280438",
+        "https://nether.wowhead.com/forever/de/tooltip/item/280438",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L411",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L455"
+      ],
+      "requiredLevel": 15,
+      "sources": [
+        {
+          "boss": "THE_BARON",
+          "dropChance": 34.69,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 286977,
+      "itemLevel": 23,
+      "name": {
+        "enUS": "Sword of the Fallen"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286977",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7849",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L620",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L25"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 286978,
+      "itemLevel": 23,
+      "name": {
+        "deDE": "Rotmender's Robes",
+        "enUS": "Rotmender's Garb"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286978",
+        "https://nether.wowhead.com/forever/de/tooltip/item/286978",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7850",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L628",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L25"
+      ],
+      "requiredLevel": 18,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 286979,
+      "itemLevel": 22,
+      "name": {
+        "enUS": "Rotmender's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286979",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7852",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L629",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L25"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 286980,
+      "itemLevel": 22,
+      "name": {
+        "enUS": "Rotmender's Sash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286980",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7851",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L630",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L25"
+      ],
+      "requiredLevel": 17,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 286981,
+      "itemLevel": 21,
+      "name": {
+        "enUS": "Death Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286981",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7848",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L619",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L25"
+      ],
+      "requiredLevel": 16,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "RUINS_OF_LORDAERON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

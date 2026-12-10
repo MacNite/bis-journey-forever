@@ -3242,7 +3242,11 @@
         "https://foreverdb.net/item/280065-behemoth-bones",
         "https://foreverbis.net/hunter/beast-mastery/horde/",
         "https://foreverbis.net/hunter/marksmanship/alliance/",
-        "https://foreverbis.net/hunter/survival/alliance/"
+        "https://foreverbis.net/hunter/survival/alliance/",
+        "https://nether.wowhead.com/forever/tooltip/item/280065",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8365",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6390",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L451"
       ],
       "quality": "RARE",
       "itemLevel": 61,
@@ -3258,6 +3262,12 @@
           "text": {
             "enUS": "Blackmaw Behemoth  (Blackmaw Hold , dungeon)"
           }
+        },
+        {
+          "boss": "BLACKMAW_BEHEMOTH",
+          "dropChance": 33.07,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
         }
       ]
     }

@@ -1,0 +1,529 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 270865,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Relikt der Titanen",
+        "enUS": "Titan Relic"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270865",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270865",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7888",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 31.47,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 270866,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Relikt der Titanen",
+        "enUS": "Titan Relic"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/270866",
+        "https://nether.wowhead.com/forever/de/tooltip/item/270866",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2099",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 27.99,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 273022,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Supple Bellyskin Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273022",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7867",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2074",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SALTSPINE",
+          "dropChance": 33.13,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 273023,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Saltscale Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273023",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7868",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2075",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SALTSPINE",
+          "dropChance": 30.43,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 273024,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Glinteye Slippers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273024",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7869",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2073",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SALTSPINE",
+          "dropChance": 30.69,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 273025,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Raptorclaw Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273025",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7875",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2084",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SHADETOOTH",
+          "dropChance": 28.08,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 273026,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Garb of Florid Feathers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273026",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7876",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2085",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SHADETOOTH",
+          "dropChance": 31.41,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 273027,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Raptor's Gaze"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273027",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7877",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2086",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": "SHADETOOTH",
+          "dropChance": 28.52,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 273028,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Reliquary Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273028",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7884",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2096",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 30.39,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 273029,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Golemsight Long Gun"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273029",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7886",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2097",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 30.7,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 273030,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Ring of Power Regulation"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273030",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7885",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2098",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 29.64,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273097,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Felsgarten",
+        "enUS": "Blueprint: Rock Garden"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273097",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273097",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7887",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2100",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "sources": [
+        {
+          "boss": "RELIC_GUARDIAN",
+          "dropChance": 6.66,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273106,
+      "itemLevel": 25,
+      "name": {
+        "deDE": "Bauplan: Gewächshaus",
+        "enUS": "Blueprint: Greenhouse"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273106",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273106",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7878",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2087",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L454"
+      ],
+      "sources": [
+        {
+          "boss": "SHADETOOTH",
+          "dropChance": 6.79,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 286982,
+      "itemLevel": 32,
+      "name": {
+        "enUS": "Unearthed Barrier"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286982",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7895",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2110",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 27,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 286983,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Ancient Cleaver"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286983",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7896",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2111",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 286984,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Mark of the Marsh"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286984",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7897",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2112",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 286985,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Thicket Bindings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286985",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7898",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2113",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 286986,
+      "itemLevel": 31,
+      "name": {
+        "enUS": "Abandoned Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/286986",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7899",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2114",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 26,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_THROWN",
+      "id": 287068,
+      "itemLevel": 33,
+      "name": {
+        "enUS": "Excavated Dagger"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/287068",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L7900",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L2115",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L24"
+      ],
+      "requiredLevel": 28,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "EXCAVATION_SITE_WETLANDS",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

@@ -363,3 +363,20 @@ def test_failure_while_writing_generated_lua_restores_both_trees(sandbox, tmp_pa
     assert snapshot(sandbox) == data_before
     assert snapshot(out) == out_before
     assert not (out / "Extra").exists()
+
+
+def test_items_file_routes_only_new_items(sandbox, tmp_path):
+    second = {"id": 900099, "name": {"enUS": "New fixture item"}, "verified": False}
+    bundle = tmp_path / "world.json"
+    existing = sandbox / "items" / "shaman.json"
+    before = json.loads(existing.read_text())
+    item = before["items"][0]
+    bundle.write_text(json.dumps({"bundleVersion": 1, "scope": {"kind": "WORLD"}, "items": [item, second]}))
+    dest = sandbox / "items" / "loot_fixture.json"
+
+    assert ib.main([str(bundle), "--dry-run", "--items-file", dest.name]) == 0
+    assert not dest.exists()
+    assert ib.main([str(bundle), "--items-file", dest.name]) == 0
+    assert json.loads(dest.read_text())["items"] == [second]
+    assert json.loads(existing.read_text()) == before
+    assert ib.main([str(bundle), "--items-file", "../loot_fixture.json"]) == 2

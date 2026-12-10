@@ -1,0 +1,1871 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 6212,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Jammal'ans Kopf",
+        "enUS": "Head of Jammal'an"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/6212",
+        "https://nether.wowhead.com/forever/de/tooltip/item/6212",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "sources": [
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 10454,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Essence of Eranikus"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10454",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2950",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7636",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 36.88,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10623,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Winter's Bite"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10623",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2964",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7686",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_RANGED",
+      "id": 10624,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Stinging Bow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10624",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2963",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7691",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10625,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Stealthblade"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10625",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2965",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7687",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10626,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Ragehammer"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10626",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2966",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7688",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10627,
+      "itemLevel": 47,
+      "name": {
+        "enUS": "Bludgeon of the Grinning Dog"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10627",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2968",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7690",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 42,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10628,
+      "itemLevel": 48,
+      "name": {
+        "enUS": "Deathblow"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10628",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2967",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7689",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 43,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10629,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Mistwalker Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10629",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2961",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7681",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 10630,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Soulcatcher Halo"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10630",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2957",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7680",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10631,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Murkwater Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10631",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2959",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7682",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 10632,
+      "itemLevel": 49,
+      "name": {
+        "enUS": "Slimescale Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10632",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2958",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7683",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 44,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10633,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Silvershell Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10633",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2960",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7684",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 10634,
+      "itemLevel": 46,
+      "name": {
+        "enUS": "Mindseye Circle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10634",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2962",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7685",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "requiredLevel": 41,
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 10663,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Essenz von Hakkar",
+        "enUS": "Essence of Hakkar"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10663",
+        "https://nether.wowhead.com/forever/de/tooltip/item/10663",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7667"
+      ],
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 10780,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Mark of Hakkar"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10780",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2971"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10781,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Hakkari Breastplate"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10781",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2970"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 10782,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Hakkari Shroud"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10782",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2969"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 10783,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10783",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2794",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7429",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10784,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Breastplate"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10784",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2795",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7430",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10785,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Leggings"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10785",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2798",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7432",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10786,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Boots"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10786",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2799",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7433",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10787,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10787",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2796",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7431",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10788,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Atal'ai Girdle"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10788",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2797",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7434",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FINGER",
+      "id": 10795,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Drakeclaw Band"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10795",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2881",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2898",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2915",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2932",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7553",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7607",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 10796,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Drakestone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10796",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2882",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2899",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2916",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2933",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7554",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7608",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10797,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Firebreather"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10797",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2878",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2895",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2912",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2929",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7555",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7609",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 10798,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Atal'alarion's Tusk Ring"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10798",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2813",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7540",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "ATALALARION",
+          "dropChance": 28.75,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10799,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Headspike"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10799",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2814",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7541",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "ATALALARION",
+          "dropChance": 32.56,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 10800,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Darkwater Bracers"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10800",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2812",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7539",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "ATALALARION",
+          "dropChance": 29.38,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10801,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Slitherscale Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10801",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2824"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "SPAWN_OF_HAKKAR",
+          "dropChance": 48.79,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 10802,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Wingveil Cloak"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10802",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2825"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "SPAWN_OF_HAKKAR",
+          "dropChance": 24.74,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10803,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Blade of the Wretched"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10803",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2864",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7593",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "OGOM_THE_WRETCHED",
+          "dropChance": 33.39,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10804,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Fist of the Damned"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10804",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2865",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7592",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "OGOM_THE_WRETCHED",
+          "dropChance": 31.75,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10805,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Eater of the Dead"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10805",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2863",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7594",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "OGOM_THE_WRETCHED",
+          "dropChance": 32.56,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10806,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Vestments of the Atal'ai Prophet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10806",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2851",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7573",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "dropChance": 29.39,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10807,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Kilt of the Atal'ai Prophet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10807",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2853",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7574",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "dropChance": 30.9,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 10808,
+      "itemLevel": 55,
+      "name": {
+        "enUS": "Gloves of the Atal'ai Prophet"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10808",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2852",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7575",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 50,
+      "sources": [
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "dropChance": 29.45,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10828,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Dire Nail"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10828",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2949",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7627",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 29.31,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 10835,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Crest of Supremacy"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10835",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2947",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7625",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 24.41,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 10836,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Rod of Corrosion"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10836",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2946",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7626",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 24.99,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10837,
+      "itemLevel": 56,
+      "name": {
+        "enUS": "Tooth of Eranikus"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10837",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2948",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7628",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 51,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 26.94,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 10838,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Might of Hakkar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10838",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2840",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7659",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 10842,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Windscale Sarong"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10842",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2838",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7660",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 10843,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Featherskin Cape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10843",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2836",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7661",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 10844,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Spire of Hakkar"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10844",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2841",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7662",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 10845,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Warrior's Embrace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10845",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2837",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7663",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 10846,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Bloodshot Greaves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10846",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2839",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7664",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 10847,
+      "itemLevel": 57,
+      "name": {
+        "enUS": "Dragon's Call"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/10847",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2943",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7632",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L665"
+      ],
+      "requiredLevel": 52,
+      "sources": [
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "dropChance": 1.78,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 12243,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Smoldering Claw"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12243",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2880",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2897",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2914",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2931",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7556",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7610",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 12463,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Drakefang Butcher"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12463",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2879",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2896",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2913",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2930",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7557",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7611",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 12464,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Bloodfire Talons"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12464",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2877",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2894",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2911",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2928",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7558",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7612",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 12465,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Nightfall Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12465",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2875",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2892",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2909",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2926",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7559",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7613",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 12466,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Dawnspire Cord"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/12466",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2876",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2893",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2910",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2927",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7560",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7614",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "DREAMSCYTHE",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "HAZZAS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "WEAVER",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 15733,
+      "itemLevel": 54,
+      "name": {
+        "deDE": "Muster: Grüne Drachenschuppengamaschen",
+        "enUS": "Pattern: Green Dragonscale Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15733",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15733",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2973",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7693",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 16216,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Formel: Umhang - Großer Widerstand",
+        "enUS": "Formula: Enchant Cloak - Greater Resistance"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/16216",
+        "https://nether.wowhead.com/forever/de/tooltip/item/16216",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2972",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7694",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L12"
+      ],
+      "sources": [
+        {
+          "boss": null,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20019,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Morphaz' Zahn",
+        "enUS": "Tooth of Morphaz"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20019",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20019",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7561"
+      ],
+      "sources": [
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20022,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Azurblauer Schlüssel",
+        "enUS": "Azure Key"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20022",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20022",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7562"
+      ],
+      "sources": [
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20025,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Morphaz' Blut",
+        "enUS": "Blood of Morphaz"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20025",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20025",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7563",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "sources": [
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20085,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Arkaner Splitter",
+        "enUS": "Arcane Shard"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20085",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20085",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7564"
+      ],
+      "sources": [
+        {
+          "boss": "MORPHAZ",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20606,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Gelbe Voodoofeder",
+        "enUS": "Amber Voodoo Feather"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20606",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20606",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2800"
+      ],
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20607,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Blaue Voodoofeder",
+        "enUS": "Blue Voodoo Feather"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20607",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20607",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2801"
+      ],
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 20608,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Grüne Voodoofeder",
+        "enUS": "Green Voodoo Feather"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/20608",
+        "https://nether.wowhead.com/forever/de/tooltip/item/20608",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2802"
+      ],
+      "sources": [
+        {
+          "boss": "ATALAI_DEFENDERS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 273119,
+      "itemLevel": 60,
+      "name": {
+        "deDE": "Bauplan: Angelhütte",
+        "enUS": "Blueprint: Fishing Hut"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/273119",
+        "https://nether.wowhead.com/forever/de/tooltip/item/273119",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7583",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L435"
+      ],
+      "sources": [
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "dropChance": 3.12,
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

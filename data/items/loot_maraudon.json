@@ -1,0 +1,2164 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "armorType": "CLOTH",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 14448,
+      "itemLevel": 52,
+      "name": {
+        "deDE": "Hochgeborenenarmreifen",
+        "enUS": "Highborne Bracelets"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14448",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14448",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2634"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 14666,
+      "itemLevel": 51,
+      "name": {
+        "deDE": "Bewahrer-Handschuhe",
+        "enUS": "Keeper's Gloves"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14666",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14666",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2650"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 14794,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Beschützerknöchelschutz",
+        "enUS": "Protector Ankleguards"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14794",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14794",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2652"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14904,
+      "itemLevel": 50,
+      "name": {
+        "deDE": "Derbe Brustplatte",
+        "enUS": "Brutish Breastplate"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14904",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14904",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2699"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 14922,
+      "itemLevel": 53,
+      "name": {
+        "deDE": "Festliche Sabatons",
+        "enUS": "Lofty Sabatons"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14922",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14922",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2698"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 14948,
+      "itemLevel": 51,
+      "name": {
+        "deDE": "Blutgeschmiedeter Brustharnisch",
+        "enUS": "Bloodforged Chestpiece"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14948",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14948",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2678"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 14960,
+      "itemLevel": 51,
+      "name": {
+        "deDE": "Oberhäuptling-Gürtel",
+        "enUS": "High Chief's Belt"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/14960",
+        "https://nether.wowhead.com/forever/de/tooltip/item/14960",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2651"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 15637,
+      "itemLevel": 51,
+      "name": {
+        "deDE": "Formidable Beinschützer",
+        "enUS": "Formidable Legguards"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15637",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15637",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2679"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOE",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 15642,
+      "itemLevel": 52,
+      "name": {
+        "deDE": "Eisenhautschienbeinschützer",
+        "enUS": "Ironhide Greaves"
+      },
+      "quality": "UNCOMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/15642",
+        "https://nether.wowhead.com/forever/de/tooltip/item/15642",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2649"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 17702,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Celebriangriff",
+        "enUS": "Celebrian Rod"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17702",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17702",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "dropChance": 51.46,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "QUEST",
+      "id": 17703,
+      "itemLevel": 1,
+      "name": {
+        "deDE": "Celebriandiamant",
+        "enUS": "Celebrian Diamond"
+      },
+      "quality": "COMMON",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17703",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17703",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L444"
+      ],
+      "sources": [
+        {
+          "boss": "LORD_VYLETONGUE",
+          "dropChance": 48.25,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_NECK",
+      "id": 17707,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Gemshard Heart"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17707",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2691",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8703",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 17.56,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 17710,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Charstone Dirk"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17710",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2695",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8706",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 17.33,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 17711,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Elemental Rockridge Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17711",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2693",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8707",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 17.38,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 17714,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Bracers of the Stone Princess"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17714",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2692",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8702",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 42.7,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 17715,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Eye of Theradras"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17715",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2690",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8704",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 18.16,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 17717,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Megashot Rifle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17717",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2663",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8667",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "dropChance": 28.28,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 17718,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Gizlock's Hypertech Buckler"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17718",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2662",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8668",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "dropChance": 31.0,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 17719,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Inventor's Focal Sword"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17719",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2664",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8669",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "dropChance": 32.63,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 17728,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Albino Crocscale Boots"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17728",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2675",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8686",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "dropChance": 30.27,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 17730,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Gatorbite Axe"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17730",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2676",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8687",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "dropChance": 31.48,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 17732,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Rotgrip Mantle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17732",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2674",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8685",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "dropChance": 30.02,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 17734,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Helm of the Mountain"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17734",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2644",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8649",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "dropChance": 22.28,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HAND",
+      "id": 17736,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Rockgrip Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17736",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2645",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8647",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "dropChance": 22.5,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "id": 17737,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Cloud Stone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17737",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2646",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8648",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "dropChance": 23.03,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONOFFHAND",
+      "id": 17738,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Claw of Celebras"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17738",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2632",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8630",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "dropChance": 31.14,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CLOAK",
+      "id": 17739,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Grovekeeper's Drape"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17739",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2631",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8631",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "dropChance": 32.37,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 17740,
+      "itemLevel": 52,
+      "name": {
+        "enUS": "Soothsayer's Headdress"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17740",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2630",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8632",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 47,
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "dropChance": 33.21,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 17741,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Nature's Embrace"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17741",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2619",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8618",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L445"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "MESHLOK_THE_HARVESTER",
+          "dropChance": 33.17,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_CHEST",
+      "id": 17742,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Fungus Shroud Armor"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17742",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2620",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8619",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L445"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "MESHLOK_THE_HARVESTER",
+          "dropChance": 33.98,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_TRINKET",
+      "id": 17744,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Heart of Noxxion"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17744",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2569",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8569",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "dropChance": 31.56,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_RANGEDRIGHT",
+      "id": 17745,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Noxious Shooter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17745",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2570",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8571",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "dropChance": 31.23,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WRIST",
+      "id": 17746,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Noxxion's Shackles"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17746",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2568",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8570",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "dropChance": 28.39,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_FEET",
+      "id": 17748,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Vinerot Sandals"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17748",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2581",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8585",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "RAZORLASH",
+          "dropChance": 24.64,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHOULDER",
+      "id": 17749,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Phytoskin Spaulders"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17749",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2580",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8586",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "RAZORLASH",
+          "dropChance": 25.12,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 17750,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Chloromesh Girdle"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17750",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2582",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8587",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "RAZORLASH",
+          "dropChance": 22.16,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_LEGS",
+      "id": 17751,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Brusslehide Leggings"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17751",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2583",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8588",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "RAZORLASH",
+          "dropChance": 25.54,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPON",
+      "id": 17752,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Satyr's Lash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17752",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2605",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8603",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L444"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "LORD_VYLETONGUE",
+          "dropChance": 22.65,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WAIST",
+      "id": 17755,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Satyrmane Sash"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17755",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2603",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8605",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L444"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "LORD_VYLETONGUE",
+          "dropChance": 21.46,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_2HWEAPON",
+      "id": 17766,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Princess Theradras' Scepter"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17766",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2696",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8705",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 17.55,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_HEAD",
+      "id": 17767,
+      "itemLevel": 51,
+      "name": {
+        "enUS": "Bloomsprout Headpiece"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17767",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2618",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8617",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L445"
+      ],
+      "requiredLevel": 46,
+      "sources": [
+        {
+          "boss": "MESHLOK_THE_HARVESTER",
+          "dropChance": 29.45,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 17780,
+      "itemLevel": 54,
+      "name": {
+        "enUS": "Blade of Eternal Darkness"
+      },
+      "quality": "EPIC",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17780",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2689",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8708",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 49,
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "dropChance": 0.2,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": true,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_WEAPONMAINHAND",
+      "id": 17943,
+      "itemLevel": 53,
+      "name": {
+        "enUS": "Fist of Stone"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17943",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2647",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8646",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Data.lua#L674"
+      ],
+      "requiredLevel": 48,
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "dropChance": 22.3,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251403,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Offiziers",
+        "enUS": "Plans: Officer's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251403",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251403",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8714",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7635",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5009",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5033",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5059",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5120"
+      ],
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251404,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Pläne: Handschuhe der Schildwache",
+        "enUS": "Plans: Sentinel's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251404",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251404",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8658",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8676",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4715",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5063",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5115",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5312"
+      ],
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251405,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Pläne: Handschuhe der Wacht",
+        "enUS": "Plans: Warder's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251405",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251405",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8576",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8634",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7581",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4716",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5034",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5064",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5283",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5313"
+      ],
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "NOXXION",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "id": 251407,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Pläne: Handschuhe des Rechtsprechers",
+        "enUS": "Plans: Justicar's Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/251407",
+        "https://nether.wowhead.com/forever/de/tooltip/item/251407",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8594",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8621",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8713",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5028",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5119",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5282",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5307"
+      ],
+      "sources": [
+        {
+          "boss": "MESHLOK_THE_HARVESTER",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "RAZORLASH",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252867,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Lederstulpen des Streuners",
+        "enUS": "Pattern: Prowler's Leather Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252867",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252867",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8654",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8672",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5206",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5310"
+      ],
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252868,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Lederstulpen des Schleichers",
+        "enUS": "Pattern: Skulker's Leather Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252868",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252868",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8637",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8651",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8675",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8711",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4708",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5031",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5056",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5099",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5207"
+      ],
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252869,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Lederstulpen des Aufsehers",
+        "enUS": "Pattern: Warden's Leather Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252869",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252869",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8590",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8712",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7580",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5030",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5058",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5208",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5277"
+      ],
+      "sources": [
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "RAZORLASH",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252871,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Lederstulpen des Heilers",
+        "enUS": "Pattern: Mender's Leather Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252871",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252871",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8593",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7666",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4710",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5060",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5098",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5203",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5309"
+      ],
+      "sources": [
+        {
+          "boss": "RAZORLASH",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "AVATAR_OF_HAKKAR",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "NEKRUM_GUTCHEWER",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252918,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Panzerstulpen des Pirschers",
+        "enUS": "Pattern: Stalker's Mail Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252918",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252918",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8575",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8652",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8689",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7579",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5057",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5118",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5281"
+      ],
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "NOXXION",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252919,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Panzerstulpen des Himmelsrufers",
+        "enUS": "Pattern: Skycaller's Mail Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252919",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252919",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8657",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8692",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7578",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7634",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4714",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5117",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5275"
+      ],
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 252920,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Panzerstulpen des Scharmützlers",
+        "enUS": "Pattern: Skirmisher's Mail Gauntlets"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/252920",
+        "https://nether.wowhead.com/forever/de/tooltip/item/252920",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8636",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8656",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8674",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5008",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5029"
+      ],
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ANTUSUL",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254096,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Vergoldete Handschuhe",
+        "enUS": "Pattern: Gilded Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254096",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254096",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8574",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8592",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4711",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5007",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5202",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5279",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5305"
+      ],
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "RAZORLASH",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254098,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Schäumende Handschuhe",
+        "enUS": "Pattern: Frothing Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254098",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254098",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8635",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8653",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8671",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5006",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5116",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5205",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5308"
+      ],
+      "sources": [
+        {
+          "boss": "CELEBRAS_THE_CURSED",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "THEKA_THE_MARTYR",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254100,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Feurige Handschuhe",
+        "enUS": "Pattern: Fiery Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254100",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254100",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8573",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8591",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8691",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8710",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4709",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5276",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5304"
+      ],
+      "sources": [
+        {
+          "boss": "NOXXION",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "PRINCESS_THERADRAS",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "RAZORLASH",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254102,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Schwarze Handschuhe",
+        "enUS": "Pattern: Black Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254102",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254102",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8690",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7577",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5114",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5278",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5306"
+      ],
+      "sources": [
+        {
+          "boss": "ROTGRIP",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "JAMMALAN_THE_PROPHET",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "RUUZLU",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADOWPRIEST_SEZZZIZ",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "NONE",
+      "id": 254106,
+      "itemLevel": 55,
+      "name": {
+        "deDE": "Muster: Strahlende Handschuhe",
+        "enUS": "Pattern: Radiant Gloves"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/254106",
+        "https://nether.wowhead.com/forever/de/tooltip/item/254106",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8655",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8673",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L7633",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L4712",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5061",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5204",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L5311"
+      ],
+      "sources": [
+        {
+          "boss": "LANDSLIDE",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "TINKERER_GIZLOCK",
+          "instance": "MARAUDON",
+          "type": "drop"
+        },
+        {
+          "boss": "SHADE_OF_ERANIKUS",
+          "instance": "SUNKEN_TEMPLE",
+          "type": "drop"
+        },
+        {
+          "boss": "ARCHAEDAS",
+          "instance": "ULDAMAN",
+          "type": "drop"
+        },
+        {
+          "boss": "CHIEF_UKORZ_SANDSCALP",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "GAHZRILLA",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        },
+        {
+          "boss": "WITCH_DOCTOR_ZUMRAH",
+          "instance": "ZULFARRAK",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    },
+    {
+      "armorType": "NONE",
+      "bind": "BOP",
+      "equipLoc": "INVTYPE_SHIELD",
+      "id": 275864,
+      "itemLevel": 50,
+      "name": {
+        "enUS": "Putridus Wall"
+      },
+      "quality": "RARE",
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/275864",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L2607",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L8607",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/Curated.lua#L444"
+      ],
+      "requiredLevel": 45,
+      "sources": [
+        {
+          "boss": "LORD_VYLETONGUE",
+          "dropChance": 22.1,
+          "instance": "MARAUDON",
+          "type": "drop"
+        }
+      ],
+      "unique": false,
+      "verified": false
+    }
+  ]
+}

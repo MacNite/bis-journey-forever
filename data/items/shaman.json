@@ -5799,7 +5799,11 @@
         "https://www.wowhead.com/forever/item=287034/grove-subjugators-blade",
         "https://www.wowhead.com/forever/de/item=287034/grove-subjugators-blade",
         "https://nether.wowhead.com/forever/de/tooltip/item/287034",
-        "https://foreverdb.net/item/287034-grove-subjugators-blade"
+        "https://foreverdb.net/item/287034-grove-subjugators-blade",
+        "https://nether.wowhead.com/forever/tooltip/item/287034",
+        "file:docs/source/AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua#L8392",
+        "file:docs/source/DungeonJournal3.0.5/ForeverDungeonJournal/Data/Dungeons.lua#L6528",
+        "file:docs/source/DungeonMaster-2.1.1/DungeonMaster/TrashData.lua#L22"
       ],
       "quality": "RARE",
       "itemLevel": 60,
@@ -5813,6 +5817,11 @@
         {
           "type": "world",
           "auctionHouse": true
+        },
+        {
+          "boss": null,
+          "instance": "BLACKMAW_HOLD",
+          "type": "drop"
         }
       ]
     }
