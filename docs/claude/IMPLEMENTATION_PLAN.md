@@ -235,8 +235,9 @@ Regression specs in `tests/spec/route_explain_spec.lua` and `tests/spec/ui_spec.
 - [x] Route checklist tooltip: why the step matters (`Routes:Explain`), quest facts, where the quest starts.
 - [x] Map pin for route quests / instances with coordinates ("Map" button, right-click, controller X);
       coordinates without `uiMapId` are placed by zone name (`Compat.FindMapIdByName`).
+- [x] Research prompt D + `tools/quest_research_targets.py` (targets: every quest the builds use, in batches).
 - [ ] *Data:* quest givers / coordinates / quest IDs for the route quests (Dalaran access, Onyxia attunement,
-      T0.5 chain) and dungeon entrances – research, not code; the tooltip says what is still missing.
+      T0.5 chain) and dungeon entrances – run Prompt D and import; the tooltip says what is still missing.
 - [ ] *In game:* icon renders, zone-name lookup, map pin + super-track arrow (checklist §5 of the client notes).
 
 ---

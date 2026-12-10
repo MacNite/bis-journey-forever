@@ -138,6 +138,10 @@ anywhere exist; reagents exist in the catalog; route include cycles.
 3. Commit the JSON **and** the regenerated `BisJourney/Data/Generated/` files together.
 4. In game: `/bis version` shows the data hash; Settings → Data lists invalid item IDs found by the client.
 
+`python tools/quest_research_targets.py --out docs/research/quest_targets.md` lists every quest the builds
+use (route steps, quest rewards on the lists) with what is still missing about where it starts – the input
+for research Prompt D in `docs/research/CHATGPT_RESEARCH_PROMPTS.md`.
+
 `python tools/verify_wowhead.py report` compares the item catalog with Wowhead Forever tooltips (name,
 German name, quality, item level, slot, bind, required level, "Dropped by", recipes) and `apply` writes
 corrections and `verified` flags; `world` does the same for boss/NPC/quest IDs. The rules it applies are

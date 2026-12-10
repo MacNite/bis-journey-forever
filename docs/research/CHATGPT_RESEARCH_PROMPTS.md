@@ -11,10 +11,12 @@ These prompts produce **research bundles**: JSON files in exactly the format BiS
 3. Run **Prompt A (BiS lists)** once per class: replace `{{CLASS}}` and `{{BUILDS}}` (table below). If the answer
    gets cut off, reply `continue with the next part` – the prompt tells ChatGPT to split into valid parts.
 4. Optional: run **Prompt C (verification)** on each bundle in a fresh chat.
-5. Save each JSON answer as `data/inbox/<class>.json` (this folder is git-ignored), then import:
+5. To fill in **where the build quests start** (quest giver, coordinates, quest IDs, chains) run
+   **Prompt D** once per batch of `docs/research/quest_targets.md` (details at Prompt D).
+6. Save each JSON answer as `data/inbox/<class>.json` (this folder is git-ignored), then import:
    `python tools/import_bundle.py data/inbox/<class>.json` (built in milestone M1), or ask Claude Code:
    *"Import data/inbox/shaman.json, show me the report, regenerate the Lua and commit."*
-6. Read the generated report (`data/inbox/<class>.report.md`): unresolved items and conflicts need a human decision.
+7. Read the generated report (`data/inbox/<class>.report.md`): unresolved items and conflicts need a human decision.
 
 | `{{CLASS}}` | `{{BUILDS}}` (keys – keep exactly) |
 |---|---|
@@ -266,6 +268,112 @@ BUNDLE:
 
 ---
 
+## Prompt D – Quest givers: where the build quests start
+
+Fills the gaps the Journey route tooltip and the "Map" pin need: quest ID, real names, the quest giver (or
+what else starts the quest), the giver's coordinates and the quest chain. The targets are every quest the
+builds use – route steps and quests that reward items on any build list.
+
+1. Regenerate the target list (it repeats `data/` and changes with every import):
+   `python tools/quest_research_targets.py --out docs/research/quest_targets.md`
+   (`--all` also lists quests without gaps, `--batch N` changes the batch size; default 12).
+2. In a **new chat per batch** (web browsing / deep research on), paste the prompt below, replace
+   `{{QUESTS}}` with one batch and `{{NPC_KEYS}}` with the NPC key list from the same file. Batch 1 holds
+   the route quests (Tier 0.5, Onyxia attunement, Dalaran) – their per-class / per-faction variants make
+   the answer long, so expect several parts (reply `continue with the next part`).
+3. Save the answer as `data/inbox/quests-<batch>.json`, then
+   `python tools/import_bundle.py data/inbox/quests-<batch>.json --dry-run` and read the report.
+   Placeholder names such as "Dalaran access questline (name TODO)" show up as conflicts; once the
+   report looks right, import with `--prefer-bundle` so the researched values replace them.
+4. Regenerate `quest_targets.md` and commit data + generated Lua + targets together.
+
+````text
+You are a meticulous World of Warcraft researcher. Find out WHERE AND HOW each quest below starts, for the
+game mode **World of Warcraft: Forever** (Blizzard, live since November 2026, interface 1.60.1 – not
+Classic Era, not Season of Discovery, not retail). Only use information explicitly about WoW Forever.
+The answer feeds an addon that shows players why a quest matters and puts a map pin on its start.
+
+SOURCES (read live, cite, note the access date):
+  https://www.wowhead.com/forever/quest=<id> and /forever/de/quest=<id>   (quest: ID, names, start, chain)
+  https://www.wowhead.com/forever/npc=<id>  and /forever/de/npc=<id>     (NPC: ID, names, map + coordinates)
+  https://www.wowhead.com/forever/item=<id>                              (item page tab "Reward from" finds
+                                                                           a quest whose ID is unknown)
+  https://foreverdb.net/de/                                               (cross-check only)
+
+QUESTS TO RESEARCH (key – names | what the data already has | why the builds need it | missing fields):
+{{QUESTS}}
+
+EXISTING NPC KEYS (reuse them; fill their null IDs and missing locations instead of creating duplicates):
+{{NPC_KEYS}}
+
+TASK – for every quest above:
+  1. Find the quest on Wowhead Forever: by its questId if given, otherwise by name or via the "Reward from"
+     tab of one of the listed reward items. Fill "questId", "name" (enUS + deDE exactly as Wowhead shows them;
+     replace placeholder names that contain "TODO", "verify" or "prüfen"), "zone" (zone of the quest start),
+     "level", "minLevel", "groupSize" (1 solo, 5 group/elite/dungeon, 10/20/40 raid), "side"
+     (ALLIANCE / HORDE / BOTH), "repeatable", "weekly" where they apply.
+  2. How it starts:
+     - Started by an NPC → "giver": the NPC key. Add/complete the NPC record: "npcId", "name" (enUS + deDE),
+       "kind": "QUEST_GIVER", "side", and "location": {"uiMapId": null, "x": <0-1>, "y": <0-1>,
+       "zone": {"enUS": ..., "deDE": ...}}. Coordinates: Wowhead shows 0–100, divide by 100 (43.2 → 0.432).
+       "zone" MUST be the name of the map the coordinates belong to, exactly as the game names it
+       (a capital city is its own map, e.g. "Orgrimmar", "Ironforge"; a giver inside a dungeon uses the
+       dungeon's map name and gets "note": "inside <dungeon>"). Leave "uiMapId" null unless Wowhead states
+       the uiMapID explicitly. Several spawn points → the one Wowhead marks for the quest start; list the
+       others in the NPC "note".
+     - Started by an item (looted or found) or a game object → "giver" stays absent; put the start into the
+       quest "note" ({"enUS": "Starts from the item <name> (item <id>), dropped by <NPC> in <zone>.", "deDE": ...})
+       and add an "unresolved" entry (kind QUEST, reason "starts from item/object").
+  3. Chains: if the quest is not the first quest of its chain, the player has to start at the first one.
+     Add a record for EVERY earlier quest of the chain (new keys, same fields incl. giver and NPC location)
+     and link them with "prereqs" (each quest lists the key(s) of the quest(s) directly before it).
+  4. Variants: some quests exist as several quests – one per faction and/or one per class (e.g. the Tier 0.5
+     quests, the Onyxia attunement). Then:
+     - keep the EXISTING key as the shared record: "questId" only if every variant has the same ID (else
+       null), "side": "BOTH", no "giver" when the variants start at different NPCs, and a "note" that names
+       each variant's start ({"enUS": "Alliance: <NPC>, <zone> <x>, <y>; Horde: <NPC>, <zone> <x>, <y>", "deDE": ...});
+     - add one record per variant with the key "<EXISTING_KEY>_A" / "<EXISTING_KEY>_H" (per class:
+       "<EXISTING_KEY>_<CLASS>_A" / "_H", CLASS = WARRIOR, PALADIN, HUNTER, ROGUE, PRIEST, SHAMAN, MAGE,
+       WARLOCK, DRUID), each with its own "questId", "giver", "side" and the variant's names;
+     - add the variants' NPCs with locations as usual, and list the variant keys in "conflicts"
+       (context = the existing key) so the maintainer can link them to the right builds.
+  5. "verified": true only for records whose Wowhead Forever page you opened and whose ID, names and start
+     you confirmed. "refs": the URLs you used.
+
+KEYS – never rename an existing key (fix "name" instead). New keys: UPPER_SNAKE_CASE of the English name
+("Anthion Harmon" → "ANTHION_HARMON"). Every "giver" must be a key from EXISTING NPC KEYS or an NPC record
+in your answer; every "prereqs" entry must be a quest key from the list above or a quest record in your
+answer.
+
+FORMAT – output exactly ONE JSON object (no comments, no trailing commas) inside a single ```json block:
+{
+  "bundleVersion": 1,
+  "scope": {"kind": "WORLD"},
+  "generatedAt": "<YYYY-MM-DD>",
+  "generator": "<model name>",
+  "quests": [ {"key": "...", "questId": <id or null>, "name": {"enUS": "...", "deDE": "..."},
+               "zone": {"enUS": "...", "deDE": "..."}, "giver": "<NPC_KEY>", "minLevel": 58, "level": 60,
+               "groupSize": 1, "side": "BOTH", "prereqs": ["<QUEST_KEY>"], "note": {"enUS": "...", "deDE": "..."},
+               "verified": true, "refs": ["..."]} ],
+  "npcs":   [ {"key": "...", "npcId": <id or null>, "name": {"enUS": "...", "deDE": "..."}, "kind": "QUEST_GIVER",
+               "location": {"uiMapId": null, "x": <0-1>, "y": <0-1>, "zone": {"enUS": "...", "deDE": "..."}},
+               "side": "BOTH", "note": {"enUS": "..."}, "verified": true, "refs": ["..."]} ],
+  "unresolved": [ {"kind": "QUEST|NPC|OTHER", "name": {"enUS": "..."}, "context": "<QUEST_KEY>",
+                   "reason": "...", "candidateUrls": ["..."]} ],
+  "conflicts": [ {"context": "<QUEST_KEY>", "options": ["..."], "chosen": "...", "reason": "..."} ],
+  "sourceNotes": [ {"name": "...", "url": "...", "accessed": "<YYYY-MM-DD>", "note": "..."} ]
+}
+Only the fields listed here – no "items", "builds" or "instances". Omit a field you could not confirm
+(or set an ID to null); never guess IDs, names or coordinates – use "unresolved" instead.
+If the answer would be too long, split it into parts "PART 1/n", "PART 2/n", … – each a complete, valid
+JSON object of this format.
+
+After the JSON block, add a plain-text table: quest key | starts at (NPC / item / object) | zone x, y |
+chain start (first quest key) | confidence (high / medium / low) – and list the quests you could not find.
+````
+
+---
+
 ## Tips
 
 * ChatGPT answers are often long: ask for **one build per part** for big classes (Druid).
@@ -274,3 +382,6 @@ BUNDLE:
 * Wowhead Forever item URLs look like `https://www.wowhead.com/forever/de/item=252561/lebendige-krone`.
 * After importing, `/bis` → Settings → Data in game lists **invalid item IDs** the client does not know –
   feed those back into Prompt C.
+* Prompt D results: hover the quest in Journey → Route in game; the tooltip shows the giver and
+  coordinates, and the row's "Map" button places the pin – a pin in the wrong place means the coordinates
+  belong to another map than the record's `location.zone`.

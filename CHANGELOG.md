@@ -5,6 +5,8 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
+## [0.4.0] – 2026-12-10
+
 ### Added
 
 - Journey route checklist: every row has a tooltip (mouse-over or controller focus) that explains why the
@@ -18,6 +20,11 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 - Coordinates without a map ID in the data are placed on the zone the client names
   (`Compat.FindMapIdByName`), so the waypoint button also appears for quest givers like Thrall or
   Warlord Goretooth (item detail of the Horde Onyxia-chain rewards).
+- Research prompt D (`docs/research/CHATGPT_RESEARCH_PROMPTS.md`): ChatGPT finds where every quest the
+  builds use starts – quest ID, names, quest giver and coordinates, chains, per-class / per-faction
+  variants – and answers with an importable WORLD bundle. `tools/quest_research_targets.py` lists those
+  quests with what the data already has and what is missing, in batches
+  (`docs/research/quest_targets.md`: 74 quests used, 72 with gaps).
 
 ### Changed
 
@@ -27,7 +34,10 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 ### Known gaps
 
 - The quests of the shipped Resto Shaman route have no quest-giver coordinates yet (most have no giver or
-  quest ID at all), so their tooltips say so and no "Map" button appears until the data is researched.
+  quest ID at all), so their tooltips say so and no "Map" button appears until the data is researched
+  (Prompt D).
+
+## [0.3.0] – 2026-12-10
 
 ### Fixed
 
