@@ -81,3 +81,33 @@ def test_journal_container_with_trash_flag_keeps_its_named_loot():
     assert chest["kind"] == "CHEST"
     assert chest["items"][0]["id"] == 900003
     assert not entry["trash"]
+
+
+def test_compare_prefers_the_majority_over_the_source_ranking():
+    issues = []
+    outvoted = [("master", "Fixture Lord"), ("journal", "Fixture Overlord"), ("atlas", "Fixture Overlord")]
+    assert extract.compare(issues, "X/Y", "boss name", None, outvoted) == "Fixture Overlord"
+    # Two rows from one addon do not outvote two other addons.
+    split = [("master", "Fixture A"), ("master", "Fixture B"), ("journal", "Fixture B"), ("atlas", "Fixture A")]
+    assert extract.compare(issues, "X/Y", "boss name", None, split) == "Fixture A"
+    # A tie keeps the ranking order, and an existing value always wins.
+    assert extract.compare(issues, "X/Y", "kind", None, [("master", "EVENT"), ("journal", "RARE")]) == "EVENT"
+    assert extract.compare(issues, "X/Y", "kind", "BOSS", outvoted) == "BOSS"
+
+
+def test_merger_takes_a_german_name_only_from_the_selected_label():
+    def row(boss):
+        return {"name": {"enUS": "Fixture Dungeon"}, "instanceId": 900001, "raid": False, "trash": [],
+                "bosses": [boss], "refs": ["fixture:1"]}
+
+    sources = {
+        "journal": row(extract.boss_entry("Fixture Trio", {"@": "fixture:2"}, [], npc=[900005])),
+        "master": row(extract.boss_entry("Fixture Trio", {"@": "fixture:3"}, [], npc=[900005])),
+        "atlas": row(extract.boss_entry("Fixture Member", {"@": "fixture:4"}, [], npc=[900005],
+                                        de="Fixture Mitglied")),
+    }
+    result = extract.merge_extraction(
+        {name: {"instances": [sources[name]], "skipped": []} for name in extract.SOURCE_ORDER}, [], [],
+    )
+    boss, = result["instances"]["FIXTURE_DUNGEON"]["instance"]["bosses"]
+    assert boss["name"] == {"enUS": "Fixture Trio"}

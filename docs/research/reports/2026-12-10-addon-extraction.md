@@ -656,3 +656,19 @@ busted tests/spec
 The generated data check, Python suite, Lua lint, Lua 5.1 smoke test and busted suite all passed. The baseline audit compared every previously verified item, preserved stable instance and boss keys and confirmed that the BiS phase and build files are unchanged.
 
 A fresh extraction and merge of all 31 bundles against the completed catalog yielded zero changes. Stratholme's Blacksmithing Plans table spans Living and Undead routes, so its shared record has no single wing assignment.
+
+## Follow-up corrections · 2026-12-10
+
+- Boss names chosen by source rank against a two-addon majority were corrected: `KROLDOK_STRONGHOLD/HANDLER_ASHKA`
+  → War Handler Ashka, `KROLDOK_STRONGHOLD/OVERSEER_MUGG` → Overlord Mugg (both match the German names and
+  Wowhead's creature names), `SHAPERS_TERRACE/RAVASAUR_HUNTERS` → Izha'Rel and Tor'Rel. Keys are unchanged.
+- German names that translated a different source label were removed: `SUNKEN_TEMPLE/ATALAI_DEFENDERS`
+  ("Balkon Minibosse") and `ULDAMAN/THE_LOST_DWARVES` ("Baelog").
+- Unsourced skeleton values that two addons contradict were replaced: Zul'Farrak minLevel 44, Sunken Temple 50,
+  Dire Maul 54, `BLACKROCK_DEPTHS/PYROMANCER_LOREGRAIN` kind RARE (optional). Maraudon keeps 45–57, which cites
+  the Wowhead Forever overview and foreverdb.
+- Maraudon joined the PRERAID phase.
+- `tools/extract_addon_data.py` now selects new field values by addon majority (rank breaks ties) and takes a
+  German name only from a source whose English name was selected, so a re-run does not reintroduce these.
+- In-game confirmation of dungeon instance, floor and encounter IDs: `docs/research/in-game-id-checklist.md`.
+  Raid bosses stay open.

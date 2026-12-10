@@ -1,12 +1,12 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/meta/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: e1d837d7a19f
+-- Data version: 48dae7f75a48
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
 
-D.version = "e1d837d7a19f"
+D.version = "48dae7f75a48"
 D.Classes = {
   DRUID = {
     armor = "LEATHER",
@@ -80,7 +80,7 @@ D.Phases = {
       deDE = "Dungeons, Quests, Handwerk, Ruf und Händlergegenstände vor dem Raiden.",
       enUS = "Dungeons, quests, crafting, reputation and vendor items available before raiding.",
     },
-    instances = { "BLACKROCK_DEPTHS", "STRATHOLME", "SCHOLOMANCE", "DIRE_MAUL", "BLACKROCK_SPIRE", "SUNKEN_TEMPLE", "ZULFARRAK", "ALCAZ_PRISON", "KROLDOK_STRONGHOLD", "BLACKMAW_HOLD", "SHAPERS_TERRACE" },
+    instances = { "BLACKROCK_DEPTHS", "STRATHOLME", "SCHOLOMANCE", "DIRE_MAUL", "BLACKROCK_SPIRE", "SUNKEN_TEMPLE", "ZULFARRAK", "MARAUDON", "ALCAZ_PRISON", "KROLDOK_STRONGHOLD", "BLACKMAW_HOLD", "SHAPERS_TERRACE" },
     key = "PRERAID",
     name = { deDE = "Pre-Raid (Stufe 60)", enUS = "Pre-Raid (Level 60)" },
     order = 10,

@@ -704,10 +704,24 @@ def combine_order(order, ranking):
     return result
 
 
+def consensus(choices):
+    """Value claimed by the most addons; a tie keeps the source ranking (first claimant wins).
+
+    An addon that lists several values for one field counts once per value, not once per row.
+    """
+    support = {}
+    for position, (source, value) in enumerate(choices):
+        token = json.dumps(value, sort_keys=True)
+        entry = support.setdefault(token, {"value": value, "sources": set(), "first": position})
+        entry["sources"].add(source)
+    best = max(support.values(), key=lambda e: (len(e["sources"]), -e["first"]))
+    return best["value"]
+
+
 def compare(issues, local, field, old, proposals):
     choices = [(source, value) for source, value in proposals if value not in (None, [], {})]
     distinct = {json.dumps(value, sort_keys=True) for _, value in choices}
-    selected = old if old not in (None, [], {}) else (choices[0][1] if choices else None)
+    selected = old if old not in (None, [], {}) else (consensus(choices) if choices else None)
     if field == "wing" and old is None and len(distinct) > 1:
         # A combined encounter table can span wings, but the schema allows one.
         selected = None
@@ -798,8 +812,11 @@ def merge_extraction(extracted, catalog, items):
             local = f"{key}/{bkey}"
             name = compare(issues, local, "boss name", previous.get("name", {}).get("enUS"),
                            [(addon, row["name"]["enUS"]) for addon, row in candidates])
+            # A German name only counts when it belongs to the selected English name; an addon
+            # that labels the encounter differently translates its own label, not ours.
             de = previous.get("name", {}).get("deDE") or next(
-                (r["name"]["deDE"] for _, r in candidates if r["name"].get("deDE")), None)
+                (r["name"]["deDE"] for _, r in candidates
+                 if r["name"].get("deDE") and r["name"]["enUS"] == name), None)
             public = previous.get("key") or unique_key(key_for_name(name), used_boss_keys)
             public_keys[bkey] = public
             used_boss_keys.add(public)
