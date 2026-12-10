@@ -3,7 +3,7 @@
 - [x] Phase 0 · Inventory and availability
 - [x] Phase 1 · Extractor and synthetic tests
 - [x] Phase 2 · Baseline gap and source agreement
-- [ ] Phase 3 · Forever item metadata
+- [x] Phase 3 · Forever item metadata
 - [ ] Phase 4 · WORLD bundles and import
 - [ ] Phase 5 · Wowhead verification
 - [ ] Phase 6 · Generated size and refs
@@ -36,6 +36,7 @@ Baseline generated Items.lua is 940,979 bytes.
 ## Extraction
 
 `tools/extract_addon_data.py` runs the TOC-loaded AtlasLoot data prefix, the Journal's data files and selected table declarations, and DungeonMaster's static databases in a Lua 5.1 stub environment. The extraction records Lua table locations before evaluation and writes the three normalized datasets and their merge to `data/inbox/extracted/`. AtlasLoot `InstanceID` values are joined against the runtime-map tables. Journal display IDs, Atlas area IDs and outdoor entrance map IDs stay outside the production instance-floor fields.
+
 ## Baseline gap and source agreement
 
 Compared against 15 instances, 851 catalog items and 714 verified items.
@@ -215,3 +216,20 @@ Existing populated fields win. For new fields, source agreement breaks ties. A r
 - TheTempleofAhnQiraj — Legacy raid or world table. `AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua:6998`
 - WorldBosses — Legacy raid or world table. `AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua:5539`
 - Zul'Gurub — Legacy raid or world table. `AtlasLoot-Classic-Forever-1.6.5-101226-16001/AtlasLootClassic_DungeonsAndRaids/data.lua:6132`
+
+## Resume the extraction
+
+From the repository root with Lua 5.1, Python and the repository's existing test tools available:
+
+```bash
+python tools/extract_addon_data.py
+python tools/report_addon_gaps.py
+python tools/prepare_addon_items.py --fetch --cache .wowhead-cache --delay 0.3
+python tools/make_addon_bundles.py --cache .wowhead-cache --fetch-world-evidence --delay 0.3
+```
+
+The gap tool writes `gap.md`, `gap-details.json` and `drop-conflicts.json` to `data/inbox/extracted/`. The bundle tool writes WORLD bundles and stores the pre-import catalog snapshot, selected item IDs and decisions alongside those files. Refresh the bundles before importing an updated addon snapshot.
+
+## Item metadata checkpoint
+
+Fetched both Forever tooltip locales for 1,819 incoming IDs through the existing verifier cache with a 0.3-second delay. Classified 1,705 candidates in scope, including 1,302 equipment pieces, 263 recipes, 131 quest items and 9 tokens. Set or quest classification can also use an explicit AtlasLoot token or quest objective annotation. Six candidates had no usable tooltip and remain unresolved. The remaining 108 candidates fall outside the requested item scope. German names come from the Forever tooltip when available, and printed class restrictions come from the enUS tooltip.

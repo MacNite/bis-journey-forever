@@ -190,3 +190,12 @@ def test_named_npc_in_drop_note_or_other_text_is_confirmed():
     assert vw.assess_item(rec, NAGLERING, {"name": "Naglering"}, {}, BOSSES)["status"] == "CONFIRMED"
     rec = naglering_record(sources=[{"type": "other", "text": {"enUS": "Unconfirmed."}}])
     assert vw.assess_item(rec, NAGLERING, {"name": "Naglering"}, {}, BOSSES)["status"] == "FIELDS_ONLY"
+
+
+def test_bag_and_ammunition_tooltips_have_inventory_types():
+    bag = {"name": "Fixture Bag", "quality": 2, "tooltip": "<br />10 Slot Bag<!--rf-->"}
+    quiver = {**bag, "tooltip": "<br />16 Slot Ammo Pouch<!--rf-->"}
+    ammo = {**bag, "tooltip": '<table width="100%"><tr><td>Ammo</td><th><!--scstart6:2-->'}
+    assert vw.parse_item_tooltip(bag)["equipLoc"] == "INVTYPE_BAG"
+    assert vw.parse_item_tooltip(quiver)["equipLoc"] == "INVTYPE_QUIVER"
+    assert vw.parse_item_tooltip(ammo)["equipLoc"] == "INVTYPE_AMMO"

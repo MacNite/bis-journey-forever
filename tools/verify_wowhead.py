@@ -52,7 +52,8 @@ SLOT = {
     "One-Hand": "INVTYPE_WEAPON", "Two-Hand": "INVTYPE_2HWEAPON",
     "Main Hand": "INVTYPE_WEAPONMAINHAND", "Off Hand": "INVTYPE_WEAPONOFFHAND",
     "Held In Off-hand": "INVTYPE_HOLDABLE", "Thrown": "INVTYPE_THROWN", "Relic": "INVTYPE_RELIC",
-    "Ranged": "INVTYPE_RANGEDRIGHT",
+    "Ranged": "INVTYPE_RANGEDRIGHT", "Ammo": "INVTYPE_AMMO",
+    "Shirt": "INVTYPE_BODY", "Tabard": "INVTYPE_TABARD",
 }
 # Equivalent inventory types a tooltip cannot tell apart.
 SAME_SLOT = {"INVTYPE_ROBE": "INVTYPE_CHEST"}
@@ -126,8 +127,13 @@ def parse_item_tooltip(payload: dict[str, Any]) -> dict[str, Any]:
         out["slotText"] = slot
         if cls_i == 4 and sub_i in ARMOR:
             out["armorType"] = ARMOR[sub_i]
-    m = re.search(r"Classes: (.*?)</div>", head)
-    out["classes"] = ([c.upper() for c in re.findall(r"/class=\d+/([a-z-]+)", m.group(1))]
+    if not out["equipLoc"]:
+        bag = re.search(r"<br\s*/?>\d+ Slot ([^<]+)", head)
+        if bag:
+            out["slotText"] = bag[1]
+            out["equipLoc"] = "INVTYPE_QUIVER" if bag[1] in {"Quiver", "Ammo Pouch"} else "INVTYPE_BAG"
+    m = re.search(r"Classes: (.*?)</div>", head, flags=re.S)
+    out["classes"] = ([c.replace("-", "").upper() for c in re.findall(r"/class=\d+/([a-z-]+)", m.group(1))]
                       if m else None)
     m = re.search(r'whtt-droppedby">[^:<]*: ([^<]+)</div>', tip)
     out["droppedBy"] = html.unescape(m.group(1)).strip() if m else None

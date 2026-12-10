@@ -45,7 +45,7 @@ def constructor(source, index):
 def select_table(source, declaration, keep_prefix=False):
     match = next(
         (token for token in tokens(source)
-         if token[0] == "{" and source[:token.start()].splitlines()[-1].strip() == declaration),
+         if token[0] == "{" and source[source.rfind("\n", 0, token.start()) + 1:token.start()].strip() == declaration),
         None,
     )
     if match is None:
@@ -96,14 +96,21 @@ local function dump(t)
     end
     return "{" .. table.concat(fields, ",") .. "}"
 end
-local locale = {}
+local locale, localeRefs = {}, {}
+local localeWriter = setmetatable({}, {
+    __index = locale,
+    __newindex = function(_, key, value)
+        locale[key] = value
+        localeRefs[key] = path .. ":" .. debug.getinfo(2, "l").currentline
+    end,
+})
 local labels = setmetatable({}, {__index = function(_, k) return k end})
 local atlasData = {}
 for _, name in ipairs({"AddDifficulty", "AddContentType", "AddItemTableType", "AddExtraItemTableType"}) do
     atlasData[name] = function(_, key) return key end
 end
 local atlas = {
-    Locales = labels, GetLocales = function() return locale end,
+    Locales = labels, GetLocales = function() return localeWriter end,
     CLASSIC_VERSION_NUM = 1, BC_VERSION_NUM = 2, WRATH_VERSION_NUM = 3,
     ItemDB = {Add = function() return atlasData end},
     ReturnForGameVersion = function(first) return first end,
@@ -123,7 +130,7 @@ local env = {
     FACTION_ALLIANCE = "Alliance", FACTION_HORDE = "Horde",
     ATLASLOOT_IT_AMOUNT1 = "amount",
     ATLASLOOT_IT_ALLIANCE = "alliance", ATLASLOOT_IT_HORDE = "horde",
-    AtlasLoot = atlas, ForeverDungeonJournal_NS = ns, L = labels,
+    AtlasLoot = atlas, ForeverDungeonJournal_NS = ns, L = labels, ICONS = labels,
 }
 env._G = env
 env.getfenv = function() return env end
@@ -136,6 +143,7 @@ for i = 1, #arg, 3 do
 end
 result.atlas = atlasData
 result.atlasGerman = locale
+result.atlasGermanRefs = localeRefs
 result.namespace = ns
 io.write(dump(result))
 '''
@@ -155,7 +163,7 @@ def evaluate(base, parts):
             source = original.read_text(encoding="utf-8-sig")
             chunk = tmp / f"part{index}.lua"
             chunk.write_text(instrument(transform(source)), encoding="utf-8")
-            args.extend((str(original.relative_to(base.parent.parent)), str(chunk), output))
+            args.extend((str(original.resolve().relative_to(base.parent.parent.resolve())), str(chunk), output))
         run = subprocess.run(args, capture_output=True, text=True, timeout=60, check=False)
         if run.returncode:
             raise RuntimeError(run.stderr.strip())
@@ -191,12 +199,24 @@ def extract_raw(source):
     journal = addon("DungeonJournal", "ForeverDungeonJournal")
     master = addon("DungeonMaster", "DungeonMaster")
 
-    return {
-        "atlas": evaluate(atlas, [
+    atlas_rows = evaluate(atlas, [
             ("data.lua", atlas_data, "-"),
             ("droprate.lua", identity, "-"),
             ("Locales/constants.de.lua", identity, "-"),
-        ]),
+            ("../AtlasLootClassic/Data/Token.lua", capture("TOKEN_DATA.CLASSIC ="), "tokenData"),
+        ])
+    # The Forever raid table explicitly annotates token rows with a trailing
+    # "(token)" comment. Candidate IDs still come from evaluated Lua tables.
+    raw_path = atlas / "data.lua"
+    source_text = raw_path.read_text(encoding="utf-8-sig")
+    source_path = raw_path.relative_to(source)
+    atlas_rows["tokenRefs"] = [
+        f"{source_path}:{source_text.count(chr(10), 0, token.start()) + 1}"
+        for token in TOKEN.finditer(source_text)
+        if token[0].startswith("--") and token[0].rstrip().endswith("(token)")
+    ]
+    return {
+        "atlas": atlas_rows,
         "journal": evaluate(journal, [
             ("Data/Dungeons.lua", identity, "-"),
             ("Data/SharedLoot.lua", lambda s: select_table(s, "local SHARED =", keep_prefix=True), "shared"),
@@ -205,6 +225,7 @@ def extract_raw(source):
             ("Core/Journal.lua", capture("FDJ.DUNGEON_MAPS ="), "floors"),
             ("Core/Journal.lua", capture("FDJ.INSTANCE_ID_TO_DUNGEON ="), "maps"),
             ("Localization/Content_deDE.lua", identity, "-"),
+            ("Localization/Content_NewDungeons.lua", capture("DATA.deDE ="), "deExtra"),
         ]),
         "master": evaluate(master, [
             ("Data.lua", identity, "-"),
@@ -239,23 +260,24 @@ INSTANCE_NAMES = {
 BOSS_ALIASES = {
     "alcazprison": {"katerinacleaner": "katerinathecleaner"},
     "drownedcity": {"deathlessguardians": "deathlessmarrow"},
+    "cityofdalaran": {"manaelemental": "arcanicenigma"},
     "ruinsoflordaeron": {"butcher": "baron"},
     "hallofthanes": {"infurnus": "magmatus"},
     "kroldokstronghold": {"warhandlerashka": "handlerashka", "overlordmugg": "overseermugg"},
     "shapersterrace": {"ravasaurhunters": "izharelandtorrel", "torrelandizharel": "izharelandtorrel"},
-    "sunkentemple": {"balconyminibosses": "altalaidefenders", "altarbosses": "altalaidefenders",
-                     "atalaidefenders": "altalaidefenders"},
+    "sunkentemple": {"balconyminibosses": "atalaidefenders", "altarbosses": "atalaidefenders",
+                     "atalaidefenders": "atalaidefenders"},
     "stratholme": {"jarienandsothos": "sothosandjarien", "sothosandjariensheirlooms": "sothosandjarien"},
     "scholomance": {"kirtonos": "kirtonostheherald"},
 }
 LAUNCH_RAIDS = {"Barrow Deeps", "Hyjal Summit", "Onyxia's Lair"}
 EVENTS = {
     "Blackrock Depths": {"Ring of Law", "Guzzler", "The Vault", "The Seven"},
-    "Sunken Temple": {"Altar Bosses", "Balcony Minibosses", "Atal'ai Defenders"},
+    "Sunken Temple": {"Altar Bosses", "Balcony Minibosses", "Atal'ai Defenders", "Atal'alarion"},
     "Hyjal Summit": {"Time-Lost Battalion", "Council of Thorns"},
-    "Barrow Deeps": {"Ravus and Darlissa", "Well of Sorrow"},
+    "Zul'Farrak": {"Sergeant Bly"},
 }
-ATLAS_SECTIONS = {"Trash", "Trash Mobs", "Plans", "Books"}
+ATLAS_SECTIONS = {"Trash", "Trash Mobs", "Books"}
 ATLAS_OTHER = {"Keys", "Atiesh", "Shen'dralar Provisioner"}
 ATLAS_CHESTS = {"Conspicuous Urn", "Shadowforge Cache", "Defias Gunpowder",
                 "Darkstone Tablet", "Tablet of Will", "Jordan's Smithing Hammer", "The Book of Ur"}
@@ -325,6 +347,7 @@ def normalize_atlas(raw, maps):
     instances = []
     rates = raw["atlas"].get("rates", {})
     german = raw["atlasGerman"]
+    token_refs = set(raw["tokenRefs"])
     for token, row in fields(raw["atlas"]):
         if not isinstance(row, dict) or "items" not in row:
             continue
@@ -337,6 +360,7 @@ def normalize_atlas(raw, maps):
         entry = {
             "name": localized(base), "wing": wing, "instanceId": row.get("InstanceID"),
             "raid": category == "Forever Raids", "bosses": [], "trash": [],
+            "levelRange": serial(row.get("LevelRange", {})),
             "refs": [reference(row)], "areaId": row.get("MapID"),
         }
         for encounter in serial(row["items"]):
@@ -346,6 +370,10 @@ def normalize_atlas(raw, maps):
                 skipped.append({"label": f"{name}/{title}", "ref": reference(encounter),
                                 "reason": "Quest reward, vendor, key index or Classic event table"})
                 continue
+            if str(encounter.get("AtlasMapFile", "")).endswith("Ent"):
+                skipped.append({"label": f"{name}/{title}", "ref": reference(encounter),
+                                "reason": "Entrance-area encounter outside the instance"})
+                continue
             title = title.removesuffix(" - Tier 0.5 Sets")
             npcs = npc_ids(encounter.get("npcID"))
             items = []
@@ -354,19 +382,29 @@ def normalize_atlas(raw, maps):
                 for loot in serial(encounter.get(difficulty, {})):
                     iid = loot.get("2")
                     if type(iid) is int and iid > 0:
-                        items.append(item_edge(iid, loot, dropChance=drops.get(str(iid)),
-                                               chanceRef=reference(drops)))
+                        token = raw["tokenData"].get(str(iid), {})
+                        token = token if isinstance(token, dict) else {}
+                        marker = token.get("type")
+                        items.append(item_edge(
+                            iid, loot, dropChance=drops.get(str(iid)), chanceRef=reference(drops),
+                            token=reference(loot) in token_refs or marker in (6, 8),
+                            quest=marker == 4, scopeRef=reference(token) if marker in (4, 6, 8) else None,
+                        ))
             if title in ATLAS_SECTIONS:
                 entry["trash"].extend(items)
                 continue
             special = encounter.get("specialType")
-            kind = {"rare": "RARE", "quest": "QUEST"}.get(special)
+            kind = "RARE" if special == "rare" else None
+            if special == "quest" and base == "Maraudon":
+                kind = "QUEST"
             if title in EVENTS.get(base, ()):
                 kind = "EVENT"
-            if encounter.get("ObjectID") or "chest" in title.casefold() or "strongbox" in title.casefold() or title in ATLAS_CHESTS:
+            container = "chest" in title.casefold() or "strongbox" in title.casefold()
+            if title == "Plans" or (encounter.get("ObjectID") and not npcs) or container or title in ATLAS_CHESTS:
                 kind = "CHEST"
             entry["bosses"].append(boss_entry(title, encounter, items, wing=wing, npc=npcs,
-                                              kind=kind, de=german.get(title)))
+                                              kind=kind, de=german.get(title),
+                                              refs=[raw["atlasGermanRefs"].get(title)]))
         instances.append(entry)
     return {"instances": instances, "skipped": skipped}
 
@@ -390,7 +428,7 @@ def normalize_journal(raw):
     for name in serial(ns["ORDER"]):
         row = ns["DB"][name]
         base, wing = instance_identity(name)
-        loc = de["dungeons"].get(name, {})
+        loc = {**raw["deExtra"]["dungeons"].get(name, {}), **de["dungeons"].get(name, {})}
         floors = [f for f in serial(raw["floors"].get(name, {}).get("floors", {})) if f.get("uiMapID")]
         level = re.fullmatch(r"(\d+)(?:\s*[-–]\s*(\d+))?", row["level"])
         entry = {
@@ -402,9 +440,20 @@ def normalize_journal(raw):
             "zone": localized(row["location"], loc.get("location")) if row.get("location") else None,
             "raid": False, "bosses": [], "trash": [],
             "refs": [reference(row), *(reference(f) for f in floors),
+                     *([reference(raw["deExtra"]["dungeons"][name])]
+                       if name in raw["deExtra"]["dungeons"] else []),
                      reference(wing_groups.get(str(maps.get(name)), raw["maps"])),
                      *([reference(loc)] if reference(loc) else [])],
         }
+        quest_drops = {}
+        for quest in serial(row.get("quests", {})):
+            for field in ("startItem", "noteItem"):
+                loot = quest.get(field, {})
+                note = loot.get("4", "")
+                if type(loot.get("1")) is int and note.startswith("Dropped by: "):
+                    dropper = norm(note.removeprefix("Dropped by: "))
+                    quest_drops.setdefault(dropper, []).append(item_edge(loot["1"], loot,
+                                                                         name=loot.get("2"), quest=True))
         for boss in serial(row["bosses"]):
             title = boss["name"]
             items = [item_edge(loot["1"], loot, name=loot.get("2"), quest=bool(loot.get("questItem")))
@@ -425,8 +474,17 @@ def normalize_journal(raw):
             if boss.get("lootChest"):
                 kind = "CHEST" if not boss.get("npcID") else kind
             items.extend(shared.get((name, title), []))
+            items.extend(quest_drops.get(norm(title), []))
+            section = wing
+            if name == "Maraudon":
+                description = boss.get("description", "").casefold()
+                for route, hint in (("Orange", "orange"), ("Purple", "purple wing"),
+                                    ("Earth Song Falls", "earth song falls")):
+                    if hint in description:
+                        section = route
+                        break
             entry["bosses"].append(boss_entry(
-                title, boss, items, wing=wing, npc=npc_ids(boss.get("npcID")),
+                title, boss, items, wing=section, npc=npc_ids(boss.get("npcID")),
                 encounters=sorted({eid for eid, _ in matches}), kind=kind,
                 aliases=serial(boss.get("aliases", {})), de=de["bosses"].get(title),
                 refs=[ref for _, ref in matches] + ([reference(de["bosses"])] if title in de["bosses"] else []),
@@ -444,8 +502,16 @@ def normalize_master(raw):
         section = ns["curatedDungeons"].get(key, {})
         curated = section.get("bosses", {})
         original = {b["name"]: b for b in serial(row["bosses"])}
-        names = list(dict.fromkeys([*serial(section.get("order", {})), *original, *dict(fields(curated))]))
         base, _ = instance_identity(row["name"])
+        preferred_order = serial(section.get("order", {}))
+        names = list(dict.fromkeys([*preferred_order, *original, *dict(fields(curated))]))
+        if preferred_order:
+            live = {boss_name_key(base, name) for name in preferred_order}
+            for name in names:
+                if boss_name_key(base, name) not in live:
+                    skipped.append({"label": f"{base}/{name}", "ref": reference(original.get(name, curated.get(name, {}))),
+                                    "reason": "Omitted by DungeonMaster's active curated boss order"})
+            names = [name for name in names if boss_name_key(base, name) in live]
         if norm(base) == "deadmines":
             base = "The Deadmines"
         if row.get("raid") and base not in LAUNCH_RAIDS:
@@ -456,7 +522,9 @@ def normalize_master(raw):
         entry = {
             "name": localized(base), "instanceId": int(key), "raid": bool(row.get("raid")),
             "size": row.get("size"), "minLevel": row.get("min"), "maxLevel": row.get("max"),
-            "refs": [reference(row)], "bosses": [],
+            "refs": [reference(row)], "bosses": [], "curatedOrder": bool(section.get("order")),
+            "entranceAreaId": section.get("entrance", {}).get("zone"),
+            "entranceRef": reference(section.get("entrance", {})),
             "trash": [item_edge(iid, trash) for iid in serial(trash)],
         }
         for name in names:
@@ -470,7 +538,7 @@ def normalize_master(raw):
             if name in EVENTS.get(base, ()):
                 kind = "EVENT"
             if name in raw["summons"]:
-                kind = "QUEST"
+                kind = "QUEST" if "quest" in raw["summons"][name].lower() else "EVENT"
             entry["bosses"].append(boss_entry(
                 name, boss, [item_edge(iid, loot) for iid in serial(loot) if "loot" in fix or iid not in generic],
                 wing=wings.get(name), npc=npc_ids(boss.get("npcID")),
@@ -705,9 +773,15 @@ def merge_extraction(extracted, catalog, items):
                 if row.get("uiMapIds") and "uiMapIds" not in entry:
                     wings[wing] = {**entry, "uiMapIds": row["uiMapIds"]}
         bosses = []
+        npc_candidates = {}
         public_keys = {}
         used_boss_keys = {b["key"] for b in old.get("bosses", [])}
-        all_order = combine_order(order, ranking)
+        curated = any(row.get("curatedOrder") for row in records.get("master", []))
+        source_order = ranking
+        if not curated:
+            primary_order = "atlas" if key == "HYJAL_SUMMIT" else "journal"
+            source_order = [primary_order, *(a for a in ranking if a != primary_order)]
+        all_order = combine_order(order, source_order)
         for position, bkey in enumerate(all_order, 1):
             group = groups[bkey]
             previous = group["existing"]
@@ -748,6 +822,11 @@ def merge_extraction(extracted, catalog, items):
                     boss[field] = selected
                 elif field == "kind":
                     boss["kind"] = "BOSS"
+            npc_candidates[public] = {
+                "ids": list(dict.fromkeys(i for _, r in candidates for i in r["npcIds"])),
+                "names": sorted({r["name"]["enUS"] for _, r in candidates}
+                                | {a for _, r in candidates for a in r["aliases"]}),
+            }
             if boss.get("wing") and boss["wing"] not in wings:
                 wings[boss["wing"]] = {"key": boss["wing"], "name": localized(
                     next(r["wing"] for _, r in candidates if r.get("wing") and key_for_name(r["wing"]) == boss["wing"]))}
@@ -763,7 +842,10 @@ def merge_extraction(extracted, catalog, items):
             for bkey, group in groups.items():
                 for source in group["candidates"].get(addon, []):
                     claims.extend({**item, "boss": public_keys[bkey], "addon": addon} for item in source["items"])
-        merged[key] = {"instance": instance, "claims": claims}
+        entrance = next(({"id": row["entranceAreaId"], "ref": row["entranceRef"]}
+                         for _, row in rows if row.get("entranceAreaId")), None)
+        merged[key] = {"instance": instance, "claims": claims, "npcCandidates": npc_candidates,
+                       "entranceArea": entrance}
     return {"instances": merged, "agreement": stats, "ranking": ranking, "conflicts": issues,
             "skipped": [r for a in SOURCE_ORDER for r in extracted[a]["skipped"]]}
 
