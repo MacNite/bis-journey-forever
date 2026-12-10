@@ -504,7 +504,7 @@ def to_lua(value: Any, indent: int = 0) -> str:
         parts = [f"{pad_in}{to_lua(v, indent + 1)}," for v in value]
         return "{\n" + "\n".join(parts) + f"\n{pad}}}"
     if isinstance(value, dict):
-        items = [(k, v) for k, v in value.items() if v is not None and k != "$schema"]
+        items = [(k, v) for k, v in value.items() if v is not None and k not in {"$schema", "refs"}]
         if not items:
             return "{}"
         items.sort(key=lambda kv: sort_key(kv[0]))

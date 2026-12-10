@@ -131,3 +131,12 @@ def test_example_research_bundle_matches_bundle_schema():
     bundle = json.loads((ROOT / "docs" / "research" / "example_bundle.json").read_text(encoding="utf-8"))
     errors = [f"{list(e.absolute_path)}: {e.message}" for e in validator.iter_errors(bundle)]
     assert errors == []
+
+
+def test_lua_omits_refs_without_changing_json_data():
+    uri = "https://example.invalid/research"
+    payload = {"refs": [uri], "children": [{"key": "FIXTURE", "refs": [uri]}]}
+    rendered = bd.to_lua(payload)
+    assert "refs" not in rendered and uri not in rendered
+    assert "FIXTURE" in rendered
+    assert payload["refs"] == payload["children"][0]["refs"] == [uri]

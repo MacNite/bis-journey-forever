@@ -6,7 +6,7 @@
 - [x] Phase 3 · Forever item metadata
 - [x] Phase 4 · WORLD bundles and import
 - [x] Phase 5 · Wowhead verification
-- [ ] Phase 6 · Generated size and refs
+- [x] Phase 6 · Generated size and refs
 - [ ] Phase 7 · Checks and documentation
 
 ## Source inventory
@@ -245,3 +245,14 @@ Ran Forever fetch, report and confirmation for 1,715 new or changed items. Wowhe
 The coverage review restored 30 unverified drop locations to their named containers in Dire Maul, Blackrock Depths and Stratholme. DungeonJournal's named chest rows carry both `lootChest` and `trash`. Its blacksmithing plans rows explicitly identify the plans containers. The corrected extractor preserves both types and the item and NPC verification commands were rerun.
 
 The Dire Maul tribute chest uses the existing `GORDOK_TRIBUTE` key and retains its original order. AtlasLoot's shorter name and DungeonJournal's longer chest name both refer to that encounter.
+
+## Generated Lua size
+
+| Items.lua measurement | Bytes |
+| --- | ---: |
+| Original catalog | 940,979 |
+| Expanded verified catalog with refs | 2337330 |
+| Expanded verified catalog after omitting refs | 1424521 |
+| Bytes saved in expanded catalog | 912809 |
+
+The generator omits research references from every generated Lua table. The JSON catalog preserves provenance. A regression test covers nested references and confirms the input data stays intact.
