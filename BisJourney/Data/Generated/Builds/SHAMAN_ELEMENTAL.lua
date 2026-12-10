@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/shaman/elemental.json
 -- Regenerate with: python tools/build_data.py
--- Data version: e1d837d7a19f
+-- Data version: 48dae7f75a48
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

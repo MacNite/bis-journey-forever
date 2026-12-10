@@ -296,7 +296,8 @@
             "enUS": "Pyromancer Loregrain",
             "deDE": "Pyromant Weisenkorn"
           },
-          "kind": "BOSS",
+          "kind": "RARE",
+          "optional": true,
           "order": 70,
           "npcId": 9024,
           "encounterId": 231,
@@ -1523,7 +1524,7 @@
       "instanceId": 429,
       "type": "DUNGEON",
       "size": 5,
-      "minLevel": 55,
+      "minLevel": 54,
       "name": {
         "enUS": "Dire Maul",
         "deDE": "Düsterbruch"
@@ -2652,7 +2653,7 @@
       "instanceId": 109,
       "type": "DUNGEON",
       "size": 5,
-      "minLevel": 45,
+      "minLevel": 50,
       "name": {
         "enUS": "Sunken Temple",
         "deDE": "Versunkener Tempel"
@@ -2812,7 +2813,6 @@
           "key": "ATALAI_DEFENDERS",
           "kind": "EVENT",
           "name": {
-            "deDE": "Balkon Minibosse",
             "enUS": "Atal'ai Defenders"
           },
           "npcId": null,
@@ -3007,7 +3007,7 @@
       "instanceId": 209,
       "type": "DUNGEON",
       "size": 5,
-      "minLevel": 42,
+      "minLevel": 44,
       "name": {
         "enUS": "Zul'Farrak",
         "deDE": "Zul'Farrak"
@@ -3506,7 +3506,7 @@
           "kind": "BOSS",
           "name": {
             "deDE": "Kriegswärterin Ashka",
-            "enUS": "Handler Ashka"
+            "enUS": "War Handler Ashka"
           },
           "npcId": 259281,
           "order": 30,
@@ -3566,7 +3566,7 @@
           "kind": "BOSS",
           "name": {
             "deDE": "Oberanführer Mugg",
-            "enUS": "Overseer Mugg"
+            "enUS": "Overlord Mugg"
           },
           "npcId": 258968,
           "order": 70,
@@ -4090,7 +4090,7 @@
           "key": "RAVASAUR_HUNTERS",
           "kind": "BOSS",
           "name": {
-            "enUS": "Ravasaur Hunters"
+            "enUS": "Izha'Rel and Tor'Rel"
           },
           "npcId": 261811,
           "order": 90,
@@ -7648,7 +7648,6 @@
           "key": "THE_LOST_DWARVES",
           "kind": "BOSS",
           "name": {
-            "deDE": "Baelog",
             "enUS": "The Lost Dwarves"
           },
           "npcId": 6906,

@@ -9,7 +9,7 @@
         "enUS": "Dungeons, quests, crafting, reputation and vendor items available before raiding.",
         "deDE": "Dungeons, Quests, Handwerk, Ruf und Händlergegenstände vor dem Raiden."
       },
-      "instances": ["BLACKROCK_DEPTHS", "STRATHOLME", "SCHOLOMANCE", "DIRE_MAUL", "BLACKROCK_SPIRE", "SUNKEN_TEMPLE", "ZULFARRAK", "ALCAZ_PRISON", "KROLDOK_STRONGHOLD", "BLACKMAW_HOLD", "SHAPERS_TERRACE"],
+      "instances": ["BLACKROCK_DEPTHS", "STRATHOLME", "SCHOLOMANCE", "DIRE_MAUL", "BLACKROCK_SPIRE", "SUNKEN_TEMPLE", "ZULFARRAK", "MARAUDON", "ALCAZ_PRISON", "KROLDOK_STRONGHOLD", "BLACKMAW_HOLD", "SHAPERS_TERRACE"],
       "available": true
     },
     {

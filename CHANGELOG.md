@@ -5,6 +5,23 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ## [Unreleased]
 
+### Fixed
+
+- Boss names where the addon extraction followed one addon against the other two: Krol'dok Stronghold
+  "War Handler Ashka" and "Overlord Mugg" (matching the German names and Wowhead), Shaper's Terrace
+  "Izha'Rel and Tor'Rel". Keys stay unchanged.
+- Removed two German boss names that translated a different label (Atal'ai Defenders, The Lost Dwarves);
+  the German client shows the English name until a matching translation is sourced.
+- Unsourced level ranges where two addons agree: Zul'Farrak from 44, Sunken Temple from 50, Dire Maul
+  from 54. Maraudon keeps its sourced 45–57.
+- Pyromancer Loregrain (Blackrock Depths) is an optional rare spawn, as two addons agree, so his drops
+  are rated one effort tier harder with the reason "rare spawn".
+- Maraudon belongs to the pre-raid phase (107 pre-raid list entries drop there).
+- `tools/extract_addon_data.py`: new fields take the value most addons agree on (ranking only breaks
+  ties), and a German name is taken only from a source whose English name was selected.
+
+## [0.2.0] – 2026-12-10
+
 ### Added
 
 - Loot browser coverage for 28 Forever dungeons and encounter rosters for the three launch raids.

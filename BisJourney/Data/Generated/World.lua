@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: e1d837d7a19f
+-- Data version: 48dae7f75a48
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -433,9 +433,10 @@ D.Instances = {
       {
         encounterId = 231,
         key = "PYROMANCER_LOREGRAIN",
-        kind = "BOSS",
+        kind = "RARE",
         name = { deDE = "Pyromant Weisenkorn", enUS = "Pyromancer Loregrain" },
         npcId = 9024,
+        optional = true,
         order = 70,
         verified = false,
       },
@@ -1287,7 +1288,7 @@ D.Instances = {
     instanceId = 429,
     key = "DIRE_MAUL",
     maxLevel = 60,
-    minLevel = 55,
+    minLevel = 54,
     name = { deDE = "Düsterbruch", enUS = "Dire Maul" },
     size = 5,
     type = "DUNGEON",
@@ -1627,7 +1628,7 @@ D.Instances = {
         encounterId = 3453,
         key = "HANDLER_ASHKA",
         kind = "BOSS",
-        name = { deDE = "Kriegswärterin Ashka", enUS = "Handler Ashka" },
+        name = { deDE = "Kriegswärterin Ashka", enUS = "War Handler Ashka" },
         npcId = 259281,
         order = 30,
         verified = false,
@@ -1654,7 +1655,7 @@ D.Instances = {
         encounterId = 3451,
         key = "OVERSEER_MUGG",
         kind = "BOSS",
-        name = { deDE = "Oberanführer Mugg", enUS = "Overseer Mugg" },
+        name = { deDE = "Oberanführer Mugg", enUS = "Overlord Mugg" },
         npcId = 258968,
         order = 70,
         verified = false,
@@ -2677,7 +2678,7 @@ D.Instances = {
         encounterId = 3499,
         key = "RAVASAUR_HUNTERS",
         kind = "BOSS",
-        name = { enUS = "Ravasaur Hunters" },
+        name = { enUS = "Izha'Rel and Tor'Rel" },
         npcId = 261811,
         order = 90,
         verified = false,
@@ -3018,7 +3019,7 @@ D.Instances = {
       {
         key = "ATALAI_DEFENDERS",
         kind = "EVENT",
-        name = { deDE = "Balkon Minibosse", enUS = "Atal'ai Defenders" },
+        name = { enUS = "Atal'ai Defenders" },
         order = 80,
         verified = false,
       },
@@ -3106,7 +3107,7 @@ D.Instances = {
     instanceId = 109,
     key = "SUNKEN_TEMPLE",
     maxLevel = 60,
-    minLevel = 45,
+    minLevel = 50,
     name = { deDE = "Versunkener Tempel", enUS = "Sunken Temple" },
     size = 5,
     type = "DUNGEON",
@@ -3411,7 +3412,7 @@ D.Instances = {
         encounterId = 548,
         key = "THE_LOST_DWARVES",
         kind = "BOSS",
-        name = { deDE = "Baelog", enUS = "The Lost Dwarves" },
+        name = { enUS = "The Lost Dwarves" },
         npcId = 6906,
         order = 40,
         verified = false,
@@ -3735,7 +3736,7 @@ D.Instances = {
     instanceId = 209,
     key = "ZULFARRAK",
     maxLevel = 54,
-    minLevel = 42,
+    minLevel = 44,
     name = { deDE = "Zul'Farrak", enUS = "Zul'Farrak" },
     size = 5,
     type = "DUNGEON",
