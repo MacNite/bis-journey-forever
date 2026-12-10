@@ -1,7 +1,7 @@
 # WoW Forever addon extraction · 2026-12-10
 
 - [x] Phase 0 · Inventory and availability
-- [ ] Phase 1 · Extractor and synthetic tests
+- [x] Phase 1 · Extractor and synthetic tests
 - [ ] Phase 2 · Baseline gap and source agreement
 - [ ] Phase 3 · Forever item metadata
 - [ ] Phase 4 · WORLD bundles and import
@@ -32,3 +32,7 @@ Paths below are relative to each addon's directory. The supplied archives stay l
 - DungeonMaster's `unconfirmed` flag is for incomplete quests and loot in released dungeons. The five flagged instance IDs are 2970, 3039, 2994, 2974 and 3001 (`Dungeons.lua:9` and `DungeonMaster.lua:3284–3285`).
 
 Baseline generated Items.lua is 940,979 bytes.
+
+## Extraction
+
+`tools/extract_addon_data.py` runs the TOC-loaded AtlasLoot data prefix, the Journal's data files and selected table declarations, and DungeonMaster's static databases in a Lua 5.1 stub environment. The extraction records Lua table locations before evaluation and writes the three normalized datasets and their merge to `data/inbox/extracted/`. AtlasLoot `InstanceID` values are joined against the runtime-map tables. Journal display IDs, Atlas area IDs and outdoor entrance map IDs stay outside the production instance-floor fields.
