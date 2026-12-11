@@ -127,6 +127,11 @@ show the map icon (`INV_Misc_Map_01`, not a green square)? Journey → route che
 row show the explanation tooltip, and does "Map" / right-click on a row with coordinates put a Blizzard map
 pin with the super-track arrow? (The shipped Resto Shaman route has no quest-giver or entrance coordinates
 yet, so no row shows "Map" until the data gains them.)
+Window style (Settings → General → Window style, default Classic): does the main window show the
+gold/stone dialog border (`Interface\DialogFrame\UI-DialogBox-Border`) on the dark dialog background, red
+buttons and tabs with gold rims, the quest-title font (`QuestTitleFont`) for the title, and the textured
+progress bar (`Interface\TargetingFrame\UI-StatusBar`) – no green squares? Does switching to Modern and back
+restyle the open window without /reload?
 
 ## 6. Verified results
 

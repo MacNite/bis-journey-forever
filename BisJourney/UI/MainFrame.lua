@@ -95,18 +95,34 @@ end
 
 local function createHeader(f)
     local h = CreateFrame("Frame", nil, f)
-    h:SetPoint("TOPLEFT", f, "TOPLEFT", 8, -8)
-    h:SetPoint("TOPRIGHT", f, "TOPRIGHT", -8, -8)
     h:SetHeight(Theme.sizes.header - 16)
     f.header = h
+
+    -- Classic skin: dark carved strip behind the header with a gold line underneath.
+    local strip = h:CreateTexture(nil, "BACKGROUND")
+    strip:SetPoint("TOPLEFT", h, "TOPLEFT", -2, 2)
+    strip:SetPoint("BOTTOMRIGHT", h, "BOTTOMRIGHT", 2, -2)
+    h.strip = strip
+    local stripLine = h:CreateTexture(nil, "BORDER")
+    stripLine:SetHeight(1)
+    stripLine:SetPoint("TOPLEFT", strip, "BOTTOMLEFT", 0, 0)
+    stripLine:SetPoint("TOPRIGHT", strip, "BOTTOMRIGHT", 0, 0)
+    h.stripLine = stripLine
 
     local icon = h:CreateTexture(nil, "ARTWORK")
     icon:SetSize(36, 36)
     icon:SetPoint("LEFT", h, "LEFT", 0, 0)
     icon:SetTexture(Theme.textures.ICON)
     h.icon = icon
+    -- Classic skin: gold-rimmed frame around the icon.
+    local iconFrame = Theme.CreatePanel(h)
+    iconFrame:SetPoint("TOPLEFT", icon, "TOPLEFT", -4, 4)
+    iconFrame:SetPoint("BOTTOMRIGHT", icon, "BOTTOMRIGHT", 4, -4)
+    iconFrame:SetFrameLevel(math.max(0, (h:GetFrameLevel() or 1) - 1))
+    Theme.ApplyBackdrop(iconFrame, "POPUP")
+    h.iconFrame = iconFrame
 
-    local title = Theme.FontString(h, "GameFontNormalLarge")
+    local title = Theme.RoleFontString(h, "TITLE")
     title:SetPoint("TOPLEFT", icon, "TOPRIGHT", 8, 0)
     title:SetText(L["ADDON_TITLE"])
     h.title = title
@@ -139,6 +155,53 @@ local function createHeader(f)
     close:SetPoint("TOPRIGHT", h, "TOPRIGHT", 0, 0)
     close:SetScript("OnClick", function() UI:Hide() end)
     h.close = close
+end
+
+-- ---------------------------------------------------------------------------
+-- Skin (CLASSIC / MODERN): insets and header extras; backdrops follow Theme by role
+-- ---------------------------------------------------------------------------
+
+local function layout(f)
+    local pad = Theme.Skin().inset or 8
+    local h = f.header
+    h:ClearAllPoints()
+    h:SetPoint("TOPLEFT", f, "TOPLEFT", pad, -pad)
+    h:SetPoint("TOPRIGHT", f, "TOPRIGHT", -pad, -pad)
+    if f.content then
+        f.content:ClearAllPoints()
+        f.content:SetPoint("TOPLEFT", f.tabs, "BOTTOMLEFT", 0, -6)
+        f.content:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -pad, Theme.sizes.footer + pad)
+        f.tabs:ClearAllPoints()
+        f.tabs:SetPoint("TOPLEFT", h, "BOTTOMLEFT", 0, -4)
+        f.tabs:SetPoint("RIGHT", f, "RIGHT", -pad, 0)
+        f.hints:ClearAllPoints()
+        f.hints:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", pad + 2, pad - 2)
+        f.hints:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -(pad + 2), pad - 2)
+    end
+end
+
+function UI:ApplySkin()
+    if not frame then
+        return
+    end
+    local skin = Theme.Skin()
+    local h = frame.header
+    local strip = skin.headerStrip
+    if strip then
+        h.strip:SetColorTexture(strip[1], strip[2], strip[3], strip[4])
+        local c = skin.headerLine
+        h.stripLine:SetColorTexture(c[1], c[2], c[3], c[4])
+        h.strip:Show()
+        h.stripLine:Show()
+    else
+        h.strip:Hide()
+        h.stripLine:Hide()
+    end
+    h.iconFrame:SetShown(skin.iconFrame == true)
+    layout(frame)
+    if frame.tabs and frame.tabs.selected then
+        frame.tabs:Select(frame.tabs.selected, true)
+    end
 end
 
 -- ---------------------------------------------------------------------------
@@ -211,7 +274,7 @@ function UI:Create()
         w:StopMovingOrSizing()
         savePosition(w)
     end)
-    Theme.ApplyBackdrop(f)
+    Theme.ApplyBackdrop(f, "WINDOW")
     f:Hide()
     tinsert(_G.UISpecialFrames, "BisJourneyMainFrame")
 
@@ -222,18 +285,14 @@ function UI:Create()
         tabs[#tabs + 1] = { key = key, text = L["TAB_" .. key] }
     end
     f.tabs = Widgets.CreateTabBar(f, tabs, function(key) UI:SelectTab(key) end, { context = "MAIN", tabWidth = 130 })
-    f.tabs:SetPoint("TOPLEFT", f.header, "BOTTOMLEFT", 0, -4)
-    f.tabs:SetPoint("RIGHT", f, "RIGHT", -8, 0)
 
     local content = CreateFrame("Frame", nil, f)
-    content:SetPoint("TOPLEFT", f.tabs, "BOTTOMLEFT", 0, -6)
-    content:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -8, Theme.sizes.footer + 8)
     f.content = content
-    content:SetSize(Theme.sizes.width - 16, Theme.sizes.height - Theme.sizes.header - Theme.sizes.tabs - Theme.sizes.footer - 26)
+    local pad = Theme.Skin().inset or 8
+    content:SetSize(Theme.sizes.width - 2 * pad, Theme.sizes.height - Theme.sizes.header - Theme.sizes.tabs - Theme.sizes.footer - 10 - 2 * pad)
 
     f.hints = Widgets.CreateHintBar(f)
-    f.hints:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 10, 6)
-    f.hints:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -10, 6)
+    self:ApplySkin()
 
     f:SetScript("OnShow", function() UI:OnWindowShow() end)
     f:SetScript("OnHide", function() UI:OnWindowHide() end)
@@ -507,6 +566,9 @@ function UI:OnEnable()
     }) do
         ns:On(msg, UI, req)
     end
+    ns:On("BJ_SKIN_CHANGED", UI, function()
+        UI:ApplySkin()
+    end)
     ns:On("BJ_FOCUS_CHANGED", UI, function()
         UI:UpdateHints()
     end)

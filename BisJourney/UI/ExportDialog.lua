@@ -33,7 +33,7 @@ local function create()
     frame:RegisterForDrag("LeftButton")
     frame:SetScript("OnDragStart", frame.StartMoving)
     frame:SetScript("OnDragStop", frame.StopMovingOrSizing)
-    Theme.ApplyBackdrop(frame, { 0.06, 0.06, 0.08, 0.97 })
+    Theme.ApplyBackdrop(frame, "WINDOW")
     tinsert(_G.UISpecialFrames, "BisJourneyExport")
 
     frame.title = Theme.CreateHeader(frame, "")

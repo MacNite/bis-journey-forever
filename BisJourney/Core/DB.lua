@@ -30,6 +30,7 @@ local GLOBAL_DEFAULTS = {
         showPending = true,
         showUnverified = true,
         symbolStyle = "ICONS", -- ICONS | TEXT
+        skin = "CLASSIC", -- CLASSIC (fantasy frame) | MODERN (flat dark)
         hideOtherFaction = true,
     },
     popups = {

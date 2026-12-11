@@ -2,6 +2,8 @@
     BiS Journey – UI/Theme.lua
     Colours, symbols, spacing and small frame helpers shared by every widget/view.
     Blizzard-like chrome (templates when available, BackdropTemplate fallback), compact content area.
+    Skins (ui.skin): CLASSIC (default: gold-rimmed dialog frame, red buttons, quest-title font) and MODERN
+    (flat dark); chrome is styled by role and restyled live on a skin change (BJ_SKIN_CHANGED).
 
     Rank/status markers: Blizzard fonts do not reliably contain ★ ◇ ⚑ ✓ ●, so ranks are shown as short
     coloured labels (BiS / Alt / Easy) and statuses as inline textures with a text fallback
@@ -121,20 +123,117 @@ end
 -- Frame helpers
 -- ---------------------------------------------------------------------------
 
---- Dark backdrop with thin border (BackdropTemplate when available, plain textures otherwise).
-function Theme.ApplyBackdrop(frame, bg, border)
-    bg = bg or Theme.colors.BG
+-- ---------------------------------------------------------------------------
+-- Skins (setting ui.skin: CLASSIC = default fantasy look, MODERN = flat dark)
+-- ---------------------------------------------------------------------------
+-- Every chrome element asks for a *role* (WINDOW, PANEL, POPUP, BUTTON, TAB, TAB_ACTIVE) instead of
+-- raw colours; the active skin maps the role to backdrop files + colours. Only stock client textures are
+-- used (no custom art), all with a plain-colour fallback when SetBackdrop is unavailable.
+-- In-game check of the texture paths: docs/FOREVER_CLIENT_NOTES.md (in-game checklist).
+
+local TEX_TOOLTIP_EDGE = "Interface\\Tooltips\\UI-Tooltip-Border"
+local TEX_DIALOG_EDGE = "Interface\\DialogFrame\\UI-DialogBox-Border"
+local TEX_DIALOG_BG = "Interface\\DialogFrame\\UI-DialogBox-Background-Dark"
+local TEX_WHITE = Theme.textures.WHITE
+
+Theme.SKINS = { "CLASSIC", "MODERN" }
+Theme.DEFAULT_SKIN = "CLASSIC"
+
+local GOLD = { 0.79, 0.63, 0.29, 1 }
+local BRONZE = { 0.42, 0.29, 0.08, 1 }
+
+Theme.skinDefs = {
+    MODERN = {
+        inset = 8, -- main window content inset
+        roles = {
+            WINDOW = { bgColor = { 0.05, 0.05, 0.07, 0.92 } },
+            PANEL = { bgColor = { 0.06, 0.06, 0.08, 0.98 } },
+            POPUP = { bgColor = { 0.08, 0.08, 0.10, 0.98 } },
+            BUTTON = { bgColor = { 0.15, 0.15, 0.18, 0.95 } },
+            TAB = { bgColor = { 0.15, 0.15, 0.18, 0.95 } },
+            TAB_ACTIVE = { bgColor = { 0.30, 0.24, 0.05, 0.95 } },
+        },
+        defaults = { bgFile = TEX_WHITE, edgeFile = TEX_TOOLTIP_EDGE, edgeSize = 12, inset = 3, border = { 0.4, 0.4, 0.45, 1 } },
+        fonts = { TITLE = { "GameFontNormalLarge" }, HEADER = { "GameFontNormalLarge" } },
+        headerLine = { 1, 0.82, 0, 0.25 },
+        tabText = { 0.85, 0.85, 0.85 },
+        bar = TEX_WHITE,
+    },
+    CLASSIC = {
+        inset = 12,
+        roles = {
+            -- carved stone/gold dialog frame on the dark dialog background
+            WINDOW = { bgFile = TEX_DIALOG_BG, tile = true, tileSize = 32, edgeFile = TEX_DIALOG_EDGE, edgeSize = 24,
+                inset = 6, bgColor = { 1, 1, 1, 0.95 }, border = { 1, 1, 1, 1 } },
+            -- dark leather panels with a gold rim (detail overlay, toast)
+            PANEL = { bgFile = TEX_DIALOG_BG, tile = true, tileSize = 32, bgColor = { 0.55, 0.42, 0.30, 0.97 }, border = GOLD, edgeSize = 14 },
+            POPUP = { bgColor = { 0.09, 0.06, 0.04, 0.98 }, border = GOLD },
+            -- classic red button with gold rim
+            BUTTON = { bgColor = { 0.36, 0.07, 0.04, 0.95 }, border = { 0.85, 0.70, 0.36, 1 } },
+            TAB = { bgColor = { 0.12, 0.09, 0.06, 0.95 }, border = BRONZE },
+            TAB_ACTIVE = { bgColor = { 0.35, 0.25, 0.13, 0.97 }, border = { 0.95, 0.78, 0.35, 1 } },
+        },
+        defaults = { bgFile = TEX_WHITE, edgeFile = TEX_TOOLTIP_EDGE, edgeSize = 12, inset = 3, border = GOLD },
+        -- first font object the client has wins (Morpheus quest-title font, then the default)
+        fonts = { TITLE = { "QuestTitleFontBlackShadow", "QuestTitleFont", "GameFontNormalLarge" },
+            HEADER = { "QuestTitleFont", "GameFontNormalLarge" } },
+        headerLine = { 0.79, 0.63, 0.29, 0.6 },
+        headerStrip = { 0.16, 0.12, 0.08, 0.85 },
+        iconFrame = true,
+        tabText = { 0.75, 0.68, 0.53 },
+        bar = "Interface\\TargetingFrame\\UI-StatusBar",
+    },
+}
+
+--- Key of the active skin (falls back to the default for unknown / missing values).
+function Theme.GetSkin()
+    local key = ns.db and ns.db.global and ns.db.global.ui and ns.db.global.ui.skin
+    if key and Theme.skinDefs[key] then
+        return key
+    end
+    return Theme.DEFAULT_SKIN
+end
+
+function Theme.Skin()
+    return Theme.skinDefs[Theme.GetSkin()]
+end
+
+--- Resolved backdrop spec of a role in the active (or given) skin.
+function Theme.RoleSpec(role, skinKey)
+    local skin = Theme.skinDefs[skinKey or Theme.GetSkin()] or Theme.skinDefs[Theme.DEFAULT_SKIN]
+    local r = skin.roles[role] or skin.roles.PANEL
+    local d = skin.defaults
+    return {
+        bgFile = r.bgFile or d.bgFile,
+        edgeFile = r.edgeFile or d.edgeFile,
+        edgeSize = r.edgeSize or d.edgeSize,
+        inset = r.inset or d.inset,
+        tile = r.tile or false,
+        tileSize = r.tileSize,
+        bgColor = r.bgColor,
+        border = r.border or d.border,
+    }
+end
+
+-- Frames/regions styled by role, re-styled on a skin change (weak keys: no leaks).
+local skinned = setmetatable({}, { __mode = "k" })
+
+local function applyBackdropSpec(frame, spec, bg, border)
+    bg = bg or spec.bgColor
+    border = border or spec.border
     if frame.SetBackdrop then
         local ok = pcall(frame.SetBackdrop, frame, {
-            bgFile = Theme.textures.WHITE,
-            edgeFile = "Interface\\Tooltips\\UI-Tooltip-Border",
-            tile = false, edgeSize = 12,
-            insets = { left = 3, right = 3, top = 3, bottom = 3 },
+            bgFile = spec.bgFile,
+            edgeFile = spec.edgeFile,
+            tile = spec.tile, tileSize = spec.tileSize, edgeSize = spec.edgeSize,
+            insets = { left = spec.inset, right = spec.inset, top = spec.inset, bottom = spec.inset },
         })
         if ok then
             frame:SetBackdropColor(bg[1], bg[2], bg[3], bg[4] or 1)
-            local b = border or { 0.4, 0.4, 0.45, 1 }
-            frame:SetBackdropBorderColor(b[1], b[2], b[3], b[4] or 1)
+            frame:SetBackdropBorderColor(border[1], border[2], border[3], border[4] or 1)
+            if frame.bjBg then
+                frame.bjBg:Hide()
+            end
             return
         end
     end
@@ -142,6 +241,78 @@ function Theme.ApplyBackdrop(frame, bg, border)
     frame.bjBg = tex
     tex:SetAllPoints()
     tex:SetColorTexture(bg[1], bg[2], bg[3], bg[4] or 1)
+    tex:Show()
+end
+
+--- Style a frame. `role` is a role name (WINDOW, PANEL, POPUP, BUTTON, TAB, TAB_ACTIVE) – it then follows
+--- skin changes – or, for older callers, a raw background colour table (+ optional border colour).
+function Theme.ApplyBackdrop(frame, role, border)
+    if type(role) == "table" then
+        skinned[frame] = nil
+        applyBackdropSpec(frame, Theme.RoleSpec("PANEL", "MODERN"), role, border or { 0.4, 0.4, 0.45, 1 })
+        return
+    end
+    role = role or "WINDOW"
+    skinned[frame] = { kind = "backdrop", role = role }
+    applyBackdropSpec(frame, Theme.RoleSpec(role))
+end
+
+--- Font object name for a text role (TITLE, HEADER) in the active skin; only names the client has,
+--- the last entry of the list is the safe default.
+function Theme.Font(role)
+    local list = Theme.Skin().fonts[role] or { "GameFontNormal" }
+    for i = 1, #list - 1 do
+        if _G[list[i]] then
+            return list[i]
+        end
+    end
+    return list[#list]
+end
+
+--- FontString that follows the skin's font for `role`.
+function Theme.RoleFontString(parent, role, layer)
+    local fs = Theme.FontString(parent, Theme.Font(role), layer)
+    skinned[fs] = { kind = "font", role = role }
+    return fs
+end
+
+--- StatusBar texture of the active skin (classic: textured unit-frame bar).
+function Theme.SkinStatusBar(bar)
+    skinned[bar] = { kind = "bar" }
+    bar:SetStatusBarTexture(Theme.Skin().bar)
+end
+
+--- Re-style everything registered and tell the UI (BJ_SKIN_CHANGED) to update its extras.
+function Theme.RefreshSkin()
+    local skin = Theme.Skin()
+    for obj, info in pairs(skinned) do
+        if info.kind == "backdrop" then
+            applyBackdropSpec(obj, Theme.RoleSpec(info.role))
+        elseif info.kind == "font" then
+            local font = _G[Theme.Font(info.role)]
+            if font and obj.SetFontObject then
+                obj:SetFontObject(font)
+            end
+        elseif info.kind == "bar" then
+            obj:SetStatusBarTexture(skin.bar)
+        elseif info.kind == "line" then
+            local c = skin.headerLine
+            obj:SetColorTexture(c[1], c[2], c[3], c[4])
+        end
+    end
+    if ns.Fire then
+        ns:Fire("BJ_SKIN_CHANGED", Theme.GetSkin())
+    end
+end
+
+--- Change the skin (saved in ns.db.global.ui.skin) and apply it live.
+function Theme.SetSkin(key)
+    if not Theme.skinDefs[key] then
+        return false
+    end
+    ns.db.global.ui.skin = key
+    Theme.RefreshSkin()
+    return true
 end
 
 local BACKDROP_TEMPLATE = "BackdropTemplate"
@@ -167,7 +338,7 @@ end
 function Theme.CreateButton(parent, text, width, height)
     local b = Theme.CreatePanel(parent, nil, "Button")
     b:SetSize(width or 120, math.max(height or 26, 26))
-    Theme.ApplyBackdrop(b, { 0.15, 0.15, 0.18, 0.95 })
+    Theme.ApplyBackdrop(b, "BUTTON")
     local fs = Theme.FontString(b, "GameFontNormal")
     fs:SetPoint("CENTER")
     fs:SetJustifyH("CENTER")
@@ -190,10 +361,12 @@ end
 
 --- Section header text with a thin line.
 function Theme.CreateHeader(parent, text)
-    local fs = Theme.FontString(parent, "GameFontNormalLarge")
+    local fs = Theme.RoleFontString(parent, "HEADER")
     fs:SetText(text)
     local line = parent:CreateTexture(nil, "ARTWORK")
-    line:SetColorTexture(1, 0.82, 0, 0.25)
+    local c = Theme.Skin().headerLine
+    line:SetColorTexture(c[1], c[2], c[3], c[4])
+    skinned[line] = { kind = "line" }
     line:SetHeight(1)
     line:SetPoint("TOPLEFT", fs, "BOTTOMLEFT", 0, -2)
     line:SetPoint("RIGHT", parent, "RIGHT", -Theme.sizes.pad, 0)
@@ -206,4 +379,13 @@ function Theme.PlaySound(kind)
     if kit and kit[kind] and _G.PlaySound then
         pcall(_G.PlaySound, kit[kind])
     end
+end
+
+-- Live skin switch from the Settings tab / Blizzard settings panel.
+if ns.On then
+    ns:On("BJ_SETTINGS_CHANGED", Theme, function(_, _, path)
+        if path == "ui.skin" then
+            Theme.RefreshSkin()
+        end
+    end)
 end

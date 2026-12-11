@@ -7,6 +7,12 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Window style setting (Settings → General → Window style; also in the Blizzard settings panel):
+  **Classic** (new default) gives BiS Journey a fantasy look – stone/gold dialog frame, carved header strip,
+  gold-rimmed icon, red buttons with gold rims, bronze tabs, gold-rimmed popups, quest-title font for
+  headings and textured progress bars, all from stock client textures. **Modern** keeps the previous flat
+  dark look. Switching applies immediately, no /reload.
+
 - Web preview for GitHub Pages (`web/`, `tools/build_site.py`, `.github/workflows/pages.yml`): BiS lists
   per class, build and phase with stat priority, enchants and route; loot of every instance by boss;
   quests with their gear rewards; item search with slot/quality filters; English and German. Item icons
