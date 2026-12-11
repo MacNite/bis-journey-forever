@@ -7,6 +7,12 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Web preview for GitHub Pages (`web/`, `tools/build_site.py`, `.github/workflows/pages.yml`): BiS lists
+  per class, build and phase with stat priority, enchants and route; loot of every instance by boss;
+  quests with their gear rewards; item search with slot/quality filters; English and German. Item icons
+  (names from Wowhead Forever's tooltip API, `web/icons.json`) and Wowhead hover tooltips.
+- Logo and banner (`docs/branding/`) for the CurseForge project page and the website.
+
 - Quest starts and prerequisite chains for level-60 gear, including separate Alliance and Horde paths for Onyxia's Lair and City of Dalaran.
 - Entrance pins for the three launch raids, updated reputation and weekly quest data, and 33 Onyxia gear alternatives across 19 builds.
 

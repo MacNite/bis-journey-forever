@@ -10,6 +10,9 @@ just entered.
 > headless tests; the in-game verification (see [`docs/FOREVER_CLIENT_NOTES.md`](docs/FOREVER_CLIENT_NOTES.md) §5)
 > is pending. About half of the item data is still marked unverified – corrections are welcome.
 
+**Web preview:** browse every BiS list, the loot of each instance and the quests on
+<https://macnite.github.io/bis-journey-forever/> (built from the same data, icons and tooltips by Wowhead).
+
 <!-- Screenshots: paperdoll, loot browser, journey, dungeon toast, controller mode (to be added). -->
 
 ## Features
@@ -66,6 +69,11 @@ instances, quests, NPCs, factions). `tools/build_data.py` validates them and gen
 loads. Research is done with the prompts in
 [`docs/research/CHATGPT_RESEARCH_PROMPTS.md`](docs/research/CHATGPT_RESEARCH_PROMPTS.md); corrections are
 welcome – see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
+The web preview (`web/`) is built from the same library: `python tools/build_site.py` writes `_site/`
+(serve it with `python -m http.server -d _site`). Item icon names come from Wowhead Forever's tooltip API
+and are kept in `web/icons.json`; refresh them with `python tools/build_site.py --fetch-icons`.
+`.github/workflows/pages.yml` deploys the site on every push to `main` that touches the data or the site.
 
 ## Development
 
