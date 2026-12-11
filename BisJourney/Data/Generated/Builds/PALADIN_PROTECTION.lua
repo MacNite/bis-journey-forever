@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/paladin/protection.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -29,8 +29,13 @@ D.Builds["PALADIN_PROTECTION"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/paladin/protection" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/protection-paladin" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Protection Paladin Phase 1",
+        url = "https://swingtimer.com/bis/protection-paladin/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Schutz", enUS = "Protection" },
   phases = {
@@ -419,6 +424,14 @@ D.Builds["PALADIN_PROTECTION"] = {
             },
             rank = "BIS",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         FEET = {
           { item = 279263, rank = "BIS" },
@@ -458,6 +471,24 @@ D.Builds["PALADIN_PROTECTION"] = {
             rank = "ALT",
           },
         },
+        MAIN_HAND = {
+          {
+            item = 22383,
+            note = {
+              deDE = "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen.",
+              enUS = "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+            },
+            rank = "BIS",
+          },
+          {
+            item = 17075,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
+        },
         NECK = {
           {
             item = 18404,
@@ -466,6 +497,14 @@ D.Builds["PALADIN_PROTECTION"] = {
               enUS = "One reward per Head of Onyxia quest turn-in.",
             },
             rank = "BIS",
+          },
+          {
+            item = 18205,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         RANGED = {

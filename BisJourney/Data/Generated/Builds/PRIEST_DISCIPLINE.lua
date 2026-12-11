@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/priest/discipline.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -33,8 +33,13 @@ D.Builds["PRIEST_DISCIPLINE"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/priest/discipline" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/discipline-priest" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Discipline Priest Phase 1",
+        url = "https://swingtimer.com/bis/discipline-priest/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Disziplin", enUS = "Discipline" },
   phases = {
@@ -477,6 +482,14 @@ D.Builds["PRIEST_DISCIPLINE"] = {
             },
             rank = "BIS",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         CHEST = {
           { item = 279266, rank = "BIS" },
@@ -553,6 +566,24 @@ D.Builds["PRIEST_DISCIPLINE"] = {
             rank = "BIS",
           },
         },
+        OFF_HAND = {
+          {
+            item = 15805,
+            note = {
+              deDE = "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen.",
+              enUS = "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+            },
+            rank = "BIS",
+          },
+          {
+            item = 17067,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
+        },
         RANGED = {
           { item = 279246, rank = "BIS" },
           {
@@ -583,6 +614,14 @@ D.Builds["PRIEST_DISCIPLINE"] = {
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
             },
             rank = "BIS",
+          },
+          {
+            item = 17064,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         WAIST = {

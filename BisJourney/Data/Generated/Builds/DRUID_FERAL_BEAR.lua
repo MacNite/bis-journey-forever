@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/feral_bear.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -33,8 +33,13 @@ D.Builds["DRUID_FERAL_BEAR"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/druid/feral-tank" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/feral-combat-druid" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Feral Tank Druid Phase 1",
+        url = "https://swingtimer.com/bis/feral-tank-druid/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Wilder Kampf (Bär)", enUS = "Feral (Bear)" },
   phases = {
@@ -375,6 +380,14 @@ D.Builds["DRUID_FERAL_BEAR"] = {
               enUS = "One reward per Head of Onyxia quest turn-in.",
             },
             rank = "BIS",
+          },
+          {
+            item = 18205,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
       },

@@ -35,7 +35,10 @@
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
-        "https://www.wowhead.com/forever/npc=9077"
+        "https://www.wowhead.com/forever/npc=9077",
+        "https://www.wowhead.com/forever/de/npc=9077",
+        "https://foreverdb.net/quest/4941",
+        "https://foreverdb.net/quest/98325"
       ],
       "npcId": 9077,
       "location": {
@@ -59,7 +62,14 @@
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
-        "https://www.wowhead.com/forever/npc=4949"
+        "https://www.wowhead.com/forever/npc=4949",
+        "https://www.wowhead.com/forever/de/npc=4949",
+        "https://foreverdb.net/quest/7491",
+        "https://foreverdb.net/quest/4003",
+        "https://foreverdb.net/quest/4002",
+        "https://foreverdb.net/quest/6567",
+        "https://foreverdb.net/quest/6566",
+        "https://foreverdb.net/quest/4974"
       ],
       "npcId": 4949,
       "location": {
@@ -83,12 +93,15 @@
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=5944"
+        "https://www.wowhead.com/forever/quest=5944",
+        "https://www.wowhead.com/forever/npc=1842",
+        "https://www.wowhead.com/forever/de/npc=1842",
+        "https://foreverdb.net/quest/5944"
       ],
       "location": {
         "uiMapId": null,
-        "x": null,
-        "y": null,
+        "x": 0.42,
+        "y": 0.148,
         "zone": {
           "enUS": "Western Plaguelands",
           "deDE": "Westliche Pestländer"
@@ -173,8 +186,13 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=14828/gelvas-grimegate"
-      ]
+        "https://www.wowhead.com/forever/npc=14828/gelvas-grimegate",
+        "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+      ],
+      "note": {
+        "enUS": "When the Darkmoon Faire is active, find him in Elwynn Forest (41.5, 68.9) or Mulgore (37.3, 37.7).",
+        "deDE": "Während des Dunkelmond-Jahrmarkts findet ihr ihn im Wald von Elwynn (41,5, 68,9) oder in Mulgore (37,3, 37,7)."
+      }
     },
     {
       "key": "KELM_HARGUNTH",
@@ -199,8 +217,28 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=230317/mokvar"
-      ]
+        "https://www.wowhead.com/forever/npc=230317/mokvar",
+        "https://www.wowhead.com/forever/npc=16012",
+        "https://www.wowhead.com/forever/de/npc=16012",
+        "https://foreverdb.net/quest/8914",
+        "https://foreverdb.net/quest/8923",
+        "https://foreverdb.net/quest/9008",
+        "https://www.wowhead.com/forever/npc=230317",
+        "https://www.wowhead.com/forever/de/npc=230317",
+        "https://foreverdb.net/quest/84172",
+        "https://foreverdb.net/quest/84173",
+        "https://foreverdb.net/quest/84175",
+        "https://foreverdb.net/quest/84177"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Orgrimmar",
+          "deDE": "Orgrimmar"
+        },
+        "x": 0.349,
+        "y": 0.38
+      }
     },
     {
       "key": "DELIANA",
@@ -212,8 +250,29 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=230319/deliana"
-      ]
+        "https://www.wowhead.com/forever/npc=230319/deliana",
+        "https://www.wowhead.com/forever/npc=16013",
+        "https://www.wowhead.com/forever/de/npc=16013",
+        "https://foreverdb.net/quest/8906",
+        "https://foreverdb.net/quest/97447",
+        "https://www.wowhead.com/forever/npc=230319",
+        "https://www.wowhead.com/forever/de/npc=230319",
+        "https://foreverdb.net/quest/8922",
+        "https://foreverdb.net/quest/9000",
+        "https://foreverdb.net/quest/84164",
+        "https://foreverdb.net/quest/84168",
+        "https://foreverdb.net/quest/84165",
+        "https://foreverdb.net/quest/84169"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Ironforge",
+          "deDE": "Eisenschmiede"
+        },
+        "x": 0.432,
+        "y": 0.522
+      }
     },
     {
       "key": "IRONFORGE_GUARD",
@@ -257,14 +316,19 @@
     {
       "key": "GATEKEEPER_RAGEROAR",
       "name": {
-        "enUS": "Gatekeeper Rageroar"
+        "enUS": "Gatekeeper Rageroar",
+        "deDE": "Torhüter Donnerschrei"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards"
+        "https://www.wowhead.com/forever/guide/blackmaw-hold-dungeon-overview-location-rewards",
+        "https://www.wowhead.com/forever/npc=236573",
+        "https://www.wowhead.com/forever/de/npc=236573",
+        "https://foreverdb.net/quest/92065",
+        "https://foreverdb.net/quest/86798"
       ],
-      "npcId": null,
+      "npcId": 236573,
       "location": {
         "zone": {
           "enUS": "Azshara",
@@ -278,45 +342,58 @@
     },
     {
       "key": "TIALA_WHITEMANE",
-      "npcId": null,
+      "npcId": 40833,
       "name": {
-        "enUS": "Tiala Whitemane"
+        "enUS": "Tiala Whitemane",
+        "deDE": "Tiala Weißmähne"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/quest=93848",
-        "https://www.wowhead.com/forever/quest=99670"
+        "https://www.wowhead.com/forever/quest=99670",
+        "https://www.wowhead.com/forever/npc=40833",
+        "https://www.wowhead.com/forever/de/npc=40833",
+        "https://foreverdb.net/quest/93848",
+        "https://foreverdb.net/quest/92833",
+        "https://foreverdb.net/quest/92169",
+        "https://foreverdb.net/quest/99670"
       ],
       "location": {
         "uiMapId": null,
-        "x": null,
-        "y": null,
+        "x": 0.689,
+        "y": 0.505,
         "zone": {
           "enUS": "Mount Hyjal",
           "deDE": "Hyjal"
         }
       },
       "note": {
-        "enUS": "Identified as quest giver or chain NPC in a Forever quest/guide; NPC ID and exact location pending."
+        "enUS": "At the Summit of Eternity in Mount Hyjal.",
+        "deDE": "Am Gipfel der Ewigkeit in Hyjal."
       }
     },
     {
       "key": "BERDUN_CLIFFBREW",
       "npcId": 240482,
       "name": {
-        "enUS": "Berdun Cliffbrew"
+        "enUS": "Berdun Cliffbrew",
+        "deDE": "Berdun Cliffbrew"
       },
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
         "https://www.wowhead.com/forever/npc=240482",
-        "https://www.wowhead.com/forever/quest=89015"
+        "https://www.wowhead.com/forever/quest=89015",
+        "https://www.wowhead.com/forever/de/npc=240482",
+        "https://foreverdb.net/quest/89015",
+        "https://foreverdb.net/quest/89001",
+        "https://foreverdb.net/quest/89228"
       ],
       "location": {
         "uiMapId": null,
-        "x": null,
-        "y": null,
+        "x": 0.126,
+        "y": 0.773,
         "zone": {
           "enUS": "Azshara",
           "deDE": "Azshara"
@@ -360,12 +437,15 @@
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7488"
+        "https://www.wowhead.com/forever/quest=7488",
+        "https://www.wowhead.com/forever/npc=7877",
+        "https://www.wowhead.com/forever/de/npc=7877",
+        "https://foreverdb.net/quest/7488"
       ],
       "location": {
         "uiMapId": null,
-        "x": null,
-        "y": null,
+        "x": 0.304,
+        "y": 0.461,
         "zone": {
           "enUS": "Feralas",
           "deDE": "Feralas"
@@ -385,12 +465,15 @@
       "kind": "QUEST_GIVER",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/quest=7489"
+        "https://www.wowhead.com/forever/quest=7489",
+        "https://www.wowhead.com/forever/npc=7776",
+        "https://www.wowhead.com/forever/de/npc=7776",
+        "https://foreverdb.net/quest/7489"
       ],
       "location": {
         "uiMapId": null,
-        "x": null,
-        "y": null,
+        "x": 0.761,
+        "y": 0.438,
         "zone": {
           "enUS": "Feralas",
           "deDE": "Feralas"
@@ -410,8 +493,20 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=13698/keeper-marandis"
-      ]
+        "https://www.wowhead.com/forever/npc=13698/keeper-marandis",
+        "https://www.wowhead.com/forever/npc=13698",
+        "https://www.wowhead.com/forever/de/npc=13698",
+        "https://foreverdb.net/quest/7065"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Desolace",
+          "deDE": "Desolace"
+        },
+        "x": 0.639,
+        "y": 0.106
+      }
     },
     {
       "key": "SELENDRA",
@@ -423,8 +518,20 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=13699/selendra"
-      ]
+        "https://www.wowhead.com/forever/npc=13699/selendra",
+        "https://www.wowhead.com/forever/npc=13699",
+        "https://www.wowhead.com/forever/de/npc=13699",
+        "https://foreverdb.net/quest/7064"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Desolace",
+          "deDE": "Desolace"
+        },
+        "x": 0.269,
+        "y": 0.777
+      }
     },
     {
       "key": "LINKEN",
@@ -436,8 +543,21 @@
       "kind": "VENDOR",
       "verified": false,
       "refs": [
-        "https://www.wowhead.com/forever/npc=8737/linken"
-      ]
+        "https://www.wowhead.com/forever/npc=8737/linken",
+        "https://www.wowhead.com/forever/npc=8737",
+        "https://www.wowhead.com/forever/de/npc=8737",
+        "https://foreverdb.net/quest/3962",
+        "https://foreverdb.net/quest/3908"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Un'Goro Crater",
+          "deDE": "Krater von Un'Goro"
+        },
+        "x": 0.447,
+        "y": 0.082
+      }
     },
     {
       "key": "FAYRAN_ELTHAS",
@@ -475,6 +595,1615 @@
       "refs": [
         "https://www.wowhead.com/forever/npc=214954/rix-xizzix"
       ]
+    },
+    {
+      "key": "NELANNA_KEENEYE",
+      "npcId": 266861,
+      "name": {
+        "enUS": "Nelanna Keeneye",
+        "deDE": "Nelanna Keeneye"
+      },
+      "kind": "REPUTATION_QUARTERMASTER",
+      "side": "BOTH",
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Winterspring",
+          "deDE": "Winterquell"
+        },
+        "x": 0.528,
+        "y": 0.404
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/npc=266861",
+        "https://www.wowhead.com/forever/de/npc=266861",
+        "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards"
+      ],
+      "verified": false
+    },
+    {
+      "key": "RHYLIN_STONETHORN",
+      "npcId": 255151,
+      "name": {
+        "enUS": "Rhylin Stonethorn",
+        "deDE": "Rhylin Stonethorn"
+      },
+      "kind": "REPUTATION_QUARTERMASTER",
+      "side": "BOTH",
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.706,
+        "y": 0.512
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/npc=255151",
+        "https://www.wowhead.com/forever/de/npc=255151",
+        "https://www.wowhead.com/forever/item=274379/rousing-seed-pod"
+      ],
+      "verified": false
+    },
+    {
+      "key": "DALA_FAIRMAW",
+      "npcId": 256629,
+      "name": {
+        "enUS": "Dala Fairmaw",
+        "deDE": "Dala Fairmaw"
+      },
+      "kind": "REPUTATION_QUARTERMASTER",
+      "side": "BOTH",
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.21,
+        "y": 0.784
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/npc=256629",
+        "https://www.wowhead.com/forever/de/npc=256629",
+        "https://www.wowhead.com/forever/item=262801/barkskin-satchel"
+      ],
+      "verified": false
+    },
+    {
+      "key": "BRERUFA",
+      "npcId": 256978,
+      "name": {
+        "enUS": "Brerufa",
+        "deDE": "Brerufa"
+      },
+      "kind": "QUEST_GIVER",
+      "side": "BOTH",
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.206,
+        "y": 0.717
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/npc=256978",
+        "https://www.wowhead.com/forever/de/npc=256978",
+        "https://www.wowhead.com/forever/quest=93925/beads-for-brerufa"
+      ],
+      "verified": false
+    },
+    {
+      "key": "MYRANDA_THE_HAG",
+      "npcId": 11872,
+      "name": {
+        "enUS": "Myranda the Hag",
+        "deDE": "Myranda die Vettel"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=11872",
+        "https://www.wowhead.com/forever/de/npc=11872",
+        "https://foreverdb.net/quest/5862",
+        "https://foreverdb.net/quest/6569",
+        "https://foreverdb.net/quest/6570"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Western Plaguelands",
+          "deDE": "Westliche Pestländer"
+        },
+        "x": 0.508,
+        "y": 0.779
+      }
+    },
+    {
+      "key": "TIRION_FORDRING",
+      "npcId": 1855,
+      "name": {
+        "enUS": "Tirion Fordring",
+        "deDE": "Tirion Fordring"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=1855",
+        "https://www.wowhead.com/forever/de/npc=1855",
+        "https://foreverdb.net/quest/5861",
+        "https://foreverdb.net/quest/5543",
+        "https://foreverdb.net/quest/5846",
+        "https://foreverdb.net/quest/5845",
+        "https://foreverdb.net/quest/5781",
+        "https://foreverdb.net/quest/5742"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Eastern Plaguelands",
+          "deDE": "Östliche Pestländer"
+        },
+        "x": 0.051,
+        "y": 0.356
+      }
+    },
+    {
+      "key": "ARTIST_RENFRAY",
+      "npcId": 11936,
+      "name": {
+        "enUS": "Artist Renfray",
+        "deDE": "Grafiker Renfray"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=11936",
+        "https://www.wowhead.com/forever/de/npc=11936",
+        "https://foreverdb.net/quest/5848"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Western Plaguelands",
+          "deDE": "Westliche Pestländer"
+        },
+        "x": 0.657,
+        "y": 0.754
+      }
+    },
+    {
+      "key": "ANTHION_HARMON",
+      "npcId": 16016,
+      "name": {
+        "enUS": "Anthion Harmon",
+        "deDE": "Anthion Harmon"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=16016",
+        "https://www.wowhead.com/forever/de/npc=16016",
+        "https://foreverdb.net/quest/8952",
+        "https://foreverdb.net/quest/8945",
+        "https://foreverdb.net/quest/8948",
+        "https://foreverdb.net/quest/8947",
+        "https://foreverdb.net/quest/9017"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Eastern Plaguelands",
+          "deDE": "Östliche Pestländer"
+        },
+        "x": 0.261,
+        "y": 0.117
+      }
+    },
+    {
+      "key": "FALRIN_TREESHAPER",
+      "npcId": 16032,
+      "name": {
+        "enUS": "Falrin Treeshaper",
+        "deDE": "Falrin Treeshaper"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=16032",
+        "https://www.wowhead.com/forever/de/npc=16032",
+        "https://foreverdb.net/quest/9015",
+        "https://foreverdb.net/quest/8950",
+        "https://foreverdb.net/quest/8949"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Dire Maul",
+          "deDE": "Düsterbruch"
+        }
+      },
+      "note": {
+        "enUS": "Inside Dire Maul.",
+        "deDE": "In der Instanz Düsterbruch."
+      }
+    },
+    {
+      "key": "YSIDA_HARMON",
+      "npcId": 16031,
+      "name": {
+        "enUS": "Ysida Harmon",
+        "deDE": "Ysida Harmon"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=16031",
+        "https://www.wowhead.com/forever/de/npc=16031",
+        "https://foreverdb.net/quest/8946"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stratholme",
+          "deDE": "Stratholme"
+        }
+      },
+      "note": {
+        "enUS": "Inside Stratholme.",
+        "deDE": "In der Instanz Stratholme."
+      }
+    },
+    {
+      "key": "BODLEY",
+      "npcId": 16033,
+      "name": {
+        "enUS": "Bodley",
+        "deDE": "Bodley"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=16033",
+        "https://www.wowhead.com/forever/de/npc=16033",
+        "https://foreverdb.net/quest/8997",
+        "https://foreverdb.net/quest/8961",
+        "https://foreverdb.net/quest/8998"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Burning Steppes",
+          "deDE": "Brennende Steppe"
+        },
+        "x": 0.323,
+        "y": 0.259
+      }
+    },
+    {
+      "key": "IMAGE_OF_ARCHMAGE_MODERA",
+      "npcId": 269127,
+      "name": {
+        "enUS": "Image of Archmage Modera",
+        "deDE": "Abbild der Erzmagierin Modera"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=269127",
+        "https://www.wowhead.com/forever/de/npc=269127",
+        "https://foreverdb.net/quest/92458",
+        "https://foreverdb.net/quest/96984"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Silverpine Forest",
+          "deDE": "Silberwald"
+        },
+        "x": 0.686,
+        "y": 0.452
+      }
+    },
+    {
+      "key": "EMISSARY_JACQUES",
+      "npcId": 247264,
+      "name": {
+        "enUS": "Emissary Jacques",
+        "deDE": "Abgesandter Jacques"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=247264",
+        "https://www.wowhead.com/forever/de/npc=247264",
+        "https://foreverdb.net/quest/92432"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Hillsbrad Foothills",
+          "deDE": "Vorgebirge des Hügellands"
+        },
+        "x": 0.483,
+        "y": 0.6
+      }
+    },
+    {
+      "key": "MAGUS_WORDEEN_VOIDGLARE",
+      "npcId": 2410,
+      "name": {
+        "enUS": "Magus Wordeen Voidglare",
+        "deDE": "Magus Wordeen Voidglare"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=2410",
+        "https://www.wowhead.com/forever/de/npc=2410",
+        "https://foreverdb.net/quest/92434",
+        "https://foreverdb.net/quest/93680",
+        "https://foreverdb.net/quest/545",
+        "https://foreverdb.net/quest/544"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Hillsbrad Foothills",
+          "deDE": "Vorgebirge des Hügellands"
+        },
+        "x": 0.616,
+        "y": 0.208
+      }
+    },
+    {
+      "key": "HALEH",
+      "npcId": 10929,
+      "name": {
+        "enUS": "Haleh",
+        "deDE": "Haleh"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10929",
+        "https://www.wowhead.com/forever/de/npc=10929",
+        "https://foreverdb.net/quest/6502",
+        "https://foreverdb.net/quest/5162",
+        "https://foreverdb.net/quest/5161"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Winterspring",
+          "deDE": "Winterquell"
+        },
+        "x": 0.545,
+        "y": 0.513
+      }
+    },
+    {
+      "key": "REXXAR",
+      "npcId": 10182,
+      "name": {
+        "enUS": "Rexxar",
+        "deDE": "Rexxar"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10182",
+        "https://www.wowhead.com/forever/de/npc=10182",
+        "https://foreverdb.net/quest/6602",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-attunement-guide",
+        "https://foreverdb.net/quest/6568"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Desolace",
+          "deDE": "Desolace"
+        }
+      },
+      "note": {
+        "enUS": "Patrols from northern Desolace to the Twin Colossals in Feralas.",
+        "deDE": "Patrouilliert vom Norden von Desolace bis zu den Zwillingskolossen in Feralas."
+      }
+    },
+    {
+      "key": "EMBERSTRIFE",
+      "npcId": 10321,
+      "name": {
+        "enUS": "Emberstrife",
+        "deDE": "Aschenschwinge"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10321",
+        "https://www.wowhead.com/forever/de/npc=10321",
+        "https://foreverdb.net/quest/6601",
+        "https://foreverdb.net/quest/6582",
+        "https://foreverdb.net/quest/6585",
+        "https://foreverdb.net/quest/6583",
+        "https://foreverdb.net/quest/6584"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Dustwallow Marsh",
+          "deDE": "Düstermarschen"
+        },
+        "x": 0.567,
+        "y": 0.876
+      }
+    },
+    {
+      "key": "HIGHLORD_BOLVAR_FORDRAGON",
+      "npcId": 1748,
+      "name": {
+        "enUS": "Highlord Bolvar Fordragon",
+        "deDE": "Hochlord Bolvar Fordragon"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=1748",
+        "https://www.wowhead.com/forever/de/npc=1748",
+        "https://foreverdb.net/quest/7496",
+        "https://foreverdb.net/quest/4185",
+        "https://foreverdb.net/quest/4186"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.801,
+        "y": 0.385
+      }
+    },
+    {
+      "key": "MARSHAL_MAXWELL",
+      "npcId": 9560,
+      "name": {
+        "enUS": "Marshal Maxwell",
+        "deDE": "Marshal Maxwell"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9560",
+        "https://www.wowhead.com/forever/de/npc=9560",
+        "https://foreverdb.net/quest/5102",
+        "https://foreverdb.net/quest/4241",
+        "https://foreverdb.net/quest/6402",
+        "https://foreverdb.net/quest/5081",
+        "https://foreverdb.net/quest/4224"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Burning Steppes",
+          "deDE": "Brennende Steppe"
+        },
+        "x": 0.847,
+        "y": 0.689
+      }
+    },
+    {
+      "key": "GORN_ONE_EYE",
+      "npcId": 11555,
+      "name": {
+        "enUS": "Gorn One Eye",
+        "deDE": "Gorn Einauge"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=11555",
+        "https://www.wowhead.com/forever/de/npc=11555",
+        "https://foreverdb.net/quest/86814",
+        "https://foreverdb.net/quest/87346"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Felwood",
+          "deDE": "Teufelswald"
+        },
+        "x": 0.652,
+        "y": 0.027
+      }
+    },
+    {
+      "key": "KORSA",
+      "npcId": 236770,
+      "name": {
+        "enUS": "Korsa",
+        "deDE": "Korsa"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=236770",
+        "https://www.wowhead.com/forever/de/npc=236770",
+        "https://foreverdb.net/quest/86797",
+        "https://foreverdb.net/quest/86777"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        },
+        "x": 0.63,
+        "y": 0.215
+      }
+    },
+    {
+      "key": "VOGGAH_DEATHGRIP",
+      "npcId": 13817,
+      "name": {
+        "enUS": "Voggah Deathgrip",
+        "deDE": "Voggah Deathgrip"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13817",
+        "https://www.wowhead.com/forever/de/npc=13817",
+        "https://foreverdb.net/quest/8272",
+        "https://foreverdb.net/quest/7142"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Alterac Mountains",
+          "deDE": "Alteracgebirge"
+        },
+        "x": 0.637,
+        "y": 0.605
+      }
+    },
+    {
+      "key": "REGINALD_WINDSOR",
+      "npcId": 12580,
+      "name": {
+        "enUS": "Reginald Windsor",
+        "deDE": "Reginald Windsor"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=12580",
+        "https://www.wowhead.com/forever/de/npc=12580",
+        "https://foreverdb.net/quest/6403"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.738,
+        "y": 0.908
+      }
+    },
+    {
+      "key": "MARSHAL_WINDSOR",
+      "npcId": 9023,
+      "name": {
+        "enUS": "Marshal Windsor",
+        "deDE": "Marshal Windsor"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9023",
+        "https://www.wowhead.com/forever/de/npc=9023",
+        "https://foreverdb.net/quest/4322",
+        "https://foreverdb.net/quest/4282",
+        "https://foreverdb.net/quest/4242"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Depths",
+          "deDE": "Blackrocktiefen"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Depths.",
+        "deDE": "In der Instanz Blackrocktiefen."
+      }
+    },
+    {
+      "key": "SQUIRE_ROWE",
+      "npcId": 17804,
+      "name": {
+        "enUS": "Squire Rowe",
+        "deDE": "Knappe Rowe"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=17804",
+        "https://www.wowhead.com/forever/de/npc=17804",
+        "https://foreverdb.net/quest/99435"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.74,
+        "y": 0.903
+      }
+    },
+    {
+      "key": "PROSPECTOR_STONEHEWER",
+      "npcId": 13816,
+      "name": {
+        "enUS": "Prospector Stonehewer",
+        "deDE": "Ausgrabungsleiter Stonehewer"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=13816",
+        "https://www.wowhead.com/forever/de/npc=13816",
+        "https://foreverdb.net/quest/8271",
+        "https://foreverdb.net/quest/7141"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Alterac Mountains",
+          "deDE": "Alteracgebirge"
+        },
+        "x": 0.406,
+        "y": 0.796
+      },
+      "note": {
+        "enUS": "Also inside Alterac Valley (42.6, 13.5).",
+        "deDE": "Auch im Alteractal (42,6, 13,5)."
+      }
+    },
+    {
+      "key": "J_D_COLLIE",
+      "npcId": 9117,
+      "name": {
+        "enUS": "J.D. Collie",
+        "deDE": "J.D. Collie"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9117",
+        "https://www.wowhead.com/forever/de/npc=9117",
+        "https://foreverdb.net/quest/3961",
+        "https://foreverdb.net/quest/3942"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Un'Goro Crater",
+          "deDE": "Krater von Un'Goro"
+        },
+        "x": 0.419,
+        "y": 0.026
+      }
+    },
+    {
+      "key": "PRINCESS_MOIRA_BRONZEBEARD",
+      "npcId": 8929,
+      "name": {
+        "enUS": "Princess Moira Bronzebeard",
+        "deDE": "Prinzessin Moira Bronzebeard"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8929",
+        "https://www.wowhead.com/forever/de/npc=8929",
+        "https://foreverdb.net/quest/4004"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Depths",
+          "deDE": "Blackrocktiefen"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Depths.",
+        "deDE": "In der Instanz Blackrocktiefen."
+      }
+    },
+    {
+      "key": "COMMANDER_GORSHAK",
+      "npcId": 9020,
+      "name": {
+        "enUS": "Commander Gor'shak",
+        "deDE": "Kommandant Gor'shak"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9020",
+        "https://www.wowhead.com/forever/de/npc=9020",
+        "https://foreverdb.net/quest/4001",
+        "https://foreverdb.net/quest/3982"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Depths",
+          "deDE": "Blackrocktiefen"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Depths.",
+        "deDE": "In der Instanz Blackrocktiefen."
+      }
+    },
+    {
+      "key": "GALAMAV_THE_MARKSMAN",
+      "npcId": 9081,
+      "name": {
+        "enUS": "Galamav the Marksman",
+        "deDE": "Galamav der Schütze"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9081",
+        "https://www.wowhead.com/forever/de/npc=9081",
+        "https://foreverdb.net/quest/3981"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Badlands",
+          "deDE": "Ödland"
+        },
+        "x": 0.059,
+        "y": 0.477
+      }
+    },
+    {
+      "key": "KETHARAS",
+      "npcId": 256222,
+      "name": {
+        "enUS": "Ketharas",
+        "deDE": "Ketharas"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=256222",
+        "https://www.wowhead.com/forever/de/npc=256222",
+        "https://foreverdb.net/quest/90647",
+        "https://foreverdb.net/quest/92612"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.733,
+        "y": 0.818
+      }
+    },
+    {
+      "key": "KURLL",
+      "npcId": 3621,
+      "name": {
+        "enUS": "Kurll",
+        "deDE": "Kurll"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=3621",
+        "https://www.wowhead.com/forever/de/npc=3621",
+        "https://foreverdb.net/quest/91611",
+        "https://foreverdb.net/quest/91488",
+        "https://foreverdb.net/quest/91610"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        },
+        "x": 0.219,
+        "y": 0.521
+      }
+    },
+    {
+      "key": "EVA_SARKHOFF",
+      "npcId": 11216,
+      "name": {
+        "enUS": "Eva Sarkhoff",
+        "deDE": "Eva Sarkhoff"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=11216",
+        "https://www.wowhead.com/forever/de/npc=11216",
+        "https://foreverdb.net/quest/5384",
+        "https://foreverdb.net/quest/5382",
+        "https://foreverdb.net/quest/5515"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Western Plaguelands",
+          "deDE": "Westliche Pestländer"
+        },
+        "x": 0.702,
+        "y": 0.738
+      }
+    },
+    {
+      "key": "CRIER_GOODMAN",
+      "npcId": 2198,
+      "name": {
+        "enUS": "Crier Goodman",
+        "deDE": "Ausrufer Goodman"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=2198",
+        "https://www.wowhead.com/forever/de/npc=2198",
+        "https://foreverdb.net/quest/7494"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.676,
+        "y": 0.64
+      }
+    },
+    {
+      "key": "WARCALLER_GORLACH",
+      "npcId": 10880,
+      "name": {
+        "enUS": "Warcaller Gorlach",
+        "deDE": "Kriegsrufer Gorlach"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10880",
+        "https://www.wowhead.com/forever/de/npc=10880",
+        "https://foreverdb.net/quest/7492"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Orgrimmar",
+          "deDE": "Orgrimmar"
+        },
+        "x": 0.479,
+        "y": 0.642
+      }
+    },
+    {
+      "key": "BIJOU",
+      "npcId": 10257,
+      "name": {
+        "enUS": "Bijou",
+        "deDE": "Bijou"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10257",
+        "https://www.wowhead.com/forever/de/npc=10257",
+        "https://foreverdb.net/quest/5002",
+        "https://foreverdb.net/quest/5001"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Spire",
+          "deDE": "Blackrockspitze"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Spire.",
+        "deDE": "In der Instanz Blackrockspitze."
+      }
+    },
+    {
+      "key": "SHENDRALAR_ANCIENT",
+      "npcId": 14358,
+      "name": {
+        "enUS": "Shen'dralar Ancient",
+        "deDE": "Uralte Shen'dralar"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14358",
+        "https://www.wowhead.com/forever/de/npc=14358",
+        "https://foreverdb.net/quest/7462",
+        "https://foreverdb.net/quest/7461",
+        "https://foreverdb.net/quest/7877"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Dire Maul",
+          "deDE": "Düsterbruch"
+        }
+      },
+      "note": {
+        "enUS": "Inside Dire Maul.",
+        "deDE": "In der Instanz Düsterbruch."
+      }
+    },
+    {
+      "key": "CURATOR_THORIUS",
+      "npcId": 8256,
+      "name": {
+        "enUS": "Curator Thorius",
+        "deDE": "Kurator Thorius"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8256",
+        "https://www.wowhead.com/forever/de/npc=8256",
+        "https://foreverdb.net/quest/95925"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Ironforge",
+          "deDE": "Eisenschmiede"
+        },
+        "x": 0.718,
+        "y": 0.164
+      }
+    },
+    {
+      "key": "GRYPHON_MASTER_TALONAXE",
+      "npcId": 5636,
+      "name": {
+        "enUS": "Gryphon Master Talonaxe",
+        "deDE": "Greifenmeister Talonaxe"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=5636",
+        "https://www.wowhead.com/forever/de/npc=5636",
+        "https://foreverdb.net/quest/2994",
+        "https://foreverdb.net/quest/2989",
+        "https://foreverdb.net/quest/2990",
+        "https://foreverdb.net/quest/2988"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "The Hinterlands",
+          "deDE": "Hinterland"
+        },
+        "x": 0.098,
+        "y": 0.445
+      }
+    },
+    {
+      "key": "THADIUS_GRIMSHADE",
+      "npcId": 8022,
+      "name": {
+        "enUS": "Thadius Grimshade",
+        "deDE": "Thadius Grimshade"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8022",
+        "https://www.wowhead.com/forever/de/npc=8022",
+        "https://foreverdb.net/quest/2993",
+        "https://foreverdb.net/quest/2991",
+        "https://foreverdb.net/quest/2992"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blasted Lands",
+          "deDE": "Verwüstete Lande"
+        },
+        "x": 0.67,
+        "y": 0.194
+      }
+    },
+    {
+      "key": "VETERAN_OF_THE_THIRD_WAR",
+      "npcId": 265375,
+      "name": {
+        "enUS": "Veteran of the Third War",
+        "deDE": "Veteran des Dritten Krieges"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=265375",
+        "https://www.wowhead.com/forever/de/npc=265375",
+        "https://foreverdb.net/quest/96558",
+        "https://foreverdb.net/quest/93567"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.275,
+        "y": 0.51
+      }
+    },
+    {
+      "key": "MASTER_APOTHECARY_FARANELL",
+      "npcId": 2055,
+      "name": {
+        "enUS": "Master Apothecary Faranell",
+        "deDE": "Apothekermeister Faranell"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=2055",
+        "https://www.wowhead.com/forever/de/npc=2055",
+        "https://foreverdb.net/quest/95926"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Undercity",
+          "deDE": "Unterstadt"
+        },
+        "x": 0.486,
+        "y": 0.694
+      }
+    },
+    {
+      "key": "SALFA",
+      "npcId": 11556,
+      "name": {
+        "enUS": "Salfa",
+        "deDE": "Salfa"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=11556",
+        "https://www.wowhead.com/forever/de/npc=11556",
+        "https://foreverdb.net/quest/8464"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Winterspring",
+          "deDE": "Winterquell"
+        },
+        "x": 0.278,
+        "y": 0.345
+      }
+    },
+    {
+      "key": "MAERION_THAELEMACHES",
+      "npcId": 267097,
+      "name": {
+        "enUS": "Maerion Thaelemaches",
+        "deDE": "Maerion Thaelemaches"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=267097",
+        "https://www.wowhead.com/forever/de/npc=267097",
+        "https://foreverdb.net/quest/97010",
+        "https://foreverdb.net/quest/97009"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Mount Hyjal",
+          "deDE": "Hyjal"
+        },
+        "x": 0.632,
+        "y": 0.259
+      }
+    },
+    {
+      "key": "JEZIBA",
+      "npcId": 10976,
+      "name": {
+        "enUS": "Jeziba",
+        "deDE": "Jeziba"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10976",
+        "https://www.wowhead.com/forever/de/npc=10976",
+        "https://foreverdb.net/quest/5164"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Western Plaguelands",
+          "deDE": "Westliche Pestländer"
+        },
+        "x": 0.394,
+        "y": 0.668
+      }
+    },
+    {
+      "key": "AWBEE",
+      "npcId": 10740,
+      "name": {
+        "enUS": "Awbee",
+        "deDE": "Awbee"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10740",
+        "https://www.wowhead.com/forever/de/npc=10740",
+        "https://foreverdb.net/quest/5160"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Spire",
+          "deDE": "Blackrockspitze"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Spire.",
+        "deDE": "In der Instanz Blackrockspitze."
+      }
+    },
+    {
+      "key": "ARCHMAGE_XYLEM",
+      "npcId": 8379,
+      "name": {
+        "enUS": "Archmage Xylem",
+        "deDE": "Erzmagier Xylem"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8379",
+        "https://www.wowhead.com/forever/de/npc=8379",
+        "https://foreverdb.net/quest/8251",
+        "https://foreverdb.net/quest/8235",
+        "https://foreverdb.net/quest/8236"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        },
+        "x": 0.295,
+        "y": 0.404
+      }
+    },
+    {
+      "key": "LORD_JORACH_RAVENHOLDT",
+      "npcId": 6768,
+      "name": {
+        "enUS": "Lord Jorach Ravenholdt",
+        "deDE": "Lord Jorach Ravenholdt"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=6768",
+        "https://www.wowhead.com/forever/de/npc=6768",
+        "https://foreverdb.net/quest/8234"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Alterac Mountains",
+          "deDE": "Alteracgebirge"
+        },
+        "x": 0.861,
+        "y": 0.79
+      }
+    },
+    {
+      "key": "OSBORNE_THE_NIGHT_MAN",
+      "npcId": 918,
+      "name": {
+        "enUS": "Osborne the Night Man",
+        "deDE": "Osborne der Nachtmensch"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=918",
+        "https://www.wowhead.com/forever/de/npc=918",
+        "https://foreverdb.net/quest/8233"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.772,
+        "y": 0.652
+      }
+    },
+    {
+      "key": "ELDRUN_STORMBREAKER",
+      "npcId": 258098,
+      "name": {
+        "enUS": "Eldrun Stormbreaker",
+        "deDE": "Eldrun Stormbreaker"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=258098",
+        "https://www.wowhead.com/forever/de/npc=258098",
+        "https://foreverdb.net/quest/97169"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Ironforge",
+          "deDE": "Eisenschmiede"
+        },
+        "x": 0.473,
+        "y": 0.132
+      }
+    },
+    {
+      "key": "FALLEN_HERO_OF_THE_HORDE",
+      "npcId": 7572,
+      "name": {
+        "enUS": "Fallen Hero of the Horde",
+        "deDE": "Gefallener Held der Horde"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=7572",
+        "https://www.wowhead.com/forever/de/npc=7572",
+        "https://foreverdb.net/quest/8425",
+        "https://foreverdb.net/quest/8423",
+        "https://foreverdb.net/quest/8424"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Swamp of Sorrows",
+          "deDE": "Sümpfe des Elends"
+        },
+        "x": 0.342,
+        "y": 0.66
+      }
+    },
+    {
+      "key": "WU_SHEN",
+      "npcId": 5479,
+      "name": {
+        "enUS": "Wu Shen",
+        "deDE": "Wu Shen"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=5479",
+        "https://www.wowhead.com/forever/de/npc=5479",
+        "https://foreverdb.net/quest/8417"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.806,
+        "y": 0.597
+      }
+    },
+    {
+      "key": "OGTINC",
+      "npcId": 8405,
+      "name": {
+        "enUS": "Ogtinc",
+        "deDE": "Ogtinc"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=8405",
+        "https://www.wowhead.com/forever/de/npc=8405",
+        "https://foreverdb.net/quest/8257",
+        "https://foreverdb.net/quest/8256",
+        "https://foreverdb.net/quest/8255"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Azshara",
+          "deDE": "Azshara"
+        },
+        "x": 0.423,
+        "y": 0.427
+      }
+    },
+    {
+      "key": "BROTHER_JOSHUA",
+      "npcId": 5489,
+      "name": {
+        "enUS": "Brother Joshua",
+        "deDE": "Bruder Joshua"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=5489",
+        "https://www.wowhead.com/forever/de/npc=5489",
+        "https://foreverdb.net/quest/8254"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Stormwind City",
+          "deDE": "Sturmwind"
+        },
+        "x": 0.495,
+        "y": 0.451
+      }
+    },
+    {
+      "key": "TRENTON_LIGHTHAMMER",
+      "npcId": 7804,
+      "name": {
+        "enUS": "Trenton Lighthammer",
+        "deDE": "Trenton Lighthammer"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=7804",
+        "https://www.wowhead.com/forever/de/npc=7804",
+        "https://foreverdb.net/quest/3321",
+        "https://foreverdb.net/quest/2771"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Tanaris",
+          "deDE": "Tanaris"
+        },
+        "x": 0.514,
+        "y": 0.287
+      }
+    },
+    {
+      "key": "CHIEF_ENGINEER_BILGEWHIZZLE",
+      "npcId": 7407,
+      "name": {
+        "enUS": "Chief Engineer Bilgewhizzle",
+        "deDE": "Chefingenieur Bilgewhizzle"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=7407",
+        "https://www.wowhead.com/forever/de/npc=7407",
+        "https://foreverdb.net/quest/2768"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Tanaris",
+          "deDE": "Tanaris"
+        },
+        "x": 0.524,
+        "y": 0.285
+      }
+    },
+    {
+      "key": "ATALAI_EXILE",
+      "npcId": 5598,
+      "name": {
+        "enUS": "Atal'ai Exile",
+        "deDE": "Verbannter der Atal'ai"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=5598",
+        "https://www.wowhead.com/forever/de/npc=5598",
+        "https://foreverdb.net/quest/1446"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "The Hinterlands",
+          "deDE": "Hinterland"
+        },
+        "x": 0.337,
+        "y": 0.752
+      }
+    },
+    {
+      "key": "MISTRESS_NAGMARA",
+      "npcId": 9500,
+      "name": {
+        "enUS": "Mistress Nagmara",
+        "deDE": "Herrin Nagmara"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9500",
+        "https://www.wowhead.com/forever/de/npc=9500",
+        "https://foreverdb.net/quest/4201"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Blackrock Depths",
+          "deDE": "Blackrocktiefen"
+        }
+      },
+      "note": {
+        "enUS": "Inside Blackrock Depths.",
+        "deDE": "In der Instanz Blackrocktiefen."
+      }
+    },
+    {
+      "key": "IMPSY",
+      "npcId": 14470,
+      "name": {
+        "enUS": "Impsy",
+        "deDE": "Impsy"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14470",
+        "https://www.wowhead.com/forever/de/npc=14470",
+        "https://foreverdb.net/quest/8422",
+        "https://foreverdb.net/quest/8421"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Felwood",
+          "deDE": "Teufelswald"
+        },
+        "x": 0.415,
+        "y": 0.448
+      }
+    },
+    {
+      "key": "CAPTAIN_KROMCRUSH",
+      "npcId": 14325,
+      "name": {
+        "enUS": "Captain Kromcrush",
+        "deDE": "Captain Kromcrush"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=14325",
+        "https://www.wowhead.com/forever/de/npc=14325",
+        "https://foreverdb.net/quest/7703"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Dire Maul",
+          "deDE": "Düsterbruch"
+        }
+      },
+      "note": {
+        "enUS": "Inside Dire Maul.",
+        "deDE": "In der Instanz Düsterbruch."
+      }
+    },
+    {
+      "key": "PAMELA_REDPATH",
+      "npcId": 10926,
+      "name": {
+        "enUS": "Pamela Redpath",
+        "deDE": "Pamela Redpath"
+      },
+      "kind": "QUEST_GIVER",
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Eastern Plaguelands",
+          "deDE": "Östliche Pestländer"
+        },
+        "x": 0.311,
+        "y": 0.78
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/npc=10926",
+        "https://www.wowhead.com/forever/de/npc=10926",
+        "https://foreverdb.net/quest/5942",
+        "https://www.wowhead.com/forever/quest=5942/hidden-treasures"
+      ],
+      "verified": false
+    },
+    {
+      "key": "MAGISTRATE_SOLOMON",
+      "npcId": 344,
+      "name": {
+        "enUS": "Magistrate Solomon",
+        "deDE": "Magistrat Solomon"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=344",
+        "https://www.wowhead.com/forever/de/npc=344",
+        "https://foreverdb.net/quest/4223",
+        "https://foreverdb.net/quest/4184"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Redridge Mountains",
+          "deDE": "Rotkammgebirge"
+        },
+        "x": 0.249,
+        "y": 0.443
+      }
+    },
+    {
+      "key": "HELENDIS_RIVERHORN",
+      "npcId": 9562,
+      "name": {
+        "enUS": "Helendis Riverhorn",
+        "deDE": "Helendis Riverhorn"
+      },
+      "kind": "QUEST_GIVER",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=9562",
+        "https://www.wowhead.com/forever/de/npc=9562",
+        "https://foreverdb.net/quest/4183",
+        "https://foreverdb.net/quest/4182"
+      ],
+      "location": {
+        "uiMapId": null,
+        "zone": {
+          "enUS": "Burning Steppes",
+          "deDE": "Brennende Steppe"
+        },
+        "x": 0.857,
+        "y": 0.69
+      }
     }
   ]
 }

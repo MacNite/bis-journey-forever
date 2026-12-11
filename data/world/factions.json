@@ -31,70 +31,91 @@
     },
     {
       "key": "GUARDIANS_OF_HYJAL",
-      "factionId": null,
+      "factionId": 2765,
       "name": {
         "enUS": "Guardians of Hyjal",
         "deDE": "Wächter des Hyjal"
       },
       "side": "BOTH",
       "howToFarm": {
-        "enUS": "Mount Hyjal quests; repeatable source to research. Revered: Awakening Seed Pod (up to two crafting-tier items).",
-        "deDE": "Hyjal-Quests; wiederholbare Quelle offen. Respektvoll: Erwachende Samenkapsel."
+        "enUS": "Complete quests in Mount Hyjal. At Revered, Rhylin Stonethorn sells the Rousing Seed Pod, which raises the Artisan’s Tier equipment limit to two.",
+        "deDE": "Schließt Quests in Hyjal ab. Ab Respektvoll verkauft Rhylin Stonethorn die Samenkapsel, die das Limit für Handwerkssetgegenstände auf zwei erhöht."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/faction=2765",
+        "https://www.wowhead.com/forever/de/faction=2765/w%C3%A4chter-des-hyjal",
+        "https://www.wowhead.com/forever/item=274379/rousing-seed-pod"
+      ]
     },
     {
       "key": "THE_WATCHERS",
-      "factionId": null,
+      "factionId": 2819,
       "name": {
-        "enUS": "The Watchers (verify English name)",
+        "enUS": "The Watchers",
         "deDE": "Die Behüter"
       },
       "side": "BOTH",
       "howToFarm": {
-        "enUS": "Owl statuette intro quest and the Barrow Deeps raid; ring vendor by standing.",
-        "deDE": "Eulenstatuetten-Einführungsquest und Tiefengrabhügel-Raid; Ringe je Rufstufe."
+        "enUS": "Complete the Unsullied Owl Statuette quest once for 1,500 reputation. Barrow Deeps also provides reputation. Nelanna Keeneye sells standing rewards outside the Winterspring entrance.",
+        "deDE": "Schließt die Quest „Unbefleckte Eulenstatuette“ einmalig für 1.500 Ruf ab. Auch der Tiefengrabhügel gewährt Ruf. Nelanna Keeneye verkauft Rufbelohnungen vor dem Eingang in Winterquell."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/faction=2819",
+        "https://www.wowhead.com/forever/guide/reputation/the-watchers-quests-quartermaster-rewards",
+        "https://www.wowhead.com/forever/quest=97267/unsullied-owl-statuette",
+        "https://www.wowhead.com/forever/de/faction=2819/die-beh%C3%BCter"
+      ]
     },
     {
       "key": "BAUMRINDE_FURBOLGS",
-      "factionId": null,
+      "factionId": 2747,
       "name": {
-        "enUS": "Baumrinde Furbolgs (English name TODO)",
-        "deDE": "Baumrindenfurbolgs"
+        "enUS": "Barkskin Burrow",
+        "deDE": "Bau der Baumrindenfurbolgs"
       },
       "side": "BOTH",
       "howToFarm": {
-        "enUS": "Hyjal quests and bead turn-ins at Brerufa.",
-        "deDE": "Hyjal-Quests und Perlen bei Brerufa."
+        "enUS": "Complete Barkskin quests in Mount Hyjal and turn in Deadwood Tribal Beads to Brerufa.",
+        "deDE": "Schließt Quests der Baumrindenfurbolgs in Hyjal ab und gebt Perlen des Totenwaldes bei Brerufa ab."
       },
       "repeatables": [
         {
           "text": {
-            "enUS": "Hand in 8 beads to Brerufa (planning notes, unverified).",
-            "deDE": "8 Perlen bei Brerufa abgeben (bisherige Angabe, unbestätigt)."
+            "enUS": "Hand in eight Deadwood Tribal Beads to Brerufa.",
+            "deDE": "Gebt acht Stammesperlen des Totenwaldes bei Brerufa ab."
           },
           "rep": 150,
-          "item": null,
+          "item": 263439,
           "count": 8
         }
       ],
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/faction=2747",
+        "https://www.wowhead.com/forever/quest=93925/beads-for-brerufa",
+        "https://www.wowhead.com/forever/item=263439/deadwood-tribal-beads",
+        "https://foreverdb.net/de/reputation/barkskin-burrow"
+      ]
     },
     {
       "key": "KIRIN_TOR",
-      "factionId": null,
+      "factionId": 2740,
       "name": {
         "enUS": "Kirin Tor",
         "deDE": "Kirin Tor"
       },
       "side": "BOTH",
       "howToFarm": {
-        "enUS": "Dalaran questline and unstable magic particles.",
-        "deDE": "Dalaran-Questreihe und instabile Magiepartikel."
+        "enUS": "Earn reputation in the City of Dalaran. Alliance players can also turn in Motes of Unstable Magic.",
+        "deDE": "Sammelt Ruf in Dalaran. Allianzspieler können auch Partikel instabiler Magie abgeben."
       },
-      "verified": false
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/faction=2740",
+        "https://www.wowhead.com/forever/guide/city-of-dalaran-dungeon-overview-location-rewards"
+      ]
     }
   ]
 }

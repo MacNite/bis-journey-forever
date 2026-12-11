@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/druid/balance.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -29,8 +29,13 @@ D.Builds["DRUID_BALANCE"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/druid/balance" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/balance-druid" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Balance Druid Phase 1",
+        url = "https://swingtimer.com/bis/balance-druid/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Gleichgewicht", enUS = "Balance" },
   phases = {
@@ -456,6 +461,14 @@ D.Builds["DRUID_BALANCE"] = {
             },
             rank = "ALT",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         FEET = {
           { item = 273887, rank = "BIS" },
@@ -499,6 +512,24 @@ D.Builds["DRUID_BALANCE"] = {
             note = {
               deDE = "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen.",
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
+            },
+            rank = "ALT",
+          },
+        },
+        OFF_HAND = {
+          {
+            item = 19315,
+            note = {
+              deDE = "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen.",
+              enUS = "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+            },
+            rank = "BIS",
+          },
+          {
+            item = 17067,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
             },
             rank = "ALT",
           },

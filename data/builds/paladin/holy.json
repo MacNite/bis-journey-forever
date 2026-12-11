@@ -17,7 +17,7 @@
     "MP5"
   ],
   "meta": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "authors": [],
     "sources": [
       {
@@ -54,6 +54,11 @@
         "name": "WoW Forever Builds",
         "url": "https://wowforeverbuilds.com/bis/holy-paladin",
         "accessed": "2026-12-09"
+      },
+      {
+        "name": "Swing Timer – Holy Paladin Phase 1",
+        "url": "https://swingtimer.com/bis/holy-paladin/",
+        "accessed": "2026-12-10"
       }
     ],
     "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
@@ -707,6 +712,14 @@
               "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
               "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
             }
+          },
+          {
+            "item": 17078,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            }
           }
         ],
         "CHEST": [
@@ -802,6 +815,14 @@
             "note": {
               "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
               "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          },
+          {
+            "item": 17064,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
             }
           }
         ],

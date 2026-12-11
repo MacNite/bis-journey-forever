@@ -18,7 +18,7 @@
     "AGILITY"
   ],
   "meta": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "authors": [],
     "sources": [
       {
@@ -55,6 +55,11 @@
         "name": "WoW Forever Builds",
         "url": "https://wowforeverbuilds.com/bis/fury-warrior",
         "accessed": "2026-12-09"
+      },
+      {
+        "name": "Swing Timer – Fury Warrior Phase 1",
+        "url": "https://swingtimer.com/bis/fury-warrior/",
+        "accessed": "2026-12-10"
       }
     ],
     "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
@@ -843,6 +848,14 @@
           {
             "item": 279261,
             "rank": "ALT"
+          },
+          {
+            "item": 17068,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            }
           }
         ],
         "OFF_HAND": [

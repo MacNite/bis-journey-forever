@@ -19,7 +19,7 @@
     "SPIRIT"
   ],
   "meta": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "authors": [
       "MacNite"
     ],
@@ -62,6 +62,16 @@
         "name": "WoW Forever Builds",
         "url": "https://wowforeverbuilds.com/bis/restoration-shaman",
         "accessed": "2026-12-09"
+      },
+      {
+        "name": "Swing Timer – Restoration Shaman Phase 1",
+        "url": "https://swingtimer.com/bis/restoration-shaman/",
+        "accessed": "2026-12-10"
+      },
+      {
+        "name": "Forever BiS – Restoration Shaman",
+        "url": "https://foreverbis.net/shaman/restoration/horde/",
+        "accessed": "2026-12-10"
       }
     ],
     "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
@@ -702,6 +712,14 @@
               "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
               "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
             }
+          },
+          {
+            "item": 17078,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            }
           }
         ],
         "CHEST": [
@@ -806,6 +824,17 @@
               "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
               "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
             }
+          },
+          {
+            "item": 17064,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            },
+            "listedBy": [
+              "foreverbis"
+            ]
           }
         ],
         "RANGED": [

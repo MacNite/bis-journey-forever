@@ -1537,6 +1537,90 @@
       ]
     },
     {
+      "equipLoc": "INVTYPE_HOLDABLE",
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "bind": "BOP",
+      "unique": false,
+      "armorType": "NONE",
+      "id": 17067,
+      "name": {
+        "enUS": "Ancient Cornerstone Grimoire"
+      },
+      "verified": false,
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17067",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=17067",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17067"
+      ],
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "ONYXIAS_LAIR",
+          "boss": "ONYXIA",
+          "dropChance": 12.77
+        }
+      ]
+    },
+    {
+      "equipLoc": "INVTYPE_CLOAK",
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "bind": "BOP",
+      "unique": false,
+      "armorType": "NONE",
+      "id": 17078,
+      "name": {
+        "enUS": "Sapphiron Drape"
+      },
+      "verified": false,
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/17078",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=17078",
+        "https://nether.wowhead.com/forever/de/tooltip/item/17078"
+      ],
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "ONYXIAS_LAIR",
+          "boss": "ONYXIA",
+          "dropChance": 8.51
+        }
+      ]
+    },
+    {
+      "equipLoc": "INVTYPE_NECK",
+      "quality": "EPIC",
+      "itemLevel": 65,
+      "requiredLevel": 60,
+      "bind": "BOP",
+      "unique": false,
+      "armorType": "NONE",
+      "id": 18205,
+      "name": {
+        "enUS": "Eskhandar's Collar"
+      },
+      "verified": false,
+      "refs": [
+        "https://nether.wowhead.com/forever/tooltip/item/18205",
+        "https://www.wowhead.com/forever/guide/raids/onyxias-lair-overview",
+        "https://www.wowhead.com/forever/item=18205",
+        "https://nether.wowhead.com/forever/de/tooltip/item/18205"
+      ],
+      "sources": [
+        {
+          "type": "drop",
+          "instance": "ONYXIAS_LAIR",
+          "boss": "ONYXIA",
+          "dropChance": 9.43
+        }
+      ]
+    },
+    {
       "id": 18315,
       "name": {
         "enUS": "Ring of Demonic Potency",

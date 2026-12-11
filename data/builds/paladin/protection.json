@@ -18,7 +18,7 @@
     "SPELL_POWER"
   ],
   "meta": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-10",
     "authors": [],
     "sources": [
       {
@@ -55,6 +55,11 @@
         "name": "WoW Forever Builds",
         "url": "https://wowforeverbuilds.com/bis/protection-paladin",
         "accessed": "2026-12-09"
+      },
+      {
+        "name": "Swing Timer – Protection Paladin Phase 1",
+        "url": "https://swingtimer.com/bis/protection-paladin/",
+        "accessed": "2026-12-10"
       }
     ],
     "notes": "Ranked by distinct guide coverage, with source update date resolving ties. Stat priorities are qualitative. Phase 1 is a launch preview."
@@ -634,6 +639,14 @@
               "enUS": "One reward per Head of Onyxia quest turn-in.",
               "deDE": "Eine Belohnung pro Abgabe des Kopfs von Onyxia."
             }
+          },
+          {
+            "item": 18205,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            }
           }
         ],
         "SHOULDER": [
@@ -657,6 +670,14 @@
             "note": {
               "enUS": "Pre-raid carryover recommended in the Phase 1 preview.",
               "deDE": "In der Phase-1-Vorschau empfohlene Ausrüstung aus der Zeit vor den Schlachtzügen."
+            }
+          },
+          {
+            "item": 17078,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
             }
           }
         ],
@@ -730,6 +751,24 @@
           {
             "item": 279247,
             "rank": "BIS"
+          }
+        ],
+        "MAIN_HAND": [
+          {
+            "item": 22383,
+            "rank": "BIS",
+            "note": {
+              "enUS": "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+              "deDE": "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen."
+            }
+          },
+          {
+            "item": 17075,
+            "rank": "ALT",
+            "note": {
+              "enUS": "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+              "deDE": "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer."
+            }
           }
         ]
       },

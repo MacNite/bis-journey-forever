@@ -29,6 +29,25 @@
         "https://www.wowhead.com/forever/de/currency=3469/angelaufener-lorenhallreal",
         "https://www.wowhead.com/forever/guide/currency/tarnished-undermine-real-overview"
       ]
+    },
+    {
+      "key": "DARKMOON_PRIZE_TICKET",
+      "kind": "CURRENCY",
+      "currencyId": 515,
+      "name": {
+        "enUS": "Darkmoon Prize Ticket",
+        "deDE": "Dunkelmond-Gewinnlos"
+      },
+      "howToEarn": {
+        "enUS": "Complete Darkmoon Faire turn-in quests during the event. Spend tickets with Gelvas Grimegate.",
+        "deDE": "Schließt während des Jahrmarkts Abgabequests ab. Löst die Gewinnlose bei Gelvas Grimegate ein."
+      },
+      "refs": [
+        "https://www.wowhead.com/forever/currency=515/darkmoon-prize-ticket",
+        "https://www.wowhead.com/forever/de/currency=515/dunkelmond-gewinnlos",
+        "https://www.wowhead.com/forever/guide/darkmoon-faire-event-overview-guide"
+      ],
+      "verified": true
     }
   ]
 }

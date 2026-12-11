@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/items/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -20405,6 +20405,20 @@ D.Items = {
     unique = true,
     verified = false,
   },
+  [17067] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_HOLDABLE",
+    itemLevel = 65,
+    name = { enUS = "Ancient Cornerstone Grimoire" },
+    quality = "EPIC",
+    requiredLevel = 60,
+    sources = {
+      { boss = "ONYXIA", dropChance = 12.77, instance = "ONYXIAS_LAIR", type = "drop" },
+    },
+    unique = false,
+    verified = false,
+  },
   [17068] = {
     armorType = "NONE",
     bind = "BOP",
@@ -20431,6 +20445,20 @@ D.Items = {
       { boss = "ONYXIA", dropChance = 5.72, instance = "ONYXIAS_LAIR", type = "drop" },
     },
     unique = true,
+    verified = false,
+  },
+  [17078] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_CLOAK",
+    itemLevel = 65,
+    name = { enUS = "Sapphiron Drape" },
+    quality = "EPIC",
+    requiredLevel = 60,
+    sources = {
+      { boss = "ONYXIA", dropChance = 8.51, instance = "ONYXIAS_LAIR", type = "drop" },
+    },
+    unique = false,
     verified = false,
   },
   [17322] = {
@@ -21107,6 +21135,20 @@ D.Items = {
     requiredLevel = 58,
     sources = {
       { boss = "WARCHIEF_REND_BLACKHAND", dropChance = 15.33, instance = "BLACKROCK_SPIRE", type = "drop" },
+    },
+    unique = false,
+    verified = false,
+  },
+  [18205] = {
+    armorType = "NONE",
+    bind = "BOP",
+    equipLoc = "INVTYPE_NECK",
+    itemLevel = 65,
+    name = { enUS = "Eskhandar's Collar" },
+    quality = "EPIC",
+    requiredLevel = 60,
+    sources = {
+      { boss = "ONYXIA", dropChance = 9.43, instance = "ONYXIAS_LAIR", type = "drop" },
     },
     unique = false,
     verified = false,
@@ -26313,7 +26355,13 @@ D.Items = {
     side = "BOTH",
     sources = {
       { choice = false, quest = "QUEST_1200_TICKETS_ORB_OF_THE_DARKMOON", type = "quest" },
-      { npc = "GELVAS_GRIMEGATE", type = "vendor" },
+      {
+        cost = {
+          { amount = 1200, currency = "DARKMOON_PRIZE_TICKET" },
+        },
+        npc = "GELVAS_GRIMEGATE",
+        type = "vendor",
+      },
     },
     unique = false,
     verified = false,
@@ -26329,7 +26377,13 @@ D.Items = {
     side = "BOTH",
     sources = {
       { choice = false, quest = "QUEST_1200_TICKETS_AMULET_OF_THE_DARKMOON", type = "quest" },
-      { npc = "GELVAS_GRIMEGATE", type = "vendor" },
+      {
+        cost = {
+          { amount = 1200, currency = "DARKMOON_PRIZE_TICKET" },
+        },
+        npc = "GELVAS_GRIMEGATE",
+        type = "vendor",
+      },
     },
     unique = false,
     verified = false,

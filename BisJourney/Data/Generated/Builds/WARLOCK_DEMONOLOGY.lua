@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/warlock/demonology.json
 -- Regenerate with: python tools/build_data.py
--- Data version: 48dae7f75a48
+-- Data version: b40c7d30dc6e
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -33,8 +33,13 @@ D.Builds["WARLOCK_DEMONOLOGY"] = {
       },
       { accessed = "2026-12-09", name = "LootGuard", url = "https://www.lootguard.de/forever/bis/warlock/demonology" },
       { accessed = "2026-12-09", name = "WoW Forever Builds", url = "https://wowforeverbuilds.com/bis/demonology-warlock" },
+      {
+        accessed = "2026-12-10",
+        name = "Swing Timer – Demonology Warlock Phase 1",
+        url = "https://swingtimer.com/bis/demonology-warlock/",
+      },
     },
-    updated = "2026-12-09",
+    updated = "2026-12-10",
   },
   name = { deDE = "Dämonologie", enUS = "Demonology" },
   phases = {
@@ -433,6 +438,14 @@ D.Builds["WARLOCK_DEMONOLOGY"] = {
             },
             rank = "ALT",
           },
+          {
+            item = 17078,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
+          },
         },
         FEET = {
           { item = 273943, rank = "BIS" },
@@ -487,6 +500,24 @@ D.Builds["WARLOCK_DEMONOLOGY"] = {
               enUS = "Pre-raid carryover recommended in the Phase 1 preview.",
             },
             rank = "BIS",
+          },
+        },
+        OFF_HAND = {
+          {
+            item = 13353,
+            note = {
+              deDE = "Beste Wahl vor den Schlachtzügen, bis mehrere Quellen die Schlachtzugsoptionen bestätigen.",
+              enUS = "Pre-raid best-in-slot carried forward until there is broader agreement on raid options.",
+            },
+            rank = "BIS",
+          },
+          {
+            item = 17067,
+            note = {
+              deDE = "Onyxia-Beute aus dem Ausrüstungsvergleich für Phase 1 von Swing Timer.",
+              enUS = "Onyxia drop listed in Swing Timer’s Phase 1 gear comparison.",
+            },
+            rank = "ALT",
           },
         },
         RANGED = {
