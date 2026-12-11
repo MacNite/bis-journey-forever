@@ -75,6 +75,7 @@ end
 View.DEFINITIONS = {
     { type = "header", text = "SETTINGS_GENERAL" },
     { type = "toggle", path = "minimap.hide", invert = true, label = "OPT_MINIMAP" },
+    { type = "choice", path = "ui.skin", label = "OPT_SKIN", tooltip = "TIP_SKIN", values = function() return choices("SKIN_", Theme.SKINS) end },
     { type = "choice", path = "ui.scale", label = "OPT_SCALE", values = scaleValues },
     { type = "toggle", path = "ui.showModel", label = "OPT_MODEL" },
     { type = "toggle", path = "ui.showPending", label = "OPT_SHOW_PENDING" },
@@ -295,6 +296,7 @@ ns.UI:RegisterView("SETTINGS", View)
 -- ---------------------------------------------------------------------------
 
 local BLIZZARD_DEFS = {
+    { type = "choice", path = "ui.skin", label = "OPT_SKIN", tooltip = "TIP_SKIN", values = function() return choices("SKIN_", Theme.SKINS) end },
     { type = "toggle", path = "minimap.hide", invert = true, label = "OPT_MINIMAP" },
     { type = "toggle", path = "tooltip.enabled", label = "OPT_TOOLTIP" },
     { type = "choice", path = "popups.mode", label = "OPT_POPUP_MODE", values = function() return choices("POPUP_MODE_", { "TOAST", "MODAL", "CHAT", "OFF" }) end },

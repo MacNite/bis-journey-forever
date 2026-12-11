@@ -176,7 +176,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
         popup = Theme.CreatePanel(_G.UIParent, "BisJourneyPopupList")
         popup:SetFrameStrata("FULLSCREEN_DIALOG")
         popup:EnableMouse(true)
-        Theme.ApplyBackdrop(popup, { 0.08, 0.08, 0.1, 0.98 })
+        Theme.ApplyBackdrop(popup, "POPUP")
         popup.rows = {}
         popup:SetScript("OnHide", function(self)
             if ns.FocusManager then

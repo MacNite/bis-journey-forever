@@ -363,6 +363,17 @@ Also register a category in the Blizzard Settings panel (`Compat.RegisterSetting
 ## 19. Theme & visual style (`UI/Theme.lua`)
 
 * Blizzard-like frame chrome; compact custom content area.
+* **Skins** (`ui.skin`, Settings → General → Window style, also in the Blizzard settings panel):
+  `CLASSIC` (default) – fantasy look: `UI-DialogBox-Border` stone/gold frame on the dark dialog
+  background, dark carved header strip with a gold line, gold-rimmed icon frame, red buttons with gold rims,
+  bronze tabs (active tab gold), gold-rimmed leather panels/popups, quest-title font for titles and section
+  headers, textured status bars; `MODERN` – the flat dark look (thin grey tooltip border).
+  Stock client textures only, no custom art. Chrome asks for a *role* (`Theme.ApplyBackdrop(frame, "WINDOW" |
+  "PANEL" | "POPUP" | "BUTTON" | "TAB" | "TAB_ACTIVE")`, `Theme.RoleFontString(parent, "TITLE" | "HEADER")`,
+  `Theme.SkinStatusBar(bar)`); the skin maps roles to backdrops/fonts. Switching is live:
+  `Theme.RefreshSkin()` restyles every registered element and fires `BJ_SKIN_CHANGED` (main window
+  re-applies insets, header strip, icon frame, tab colours). Font objects are used only if the client has
+  them (fallback `GameFontNormalLarge`). Design preview: the "BiS Journey – fantasy UI preview" canvas.
 * Colours: BIS gold `(1.00, 0.82, 0.00)`, ALT silver `(0.75, 0.80, 0.88)`, EASY green
   `(0.40, 0.90, 0.40)`, pending grey `(0.5, 0.5, 0.5)`, owned ✓ green, missing dim; effort tiers 1→5
   green → yellow → orange → red → purple; class colours from `RAID_CLASS_COLORS`; quality colours from

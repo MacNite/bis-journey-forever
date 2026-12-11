@@ -28,7 +28,7 @@ Widgets.ProgressColor = colorFor
 function Widgets.CreateProgressBar(parent, width, height)
     local f = CreateFrame("StatusBar", nil, parent)
     f:SetSize(width or 200, height or 16)
-    f:SetStatusBarTexture(Theme.textures.WHITE)
+    Theme.SkinStatusBar(f)
     f:SetMinMaxValues(0, 1)
     f:SetValue(0)
     local bg = f:CreateTexture(nil, "BACKGROUND")

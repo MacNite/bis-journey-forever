@@ -42,8 +42,9 @@ function Widgets.CreateTabBar(parent, tabs, onSelect, opts)
         self.selected = key
         for k, b in pairs(self.tabs) do
             local active = k == key
-            Theme.ApplyBackdrop(b, active and { 0.30, 0.24, 0.05, 0.95 } or { 0.15, 0.15, 0.18, 0.95 })
-            b.label:SetTextColor(active and 1 or 0.85, active and 0.82 or 0.85, active and 0 or 0.85)
+            Theme.ApplyBackdrop(b, active and "TAB_ACTIVE" or "TAB")
+            local c = active and Theme.colors.HEADER or Theme.Skin().tabText
+            b.label:SetTextColor(c[1], c[2], c[3])
         end
         if not silent and onSelect then
             onSelect(key)
