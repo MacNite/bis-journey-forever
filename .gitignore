@@ -35,3 +35,6 @@ BisJourney/LICENSE
 # Local addon research sources and extracted scratch data
 docs/source/*/
 data/inbox/extracted/
+
+# GitHub Pages build output (tools/build_site.py)
+_site/

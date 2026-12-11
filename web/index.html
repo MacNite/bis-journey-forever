@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BiS Journey – Best-in-Slot lists for WoW Forever</title>
+<meta name="description" content="Preview of the BiS Journey addon: Best-in-Slot lists, sources and routes for every class and build in World of Warcraft: Forever.">
+<meta property="og:title" content="BiS Journey">
+<meta property="og:description" content="Best-in-Slot lists, routes and progress tracking for WoW Forever – all classes and builds.">
+<meta property="og:image" content="img/banner.png">
+<link rel="icon" type="image/png" href="img/logo-512.png">
+<link rel="stylesheet" href="style.css">
+<script>const whTooltips = { colorLinks: false, iconizeLinks: false, renameLinks: false };</script>
+<script src="https://wow.zamimg.com/js/tooltips.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><img src="img/logo-512.png" alt="" width="40" height="40"><span>BiS Journey</span></a>
+  <nav>
+    <a href="#/" data-nav="home" data-l="navBuilds">Builds</a>
+    <a href="#/instances" data-nav="instances" data-l="navInstances">Instances</a>
+    <a href="#/quests" data-nav="quests" data-l="navQuests">Quests</a>
+    <a href="#/items" data-nav="items" data-l="navItems">Items</a>
+  </nav>
+  <form class="search" id="search"><input type="search" id="q" autocomplete="off" placeholder="Search items…" data-lp="searchPh"></form>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="enUS">EN</button><button type="button" data-lang="deDE">DE</button>
+  </div>
+</header>
+<main id="app"><p class="loading">Loading…</p></main>
+<footer>
+  <p><span data-l="footer1">Unofficial fan project, not affiliated with Blizzard Entertainment. Item data and tooltips:</span>
+    <a href="https://www.wowhead.com/forever" rel="noopener">Wowhead</a>.
+    <a href="https://github.com/MacNite/bis-journey-forever" rel="noopener">GitHub</a> ·
+    <a href="https://github.com/MacNite/bis-journey-forever/releases/latest" rel="noopener" data-l="download">Download</a> ·
+    GPL-3.0</p>
+  <p class="muted" id="version"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
