@@ -4,7 +4,11 @@ name: CurseForge game versions
 # Lists CurseForge's WoW game versions so the right IDs can be put into the repository variable
 # CURSEFORGE_GAME_VERSIONS (comma-separated, e.g. "12345" or "12345,12346"). Needs the secret
 # CURSEFORGE_API_TOKEN. Optional filter: part of the version name or slug (e.g. "forever", "1.6").
+# Also runs on every push that changes this file (so it works before it is on main).
 on:
+  push:
+    paths:
+      - ".github/workflows/curseforge-versions.yml"
   workflow_dispatch:
     inputs:
       filter:
@@ -22,7 +26,7 @@ jobs:
       - name: List game versions
         env:
           CF_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN }}
-          FILTER: ${{ inputs.filter }}
+          FILTER: ${{ inputs.filter || '' }}
         run: |
           [ -n "$CF_TOKEN" ] || { echo "::error::secret CURSEFORGE_API_TOKEN is not set"; exit 1; }
           curl -sSf -H "X-Api-Token: ${CF_TOKEN}" https://wow.curseforge.com/api/game/version-types > types.json
