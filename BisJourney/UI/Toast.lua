@@ -164,6 +164,7 @@ local function position(f, modal)
         f:SetSize(440, 150)
         f:SetPoint("TOP", _G.UIParent, "TOP", 0, -140)
     end
+    Theme.FitToScreen(f)
 end
 
 -- ---------------------------------------------------------------------------

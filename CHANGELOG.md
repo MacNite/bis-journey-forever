@@ -22,6 +22,24 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 - Quest starts and prerequisite chains for level-60 gear, including separate Alliance and Horde paths for Onyxia's Lair and City of Dalaran.
 - Entrance pins for the three launch raids, updated reputation and weekly quest data, and 33 Onyxia gear alternatives across 19 builds.
 
+### Fixed
+
+- Small / low-resolution screens (e.g. Steam Deck 1280×800, large UI scale): UI elements no longer draw
+  outside their window or popup.
+  - The main window, onboarding, export/import dialog, loot popup and confirm dialog scale down
+    automatically when they would not fit on the screen (also with the window scale setting up to 1.4),
+    re-fit on UI-scale / resolution changes and are kept on screen.
+  - Selector popup lists open upwards when there is no room below, show fewer (scrollable) rows on short
+    screens, are clamped to the screen and follow the window scale.
+  - Loot browser: the class filter stuck ~60 px out of the window on the right; the four on/off filters are
+    now compact (no arrow buttons) and the whole filter bar fits.
+  - Paperdoll: the "+N" buttons of the right column stuck out of the window and the weapon rows overlapped;
+    rows now count the "+N" button and show as many entries as fit (weapons: 4 + "+N").
+  - Button, selector and popup-list labels are truncated ("…") instead of running past the button; the
+    controller hint bar hides hints that do not fit; the loot browser's empty-list text wraps in its column.
+  - Opening the window on a tab while it was already open (e.g. "next step", "instance loot") left the
+    previous view visible underneath the new one.
+
 ## [0.4.0] – 2026-12-10
 
 ### Added

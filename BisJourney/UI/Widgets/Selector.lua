@@ -47,8 +47,10 @@ function SelectorMixin:Refresh()
     local text = i and values[i].text or (self.opts.emptyText or "–")
     self.valueText:SetText(text)
     local enabled = #values > 1 or (#values == 1 and not i)
-    self.left:SetEnabled(enabled)
-    self.right:SetEnabled(enabled)
+    if self.left then
+        self.left:SetEnabled(enabled)
+        self.right:SetEnabled(enabled)
+    end
 end
 
 function SelectorMixin:Cycle(delta)
@@ -82,7 +84,8 @@ function SelectorMixin:OpenList()
     end)
 end
 
---- opts: width, label (left text), context (focus), values, get, set, wrap (default true), emptyText, tooltip
+--- opts: width, label (left text), context (focus), values, get, set, wrap (default true), emptyText, tooltip,
+---       arrows (default true; false = compact, no < > buttons)
 function Widgets.CreateSelector(parent, opts)
     opts = opts or {}
     local width = opts.width or 200
@@ -101,15 +104,23 @@ function Widgets.CreateSelector(parent, opts)
     end
     f:SetSize(width + labelWidth, FOCUS_SIZE)
 
-    local left = Theme.CreateButton(f, "<", FOCUS_SIZE, FOCUS_SIZE)
-    left:SetPoint("LEFT", f, "LEFT", labelWidth, 0)
-    left:SetScript("OnClick", function() f:Cycle(-1) end)
-    local right = Theme.CreateButton(f, ">", FOCUS_SIZE, FOCUS_SIZE)
-    right:SetPoint("RIGHT", f, "RIGHT", 0, 0)
-    right:SetScript("OnClick", function() f:Cycle(1) end)
-    local value = Theme.CreateButton(f, "", width - 2 * FOCUS_SIZE - 4, FOCUS_SIZE)
-    value:SetPoint("LEFT", left, "RIGHT", 2, 0)
-    value:SetPoint("RIGHT", right, "LEFT", -2, 0)
+    local left, right, value
+    if opts.arrows == false then
+        -- compact: no < > buttons, the value button takes the whole width (clicking it cycles / opens)
+        value = Theme.CreateButton(f, "", width, FOCUS_SIZE)
+        value:SetPoint("LEFT", f, "LEFT", labelWidth, 0)
+        value:SetPoint("RIGHT", f, "RIGHT", 0, 0)
+    else
+        left = Theme.CreateButton(f, "<", FOCUS_SIZE, FOCUS_SIZE)
+        left:SetPoint("LEFT", f, "LEFT", labelWidth, 0)
+        left:SetScript("OnClick", function() f:Cycle(-1) end)
+        right = Theme.CreateButton(f, ">", FOCUS_SIZE, FOCUS_SIZE)
+        right:SetPoint("RIGHT", f, "RIGHT", 0, 0)
+        right:SetScript("OnClick", function() f:Cycle(1) end)
+        value = Theme.CreateButton(f, "", width - 2 * FOCUS_SIZE - 4, FOCUS_SIZE)
+        value:SetPoint("LEFT", left, "RIGHT", 2, 0)
+        value:SetPoint("RIGHT", right, "LEFT", -2, 0)
+    end
     value:SetScript("OnClick", function() f:OpenList() end)
     value.label:SetFontObject("GameFontHighlight")
     f.left, f.right, f.value, f.valueText = left, right, value, value.label
@@ -175,6 +186,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
     if not popup then
         popup = Theme.CreatePanel(_G.UIParent, "BisJourneyPopupList")
         popup:SetFrameStrata("FULLSCREEN_DIALOG")
+        popup:SetClampedToScreen(true)
         popup:EnableMouse(true)
         Theme.ApplyBackdrop(popup, "POPUP")
         popup.rows = {}
@@ -187,11 +199,37 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
         tinsert(_G.UISpecialFrames, "BisJourneyPopupList")
     end
     popup.onPick = onPick
+    -- Same effective scale as the anchor (the main window may be scaled), so widths/positions match.
+    local uiScale = _G.UIParent.GetEffectiveScale and _G.UIParent:GetEffectiveScale() or 1
+    local anchorScale = anchor.GetEffectiveScale and anchor:GetEffectiveScale() or uiScale
+    local scale = (uiScale > 0 and anchorScale > 0) and anchorScale / uiScale or 1
+    popup:SetScale(scale)
     local width = math.max(anchor:GetWidth() or 160, 160)
-    local count = math.min(#values, MAX_ROWS)
+    -- Rows that fit below / above the anchor on this screen (small screens, Steam Deck, large UI scale):
+    -- open downwards when the list fits there, else upwards, else on the larger side with fewer rows.
+    local _, screenH = Theme.ScreenSize()
+    screenH = screenH / scale
+    local bottom, top = anchor:GetBottom(), anchor:GetTop()
+    local below, above = math.huge, math.huge
+    if screenH > 0 and bottom and top then
+        below = math.floor((bottom - 2 - 10 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
+        above = math.floor((screenH - top - 2 - 10 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
+    end
+    local wanted = math.min(#values, MAX_ROWS)
+    local openUp = wanted > below and above > below
+    local count = math.min(wanted, openUp and above or below)
+    if count < math.min(wanted, 3) then
+        -- no usable room on either side (e.g. anchored to a full-screen frame): full list, clamped to screen
+        openUp, count = false, wanted
+    end
+    popup.count = count
     popup:SetSize(width, count * FOCUS_SIZE + 10)
     popup:ClearAllPoints()
-    popup:SetPoint("TOPLEFT", anchor, "BOTTOMLEFT", 0, -2)
+    if openUp then
+        popup:SetPoint("BOTTOMLEFT", anchor, "TOPLEFT", 0, 2)
+    else
+        popup:SetPoint("TOPLEFT", anchor, "BOTTOMLEFT", 0, -2)
+    end
     popup.offset = 0
     local currentIndex = indexOf(values, current) or 1
     if currentIndex > count then
@@ -223,6 +261,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
             row.label:SetJustifyH("LEFT")
             row.label:ClearAllPoints()
             row.label:SetPoint("LEFT", row, "LEFT", 6, 0)
+            row.label:SetPoint("RIGHT", row, "RIGHT", -6, 0)
             row:SetPoint("TOPLEFT", popup, "TOPLEFT", 5, -5 - (i - 1) * FOCUS_SIZE)
             row:SetScript("OnClick", function(self)
                 local pick = popup.onPick
@@ -240,7 +279,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
                     scrollList = {
                         HandleFocusMove = function(_, _, dir)
                             local vals = popup.values
-                            if dir == "down" and rowIndex == math.min(#vals, MAX_ROWS) and popup.offset + rowIndex < #vals then
+                            if dir == "down" and rowIndex == popup.count and popup.offset + rowIndex < #vals then
                                 popup.offset = popup.offset + 1
                                 popup.render()
                                 return true

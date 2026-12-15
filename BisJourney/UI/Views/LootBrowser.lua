@@ -434,15 +434,21 @@ function View:Create(parent)
     bar:SetPoint("TOPLEFT", parent, "TOPLEFT", pad, -2)
     bar:SetSize(w - 2 * pad, 32)
     self.filters = {}
+    -- Four compact on/off toggles + the class selector share the bar width; everything stays inside the
+    -- window (before: 4 × 180 + 200 px = 920 px in an ~860 px bar, the class selector stuck out).
+    local CLASS_LABEL_W, CLASS_W = 50, 150
+    local step = math.floor((w - 2 * pad - CLASS_LABEL_W - CLASS_W) / 4)
+    local toggleW = math.min(64, math.max(44, step - 100))
+    local labelW = math.max(60, step - toggleW - 6)
     local x = 0
     local function toggle(key, label, get, set)
         local t = Widgets.CreateToggle(bar, {
-            label = label, labelWidth = 92, width = 84, context = "MAIN",
+            label = label, labelWidth = labelW, width = toggleW, arrows = false, context = "MAIN",
             get = get or function() return opts()[key] end,
             set = set or function(v) setOpt(key, v) end,
         })
         t:SetPoint("LEFT", bar, "LEFT", x, 0)
-        x = x + 180
+        x = x + step
         self.filters[key] = t
     end
     toggle("relevantOnly", L["FILTER_RELEVANT"])
@@ -451,7 +457,7 @@ function View:Create(parent)
         function(v) ns.db.global.ui.hideOtherFaction = v; View:Refresh() end)
     toggle("hideAH", L["FILTER_AH"])
     local cls = Widgets.CreateSelector(bar, {
-        label = L["FILTER_CLASS"], labelWidth = 50, width = 150, context = "MAIN",
+        label = L["FILTER_CLASS"], labelWidth = CLASS_LABEL_W, width = CLASS_W, context = "MAIN",
         values = classValues,
         get = function() return opts().browseClass or "MINE" end,
         set = function(v) setOpt("browseClass", v) end,

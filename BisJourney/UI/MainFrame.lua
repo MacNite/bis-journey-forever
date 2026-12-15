@@ -225,10 +225,13 @@ local function restorePosition(f)
     end
 end
 
+--- Scale from the settings (0.7–1.4), reduced automatically when the window would not fit on the screen
+--- (small / low-resolution screens such as the Steam Deck, large UI scale).
 function UI:ApplyScale()
     if frame then
         local s = tonumber(ns.db.global.ui.scale) or 1
-        frame:SetScale(math.max(0.7, math.min(1.4, s)))
+        Theme.FitToScreen(frame, math.max(0.7, math.min(1.4, s)))
+        Theme.KeepOnScreen(frame)
     end
 end
 
@@ -411,6 +414,7 @@ end
 
 function UI:OnWindowShow()
     Theme.PlaySound("IG_MAINMENU_OPEN")
+    self:ApplyScale()
     local fm = ns.FocusManager
     fm:PushContext("MAIN", {
         onBack = function() UI:Hide() end,
@@ -468,14 +472,16 @@ function UI:Show(tab)
         return
     end
     self:Create()
-    if tab then
-        frame.currentTab = tab
-    end
     if frame:IsShown() then
+        -- SelectTab hides the current view; currentTab must not be overwritten before (the old view
+        -- would stay visible underneath the new one)
         if tab then
             self:SelectTab(tab)
         end
     else
+        if tab then
+            frame.currentTab = tab
+        end
         frame:Show()
     end
 end
