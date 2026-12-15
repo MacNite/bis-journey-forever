@@ -4,6 +4,11 @@ name: Release
 #   * push a tag v*            → release for that tag
 #   * Actions → Run workflow   → (re)build an existing tag
 #   * workflow_call            → used by auto-release.yml after a merged pull request
+# After the GitHub Release the same zip is uploaded to CurseForge (step skipped until it is configured):
+#   * secret   CURSEFORGE_API_TOKEN     – CurseForge author API token
+#   * variable CURSEFORGE_PROJECT_ID    – optional override; default 1866948 (bis-journey-forever)
+#   * variable CURSEFORGE_GAME_VERSIONS – optional override; default 17053 (WoW Forever 1.60.1). Comma-separated
+#                                         IDs; list them with Actions → "CurseForge game versions"
 # The zip contains a single top-level folder "BisJourney/" (with the GPL-3.0 LICENSE) – unpack it into
 #   World of Warcraft/_forever_/Interface/AddOns/
 on:
@@ -81,3 +86,40 @@ jobs:
           else
             gh release create "$TAG" "$ZIP" --title "BiS Journey ${TAG}" --generate-notes $PRERELEASE
           fi
+      - name: Upload to CurseForge
+        env:
+          CF_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          CF_PROJECT: ${{ vars.CURSEFORGE_PROJECT_ID || '1866948' }}
+          CF_VERSIONS: ${{ vars.CURSEFORGE_GAME_VERSIONS || '17053' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$CF_TOKEN" ] || [ -z "$CF_PROJECT" ] || [ -z "$CF_VERSIONS" ]; then
+            echo "::notice::CurseForge upload skipped (CURSEFORGE_API_TOKEN, CURSEFORGE_PROJECT_ID or CURSEFORGE_GAME_VERSIONS not set)"
+            exit 0
+          fi
+          [[ "$CF_PROJECT" =~ ^[0-9]+$ ]] || { echo "::error::CURSEFORGE_PROJECT_ID must be numeric"; exit 1; }
+          [[ "$CF_VERSIONS" =~ ^[0-9]+(,[0-9]+)*$ ]] || { echo "::error::CURSEFORGE_GAME_VERSIONS must be comma-separated numbers"; exit 1; }
+          ZIP="dist/BisJourney-${TAG}.zip"
+          case "$TAG" in
+            *alpha*) TYPE=alpha ;;
+            *-*) TYPE=beta ;;
+            *) TYPE=release ;;
+          esac
+          # changelog = the GitHub Release notes of this tag
+          gh release view "$TAG" --json body -q .body > notes.md || echo "BiS Journey ${TAG}" > notes.md
+          [ -s notes.md ] || echo "BiS Journey ${TAG}" > notes.md
+          jq -n --rawfile changelog notes.md --arg name "BiS Journey ${TAG}" --arg type "$TYPE" --arg versions "$CF_VERSIONS" \
+            '{changelog: $changelog, changelogType: "markdown", displayName: $name, releaseType: $type,
+              gameVersions: ($versions | split(",") | map(tonumber))}' > metadata.json
+          cat metadata.json | jq 'del(.changelog)'
+          HTTP=$(curl -sS -o response.json -w '%{http_code}' \
+            -H "X-Api-Token: ${CF_TOKEN}" \
+            -F "metadata=<metadata.json;type=application/json" \
+            -F "file=@${ZIP};type=application/zip" \
+            "https://wow.curseforge.com/api/projects/${CF_PROJECT}/upload-file")
+          cat response.json; echo
+          if [ "$HTTP" != "200" ] && [ "$HTTP" != "201" ]; then
+            echo "::error::CurseForge upload failed (HTTP $HTTP)"
+            exit 1
+          fi
+          echo "::notice::Uploaded ${ZIP} to CurseForge as ${TYPE}"

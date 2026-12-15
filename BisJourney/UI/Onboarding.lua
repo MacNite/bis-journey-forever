@@ -330,6 +330,7 @@ local function createFrame()
     local f = Theme.CreatePanel(_G.UIParent, "BisJourneyOnboarding")
     f:SetSize(620, 470)
     f:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 40)
+    f:SetClampedToScreen(true)
     f:SetFrameStrata("DIALOG")
     f:EnableMouse(true)
     f:SetMovable(true)
@@ -402,6 +403,7 @@ function Onboarding:Show(force)
     if ns.UI then
         ns.UI:Hide()
     end
+    Theme.FitToScreen(frame)
     frame:Show()
     ns.FocusManager:PushContext(CONTEXT, {
         onBack = function() Onboarding:Back() end,

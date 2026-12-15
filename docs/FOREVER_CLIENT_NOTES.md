@@ -132,6 +132,9 @@ gold/stone dialog border (`Interface\DialogFrame\UI-DialogBox-Border`) on the da
 buttons and tabs with gold rims, the quest-title font (`QuestTitleFont`) for the title, and the textured
 progress bar (`Interface\TargetingFrame\UI-StatusBar`) – no green squares? Does switching to Modern and back
 restyle the open window without /reload?
+Small screens (Steam Deck 1280×800 or a large UI scale, `/console uiScale 1.15`): does the main window scale
+down and stay fully on screen (also with Settings → window scale 1.4)? Do selector lists near the bottom open
+upwards, and does nothing (loot class filter, paperdoll "+N" buttons, hint bar) draw outside the window?
 
 ## 6. Verified results
 

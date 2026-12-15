@@ -27,6 +27,7 @@ local function create()
     frame = Theme.CreatePanel(_G.UIParent, "BisJourneyExport")
     frame:SetSize(540, 400)
     frame:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 40)
+    frame:SetClampedToScreen(true)
     frame:SetFrameStrata("DIALOG")
     frame:EnableMouse(true)
     frame:SetMovable(true)
@@ -131,6 +132,7 @@ local function open(mode)
     end
     state.mode = mode
     state.preview = nil
+    Theme.FitToScreen(frame)
     frame:Show()
     ns.FocusManager:PushContext(CONTEXT, {
         onBack = function() ExportUI:Hide() end,

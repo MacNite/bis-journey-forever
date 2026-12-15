@@ -26,6 +26,23 @@ local ROW_H = 52
 local LABEL_W = 74
 local MAX_SIDE = 6 -- entry buttons per side row (incl. pending)
 local MAX_BOTTOM = 5
+local MORE_W = 28 -- "+N" button at the end of a row
+local MODEL_W = 150
+local ARROW_W = 10
+
+--- Width of a slot row with `paired` equipped buttons and `entries` list buttons ("+N" button included).
+local function rowWidth(paired, entries)
+    return LABEL_W + 6 + paired * (ICON + GAP) + ARROW_W + entries * (ICON + GAP) + MORE_W
+end
+View.RowWidth = rowWidth
+
+--- Entry buttons that fit into `width` (at most `max`, at least 1): rows never reach past their column,
+--- the window edge or the model in the middle.
+local function fitEntries(width, paired, max)
+    local n = math.floor((width - rowWidth(paired, 0)) / (ICON + GAP))
+    return math.max(1, math.min(max, n))
+end
+View.FitEntries = fitEntries
 
 local function phaseAndBuild()
     local build = ns.Builds and ns.Builds:GetActive()
@@ -52,7 +69,7 @@ local function createRow(parent, slot, maxEntries)
     row.slot = slot
     row.maxEntries = maxEntries
     local paired = Compat.PAIRED_SLOTS[slot] and 2 or 1
-    row:SetSize(LABEL_W + (paired + maxEntries) * (ICON + GAP) + 16, ROW_H)
+    row:SetSize(rowWidth(paired, maxEntries), ROW_H)
 
     local label = Theme.CreateButton(row, "", LABEL_W, ICON)
     label:SetPoint("TOPLEFT", row, "TOPLEFT", 0, -8)
@@ -102,7 +119,7 @@ local function createRow(parent, slot, maxEntries)
     row.arrow = Theme.FontString(row, "GameFontDisable")
     row.arrow:SetPoint("TOPLEFT", row, "TOPLEFT", x, -14)
     row.arrow:SetText(">")
-    x = x + 10
+    x = x + ARROW_W
     row.entries = {}
     for i = 1, maxEntries do
         local b = Widgets.CreateItemButton(row, { size = ICON, context = "MAIN" })
@@ -110,7 +127,7 @@ local function createRow(parent, slot, maxEntries)
         row.entries[i] = b
         x = x + ICON + GAP
     end
-    row.more = Theme.CreateButton(row, "+", 24, ICON)
+    row.more = Theme.CreateButton(row, "+", MORE_W - 2, ICON)
     row.more:SetPoint("TOPLEFT", row, "TOPLEFT", x, -8)
     row.more:SetScript("OnClick", function() View:OpenSlot(slot) end)
     ns.FocusManager:Register(row.more, { context = "MAIN", onActivate = function() View:OpenSlot(slot) end })
@@ -135,33 +152,37 @@ function View:Create(parent)
 
     self.rows = {}
     local top = -24
+    local pad = Theme.sizes.pad
+    -- side columns share the width left and right of the model; bottom row: three equal columns
+    local sideW = math.floor((w - 2 * pad - MODEL_W - 12) / 2)
     for i, slot in ipairs(LEFT) do
-        local row = createRow(parent, slot, MAX_SIDE)
-        row:SetPoint("TOPLEFT", parent, "TOPLEFT", Theme.sizes.pad, top - (i - 1) * ROW_H)
+        local row = createRow(parent, slot, fitEntries(sideW, 1, MAX_SIDE))
+        row:SetPoint("TOPLEFT", parent, "TOPLEFT", pad, top - (i - 1) * ROW_H)
         self.rows[slot] = row
     end
     for i, slot in ipairs(RIGHT) do
-        local row = createRow(parent, slot, MAX_SIDE - (Compat.PAIRED_SLOTS[slot] and 1 or 0))
-        row:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -Theme.sizes.pad, top - (i - 1) * ROW_H)
+        local paired = Compat.PAIRED_SLOTS[slot] and 2 or 1
+        local row = createRow(parent, slot, fitEntries(sideW, paired, MAX_SIDE - (paired - 1)))
+        row:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -pad, top - (i - 1) * ROW_H)
         self.rows[slot] = row
     end
     local bottomTop = top - #LEFT * ROW_H - 6
-    local colW = (w - 2 * Theme.sizes.pad) / #BOTTOM
+    local colW = (w - 2 * pad) / #BOTTOM
     for i, slot in ipairs(BOTTOM) do
-        local row = createRow(parent, slot, MAX_BOTTOM)
-        row:SetPoint("TOPLEFT", parent, "TOPLEFT", Theme.sizes.pad + (i - 1) * colW, bottomTop)
+        local row = createRow(parent, slot, fitEntries(colW - 2, 1, MAX_BOTTOM))
+        row:SetPoint("TOPLEFT", parent, "TOPLEFT", pad + (i - 1) * colW, bottomTop)
         self.rows[slot] = row
     end
 
     -- Model (optional, DressUpModel may not exist on every client build)
     local ok, model = pcall(CreateFrame, "DressUpModel", nil, parent)
     if ok and model then
-        model:SetSize(150, 250)
+        model:SetSize(MODEL_W, 250)
         model:SetPoint("TOP", parent, "TOP", 0, -36)
         self.model = model
     end
     self.modelMode = "BIS"
-    self.modelToggle = Theme.CreateButton(parent, L["PAPERDOLL_MODEL_BIS"], 150, 26)
+    self.modelToggle = Theme.CreateButton(parent, L["PAPERDOLL_MODEL_BIS"], MODEL_W, 26)
     self.modelToggle:SetPoint("TOP", parent, "TOP", 0, -292)
     self.modelToggle:SetScript("OnClick", function() View:ToggleModelMode() end)
     ns.FocusManager:Register(self.modelToggle, { context = "MAIN", onActivate = function() View:ToggleModelMode() end })

@@ -55,5 +55,7 @@ jobs:
     uses: ./.github/workflows/release.yml
     with:
       tag: ${{ needs.tag.outputs.tag }}
+    # pass the repository secrets on (CURSEFORGE_API_TOKEN for the CurseForge upload)
+    secrets: inherit
     permissions:
       contents: write

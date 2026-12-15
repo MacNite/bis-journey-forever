@@ -50,6 +50,29 @@ function Widgets.CreateHintBar(parent)
     f.status:SetPoint("RIGHT", f, "RIGHT", -4, 0)
     f.status:SetJustifyH("RIGHT")
 
+    -- Hints that would run into the status text / past the window edge are hidden (small screens,
+    -- long translations): the bar never draws outside its window.
+    function f:FitHints()
+        local avail = (self:GetWidth() or 0) - 8
+        if avail <= 0 then
+            return
+        end
+        local status = self.status:GetText()
+        if status and status ~= "" then
+            avail = avail - (self.status:GetStringWidth() or 0) - 16
+        end
+        local used = 0
+        for i = 1, MAX do
+            local fs = self.items[i]
+            if fs:IsShown() then
+                used = used + (i > 1 and 16 or 0) + (fs:GetStringWidth() or 0)
+                if used > avail then
+                    fs:Hide()
+                end
+            end
+        end
+    end
+
     function f:SetHints(hints)
         hints = hints or {}
         for i = 1, MAX do
@@ -62,10 +85,12 @@ function Widgets.CreateHintBar(parent)
                 self.items[i]:Hide()
             end
         end
+        self:FitHints()
     end
 
     function f:SetStatus(text)
         self.status:SetText(text or "")
+        self:FitHints()
     end
 
     return f

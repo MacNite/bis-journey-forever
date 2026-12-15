@@ -102,7 +102,10 @@ end
 function ListMixin:SetEmptyText(text)
     if not self.emptyText then
         self.emptyText = Theme.FontString(self, "GameFontDisable")
-        self.emptyText:SetPoint("TOP", self, "TOP", 0, -20)
+        -- both sides anchored + word wrap: long (translated) texts stay inside narrow columns
+        self.emptyText:SetPoint("TOPLEFT", self, "TOPLEFT", 8, -20)
+        self.emptyText:SetPoint("TOPRIGHT", self, "TOPRIGHT", -18, -20)
+        self.emptyText:SetWordWrap(true)
         self.emptyText:SetJustifyH("CENTER")
     end
     self.emptyText:SetText(text)
@@ -269,6 +272,7 @@ function Widgets.Confirm(text, onYes, yesText)
         confirm:SetSize(380, 130)
         confirm:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 120)
         confirm:SetFrameStrata("FULLSCREEN_DIALOG")
+        confirm:SetClampedToScreen(true)
         confirm:EnableMouse(true)
         Theme.ApplyBackdrop(confirm, "POPUP")
         confirm.text = Theme.FontString(confirm, "GameFontHighlight")
@@ -298,6 +302,7 @@ function Widgets.Confirm(text, onYes, yesText)
     confirm.text:SetText(text)
     confirm.yes:SetLabel(yesText or L["YES"])
     confirm.onYes = onYes
+    Theme.FitToScreen(confirm)
     confirm:Show()
     ns.FocusManager:PushContext("CONFIRM", {
         onBack = function() confirm:Hide() end,

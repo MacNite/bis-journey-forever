@@ -340,7 +340,10 @@ function Theme.CreateButton(parent, text, width, height)
     b:SetSize(width or 120, math.max(height or 26, 26))
     Theme.ApplyBackdrop(b, "BUTTON")
     local fs = Theme.FontString(b, "GameFontNormal")
-    fs:SetPoint("CENTER")
+    -- Anchored on both sides: a label longer than the button is truncated ("…") instead of drawing
+    -- outside it (long translations, larger client text size, low resolutions).
+    fs:SetPoint("LEFT", b, "LEFT", 2, 0)
+    fs:SetPoint("RIGHT", b, "RIGHT", -2, 0)
     fs:SetJustifyH("CENTER")
     fs:SetText(text or "")
     b.label = fs
@@ -372,6 +375,84 @@ function Theme.CreateHeader(parent, text)
     line:SetPoint("RIGHT", parent, "RIGHT", -Theme.sizes.pad, 0)
     fs.line = line
     return fs
+end
+
+-- ---------------------------------------------------------------------------
+-- Screen fit (small / low-resolution screens such as the Steam Deck, large UI scale)
+-- ---------------------------------------------------------------------------
+
+Theme.SCREEN_MARGIN = 16
+Theme.MIN_FIT_SCALE = 0.5
+
+-- Frames fitted with Theme.FitToScreen and their wanted scale (weak keys: no leaks).
+local fitted = setmetatable({}, { __mode = "k" })
+
+--- Visible size of the screen in UIParent units (0, 0 when unknown).
+function Theme.ScreenSize()
+    local parent = _G.UIParent
+    if not parent then
+        return 0, 0
+    end
+    return parent:GetWidth() or 0, parent:GetHeight() or 0
+end
+
+--- Largest scale ≤ `want` at which a frame of `width` × `height` (unscaled, child of UIParent) fits on the
+--- screen with `margin` around it. Never below Theme.MIN_FIT_SCALE; `want` when the screen size is unknown.
+function Theme.FitScale(width, height, want, margin)
+    want = want or 1
+    margin = margin or Theme.SCREEN_MARGIN
+    local sw, sh = Theme.ScreenSize()
+    if not width or not height or width <= 0 or height <= 0 or sw <= 2 * margin or sh <= 2 * margin then
+        return want
+    end
+    local fit = math.min((sw - 2 * margin) / width, (sh - 2 * margin) / height)
+    return math.max(Theme.MIN_FIT_SCALE, math.min(want, fit))
+end
+
+local fitEventsRegistered = false
+
+local function refitAll()
+    for f, want in pairs(fitted) do
+        Theme.FitToScreen(f, want)
+    end
+end
+
+--- Scale a top-level frame (parent UIParent) down so it fits on the screen; `want` is the wanted scale
+--- (default 1). Re-applied automatically when the UI scale or the resolution changes.
+function Theme.FitToScreen(frame, want)
+    if not frame then
+        return 1
+    end
+    want = want or 1
+    fitted[frame] = want
+    local scale = Theme.FitScale(frame:GetWidth(), frame:GetHeight(), want)
+    frame:SetScale(scale)
+    if not fitEventsRegistered and ns.RegisterEvent then
+        fitEventsRegistered = true
+        ns:RegisterEvent("UI_SCALE_CHANGED", Theme, refitAll)
+        ns:RegisterEvent("DISPLAY_SIZE_CHANGED", Theme, refitAll)
+    end
+    return scale
+end
+
+--- Re-centre a top-level frame that lies (partly) outside the screen, e.g. a position saved on a bigger
+--- screen or before the frame was scaled down. Returns true if it was moved.
+function Theme.KeepOnScreen(frame)
+    if not frame or not frame.GetLeft then
+        return false
+    end
+    local l, r, t, b = frame:GetLeft(), frame:GetRight(), frame:GetTop(), frame:GetBottom()
+    local sw, sh = Theme.ScreenSize()
+    if not (l and r and t and b) or sw <= 0 or sh <= 0 then
+        return false
+    end
+    local s = frame:GetScale() or 1
+    if l * s < -1 or b * s < -1 or r * s > sw + 1 or t * s > sh + 1 then
+        frame:ClearAllPoints()
+        frame:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 0)
+        return true
+    end
+    return false
 end
 
 function Theme.PlaySound(kind)
