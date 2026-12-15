@@ -20,8 +20,8 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 - Logo and banner (`docs/branding/`) for the CurseForge project page and the website.
 - CurseForge upload: every release (merged pull request or version tag) also uploads the zip to CurseForge
   with the GitHub release notes as changelog (`release.yml`); skipped until the secret
-  `CURSEFORGE_API_TOKEN` and the variable `CURSEFORGE_GAME_VERSIONS` are set (project ID 1866948 is built in,
-  also as `X-Curse-Project-ID` in the TOC).
+  `CURSEFORGE_API_TOKEN` is set. Built in: project ID 1866948 (also `X-Curse-Project-ID` in the TOC) and game
+  version 17053 (WoW Forever 1.60.1); the variables `CURSEFORGE_PROJECT_ID` / `CURSEFORGE_GAME_VERSIONS` override them.
   Helper workflow "CurseForge game versions" lists the game-version IDs.
 
 - Quest starts and prerequisite chains for level-60 gear, including separate Alliance and Horde paths for Onyxia's Lair and City of Dalaran.

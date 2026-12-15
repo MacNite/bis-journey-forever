@@ -7,8 +7,8 @@ name: Release
 # After the GitHub Release the same zip is uploaded to CurseForge (step skipped until it is configured):
 #   * secret   CURSEFORGE_API_TOKEN     – CurseForge author API token
 #   * variable CURSEFORGE_PROJECT_ID    – optional override; default 1866948 (bis-journey-forever)
-#   * variable CURSEFORGE_GAME_VERSIONS – comma-separated CurseForge game-version IDs for WoW Forever
-#                                         (find them with Actions → "CurseForge game versions")
+#   * variable CURSEFORGE_GAME_VERSIONS – optional override; default 17053 (WoW Forever 1.60.1). Comma-separated
+#                                         IDs; list them with Actions → "CurseForge game versions"
 # The zip contains a single top-level folder "BisJourney/" (with the GPL-3.0 LICENSE) – unpack it into
 #   World of Warcraft/_forever_/Interface/AddOns/
 on:
@@ -90,7 +90,7 @@ jobs:
         env:
           CF_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN }}
           CF_PROJECT: ${{ vars.CURSEFORGE_PROJECT_ID || '1866948' }}
-          CF_VERSIONS: ${{ vars.CURSEFORGE_GAME_VERSIONS }}
+          CF_VERSIONS: ${{ vars.CURSEFORGE_GAME_VERSIONS || '17053' }}
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ -z "$CF_TOKEN" ] || [ -z "$CF_PROJECT" ] || [ -z "$CF_VERSIONS" ]; then
