@@ -1,0 +1,34 @@
+name: CurseForge game versions
+
+# Helper for the CurseForge setup (run by hand: Actions → "CurseForge game versions" → Run workflow).
+# Lists CurseForge's WoW game versions so the right IDs can be put into the repository variable
+# CURSEFORGE_GAME_VERSIONS (comma-separated, e.g. "12345" or "12345,12346"). Needs the secret
+# CURSEFORGE_API_TOKEN. Optional filter: part of the version name or slug (e.g. "forever", "1.6").
+on:
+  workflow_dispatch:
+    inputs:
+      filter:
+        description: "Show only versions whose name/slug contains this text (empty = all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List game versions
+        env:
+          CF_TOKEN: ${{ secrets.CURSEFORGE_API_TOKEN }}
+          FILTER: ${{ inputs.filter }}
+        run: |
+          [ -n "$CF_TOKEN" ] || { echo "::error::secret CURSEFORGE_API_TOKEN is not set"; exit 1; }
+          curl -sSf -H "X-Api-Token: ${CF_TOKEN}" https://wow.curseforge.com/api/game/version-types > types.json
+          curl -sSf -H "X-Api-Token: ${CF_TOKEN}" https://wow.curseforge.com/api/game/versions > versions.json
+          echo "== version types (id  name)"
+          jq -r '.[] | "\(.id)\t\(.name)\t\(.slug)"' types.json
+          echo "== game versions (id  typeId  name  slug)"
+          jq -r --arg f "$FILTER" '.[] | select(($f == "") or ((.name + " " + .slug) | ascii_downcase | contains($f | ascii_downcase)))
+            | "\(.id)\t\(.gameVersionTypeID)\t\(.name)\t\(.slug)"' versions.json

@@ -18,6 +18,10 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
   quests with their gear rewards; item search with slot/quality filters; English and German. Item icons
   (names from Wowhead Forever's tooltip API, `web/icons.json`) and Wowhead hover tooltips.
 - Logo and banner (`docs/branding/`) for the CurseForge project page and the website.
+- CurseForge upload: every release (merged pull request or version tag) also uploads the zip to CurseForge
+  with the GitHub release notes as changelog (`release.yml`); skipped until the secret
+  `CURSEFORGE_API_TOKEN` and the variables `CURSEFORGE_PROJECT_ID` / `CURSEFORGE_GAME_VERSIONS` are set.
+  Helper workflow "CurseForge game versions" lists the game-version IDs.
 
 - Quest starts and prerequisite chains for level-60 gear, including separate Alliance and Horde paths for Onyxia's Lair and City of Dalaran.
 - Entrance pins for the three launch raids, updated reputation and weekly quest data, and 33 Onyxia gear alternatives across 19 builds.
