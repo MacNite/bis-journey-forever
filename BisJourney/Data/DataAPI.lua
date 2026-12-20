@@ -79,7 +79,8 @@ function DataAPI:BuildIndexes()
         bossByKey = {}, -- instanceKey -> bossKey -> boss
         phaseList = {},
         buildsByClass = {},
-        trackedIds = {}, -- every item id referenced by a build or as reagent
+        trackedIds = {}, -- every item id referenced by a build, as reagent or as a dungeon set piece
+        setByItem = {}, -- itemId -> set key (Tier 0 / Tier 0.5 piece)
     }
 
     for key, inst in pairs(data.Instances or {}) do
@@ -200,6 +201,16 @@ function DataAPI:BuildIndexes()
             end
             return a < b
         end)
+    end
+
+    -- dungeon set pieces are tracked so the Sets view can show what the character owns
+    for _, set in pairs(data.Sets or {}) do
+        for _, piece in ipairs(set.pieces or {}) do
+            for _, id in ipairs(piece.items or {}) do
+                idx.trackedIds[id] = true
+                idx.setByItem[id] = set.key
+            end
+        end
     end
 
     for _, key in ipairs(data.PhaseOrder or {}) do
@@ -403,6 +414,65 @@ end
 
 function DataAPI:GetRoute(key)
     return key and (D().Routes or {})[key] or nil
+end
+
+--- Every game quest ID of a quest record (questId first, then altQuestIds); {} when none is known.
+function DataAPI:GetQuestIds(key)
+    local q = self:GetQuest(key)
+    local out = {}
+    if not q then
+        return out
+    end
+    if type(q.questId) == "number" then
+        out[1] = q.questId
+    end
+    for _, id in ipairs(q.altQuestIds or {}) do
+        if type(id) == "number" then
+            out[#out + 1] = id
+        end
+    end
+    return out
+end
+
+-- ---------------------------------------------------------------------------
+-- Dungeon sets (Tier 0 / Tier 0.5)
+-- ---------------------------------------------------------------------------
+
+function DataAPI:GetSet(key)
+    return key and (D().Sets or {})[key] or nil
+end
+
+--- Sets in data order, optionally only those of one class.
+function DataAPI:GetSets(classKey)
+    local data = D()
+    local list = {}
+    for _, key in ipairs(data.SetOrder or {}) do
+        local s = (data.Sets or {})[key]
+        if s and (classKey == nil or s.class == classKey) then
+            list[#list + 1] = s
+        end
+    end
+    return list
+end
+
+--- The set of `tier` ("T0" / "T05") for a class, or nil.
+function DataAPI:GetClassSet(classKey, tier)
+    for _, s in ipairs(self:GetSets(classKey)) do
+        if s.tier == tier then
+            return s
+        end
+    end
+    return nil
+end
+
+--- Dungeon set record the item belongs to (nil if none).
+function DataAPI:GetSetForItem(itemId)
+    return self:GetSet(I().setByItem[itemId])
+end
+
+--- Tier 0.5 questline stages in order.
+function DataAPI:GetSetChain()
+    return D().SetChain or {}
 end
 
 --- Ordered list of weekly records.

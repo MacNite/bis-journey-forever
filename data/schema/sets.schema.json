@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BiS Journey – dungeon sets (Tier 0 / Tier 0.5) and the Tier 0.5 questline",
+  "description": "data/world/sets.json – one record per class and tier. Tier 0.5 records name their Tier 0 base (upgradeOf), the role variants offered at each turn-in and the class/faction quest of every stage in `chain`.",
+  "type": "object",
+  "properties": {
+    "$schema": { "type": "string" },
+    "chain": {
+      "description": "Tier 0.5 stages in order. Each stage ends with the class/faction turn-in quest listed in the set's turnIns.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/stage" }
+    },
+    "sets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/set" }
+    }
+  },
+  "required": ["chain", "sets"],
+  "additionalProperties": false,
+  "$defs": {
+    "stageKey": { "type": "string", "pattern": "^[A-Z][A-Z0-9_]*$" },
+    "role": { "enum": ["CASTER", "HEALER", "MELEE", "TANK", "RANGED"] },
+    "stage": {
+      "type": "object",
+      "properties": {
+        "stage": { "$ref": "#/$defs/stageKey" },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "slots": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/buildSlot" }, "minItems": 1 },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "steps": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "quests": {
+                "description": "Quest keys of this step. Faction variants (side on the quest record) are alternatives; with anyOf every listed quest is an alternative (only one is offered).",
+                "type": "array", "items": { "$ref": "common.schema.json#/$defs/key" }, "minItems": 1
+              },
+              "anyOf": { "type": "boolean" },
+              "turnIn": { "description": "Placeholder for the class/faction turn-in quest (set.turnIns).", "const": true },
+              "note": { "$ref": "common.schema.json#/$defs/localizedString" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": ["stage", "name", "slots", "steps"],
+      "additionalProperties": false
+    },
+    "set": {
+      "type": "object",
+      "properties": {
+        "key": { "$ref": "common.schema.json#/$defs/key" },
+        "tier": { "enum": ["T0", "T05"] },
+        "class": { "$ref": "common.schema.json#/$defs/classKey" },
+        "itemSetId": { "$ref": "common.schema.json#/$defs/nullableGameId" },
+        "name": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "variants": {
+          "description": "Role of each item column in pieces[].items (Tier 0.5 turn-ins let you choose one). Omitted = one item per slot.",
+          "type": "array", "items": { "$ref": "#/$defs/role" }, "minItems": 2
+        },
+        "pieces": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "slot": { "$ref": "common.schema.json#/$defs/buildSlot" },
+              "items": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/itemId" }, "minItems": 1 }
+            },
+            "required": ["slot", "items"],
+            "additionalProperties": false
+          }
+        },
+        "bonuses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "count": { "type": "integer", "minimum": 2, "maximum": 8 },
+              "text": { "$ref": "common.schema.json#/$defs/localizedString" }
+            },
+            "required": ["count", "text"],
+            "additionalProperties": false
+          }
+        },
+        "upgradeOf": { "description": "Set key of the Tier 0 set turned in for this one.", "$ref": "common.schema.json#/$defs/key" },
+        "turnIns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "stage": { "$ref": "#/$defs/stageKey" },
+              "quests": {
+                "type": "object",
+                "properties": {
+                  "ALLIANCE": { "anyOf": [{ "$ref": "common.schema.json#/$defs/key" }, { "type": "null" }] },
+                  "HORDE": { "anyOf": [{ "$ref": "common.schema.json#/$defs/key" }, { "type": "null" }] }
+                },
+                "additionalProperties": false
+              }
+            },
+            "required": ["stage", "quests"],
+            "additionalProperties": false
+          }
+        },
+        "note": { "$ref": "common.schema.json#/$defs/localizedString" },
+        "verified": { "type": "boolean" },
+        "refs": { "$ref": "common.schema.json#/$defs/refs" }
+      },
+      "required": ["key", "tier", "class", "name", "pieces"],
+      "additionalProperties": false
+    }
+  }
+}

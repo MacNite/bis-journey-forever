@@ -1,0 +1,2457 @@
+{
+  "$schema": "../schema/sets.schema.json",
+  "chain": [
+    {
+      "stage": "BRACERS",
+      "slots": [
+        "WRIST"
+      ],
+      "name": {
+        "enUS": "Bracers",
+        "deDE": "Armschienen"
+      },
+      "note": {
+        "enUS": "15 Winterspring Blood Samples (Alliance) or Silithus Venom Samples (Horde), 20 gold and your Tier 0 bracers.",
+        "deDE": "15 Blutproben aus Winterquell (Allianz) bzw. Giftproben aus Silithus (Horde), 20 Gold und Eure T0-Armschienen."
+      },
+      "steps": [
+        {
+          "turnIn": true
+        }
+      ]
+    },
+    {
+      "stage": "BELT_GLOVES",
+      "slots": [
+        "WAIST",
+        "HANDS"
+      ],
+      "name": {
+        "enUS": "Belt and gloves",
+        "deDE": "Gürtel und Handschuhe"
+      },
+      "note": {
+        "enUS": "Mux Manascrambler builds the Extra-Dimensional Ghost Revealer; then turn in your Tier 0 belt and gloves.",
+        "deDE": "Mux Manascrambler baut den extradimensionalen Geisterdetektor; danach T0-Gürtel und -Handschuhe abgeben."
+      },
+      "steps": [
+        {
+          "quests": [
+            "A_SUPERNATURAL_DEVICE_ALLIANCE",
+            "A_SUPERNATURAL_DEVICE_HORDE"
+          ]
+        },
+        {
+          "quests": [
+            "THE_ECTOPLASMIC_DISTILLER"
+          ]
+        },
+        {
+          "quests": [
+            "HUNTING_FOR_ECTOPLASM"
+          ]
+        },
+        {
+          "quests": [
+            "A_PORTABLE_POWER_SOURCE"
+          ]
+        },
+        {
+          "quests": [
+            "A_SHIFTY_MERCHANT"
+          ]
+        },
+        {
+          "quests": [
+            "RETURN_TO_DELIANA",
+            "RETURN_TO_MOKVAR"
+          ]
+        },
+        {
+          "turnIn": true
+        }
+      ]
+    },
+    {
+      "stage": "BOOTS_LEGS_SHOULDERS",
+      "slots": [
+        "FEET",
+        "LEGS",
+        "SHOULDER"
+      ],
+      "name": {
+        "enUS": "Boots, legs and shoulders",
+        "deDE": "Stiefel, Hose und Schultern"
+      },
+      "note": {
+        "enUS": "Anthion Harmon (Stratholme entrance, ghost) and Falrin Treeshaper (Dire Maul): rescue Ysida, craft the Banner of Provocation and win The Challenge in BRD.",
+        "deDE": "Anthion Harmon (Geist am Stratholme-Eingang) und Falrin Treeshaper (Düsterbruch): Ysida retten, Banner der Provokation herstellen und die Herausforderung in BRD bestehen."
+      },
+      "steps": [
+        {
+          "quests": [
+            "IN_SEARCH_OF_ANTHION_ALLIANCE",
+            "IN_SEARCH_OF_ANTHION_HORDE"
+          ]
+        },
+        {
+          "quests": [
+            "DEAD_MANS_PLEA"
+          ]
+        },
+        {
+          "quests": [
+            "PROOF_OF_LIFE"
+          ]
+        },
+        {
+          "quests": [
+            "ANTHIONS_STRANGE_REQUEST"
+          ]
+        },
+        {
+          "quests": [
+            "ANTHIONS_OLD_FRIEND"
+          ]
+        },
+        {
+          "quests": [
+            "FALRINS_VENDETTA"
+          ]
+        },
+        {
+          "quests": [
+            "THE_INSTIGATORS_ENCHANTMENT"
+          ]
+        },
+        {
+          "quests": [
+            "THE_CHALLENGE"
+          ]
+        },
+        {
+          "turnIn": true
+        }
+      ]
+    },
+    {
+      "stage": "HEAD_CHEST",
+      "slots": [
+        "HEAD",
+        "CHEST"
+      ],
+      "name": {
+        "enUS": "Head and chest",
+        "deDE": "Kopf und Brust"
+      },
+      "note": {
+        "enUS": "Bodley (ghost, Blackrock Mountain): Three Kings of Flame, two summon quests with the Brazier of Beckoning (your quest log shows which boss), then Lord Valthalak in UBRS.",
+        "deDE": "Bodley (Geist, Schwarzfels): Die drei Könige der Flammen, zwei Beschwörungsquests mit der Kohlenpfanne (das Questlog zeigt den Boss), dann Lord Valthalak in der oberen Schwarzfelsspitze."
+      },
+      "steps": [
+        {
+          "quests": [
+            "BODLEYS_UNFORTUNATE_FATE"
+          ]
+        },
+        {
+          "quests": [
+            "THREE_KINGS_OF_FLAME"
+          ]
+        },
+        {
+          "quests": [
+            "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+            "COMPONENTS_OF_IMPORTANCE_ISALIEN",
+            "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+            "COMPONENTS_OF_IMPORTANCE_KORMOK"
+          ],
+          "anyOf": true
+        },
+        {
+          "quests": [
+            "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+            "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+            "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+            "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK"
+          ],
+          "anyOf": true
+        },
+        {
+          "quests": [
+            "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE"
+          ]
+        },
+        {
+          "quests": [
+            "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+            "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN",
+            "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+            "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK"
+          ],
+          "anyOf": true
+        },
+        {
+          "quests": [
+            "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+            "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+            "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+            "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK"
+          ],
+          "anyOf": true
+        },
+        {
+          "quests": [
+            "FINAL_PREPARATIONS"
+          ]
+        },
+        {
+          "quests": [
+            "MEA_CULPA_LORD_VALTHALAK"
+          ]
+        },
+        {
+          "quests": [
+            "RETURN_TO_BODLEY"
+          ]
+        },
+        {
+          "quests": [
+            "BACK_TO_THE_BEGINNING",
+            "BACK_TO_THE_BEGINNING_8998"
+          ]
+        },
+        {
+          "turnIn": true
+        }
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "key": "T0_DRUID",
+      "tier": "T0",
+      "class": "DRUID",
+      "itemSetId": 185,
+      "name": {
+        "enUS": "Wildheart Raiment",
+        "deDE": "Herz der Wildnis"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16720
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16718
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16706
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16714
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16717
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16716
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16719
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16715
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "+30 Angriffskraft."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "+30 Attack Power.",
+            "deDE": "+30 Angriffskraft."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Bei einem Treffer im Kampf besteht eine Chance von 5%, Eure Bewegungsgeschwindigkeit 8 Sek. lang um 10% zu erhöhen. Dieser Effekt kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+            "deDE": "Chance beim Wirken eines Zaubers, 200 Mana wiederherzustellen, beim Landen eines Nahkampfangriffs im Verlauf von 5 Sek. Sek. 20 Energie zu generieren, und beim Erleiden eines Nahkampftreffers, 10 Wut zu erzeugen."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=185",
+        "https://nether.wowhead.com/forever/tooltip/item-set/185"
+      ]
+    },
+    {
+      "key": "T0_HUNTER",
+      "tier": "T0",
+      "class": "HUNTER",
+      "itemSetId": 186,
+      "name": {
+        "enUS": "Beaststalker Armor",
+        "deDE": "Rüstung des Bestienjägers"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16677
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16679
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16674
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16681
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16676
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16680
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16678
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16675
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "+30 Attack Power.",
+            "deDE": "+30 Angriffskraft."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec. (Proc chance: 8%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 8%, einen Bewegungsunfähigkeitseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 8%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Nah- und Fernkampf-Autoangriffe haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=186",
+        "https://nether.wowhead.com/forever/tooltip/item-set/186"
+      ]
+    },
+    {
+      "key": "T0_MAGE",
+      "tier": "T0",
+      "class": "MAGE",
+      "itemSetId": 181,
+      "name": {
+        "enUS": "Magister's Regalia",
+        "deDE": "Ornat des Magisters"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16686
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16689
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16688
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16683
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16684
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16685
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16687
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16682
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer für 3 Sek. an Ort und Stelle festfriert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=181",
+        "https://nether.wowhead.com/forever/tooltip/item-set/181"
+      ]
+    },
+    {
+      "key": "T0_PALADIN",
+      "tier": "T0",
+      "class": "PALADIN",
+      "itemSetId": 188,
+      "name": {
+        "enUS": "Lightforge Armor",
+        "deDE": "Esse des Lichts"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16727
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16729
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16726
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16722
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16724
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16723
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16728
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16725
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec. (Proc chance: 7%, 1m cooldown)",
+            "deDE": "Bei Erleiden eines Schadenszaubers besteht eine Chance von 7%, den Zaubernden für 3 Sek. zum Schweigen zu bringen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 7%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "deDE": "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=188",
+        "https://nether.wowhead.com/forever/tooltip/item-set/188"
+      ]
+    },
+    {
+      "key": "T0_PRIEST",
+      "tier": "T0",
+      "class": "PRIEST",
+      "itemSetId": 182,
+      "name": {
+        "enUS": "Vestments of the Devout",
+        "deDE": "Gewänder des Gläubigen"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16693
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16695
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16690
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16697
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16692
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16696
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16694
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16691
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass Ihr in einen schützenden Schild gehüllt werdet, welcher 488 Schaden absorbiert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=182",
+        "https://nether.wowhead.com/forever/tooltip/item-set/182"
+      ]
+    },
+    {
+      "key": "T0_ROGUE",
+      "tier": "T0",
+      "class": "ROGUE",
+      "itemSetId": 184,
+      "name": {
+        "enUS": "Shadowcraft Armor",
+        "deDE": "Rüstung der Schattenkunst"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16707
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16708
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16721
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16710
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16712
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16713
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16709
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16711
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "+30 Attack Power.",
+            "deDE": "+30 Angriffskraft."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 5%, einen Verlangsamungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Chance on melee attack to restore 20 Energy.",
+            "deDE": "Chance, bei Nahkampfangriffen 20 Energie wiederherzustellen."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 15 health per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 15 Gesundheit wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=184",
+        "https://nether.wowhead.com/forever/tooltip/item-set/184"
+      ]
+    },
+    {
+      "key": "T0_SHAMAN",
+      "tier": "T0",
+      "class": "SHAMAN",
+      "itemSetId": 187,
+      "name": {
+        "enUS": "The Elements",
+        "deDE": "Die Elemente"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16667
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16669
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16666
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16671
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16672
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16673
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16668
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16670
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Bei einem Nahkampftreffer im Kampf besteht eine Chance von 5%, den Angreifer für 4 Sek. zu entwaffnen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "deDE": "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=187",
+        "https://nether.wowhead.com/forever/tooltip/item-set/187"
+      ]
+    },
+    {
+      "key": "T0_WARLOCK",
+      "tier": "T0",
+      "class": "WARLOCK",
+      "itemSetId": 183,
+      "name": {
+        "enUS": "Dreadmist Raiment",
+        "deDE": "Nebel der Furcht"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16698
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16701
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16700
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16703
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16705
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16702
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16699
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16704
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 18.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer 2 Sek. lang voller Schrecken flüchtet. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to heal you for 270 to 330. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch um 270 bis 330 Gesundheit zu heilen. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=183",
+        "https://nether.wowhead.com/forever/tooltip/item-set/183"
+      ]
+    },
+    {
+      "key": "T0_WARRIOR",
+      "tier": "T0",
+      "class": "WARRIOR",
+      "itemSetId": 189,
+      "name": {
+        "enUS": "Battlegear of Valor",
+        "deDE": "Schlachtrüstung der Ehre"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            16731
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            16733
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            16730
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            16735
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            16737
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            16736
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            16732
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            16734
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "+15 Strength.",
+            "deDE": "+15 Stärke."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec. (Proc chance: 10%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 10%, einen Entwaffnungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 10%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "deDE": "Bei einem Nahkampfangriff besteht eine Chance, dass Ihr um 88 bis 132 Gesundheit geheilt werdet und 10 Wut erzeugt."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Restores 15 health per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 15 Gesundheit wieder her."
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=189",
+        "https://nether.wowhead.com/forever/tooltip/item-set/189"
+      ]
+    },
+    {
+      "key": "T05_DRUID",
+      "tier": "T05",
+      "class": "DRUID",
+      "itemSetId": 1667,
+      "name": {
+        "enUS": "Feralheart Raiment",
+        "deDE": "Ungezähmtes Herz"
+      },
+      "variants": [
+        "CASTER",
+        "HEALER",
+        "MELEE",
+        "TANK"
+      ],
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226773,
+            226786,
+            226792,
+            226801
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226778,
+            226785,
+            226790,
+            226798
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226776,
+            226783,
+            226795,
+            226804
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226775,
+            226782,
+            226788,
+            226796
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226777,
+            226784,
+            226793,
+            226802
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226772,
+            226780,
+            226789,
+            226797
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226779,
+            226787,
+            226791,
+            226799
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226774,
+            226781,
+            226794,
+            226803
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+            "deDE": "Chance beim Wirken eines Zaubers, 200 Mana wiederherzustellen, beim Landen eines Nahkampfangriffs im Verlauf von 5 Sek. Sek. 20 Energie zu generieren, und beim Erleiden eines Nahkampftreffers, 10 Wut zu erzeugen."
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Bei einem Treffer im Kampf besteht eine Chance von 5%, Eure Bewegungsgeschwindigkeit 8 Sek. lang um 10% zu erhöhen. Dieser Effekt kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "+40 Angriffskraft."
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "+40 Attack Power.",
+            "deDE": "+40 Angriffskraft."
+          }
+        }
+      ],
+      "upgradeOf": "T0_DRUID",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_DRUID_A",
+            "HORDE": "T05_EP_DRUID_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "T05_JC_DRUID_A",
+            "HORDE": "T05_JC_DRUID_H"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_DRUID_A",
+            "HORDE": "T05_APW_DRUID_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_DRUID_A",
+            "HORDE": "T05_STBFL_DRUID_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1667",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1667"
+      ]
+    },
+    {
+      "key": "T05_HUNTER",
+      "tier": "T05",
+      "class": "HUNTER",
+      "itemSetId": 1669,
+      "name": {
+        "enUS": "Beastmaster Armor",
+        "deDE": "Rüstung der Tierherrschaft"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226887
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226884
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226886
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226885
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226883
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226888
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226882
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226881
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Nah- und Fernkampf-Autoangriffe haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec. (Proc chance: 8%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 8%, einen Bewegungsunfähigkeitseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 8%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "+40 Attack Power.",
+            "deDE": "+40 Angriffskraft."
+          }
+        }
+      ],
+      "upgradeOf": "T0_HUNTER",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "AN_EARNEST_PROPOSITION_HUNTER_A",
+            "HORDE": "AN_EARNEST_PROPOSITION_HUNTER_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "JUST_COMPENSATION",
+            "HORDE": "JUST_COMPENSATION_HORDE"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "ANTHIONS_PARTING_WORDS_HUNTER_A",
+            "HORDE": "ANTHIONS_PARTING_WORDS_HUNTER_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "SAVING_THE_BEST_FOR_LAST_HUNTER_A",
+            "HORDE": "SAVING_THE_BEST_FOR_LAST_HUNTER_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1669",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1669"
+      ]
+    },
+    {
+      "key": "T05_MAGE",
+      "tier": "T05",
+      "class": "MAGE",
+      "itemSetId": 1671,
+      "name": {
+        "enUS": "Sorcerer's Regalia",
+        "deDE": "Ornat der Zauberkünste"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226935
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226936
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226932
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226929
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226930
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226934
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226933
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226931
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer für 3 Sek. an Ort und Stelle festfriert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23."
+          }
+        }
+      ],
+      "upgradeOf": "T0_MAGE",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_MAGE_A",
+            "HORDE": "T05_EP_MAGE_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "JUST_COMPENSATION_ALLIANCE_84165",
+            "HORDE": "JUST_COMPENSATION_HORDE_84173"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_MAGE_A",
+            "HORDE": "T05_APW_MAGE_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_MAGE_A",
+            "HORDE": "T05_STBFL_MAGE_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1671",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1671"
+      ]
+    },
+    {
+      "key": "T05_PALADIN",
+      "tier": "T05",
+      "class": "PALADIN",
+      "itemSetId": 1673,
+      "name": {
+        "enUS": "Soulforge Armor",
+        "deDE": "Rüstung der Seelenschmiede"
+      },
+      "variants": [
+        "MELEE",
+        "HEALER",
+        "TANK"
+      ],
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226976,
+            226981,
+            226989
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226969,
+            226979,
+            226987
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226973,
+            226984,
+            226992
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226970,
+            226977,
+            226985
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226975,
+            226982,
+            226990
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226971,
+            226978,
+            226986
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226972,
+            226980,
+            226988
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226974,
+            226983,
+            226991
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "deDE": "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen."
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec. (Proc chance: 7%, 1m cooldown)",
+            "deDE": "Bei Erleiden eines Schadenszaubers besteht eine Chance von 7%, den Zaubernden für 3 Sek. zum Schweigen zu bringen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 7%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23."
+          }
+        }
+      ],
+      "upgradeOf": "T0_PALADIN",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_PALADIN_A",
+            "HORDE": "T05_EP_PALADIN_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "T05_JC_PALADIN_A",
+            "HORDE": "T05_JC_PALADIN_H"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_PALADIN_A",
+            "HORDE": "T05_APW_PALADIN_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_PALADIN_A",
+            "HORDE": "T05_STBFL_PALADIN_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1673",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1673"
+      ]
+    },
+    {
+      "key": "T05_PRIEST",
+      "tier": "T05",
+      "class": "PRIEST",
+      "itemSetId": 1675,
+      "name": {
+        "enUS": "Vestments of the Virtuous",
+        "deDE": "Gewänder des Tugendhaften"
+      },
+      "variants": [
+        "HEALER",
+        "CASTER"
+      ],
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226947,
+            226957
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226951,
+            226955
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226945,
+            226960
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226949,
+            226953
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226950,
+            226958
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226948,
+            226954
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226946,
+            226956
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226952,
+            226959
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass Ihr in einen schützenden Schild gehüllt werdet, welcher 488 Schaden absorbiert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23."
+          }
+        }
+      ],
+      "upgradeOf": "T0_PRIEST",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_PRIEST_A",
+            "HORDE": "T05_EP_PRIEST_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "T05_JC_PRIEST_A",
+            "HORDE": "T05_JC_PRIEST_H"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_PRIEST_A",
+            "HORDE": "T05_APW_PRIEST_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_PRIEST_A",
+            "HORDE": "T05_STBFL_PRIEST_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1675",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1675"
+      ]
+    },
+    {
+      "key": "T05_ROGUE",
+      "tier": "T05",
+      "class": "ROGUE",
+      "itemSetId": 1676,
+      "name": {
+        "enUS": "Darkmantle Armor",
+        "deDE": "Rüstung der Finsternis"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226829
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226826
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226825
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226830
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226828
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226832
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226827
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226831
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 15 health per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 15 Gesundheit wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Chance on melee attack to restore 20 Energy.",
+            "deDE": "Chance, bei Nahkampfangriffen 20 Energie wiederherzustellen."
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 5%, einen Verlangsamungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "+40 Attack Power.",
+            "deDE": "+40 Angriffskraft."
+          }
+        }
+      ],
+      "upgradeOf": "T0_ROGUE",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_ROGUE_A",
+            "HORDE": "T05_EP_ROGUE_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "JUST_COMPENSATION_ALLIANCE",
+            "HORDE": "JUST_COMPENSATION_HORDE_84175"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_ROGUE_A",
+            "HORDE": "T05_APW_ROGUE_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_ROGUE_A",
+            "HORDE": "T05_STBFL_ROGUE_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1676",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1676"
+      ]
+    },
+    {
+      "key": "T05_SHAMAN",
+      "tier": "T05",
+      "class": "SHAMAN",
+      "itemSetId": 1679,
+      "name": {
+        "enUS": "The Five Thunders",
+        "deDE": "Die fünf Donner"
+      },
+      "variants": [
+        "CASTER",
+        "HEALER",
+        "MELEE"
+      ],
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            227002,
+            227013,
+            227021
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            227003,
+            227011,
+            227019
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            227004,
+            227016,
+            227024
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            227001,
+            227009,
+            227017
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            227006,
+            227014,
+            227022
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            227008,
+            227010,
+            227018
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            227005,
+            227012,
+            227020
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            227007,
+            227015,
+            227023
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+            "deDE": "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen."
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+            "deDE": "Bei einem Nahkampftreffer im Kampf besteht eine Chance von 5%, den Angreifer für 4 Sek. zu entwaffnen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23."
+          }
+        }
+      ],
+      "upgradeOf": "T0_SHAMAN",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE",
+            "HORDE": "T05_EP_SHAMAN_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "T05_JC_SHAMAN_A",
+            "HORDE": "T05_JC_SHAMAN_H"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_SHAMAN_A",
+            "HORDE": "T05_APW_SHAMAN_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_SHAMAN_A",
+            "HORDE": "T05_STBFL_SHAMAN_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1679",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1679"
+      ]
+    },
+    {
+      "key": "T05_WARLOCK",
+      "tier": "T05",
+      "class": "WARLOCK",
+      "itemSetId": 1681,
+      "name": {
+        "enUS": "Deathmist Raiment",
+        "deDE": "Roben des Todesnebels"
+      },
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226909
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226912
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226906
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226907
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226911
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226905
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226910
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226908
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 8 mana per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Your spellcasts have a 5% chance to heal you for 270 to 330. (Proc chance: 5%)",
+            "deDE": "Eure Zauber haben eine Chance von 5%, Euch um 270 bis 330 Gesundheit zu heilen. (Procchance: 5%)"
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer 2 Sek. lang voller Schrecken flüchtet. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "Increases damage and healing done by magical spells and effects by up to 23.",
+            "deDE": "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23."
+          }
+        }
+      ],
+      "upgradeOf": "T0_WARLOCK",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_WARLOCK_A",
+            "HORDE": "T05_EP_WARLOCK_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "JUST_COMPENSATION_ALLIANCE_84169",
+            "HORDE": "JUST_COMPENSATION_HORDE_84177"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_WARLOCK_A",
+            "HORDE": "T05_APW_WARLOCK_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_WARLOCK_A",
+            "HORDE": "T05_STBFL_WARLOCK_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1681",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1681"
+      ]
+    },
+    {
+      "key": "T05_WARRIOR",
+      "tier": "T05",
+      "class": "WARRIOR",
+      "itemSetId": 1778,
+      "name": {
+        "enUS": "Battlegear of Heroism",
+        "deDE": "Schlachtrüstung des Heldentums"
+      },
+      "variants": [
+        "MELEE",
+        "TANK"
+      ],
+      "pieces": [
+        {
+          "slot": "HEAD",
+          "items": [
+            226860,
+            226869
+          ]
+        },
+        {
+          "slot": "SHOULDER",
+          "items": [
+            226858,
+            226867
+          ]
+        },
+        {
+          "slot": "CHEST",
+          "items": [
+            226862,
+            226872
+          ]
+        },
+        {
+          "slot": "WRIST",
+          "items": [
+            226863,
+            226865
+          ]
+        },
+        {
+          "slot": "HANDS",
+          "items": [
+            226861,
+            226870
+          ]
+        },
+        {
+          "slot": "WAIST",
+          "items": [
+            226864,
+            226866
+          ]
+        },
+        {
+          "slot": "LEGS",
+          "items": [
+            226859,
+            226868
+          ]
+        },
+        {
+          "slot": "FEET",
+          "items": [
+            226857,
+            226871
+          ]
+        }
+      ],
+      "bonuses": [
+        {
+          "count": 2,
+          "text": {
+            "enUS": "+8 All Resistances.",
+            "deDE": "+8 zu allen Widerstandsarten."
+          }
+        },
+        {
+          "count": 3,
+          "text": {
+            "enUS": "Restores 15 health per 5 sec.",
+            "deDE": "Stellt alle 5 Sek. 15 Gesundheit wieder her."
+          }
+        },
+        {
+          "count": 4,
+          "text": {
+            "enUS": "Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+            "deDE": "Bei einem Nahkampfangriff besteht eine Chance, dass Ihr um 88 bis 132 Gesundheit geheilt werdet und 10 Wut erzeugt."
+          }
+        },
+        {
+          "count": 5,
+          "text": {
+            "enUS": "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec. (Proc chance: 10%, 1m cooldown)",
+            "deDE": "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 10%, einen Entwaffnungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 10%, 1Min. Abklingzeit)"
+          }
+        },
+        {
+          "count": 6,
+          "text": {
+            "enUS": "+20 Strength.",
+            "deDE": "+20 Stärke."
+          }
+        }
+      ],
+      "upgradeOf": "T0_WARRIOR",
+      "turnIns": [
+        {
+          "stage": "BRACERS",
+          "quests": {
+            "ALLIANCE": "T05_EP_WARRIOR_A",
+            "HORDE": "T05_EP_WARRIOR_H"
+          }
+        },
+        {
+          "stage": "BELT_GLOVES",
+          "quests": {
+            "ALLIANCE": "T05_JC_WARRIOR_A",
+            "HORDE": "T05_JC_WARRIOR_H"
+          }
+        },
+        {
+          "stage": "BOOTS_LEGS_SHOULDERS",
+          "quests": {
+            "ALLIANCE": "T05_APW_WARRIOR_A",
+            "HORDE": "T05_APW_WARRIOR_H"
+          }
+        },
+        {
+          "stage": "HEAD_CHEST",
+          "quests": {
+            "ALLIANCE": "T05_STBFL_WARRIOR_A",
+            "HORDE": "T05_STBFL_WARRIOR_H"
+          }
+        }
+      ],
+      "verified": true,
+      "refs": [
+        "https://www.wowhead.com/forever/item-set=1778",
+        "https://nether.wowhead.com/forever/tooltip/item-set/1778"
+      ]
+    }
+  ]
+}

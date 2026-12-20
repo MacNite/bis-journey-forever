@@ -62,6 +62,7 @@ SCHEMA_FOR = {
     "world/factions.json": "factions.schema.json",
     "world/currencies.json": "currencies.schema.json",
     "world/weekly.json": "weekly.schema.json",
+    "world/sets.json": "sets.schema.json",
 }
 
 
@@ -115,6 +116,8 @@ class Library:
     weekly: dict[str, dict] = field(default_factory=dict)
     items: dict[int, dict] = field(default_factory=dict)
     routes: dict[str, dict] = field(default_factory=dict)
+    sets: dict[str, dict] = field(default_factory=dict)
+    set_chain: list[dict] = field(default_factory=list)
     builds: dict[str, dict] = field(default_factory=dict)
     build_files: dict[str, str] = field(default_factory=dict)  # build key -> data-relative path
 
@@ -159,6 +162,8 @@ def index_records(lib: Library, diag: Diagnostics) -> None:
     add_keyed(lib.factions, (files.get("world/factions.json") or {}).get("factions"), "data/world/factions.json", "faction")
     add_keyed(lib.currencies, (files.get("world/currencies.json") or {}).get("currencies"), "data/world/currencies.json", "currency")
     add_keyed(lib.weekly, (files.get("world/weekly.json") or {}).get("weekly"), "data/world/weekly.json", "weekly")
+    add_keyed(lib.sets, (files.get("world/sets.json") or {}).get("sets"), "data/world/sets.json", "set")
+    lib.set_chain = (files.get("world/sets.json") or {}).get("chain", [])
 
     for name, doc in files.items():
         where = f"data/{name}"
@@ -176,6 +181,70 @@ def index_records(lib: Library, diag: Diagnostics) -> None:
                 diag.error(where, f"duplicate build key {bkey!r} (also in data/{lib.build_files[bkey]})")
             lib.builds[bkey] = doc
             lib.build_files[bkey] = name
+
+
+def validate_sets(lib: Library, diag: Diagnostics) -> None:
+    """data/world/sets.json: Tier 0 / Tier 0.5 dungeon sets and the Tier 0.5 questline."""
+    class_keys = {c.get("key") for c in lib.classes}
+    stages: dict[str, dict] = {}
+    for st in lib.set_chain:
+        where = f"data/world/sets.json[chain {st.get('stage')}]"
+        if st.get("stage") in stages:
+            diag.error(where, "duplicate stage")
+        stages[st.get("stage")] = st
+        turn_ins = 0
+        for step in st.get("steps", []):
+            if step.get("turnIn"):
+                turn_ins += 1
+            for q in step.get("quests", []):
+                if q not in lib.quests:
+                    diag.error(where, f"unknown quest {q!r}")
+        if turn_ins != 1:
+            diag.error(where, f"needs exactly one turnIn step (found {turn_ins})")
+    for skey, s in lib.sets.items():
+        where = f"data/world/sets.json[{skey}]"
+        if s.get("class") not in class_keys:
+            diag.error(where, f"unknown class {s.get('class')!r}")
+        width = len(s.get("variants") or []) or 1
+        slots_seen: set[str] = set()
+        for piece in s.get("pieces", []):
+            slot = piece.get("slot")
+            if slot in slots_seen:
+                diag.error(where, f"slot {slot} listed twice")
+            slots_seen.add(slot)
+            ids = piece.get("items", [])
+            if len(ids) != width:
+                diag.error(where, f"slot {slot}: {len(ids)} items, expected {width} (one per variant)")
+            for iid in ids:
+                item = lib.items.get(iid)
+                if item is None:
+                    diag.error(where, f"item {iid} not in item catalog (data/items/*.json)")
+                    continue
+                loc = item.get("equipLoc")
+                if loc and loc not in SLOT_EQUIPLOCS.get(slot, set()):
+                    diag.error(where, f"item {iid} ({loc}) does not fit slot {slot}")
+                if item.get("classes") and s.get("class") not in item["classes"]:
+                    diag.error(where, f"item {iid} is restricted to {item['classes']}")
+        up = s.get("upgradeOf")
+        if up is not None:
+            if up not in lib.sets:
+                diag.error(where, f"unknown upgradeOf set {up!r}")
+            elif lib.sets[up].get("class") != s.get("class"):
+                diag.error(where, f"upgradeOf {up!r} belongs to another class")
+        covered: set[str] = set()
+        for ti in s.get("turnIns", []):
+            st = stages.get(ti.get("stage"))
+            if st is None:
+                diag.error(where, f"turnIn for unknown stage {ti.get('stage')!r}")
+                continue
+            covered.update(st.get("slots", []))
+            for side, q in (ti.get("quests") or {}).items():
+                if q is None:
+                    diag.warn(where, f"stage {ti['stage']}: no {side} quest known")
+                elif q not in lib.quests:
+                    diag.error(where, f"stage {ti['stage']}: unknown quest {q!r}")
+        if s.get("turnIns") and covered != slots_seen:
+            diag.error(where, f"turnIns cover {sorted(covered)}, pieces are {sorted(slots_seen)}")
 
 
 # --------------------------------------------------------------------------- #
@@ -264,6 +333,18 @@ def check_refs(lib: Library, diag: Diagnostics) -> None:
         for pre in q.get("prereqs", []):
             if pre not in lib.quests:
                 diag.error(where, f"unknown prerequisite quest {pre!r}")
+
+    # quest IDs must be unique across questId and altQuestIds
+    seen_qids: dict[int, str] = {}
+    for qkey, q in lib.quests.items():
+        for qid in [q.get("questId")] + list(q.get("altQuestIds") or []):
+            if not isinstance(qid, int):
+                continue
+            if qid in seen_qids and seen_qids[qid] != qkey:
+                diag.error(f"data/world/quests.json[{qkey}]", f"quest ID {qid} also used by {seen_qids[qid]!r}")
+            seen_qids[qid] = qkey
+
+    validate_sets(lib, diag)
 
     # weekly
     for wkey, w in lib.weekly.items():
@@ -585,6 +666,9 @@ def render(lib: Library) -> dict[str, str]:
         f"D.Weekly = {to_lua(lib.weekly)}",
         f"D.WeeklyOrder = {to_lua(list(lib.weekly.keys()))}",
         f"D.Routes = {to_lua(lib.routes)}",
+        f"D.Sets = {to_lua(lib.sets)}",
+        f"D.SetOrder = {to_lua(list(lib.sets.keys()))}",
+        f"D.SetChain = {to_lua(lib.set_chain)}",
         "",
     ]
     out["World.lua"] = "\n".join(world_lines)

@@ -1020,7 +1020,10 @@
         "https://www.wowhead.com/forever/quest=84164/just-compensation",
         "https://www.wowhead.com/forever/quest=84164",
         "https://www.wowhead.com/forever/de/quest=84164",
-        "https://foreverdb.net/quest/84164"
+        "https://foreverdb.net/quest/84164",
+        "https://nether.wowhead.com/forever/tooltip/quest/84164",
+        "https://www.wowhead.com/forever/quest=8931",
+        "https://nether.wowhead.com/forever/tooltip/quest/8931"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
@@ -1029,7 +1032,13 @@
         "enUS": "Ironforge",
         "deDE": "Eisenschmiede"
       },
-      "giver": "DELIANA"
+      "giver": "DELIANA",
+      "altQuestIds": [
+        8931
+      ],
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ]
     },
     {
       "key": "JUST_COMPENSATION_HORDE",
@@ -1043,7 +1052,10 @@
         "https://www.wowhead.com/forever/quest=84172/just-compensation",
         "https://www.wowhead.com/forever/quest=84172",
         "https://www.wowhead.com/forever/de/quest=84172",
-        "https://foreverdb.net/quest/84172"
+        "https://foreverdb.net/quest/84172",
+        "https://nether.wowhead.com/forever/tooltip/quest/84172",
+        "https://www.wowhead.com/forever/quest=8938",
+        "https://nether.wowhead.com/forever/tooltip/quest/8938"
       ],
       "side": "HORDE",
       "minLevel": 58,
@@ -1052,7 +1064,13 @@
         "enUS": "Orgrimmar",
         "deDE": "Orgrimmar"
       },
-      "giver": "MOKVAR"
+      "giver": "MOKVAR",
+      "altQuestIds": [
+        8938
+      ],
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ]
     },
     {
       "key": "LETHTENDRIS_WEB_ALLIANCE",
@@ -1262,7 +1280,10 @@
         "https://www.wowhead.com/forever/quest=84168/just-compensation",
         "https://www.wowhead.com/forever/quest=84168",
         "https://www.wowhead.com/forever/de/quest=84168",
-        "https://foreverdb.net/quest/84168"
+        "https://foreverdb.net/quest/84168",
+        "https://nether.wowhead.com/forever/tooltip/quest/84168",
+        "https://www.wowhead.com/forever/quest=8935",
+        "https://nether.wowhead.com/forever/tooltip/quest/8935"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
@@ -1271,7 +1292,13 @@
         "enUS": "Ironforge",
         "deDE": "Eisenschmiede"
       },
-      "giver": "DELIANA"
+      "giver": "DELIANA",
+      "altQuestIds": [
+        8935
+      ],
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ]
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84175",
@@ -1285,7 +1312,10 @@
         "https://www.wowhead.com/forever/quest=84175/just-compensation",
         "https://www.wowhead.com/forever/quest=84175",
         "https://www.wowhead.com/forever/de/quest=84175",
-        "https://foreverdb.net/quest/84175"
+        "https://foreverdb.net/quest/84175",
+        "https://nether.wowhead.com/forever/tooltip/quest/84175",
+        "https://www.wowhead.com/forever/quest=8941",
+        "https://nether.wowhead.com/forever/tooltip/quest/8941"
       ],
       "side": "HORDE",
       "minLevel": 58,
@@ -1294,7 +1324,13 @@
         "enUS": "Orgrimmar",
         "deDE": "Orgrimmar"
       },
-      "giver": "MOKVAR"
+      "giver": "MOKVAR",
+      "altQuestIds": [
+        8941
+      ],
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ]
     },
     {
       "key": "ITS_DANGEROUS_TO_GO_ALONE",
@@ -1508,7 +1544,8 @@
       "refs": [
         "https://www.wowhead.com/forever/quest=97447",
         "https://www.wowhead.com/forever/de/quest=97447",
-        "https://foreverdb.net/quest/97447"
+        "https://foreverdb.net/quest/97447",
+        "https://nether.wowhead.com/forever/tooltip/quest/97447"
       ],
       "side": "ALLIANCE",
       "note": {
@@ -1611,7 +1648,10 @@
         "https://www.wowhead.com/forever/quest=84165/just-compensation",
         "https://www.wowhead.com/forever/quest=84165",
         "https://www.wowhead.com/forever/de/quest=84165",
-        "https://foreverdb.net/quest/84165"
+        "https://foreverdb.net/quest/84165",
+        "https://nether.wowhead.com/forever/tooltip/quest/84165",
+        "https://www.wowhead.com/forever/quest=8932",
+        "https://nether.wowhead.com/forever/tooltip/quest/8932"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
@@ -1620,7 +1660,13 @@
         "enUS": "Ironforge",
         "deDE": "Eisenschmiede"
       },
-      "giver": "DELIANA"
+      "giver": "DELIANA",
+      "altQuestIds": [
+        8932
+      ],
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ]
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84173",
@@ -1634,7 +1680,10 @@
         "https://www.wowhead.com/forever/quest=84173/just-compensation",
         "https://www.wowhead.com/forever/quest=84173",
         "https://www.wowhead.com/forever/de/quest=84173",
-        "https://foreverdb.net/quest/84173"
+        "https://foreverdb.net/quest/84173",
+        "https://nether.wowhead.com/forever/tooltip/quest/84173",
+        "https://www.wowhead.com/forever/quest=8939",
+        "https://nether.wowhead.com/forever/tooltip/quest/8939"
       ],
       "side": "HORDE",
       "minLevel": 58,
@@ -1643,7 +1692,13 @@
         "enUS": "Orgrimmar",
         "deDE": "Orgrimmar"
       },
-      "giver": "MOKVAR"
+      "giver": "MOKVAR",
+      "altQuestIds": [
+        8939
+      ],
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ]
     },
     {
       "key": "HARNESSING_SHADOWS",
@@ -1732,7 +1787,10 @@
         "https://www.wowhead.com/forever/quest=84169/just-compensation",
         "https://www.wowhead.com/forever/quest=84169",
         "https://www.wowhead.com/forever/de/quest=84169",
-        "https://foreverdb.net/quest/84169"
+        "https://foreverdb.net/quest/84169",
+        "https://nether.wowhead.com/forever/tooltip/quest/84169",
+        "https://www.wowhead.com/forever/quest=8936",
+        "https://nether.wowhead.com/forever/tooltip/quest/8936"
       ],
       "side": "ALLIANCE",
       "minLevel": 58,
@@ -1741,7 +1799,13 @@
         "enUS": "Ironforge",
         "deDE": "Eisenschmiede"
       },
-      "giver": "DELIANA"
+      "giver": "DELIANA",
+      "altQuestIds": [
+        8936
+      ],
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ]
     },
     {
       "key": "JUST_COMPENSATION_HORDE_84177",
@@ -1755,7 +1819,10 @@
         "https://www.wowhead.com/forever/quest=84177/just-compensation",
         "https://www.wowhead.com/forever/quest=84177",
         "https://www.wowhead.com/forever/de/quest=84177",
-        "https://foreverdb.net/quest/84177"
+        "https://foreverdb.net/quest/84177",
+        "https://nether.wowhead.com/forever/tooltip/quest/84177",
+        "https://www.wowhead.com/forever/quest=8943",
+        "https://nether.wowhead.com/forever/tooltip/quest/8943"
       ],
       "side": "HORDE",
       "minLevel": 58,
@@ -1764,7 +1831,13 @@
         "enUS": "Orgrimmar",
         "deDE": "Orgrimmar"
       },
-      "giver": "MOKVAR"
+      "giver": "MOKVAR",
+      "altQuestIds": [
+        8943
+      ],
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ]
     },
     {
       "key": "SOLDIERS_SOLACE",
@@ -1962,7 +2035,7 @@
     },
     {
       "key": "AN_EARNEST_PROPOSITION_HUNTER_A",
-      "questId": 8906,
+      "questId": 84148,
       "name": {
         "enUS": "An Earnest Proposition",
         "deDE": "Ein aufrichtiges Angebot"
@@ -1972,7 +2045,10 @@
         "https://www.wowhead.com/forever/quest=8906",
         "https://www.wowhead.com/forever/de/quest=8906",
         "https://foreverdb.net/quest/8906",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84148",
+        "https://nether.wowhead.com/forever/tooltip/quest/84148",
+        "https://nether.wowhead.com/forever/tooltip/quest/8906"
       ],
       "level": 60,
       "side": "ALLIANCE",
@@ -1981,11 +2057,14 @@
         "deDE": "Eisenschmiede"
       },
       "giver": "DELIANA",
-      "groupSize": 1
+      "groupSize": 1,
+      "altQuestIds": [
+        8906
+      ]
     },
     {
       "key": "AN_EARNEST_PROPOSITION_HUNTER_H",
-      "questId": 8914,
+      "questId": 84156,
       "name": {
         "enUS": "An Earnest Proposition",
         "deDE": "Ein aufrichtiges Angebot"
@@ -1995,7 +2074,10 @@
         "https://www.wowhead.com/forever/quest=8914",
         "https://www.wowhead.com/forever/de/quest=8914",
         "https://foreverdb.net/quest/8914",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84156",
+        "https://nether.wowhead.com/forever/tooltip/quest/84156",
+        "https://nether.wowhead.com/forever/tooltip/quest/8914"
       ],
       "level": 60,
       "side": "HORDE",
@@ -2004,7 +2086,10 @@
         "deDE": "Orgrimmar"
       },
       "giver": "MOKVAR",
-      "groupSize": 1
+      "groupSize": 1,
+      "altQuestIds": [
+        8914
+      ]
     },
     {
       "key": "SCARLET_SUBTERFUGE",
@@ -2173,7 +2258,7 @@
     },
     {
       "key": "ANTHIONS_PARTING_WORDS_HUNTER_A",
-      "questId": 8952,
+      "questId": 84180,
       "name": {
         "enUS": "Anthion's Parting Words",
         "deDE": "Anthions Abschiedsworte"
@@ -2183,7 +2268,10 @@
         "https://www.wowhead.com/forever/quest=8952",
         "https://www.wowhead.com/forever/de/quest=8952",
         "https://foreverdb.net/quest/8952",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84180",
+        "https://nether.wowhead.com/forever/tooltip/quest/84180",
+        "https://nether.wowhead.com/forever/tooltip/quest/8952"
       ],
       "level": 60,
       "side": "ALLIANCE",
@@ -2195,6 +2283,9 @@
       "groupSize": 1,
       "prereqs": [
         "THE_CHALLENGE"
+      ],
+      "altQuestIds": [
+        8952
       ]
     },
     {
@@ -2337,7 +2428,7 @@
     },
     {
       "key": "ANTHIONS_PARTING_WORDS_HUNTER_H",
-      "questId": 9017,
+      "questId": 84188,
       "name": {
         "enUS": "Anthion's Parting Words",
         "deDE": "Anthions Abschiedsworte"
@@ -2347,7 +2438,10 @@
         "https://www.wowhead.com/forever/quest=9017",
         "https://www.wowhead.com/forever/de/quest=9017",
         "https://foreverdb.net/quest/9017",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84188",
+        "https://nether.wowhead.com/forever/tooltip/quest/84188",
+        "https://nether.wowhead.com/forever/tooltip/quest/9017"
       ],
       "level": 60,
       "side": "HORDE",
@@ -2359,11 +2453,14 @@
       "groupSize": 1,
       "prereqs": [
         "THE_CHALLENGE"
+      ],
+      "altQuestIds": [
+        9017
       ]
     },
     {
       "key": "SAVING_THE_BEST_FOR_LAST_HUNTER_A",
-      "questId": 9000,
+      "questId": 84196,
       "name": {
         "enUS": "Saving the Best for Last",
         "deDE": "Das Beste gibt's zum Schluss"
@@ -2373,7 +2470,10 @@
         "https://www.wowhead.com/forever/quest=9000",
         "https://www.wowhead.com/forever/de/quest=9000",
         "https://foreverdb.net/quest/9000",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84196",
+        "https://nether.wowhead.com/forever/tooltip/quest/84196",
+        "https://nether.wowhead.com/forever/tooltip/quest/9000"
       ],
       "level": 60,
       "side": "ALLIANCE",
@@ -2385,6 +2485,9 @@
       "groupSize": 1,
       "prereqs": [
         "BACK_TO_THE_BEGINNING"
+      ],
+      "altQuestIds": [
+        9000
       ]
     },
     {
@@ -2460,11 +2563,17 @@
         "https://www.wowhead.com/forever/de/quest=8994",
         "https://foreverdb.net/quest/8994"
       ],
-      "level": 60
+      "level": 60,
+      "prereqs": [
+        "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+        "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+        "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+        "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK"
+      ]
     },
     {
       "key": "SAVING_THE_BEST_FOR_LAST_HUNTER_H",
-      "questId": 9008,
+      "questId": 84204,
       "name": {
         "enUS": "Saving the Best for Last",
         "deDE": "Das Beste gibt's zum Schluss"
@@ -2474,7 +2583,10 @@
         "https://www.wowhead.com/forever/quest=9008",
         "https://www.wowhead.com/forever/de/quest=9008",
         "https://foreverdb.net/quest/9008",
-        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards"
+        "https://www.wowhead.com/forever/guide/tier-05-dungeon-set-2-quest-locations-rewards",
+        "https://www.wowhead.com/forever/quest=84204",
+        "https://nether.wowhead.com/forever/tooltip/quest/84204",
+        "https://nether.wowhead.com/forever/tooltip/quest/9008"
       ],
       "level": 60,
       "side": "HORDE",
@@ -2486,6 +2598,9 @@
       "groupSize": 1,
       "prereqs": [
         "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "altQuestIds": [
+        9008
       ]
     },
     {
@@ -4757,6 +4872,2178 @@
       "giver": "EMBERSTRIFE",
       "prereqs": [
         "EMBERSTRIFE"
+      ]
+    },
+    {
+      "key": "A_SUPERNATURAL_DEVICE_ALLIANCE",
+      "questId": 8922,
+      "name": {
+        "enUS": "A Supernatural Device",
+        "deDE": "Ein übernatürlicher Apparat"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "note": {
+        "enUS": "Bring the Sealed Blood Container to Mux Manascrambler in Gadgetzan.",
+        "deDE": "Bringt den versiegelten Blutbehälter zu Mux Manascrambler in Gadgetzan."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8922",
+        "https://nether.wowhead.com/forever/tooltip/quest/8922"
+      ]
+    },
+    {
+      "key": "A_SUPERNATURAL_DEVICE_HORDE",
+      "questId": 8923,
+      "name": {
+        "enUS": "A Supernatural Device",
+        "deDE": "Ein übernatürlicher Apparat"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "note": {
+        "enUS": "Bring the Sealed Venom Container to Mux Manascrambler in Gadgetzan.",
+        "deDE": "Bringt den versiegelten Giftbehälter zu Mux Manascrambler in Gadgetzan."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8923",
+        "https://nether.wowhead.com/forever/tooltip/quest/8923"
+      ]
+    },
+    {
+      "key": "THE_ECTOPLASMIC_DISTILLER",
+      "questId": 8921,
+      "name": {
+        "enUS": "The Ectoplasmic Distiller",
+        "deDE": "Der Ektoplasmadestillierer"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "1 Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash and 40 gold.",
+        "deDE": "1 filigraner Arkanitumwandler, 4 große ewige Essenzen, 10 Steinschuppenöl, 25 Vulkanasche und 40 Gold."
+      },
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "side": "BOTH",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8921",
+        "https://nether.wowhead.com/forever/tooltip/quest/8921"
+      ],
+      "prereqs": [
+        "A_SUPERNATURAL_DEVICE_ALLIANCE",
+        "A_SUPERNATURAL_DEVICE_HORDE"
+      ]
+    },
+    {
+      "key": "HUNTING_FOR_ECTOPLASM",
+      "questId": 8924,
+      "name": {
+        "enUS": "Hunting for Ectoplasm",
+        "deDE": "Ektoplasmajagd"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "12 ectoplasms each in Silithus, Winterspring and Eastern Plaguelands (use the distiller near incorporeal undead).",
+        "deDE": "Je 12 Ektoplasma in Silithus, Winterquell und den Östlichen Pestländern (Destillierer bei körperlosen Untoten benutzen)."
+      },
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "side": "BOTH",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8924",
+        "https://nether.wowhead.com/forever/tooltip/quest/8924"
+      ],
+      "prereqs": [
+        "THE_ECTOPLASMIC_DISTILLER"
+      ]
+    },
+    {
+      "key": "A_PORTABLE_POWER_SOURCE",
+      "questId": 8925,
+      "name": {
+        "enUS": "A Portable Power Source",
+        "deDE": "Eine portable Energiequelle"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Magma Core from Magma Lord Bokk, Burning Steppes.",
+        "deDE": "Magmakern von Magmafürst Bokk, Brennende Steppe."
+      },
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "side": "BOTH",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8925",
+        "https://nether.wowhead.com/forever/tooltip/quest/8925"
+      ],
+      "prereqs": [
+        "HUNTING_FOR_ECTOPLASM"
+      ]
+    },
+    {
+      "key": "A_SHIFTY_MERCHANT",
+      "questId": 8928,
+      "name": {
+        "enUS": "A Shifty Merchant",
+        "deDE": "Ein verschlagener Händler"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Buy a Fel Elemental Rod from the imp in the cave at Darkwhisper Gorge, Winterspring.",
+        "deDE": "Kauft einen Teufelselementarstab vom Wichtel in der Höhle bei der Flüsterschlucht, Winterquell."
+      },
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "side": "BOTH",
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8928",
+        "https://nether.wowhead.com/forever/tooltip/quest/8928"
+      ],
+      "prereqs": [
+        "A_PORTABLE_POWER_SOURCE"
+      ]
+    },
+    {
+      "key": "RETURN_TO_DELIANA",
+      "questId": 8977,
+      "name": {
+        "enUS": "Return to Deliana",
+        "deDE": "Rückkehr zu Deliana"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8977",
+        "https://nether.wowhead.com/forever/tooltip/quest/8977"
+      ],
+      "prereqs": [
+        "A_SHIFTY_MERCHANT"
+      ]
+    },
+    {
+      "key": "RETURN_TO_MOKVAR",
+      "questId": 8978,
+      "name": {
+        "enUS": "Return to Mokvar",
+        "deDE": "Rückkehr zu Mokvar"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MUX_MANASCRAMBLER",
+      "zone": {
+        "enUS": "Tanaris",
+        "deDE": "Tanaris"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8978",
+        "https://nether.wowhead.com/forever/tooltip/quest/8978"
+      ],
+      "prereqs": [
+        "A_SHIFTY_MERCHANT"
+      ]
+    },
+    {
+      "key": "IN_SEARCH_OF_ANTHION_ALLIANCE",
+      "questId": 8929,
+      "name": {
+        "enUS": "In Search of Anthion",
+        "deDE": "Suche nach Anthion"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "note": {
+        "enUS": "Use the Extra-Dimensional Ghost Revealer at the Stratholme entrance.",
+        "deDE": "Benutzt den extradimensionalen Geisterdetektor am Eingang von Stratholme."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8929",
+        "https://nether.wowhead.com/forever/tooltip/quest/8929"
+      ],
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ]
+    },
+    {
+      "key": "IN_SEARCH_OF_ANTHION_HORDE",
+      "questId": 8930,
+      "name": {
+        "enUS": "In Search of Anthion",
+        "deDE": "Suche nach Anthion"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "note": {
+        "enUS": "Use the Extra-Dimensional Ghost Revealer at the Stratholme entrance.",
+        "deDE": "Benutzt den extradimensionalen Geisterdetektor am Eingang von Stratholme."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8930",
+        "https://nether.wowhead.com/forever/tooltip/quest/8930"
+      ],
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ]
+    },
+    {
+      "key": "BODLEYS_UNFORTUNATE_FATE",
+      "questId": 8960,
+      "altQuestIds": [
+        9032
+      ],
+      "name": {
+        "enUS": "Bodley's Unfortunate Fate",
+        "deDE": "Bodleys trauriges Schicksal"
+      },
+      "level": 60,
+      "giver": "ANTHION_HARMON",
+      "note": {
+        "enUS": "Use the Extra-Dimensional Ghost Revealer near Blackrock Spire in Blackrock Mountain.",
+        "deDE": "Benutzt den extradimensionalen Geisterdetektor beim Schwarzfelsspitze-Eingang im Schwarzfels."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8960",
+        "https://nether.wowhead.com/forever/tooltip/quest/8960",
+        "https://www.wowhead.com/forever/quest=9032",
+        "https://nether.wowhead.com/forever/tooltip/quest/9032"
+      ]
+    },
+    {
+      "key": "THREE_KINGS_OF_FLAME",
+      "questId": 8961,
+      "name": {
+        "enUS": "Three Kings of Flame",
+        "deDE": "Die drei Könige der Flammen"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Incendicite of Incendius (BRD), Ember of Emberseer (LBRS/UBRS), Ash of Asharell and a Hallowed Brazier.",
+        "deDE": "Inzendizit von Incendius (BRD), Glut des Glutsehers, Asche von Asharell und eine geweihte Kohlenpfanne."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8961",
+        "https://nether.wowhead.com/forever/tooltip/quest/8961"
+      ],
+      "prereqs": [
+        "BODLEYS_UNFORTUNATE_FATE"
+      ]
+    },
+    {
+      "key": "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+      "questId": 8962,
+      "name": {
+        "enUS": "Components of Importance",
+        "deDE": "Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8962",
+        "https://nether.wowhead.com/forever/tooltip/quest/8962"
+      ],
+      "prereqs": [
+        "THREE_KINGS_OF_FLAME"
+      ]
+    },
+    {
+      "key": "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+      "questId": 8966,
+      "name": {
+        "enUS": "The Left Piece of Lord Valthalak's Amulet",
+        "deDE": "Das linke Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Mor Grayhoof with the Brazier of Beckoning.",
+        "deDE": "Beschwört Mor Grauhuf mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8966",
+        "https://nether.wowhead.com/forever/tooltip/quest/8966"
+      ],
+      "prereqs": [
+        "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF"
+      ]
+    },
+    {
+      "key": "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+      "questId": 8986,
+      "name": {
+        "enUS": "More Components of Importance",
+        "deDE": "Mehr Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8986",
+        "https://nether.wowhead.com/forever/tooltip/quest/8986"
+      ],
+      "prereqs": [
+        "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE"
+      ]
+    },
+    {
+      "key": "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+      "questId": 8989,
+      "name": {
+        "enUS": "The Right Piece of Lord Valthalak's Amulet",
+        "deDE": "Das rechte Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Mor Grayhoof again with the Brazier of Beckoning.",
+        "deDE": "Beschwört erneut Mor Grauhuf mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8989",
+        "https://nether.wowhead.com/forever/tooltip/quest/8989"
+      ],
+      "prereqs": [
+        "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF"
+      ]
+    },
+    {
+      "key": "COMPONENTS_OF_IMPORTANCE_ISALIEN",
+      "questId": 8963,
+      "name": {
+        "enUS": "Components of Importance",
+        "deDE": "Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8963",
+        "https://nether.wowhead.com/forever/tooltip/quest/8963"
+      ],
+      "prereqs": [
+        "THREE_KINGS_OF_FLAME"
+      ]
+    },
+    {
+      "key": "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+      "questId": 8967,
+      "name": {
+        "enUS": "The Left Piece of Lord Valthalak's Amulet",
+        "deDE": "Das linke Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Isalien with the Brazier of Beckoning.",
+        "deDE": "Beschwört Isalien mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8967",
+        "https://nether.wowhead.com/forever/tooltip/quest/8967"
+      ],
+      "prereqs": [
+        "COMPONENTS_OF_IMPORTANCE_ISALIEN"
+      ]
+    },
+    {
+      "key": "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN",
+      "questId": 8985,
+      "name": {
+        "enUS": "More Components of Importance",
+        "deDE": "Mehr Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8985",
+        "https://nether.wowhead.com/forever/tooltip/quest/8985"
+      ],
+      "prereqs": [
+        "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE"
+      ]
+    },
+    {
+      "key": "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+      "questId": 8990,
+      "name": {
+        "enUS": "The Right Piece of Lord Valthalak's Amulet",
+        "deDE": "Das rechte Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Isalien again with the Brazier of Beckoning.",
+        "deDE": "Beschwört erneut Isalien mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8990",
+        "https://nether.wowhead.com/forever/tooltip/quest/8990"
+      ],
+      "prereqs": [
+        "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN"
+      ]
+    },
+    {
+      "key": "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+      "questId": 8964,
+      "name": {
+        "enUS": "Components of Importance",
+        "deDE": "Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8964",
+        "https://nether.wowhead.com/forever/tooltip/quest/8964"
+      ],
+      "prereqs": [
+        "THREE_KINGS_OF_FLAME"
+      ]
+    },
+    {
+      "key": "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+      "questId": 8968,
+      "name": {
+        "enUS": "The Left Piece of Lord Valthalak's Amulet",
+        "deDE": "Das linke Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Jarien and Sothos with the Brazier of Beckoning.",
+        "deDE": "Beschwört Jarien und Sothos mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8968",
+        "https://nether.wowhead.com/forever/tooltip/quest/8968"
+      ],
+      "prereqs": [
+        "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS"
+      ]
+    },
+    {
+      "key": "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+      "questId": 8987,
+      "name": {
+        "enUS": "More Components of Importance",
+        "deDE": "Mehr Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8987",
+        "https://nether.wowhead.com/forever/tooltip/quest/8987"
+      ],
+      "prereqs": [
+        "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE"
+      ]
+    },
+    {
+      "key": "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+      "questId": 8991,
+      "name": {
+        "enUS": "The Right Piece of Lord Valthalak's Amulet",
+        "deDE": "Das rechte Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Jarien and Sothos again with the Brazier of Beckoning.",
+        "deDE": "Beschwört erneut Jarien und Sothos mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8991",
+        "https://nether.wowhead.com/forever/tooltip/quest/8991"
+      ],
+      "prereqs": [
+        "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS"
+      ]
+    },
+    {
+      "key": "COMPONENTS_OF_IMPORTANCE_KORMOK",
+      "questId": 8965,
+      "name": {
+        "enUS": "Components of Importance",
+        "deDE": "Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8965",
+        "https://nether.wowhead.com/forever/tooltip/quest/8965"
+      ],
+      "prereqs": [
+        "THREE_KINGS_OF_FLAME"
+      ]
+    },
+    {
+      "key": "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK",
+      "questId": 8969,
+      "name": {
+        "enUS": "The Left Piece of Lord Valthalak's Amulet",
+        "deDE": "Das linke Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Kormok with the Brazier of Beckoning.",
+        "deDE": "Beschwört Kormok mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8969",
+        "https://nether.wowhead.com/forever/tooltip/quest/8969"
+      ],
+      "prereqs": [
+        "COMPONENTS_OF_IMPORTANCE_KORMOK"
+      ]
+    },
+    {
+      "key": "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK",
+      "questId": 8988,
+      "name": {
+        "enUS": "More Components of Importance",
+        "deDE": "Mehr Komponenten von großer Wichtigkeit"
+      },
+      "level": 60,
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8988",
+        "https://nether.wowhead.com/forever/tooltip/quest/8988"
+      ],
+      "prereqs": [
+        "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE"
+      ]
+    },
+    {
+      "key": "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK",
+      "questId": 8992,
+      "name": {
+        "enUS": "The Right Piece of Lord Valthalak's Amulet",
+        "deDE": "Das rechte Stück von Lord Valthalaks Amulett"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "Summon Kormok again with the Brazier of Beckoning.",
+        "deDE": "Beschwört erneut Kormok mit der Kohlenpfanne der Beschwörung."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8992",
+        "https://nether.wowhead.com/forever/tooltip/quest/8992"
+      ],
+      "prereqs": [
+        "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK"
+      ]
+    },
+    {
+      "key": "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE",
+      "questId": 8970,
+      "name": {
+        "enUS": "I See Alcaz Island In Your Future...",
+        "deDE": "Ich sehe die Insel Alcaz in Eurer Zukunft"
+      },
+      "level": 60,
+      "note": {
+        "enUS": "20 Bloodkelp from the Strashaz naga.",
+        "deDE": "20 Blutseetang von den Naga der Strashaz."
+      },
+      "giver": "BODLEY",
+      "zone": {
+        "enUS": "Blackrock Mountain",
+        "deDE": "Der Schwarzfels"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=8970",
+        "https://nether.wowhead.com/forever/tooltip/quest/8970"
+      ],
+      "prereqs": [
+        "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+        "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+        "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+        "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK"
+      ]
+    },
+    {
+      "key": "T05_EP_DRUID_A",
+      "questId": 84147,
+      "altQuestIds": [
+        8905
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84147",
+        "https://nether.wowhead.com/forever/tooltip/quest/84147",
+        "https://www.wowhead.com/forever/quest=8905",
+        "https://nether.wowhead.com/forever/tooltip/quest/8905"
+      ]
+    },
+    {
+      "key": "T05_EP_DRUID_H",
+      "questId": 84155,
+      "altQuestIds": [
+        8913
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84155",
+        "https://nether.wowhead.com/forever/tooltip/quest/84155",
+        "https://www.wowhead.com/forever/quest=8913",
+        "https://nether.wowhead.com/forever/tooltip/quest/8913"
+      ]
+    },
+    {
+      "key": "T05_EP_MAGE_A",
+      "questId": 84149,
+      "altQuestIds": [
+        8907
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84149",
+        "https://nether.wowhead.com/forever/tooltip/quest/84149",
+        "https://www.wowhead.com/forever/quest=8907",
+        "https://nether.wowhead.com/forever/tooltip/quest/8907"
+      ]
+    },
+    {
+      "key": "T05_EP_MAGE_H",
+      "questId": 84157,
+      "altQuestIds": [
+        8915
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84157",
+        "https://nether.wowhead.com/forever/tooltip/quest/84157",
+        "https://www.wowhead.com/forever/quest=8915",
+        "https://nether.wowhead.com/forever/tooltip/quest/8915"
+      ]
+    },
+    {
+      "key": "T05_EP_PALADIN_A",
+      "questId": 84150,
+      "altQuestIds": [
+        8908
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84150",
+        "https://nether.wowhead.com/forever/tooltip/quest/84150",
+        "https://www.wowhead.com/forever/quest=8908",
+        "https://nether.wowhead.com/forever/tooltip/quest/8908"
+      ]
+    },
+    {
+      "key": "T05_EP_PALADIN_H",
+      "questId": 97411,
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97411",
+        "https://nether.wowhead.com/forever/tooltip/quest/97411"
+      ]
+    },
+    {
+      "key": "T05_EP_PRIEST_A",
+      "questId": 84151,
+      "altQuestIds": [
+        8909
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84151",
+        "https://nether.wowhead.com/forever/tooltip/quest/84151",
+        "https://www.wowhead.com/forever/quest=8909",
+        "https://nether.wowhead.com/forever/tooltip/quest/8909"
+      ]
+    },
+    {
+      "key": "T05_EP_PRIEST_H",
+      "questId": 84158,
+      "altQuestIds": [
+        8916
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84158",
+        "https://nether.wowhead.com/forever/tooltip/quest/84158",
+        "https://www.wowhead.com/forever/quest=8916",
+        "https://nether.wowhead.com/forever/tooltip/quest/8916"
+      ]
+    },
+    {
+      "key": "T05_EP_ROGUE_A",
+      "questId": 84152,
+      "altQuestIds": [
+        8910
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84152",
+        "https://nether.wowhead.com/forever/tooltip/quest/84152",
+        "https://www.wowhead.com/forever/quest=8910",
+        "https://nether.wowhead.com/forever/tooltip/quest/8910"
+      ]
+    },
+    {
+      "key": "T05_EP_ROGUE_H",
+      "questId": 84159,
+      "altQuestIds": [
+        8917
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84159",
+        "https://nether.wowhead.com/forever/tooltip/quest/84159",
+        "https://www.wowhead.com/forever/quest=8917",
+        "https://nether.wowhead.com/forever/tooltip/quest/8917"
+      ]
+    },
+    {
+      "key": "T05_EP_SHAMAN_H",
+      "questId": 84160,
+      "altQuestIds": [
+        8918
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84160",
+        "https://nether.wowhead.com/forever/tooltip/quest/84160",
+        "https://www.wowhead.com/forever/quest=8918",
+        "https://nether.wowhead.com/forever/tooltip/quest/8918"
+      ]
+    },
+    {
+      "key": "T05_EP_WARLOCK_A",
+      "questId": 84153,
+      "altQuestIds": [
+        8911
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84153",
+        "https://nether.wowhead.com/forever/tooltip/quest/84153",
+        "https://www.wowhead.com/forever/quest=8911",
+        "https://nether.wowhead.com/forever/tooltip/quest/8911"
+      ]
+    },
+    {
+      "key": "T05_EP_WARLOCK_H",
+      "questId": 84161,
+      "altQuestIds": [
+        8919
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84161",
+        "https://nether.wowhead.com/forever/tooltip/quest/84161",
+        "https://www.wowhead.com/forever/quest=8919",
+        "https://nether.wowhead.com/forever/tooltip/quest/8919"
+      ]
+    },
+    {
+      "key": "T05_EP_WARRIOR_A",
+      "questId": 84154,
+      "altQuestIds": [
+        8912
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84154",
+        "https://nether.wowhead.com/forever/tooltip/quest/84154",
+        "https://www.wowhead.com/forever/quest=8912",
+        "https://nether.wowhead.com/forever/tooltip/quest/8912"
+      ]
+    },
+    {
+      "key": "T05_EP_WARRIOR_H",
+      "questId": 84162,
+      "altQuestIds": [
+        8920
+      ],
+      "name": {
+        "enUS": "An Earnest Proposition",
+        "deDE": "Ein aufrichtiges Angebot"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84162",
+        "https://nether.wowhead.com/forever/tooltip/quest/84162",
+        "https://www.wowhead.com/forever/quest=8920",
+        "https://nether.wowhead.com/forever/tooltip/quest/8920"
+      ]
+    },
+    {
+      "key": "T05_JC_DRUID_A",
+      "questId": 84163,
+      "altQuestIds": [
+        8926
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84163",
+        "https://nether.wowhead.com/forever/tooltip/quest/84163",
+        "https://www.wowhead.com/forever/quest=8926",
+        "https://nether.wowhead.com/forever/tooltip/quest/8926"
+      ]
+    },
+    {
+      "key": "T05_JC_DRUID_H",
+      "questId": 84171,
+      "altQuestIds": [
+        8927
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84171",
+        "https://nether.wowhead.com/forever/tooltip/quest/84171",
+        "https://www.wowhead.com/forever/quest=8927",
+        "https://nether.wowhead.com/forever/tooltip/quest/8927"
+      ]
+    },
+    {
+      "key": "T05_JC_PALADIN_A",
+      "questId": 84166,
+      "altQuestIds": [
+        8933
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84166",
+        "https://nether.wowhead.com/forever/tooltip/quest/84166",
+        "https://www.wowhead.com/forever/quest=8933",
+        "https://nether.wowhead.com/forever/tooltip/quest/8933"
+      ]
+    },
+    {
+      "key": "T05_JC_PALADIN_H",
+      "questId": 97412,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97412",
+        "https://nether.wowhead.com/forever/tooltip/quest/97412"
+      ]
+    },
+    {
+      "key": "T05_JC_PRIEST_A",
+      "questId": 84167,
+      "altQuestIds": [
+        8934
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84167",
+        "https://nether.wowhead.com/forever/tooltip/quest/84167",
+        "https://www.wowhead.com/forever/quest=8934",
+        "https://nether.wowhead.com/forever/tooltip/quest/8934"
+      ]
+    },
+    {
+      "key": "T05_JC_PRIEST_H",
+      "questId": 84174,
+      "altQuestIds": [
+        8940
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84174",
+        "https://nether.wowhead.com/forever/tooltip/quest/84174",
+        "https://www.wowhead.com/forever/quest=8940",
+        "https://nether.wowhead.com/forever/tooltip/quest/8940"
+      ]
+    },
+    {
+      "key": "T05_JC_SHAMAN_A",
+      "questId": 97448,
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97448",
+        "https://nether.wowhead.com/forever/tooltip/quest/97448"
+      ]
+    },
+    {
+      "key": "T05_JC_SHAMAN_H",
+      "questId": 84176,
+      "altQuestIds": [
+        8942
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84176",
+        "https://nether.wowhead.com/forever/tooltip/quest/84176",
+        "https://www.wowhead.com/forever/quest=8942",
+        "https://nether.wowhead.com/forever/tooltip/quest/8942"
+      ]
+    },
+    {
+      "key": "T05_JC_WARRIOR_A",
+      "questId": 84170,
+      "altQuestIds": [
+        8937
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "RETURN_TO_DELIANA"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84170",
+        "https://nether.wowhead.com/forever/tooltip/quest/84170",
+        "https://www.wowhead.com/forever/quest=8937",
+        "https://nether.wowhead.com/forever/tooltip/quest/8937"
+      ]
+    },
+    {
+      "key": "T05_JC_WARRIOR_H",
+      "questId": 84178,
+      "altQuestIds": [
+        8944
+      ],
+      "name": {
+        "enUS": "Just Compensation",
+        "deDE": "Die angemessene Entlohnung"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "RETURN_TO_MOKVAR"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84178",
+        "https://nether.wowhead.com/forever/tooltip/quest/84178",
+        "https://www.wowhead.com/forever/quest=8944",
+        "https://nether.wowhead.com/forever/tooltip/quest/8944"
+      ]
+    },
+    {
+      "key": "T05_APW_DRUID_A",
+      "questId": 84179,
+      "altQuestIds": [
+        8951
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84179",
+        "https://nether.wowhead.com/forever/tooltip/quest/84179",
+        "https://www.wowhead.com/forever/quest=8951",
+        "https://nether.wowhead.com/forever/tooltip/quest/8951"
+      ]
+    },
+    {
+      "key": "T05_APW_DRUID_H",
+      "questId": 84187,
+      "altQuestIds": [
+        9016
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84187",
+        "https://nether.wowhead.com/forever/tooltip/quest/84187",
+        "https://www.wowhead.com/forever/quest=9016",
+        "https://nether.wowhead.com/forever/tooltip/quest/9016"
+      ]
+    },
+    {
+      "key": "T05_APW_MAGE_A",
+      "questId": 84181,
+      "altQuestIds": [
+        8953
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84181",
+        "https://nether.wowhead.com/forever/tooltip/quest/84181",
+        "https://www.wowhead.com/forever/quest=8953",
+        "https://nether.wowhead.com/forever/tooltip/quest/8953"
+      ]
+    },
+    {
+      "key": "T05_APW_MAGE_H",
+      "questId": 84189,
+      "altQuestIds": [
+        9018
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84189",
+        "https://nether.wowhead.com/forever/tooltip/quest/84189",
+        "https://www.wowhead.com/forever/quest=9018",
+        "https://nether.wowhead.com/forever/tooltip/quest/9018"
+      ]
+    },
+    {
+      "key": "T05_APW_PALADIN_A",
+      "questId": 84182,
+      "altQuestIds": [
+        8954
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84182",
+        "https://nether.wowhead.com/forever/tooltip/quest/84182",
+        "https://www.wowhead.com/forever/quest=8954",
+        "https://nether.wowhead.com/forever/tooltip/quest/8954"
+      ]
+    },
+    {
+      "key": "T05_APW_PALADIN_H",
+      "questId": 97413,
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97413",
+        "https://nether.wowhead.com/forever/tooltip/quest/97413"
+      ]
+    },
+    {
+      "key": "T05_APW_PRIEST_A",
+      "questId": 84183,
+      "altQuestIds": [
+        8955
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84183",
+        "https://nether.wowhead.com/forever/tooltip/quest/84183",
+        "https://www.wowhead.com/forever/quest=8955",
+        "https://nether.wowhead.com/forever/tooltip/quest/8955"
+      ]
+    },
+    {
+      "key": "T05_APW_PRIEST_H",
+      "questId": 84190,
+      "altQuestIds": [
+        9019
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84190",
+        "https://nether.wowhead.com/forever/tooltip/quest/84190",
+        "https://www.wowhead.com/forever/quest=9019",
+        "https://nether.wowhead.com/forever/tooltip/quest/9019"
+      ]
+    },
+    {
+      "key": "T05_APW_ROGUE_A",
+      "questId": 84184,
+      "altQuestIds": [
+        8956
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84184",
+        "https://nether.wowhead.com/forever/tooltip/quest/84184",
+        "https://www.wowhead.com/forever/quest=8956",
+        "https://nether.wowhead.com/forever/tooltip/quest/8956"
+      ]
+    },
+    {
+      "key": "T05_APW_ROGUE_H",
+      "questId": 84191,
+      "altQuestIds": [
+        9020
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84191",
+        "https://nether.wowhead.com/forever/tooltip/quest/84191",
+        "https://www.wowhead.com/forever/quest=9020",
+        "https://nether.wowhead.com/forever/tooltip/quest/9020"
+      ]
+    },
+    {
+      "key": "T05_APW_SHAMAN_A",
+      "questId": 97449,
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97449",
+        "https://nether.wowhead.com/forever/tooltip/quest/97449"
+      ]
+    },
+    {
+      "key": "T05_APW_SHAMAN_H",
+      "questId": 84192,
+      "altQuestIds": [
+        8957
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84192",
+        "https://nether.wowhead.com/forever/tooltip/quest/84192",
+        "https://www.wowhead.com/forever/quest=8957",
+        "https://nether.wowhead.com/forever/tooltip/quest/8957"
+      ]
+    },
+    {
+      "key": "T05_APW_WARLOCK_A",
+      "questId": 84185,
+      "altQuestIds": [
+        8958
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84185",
+        "https://nether.wowhead.com/forever/tooltip/quest/84185",
+        "https://www.wowhead.com/forever/quest=8958",
+        "https://nether.wowhead.com/forever/tooltip/quest/8958"
+      ]
+    },
+    {
+      "key": "T05_APW_WARLOCK_H",
+      "questId": 84193,
+      "altQuestIds": [
+        9021
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84193",
+        "https://nether.wowhead.com/forever/tooltip/quest/84193",
+        "https://www.wowhead.com/forever/quest=9021",
+        "https://nether.wowhead.com/forever/tooltip/quest/9021"
+      ]
+    },
+    {
+      "key": "T05_APW_WARRIOR_A",
+      "questId": 84186,
+      "altQuestIds": [
+        8959
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84186",
+        "https://nether.wowhead.com/forever/tooltip/quest/84186",
+        "https://www.wowhead.com/forever/quest=8959",
+        "https://nether.wowhead.com/forever/tooltip/quest/8959"
+      ]
+    },
+    {
+      "key": "T05_APW_WARRIOR_H",
+      "questId": 84194,
+      "altQuestIds": [
+        9022
+      ],
+      "name": {
+        "enUS": "Anthion's Parting Words",
+        "deDE": "Anthions Abschiedsworte"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "ANTHION_HARMON",
+      "prereqs": [
+        "THE_CHALLENGE"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84194",
+        "https://nether.wowhead.com/forever/tooltip/quest/84194",
+        "https://www.wowhead.com/forever/quest=9022",
+        "https://nether.wowhead.com/forever/tooltip/quest/9022"
+      ]
+    },
+    {
+      "key": "T05_STBFL_DRUID_A",
+      "questId": 84195,
+      "altQuestIds": [
+        8999
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84195",
+        "https://nether.wowhead.com/forever/tooltip/quest/84195",
+        "https://www.wowhead.com/forever/quest=8999",
+        "https://nether.wowhead.com/forever/tooltip/quest/8999"
+      ]
+    },
+    {
+      "key": "T05_STBFL_DRUID_H",
+      "questId": 84203,
+      "altQuestIds": [
+        9007
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84203",
+        "https://nether.wowhead.com/forever/tooltip/quest/84203",
+        "https://www.wowhead.com/forever/quest=9007",
+        "https://nether.wowhead.com/forever/tooltip/quest/9007"
+      ]
+    },
+    {
+      "key": "T05_STBFL_MAGE_A",
+      "questId": 84197,
+      "altQuestIds": [
+        9001
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84197",
+        "https://nether.wowhead.com/forever/tooltip/quest/84197",
+        "https://www.wowhead.com/forever/quest=9001",
+        "https://nether.wowhead.com/forever/tooltip/quest/9001"
+      ]
+    },
+    {
+      "key": "T05_STBFL_MAGE_H",
+      "questId": 84205,
+      "altQuestIds": [
+        9014
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84205",
+        "https://nether.wowhead.com/forever/tooltip/quest/84205",
+        "https://www.wowhead.com/forever/quest=9014",
+        "https://nether.wowhead.com/forever/tooltip/quest/9014"
+      ]
+    },
+    {
+      "key": "T05_STBFL_PALADIN_A",
+      "questId": 84198,
+      "altQuestIds": [
+        9002
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84198",
+        "https://nether.wowhead.com/forever/tooltip/quest/84198",
+        "https://www.wowhead.com/forever/quest=9002",
+        "https://nether.wowhead.com/forever/tooltip/quest/9002"
+      ]
+    },
+    {
+      "key": "T05_STBFL_PALADIN_H",
+      "questId": 97414,
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97414",
+        "https://nether.wowhead.com/forever/tooltip/quest/97414"
+      ]
+    },
+    {
+      "key": "T05_STBFL_PRIEST_A",
+      "questId": 84199,
+      "altQuestIds": [
+        9003
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84199",
+        "https://nether.wowhead.com/forever/tooltip/quest/84199",
+        "https://www.wowhead.com/forever/quest=9003",
+        "https://nether.wowhead.com/forever/tooltip/quest/9003"
+      ]
+    },
+    {
+      "key": "T05_STBFL_PRIEST_H",
+      "questId": 84206,
+      "altQuestIds": [
+        9009
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84206",
+        "https://nether.wowhead.com/forever/tooltip/quest/84206",
+        "https://www.wowhead.com/forever/quest=9009",
+        "https://nether.wowhead.com/forever/tooltip/quest/9009"
+      ]
+    },
+    {
+      "key": "T05_STBFL_ROGUE_A",
+      "questId": 84200,
+      "altQuestIds": [
+        9004
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84200",
+        "https://nether.wowhead.com/forever/tooltip/quest/84200",
+        "https://www.wowhead.com/forever/quest=9004",
+        "https://nether.wowhead.com/forever/tooltip/quest/9004"
+      ]
+    },
+    {
+      "key": "T05_STBFL_ROGUE_H",
+      "questId": 84207,
+      "altQuestIds": [
+        9010
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84207",
+        "https://nether.wowhead.com/forever/tooltip/quest/84207",
+        "https://www.wowhead.com/forever/quest=9010",
+        "https://nether.wowhead.com/forever/tooltip/quest/9010"
+      ]
+    },
+    {
+      "key": "T05_STBFL_SHAMAN_A",
+      "questId": 97450,
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=97450",
+        "https://nether.wowhead.com/forever/tooltip/quest/97450"
+      ]
+    },
+    {
+      "key": "T05_STBFL_SHAMAN_H",
+      "questId": 84208,
+      "altQuestIds": [
+        9011
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84208",
+        "https://nether.wowhead.com/forever/tooltip/quest/84208",
+        "https://www.wowhead.com/forever/quest=9011",
+        "https://nether.wowhead.com/forever/tooltip/quest/9011"
+      ]
+    },
+    {
+      "key": "T05_STBFL_WARLOCK_A",
+      "questId": 84201,
+      "altQuestIds": [
+        9005
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84201",
+        "https://nether.wowhead.com/forever/tooltip/quest/84201",
+        "https://www.wowhead.com/forever/quest=9005",
+        "https://nether.wowhead.com/forever/tooltip/quest/9005"
+      ]
+    },
+    {
+      "key": "T05_STBFL_WARLOCK_H",
+      "questId": 84209,
+      "altQuestIds": [
+        9012
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84209",
+        "https://nether.wowhead.com/forever/tooltip/quest/84209",
+        "https://www.wowhead.com/forever/quest=9012",
+        "https://nether.wowhead.com/forever/tooltip/quest/9012"
+      ]
+    },
+    {
+      "key": "T05_STBFL_WARRIOR_A",
+      "questId": 84202,
+      "altQuestIds": [
+        9006
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "ALLIANCE",
+      "giver": "DELIANA",
+      "zone": {
+        "enUS": "Ironforge",
+        "deDE": "Eisenschmiede"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84202",
+        "https://nether.wowhead.com/forever/tooltip/quest/84202",
+        "https://www.wowhead.com/forever/quest=9006",
+        "https://nether.wowhead.com/forever/tooltip/quest/9006"
+      ]
+    },
+    {
+      "key": "T05_STBFL_WARRIOR_H",
+      "questId": 84210,
+      "altQuestIds": [
+        9013
+      ],
+      "name": {
+        "enUS": "Saving the Best for Last",
+        "deDE": "Das Beste gibt's zum Schluss"
+      },
+      "level": 60,
+      "side": "HORDE",
+      "giver": "MOKVAR",
+      "zone": {
+        "enUS": "Orgrimmar",
+        "deDE": "Orgrimmar"
+      },
+      "prereqs": [
+        "BACK_TO_THE_BEGINNING_8998"
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/quest=84210",
+        "https://nether.wowhead.com/forever/tooltip/quest/84210",
+        "https://www.wowhead.com/forever/quest=9013",
+        "https://nether.wowhead.com/forever/tooltip/quest/9013"
       ]
     }
   ]

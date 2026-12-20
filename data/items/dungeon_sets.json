@@ -1,0 +1,497 @@
+{
+  "$schema": "../schema/items.schema.json",
+  "items": [
+    {
+      "id": 226791,
+      "name": {
+        "enUS": "Feralheart Trousers",
+        "deDE": "Beinkleider des ungezähmten Herzens"
+      },
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "LEATHER",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "DRUID"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_APW_DRUID_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_APW_DRUID_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226791",
+        "https://nether.wowhead.com/forever/tooltip/item/226791",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226791"
+      ]
+    },
+    {
+      "id": 226884,
+      "name": {
+        "enUS": "Beastmaster's Mantle",
+        "deDE": "Mantel der Tierherrschaft"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "HUNTER"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "ANTHIONS_PARTING_WORDS_HUNTER_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "ANTHIONS_PARTING_WORDS_HUNTER_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226884",
+        "https://nether.wowhead.com/forever/tooltip/item/226884",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226884"
+      ]
+    },
+    {
+      "id": 226976,
+      "name": {
+        "enUS": "Soulforge Greathelm",
+        "deDE": "Großhelm der Seelenschmiede"
+      },
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_HEAD",
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PALADIN"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_STBFL_PALADIN_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_STBFL_PALADIN_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226976",
+        "https://nether.wowhead.com/forever/tooltip/item/226976",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226976"
+      ]
+    },
+    {
+      "id": 226972,
+      "name": {
+        "enUS": "Soulforge Legplates",
+        "deDE": "Beinplatten der Seelenschmiede"
+      },
+      "quality": "RARE",
+      "itemLevel": 66,
+      "equipLoc": "INVTYPE_LEGS",
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PALADIN"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_APW_PALADIN_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_APW_PALADIN_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226972",
+        "https://nether.wowhead.com/forever/tooltip/item/226972",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226972"
+      ]
+    },
+    {
+      "id": 226986,
+      "name": {
+        "enUS": "Soulforge Waistguard",
+        "deDE": "Hüftschutz der Seelenschmiede"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "PALADIN"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_JC_PALADIN_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_JC_PALADIN_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226986",
+        "https://nether.wowhead.com/forever/tooltip/item/226986",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226986"
+      ]
+    },
+    {
+      "id": 227022,
+      "name": {
+        "enUS": "Fists of The Five Thunders",
+        "deDE": "Fäuste der fünf Donner"
+      },
+      "quality": "EPIC",
+      "itemLevel": 55,
+      "equipLoc": "INVTYPE_HAND",
+      "armorType": "MAIL",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "SHAMAN"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_JC_SHAMAN_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_JC_SHAMAN_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=227022",
+        "https://nether.wowhead.com/forever/tooltip/item/227022",
+        "https://nether.wowhead.com/forever/de/tooltip/item/227022"
+      ]
+    },
+    {
+      "id": 226908,
+      "name": {
+        "enUS": "Deathmist Sandals",
+        "deDE": "Sandalen des Todesnebels"
+      },
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_FEET",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_APW_WARLOCK_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_APW_WARLOCK_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226908",
+        "https://nether.wowhead.com/forever/tooltip/item/226908",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226908"
+      ]
+    },
+    {
+      "id": 226906,
+      "name": {
+        "enUS": "Deathmist Robe",
+        "deDE": "Robe des Todesnebels"
+      },
+      "quality": "EPIC",
+      "itemLevel": 60,
+      "equipLoc": "INVTYPE_CHEST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_STBFL_WARLOCK_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_STBFL_WARLOCK_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226906",
+        "https://nether.wowhead.com/forever/tooltip/item/226906",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226906"
+      ]
+    },
+    {
+      "id": 226912,
+      "name": {
+        "enUS": "Deathmist Mantle",
+        "deDE": "Mantel des Todesnebels"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_SHOULDER",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_APW_WARLOCK_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_APW_WARLOCK_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226912",
+        "https://nether.wowhead.com/forever/tooltip/item/226912",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226912"
+      ]
+    },
+    {
+      "id": 226905,
+      "name": {
+        "enUS": "Deathmist Belt",
+        "deDE": "Gürtel des Todesnebels"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WAIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "JUST_COMPENSATION_ALLIANCE_84169",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "JUST_COMPENSATION_HORDE_84177",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226905",
+        "https://nether.wowhead.com/forever/tooltip/item/226905",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226905"
+      ]
+    },
+    {
+      "id": 226907,
+      "name": {
+        "enUS": "Deathmist Bracers",
+        "deDE": "Armschienen des Todesnebels"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "CLOTH",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARLOCK"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_EP_WARLOCK_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_EP_WARLOCK_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226907",
+        "https://nether.wowhead.com/forever/tooltip/item/226907",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226907"
+      ]
+    },
+    {
+      "id": 226863,
+      "name": {
+        "enUS": "Bracers of Heroism",
+        "deDE": "Armschienen des Heldentums"
+      },
+      "quality": "RARE",
+      "itemLevel": 65,
+      "equipLoc": "INVTYPE_WRIST",
+      "armorType": "PLATE",
+      "bind": "BOP",
+      "unique": false,
+      "classes": [
+        "WARRIOR"
+      ],
+      "side": "BOTH",
+      "sources": [
+        {
+          "type": "quest",
+          "quest": "T05_EP_WARRIOR_A",
+          "choice": true,
+          "requires": {
+            "side": "ALLIANCE"
+          }
+        },
+        {
+          "type": "quest",
+          "quest": "T05_EP_WARRIOR_H",
+          "choice": true,
+          "requires": {
+            "side": "HORDE"
+          }
+        }
+      ],
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/item=226863",
+        "https://nether.wowhead.com/forever/tooltip/item/226863",
+        "https://nether.wowhead.com/forever/de/tooltip/item/226863"
+      ]
+    }
+  ]
+}
