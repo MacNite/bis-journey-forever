@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/world/*.json, routes/*.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b40c7d30dc6e
+-- Data version: 7db5a16ae0ee
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data
@@ -3804,25 +3804,27 @@ D.Quests = {
     verified = false,
   },
   ANTHIONS_PARTING_WORDS_HUNTER_A = {
+    altQuestIds = { 8952 },
     giver = "ANTHION_HARMON",
     groupSize = 1,
     key = "ANTHIONS_PARTING_WORDS_HUNTER_A",
     level = 60,
     name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
     prereqs = { "THE_CHALLENGE" },
-    questId = 8952,
+    questId = 84180,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Östliche Pestländer", enUS = "Eastern Plaguelands" },
   },
   ANTHIONS_PARTING_WORDS_HUNTER_H = {
+    altQuestIds = { 9017 },
     giver = "ANTHION_HARMON",
     groupSize = 1,
     key = "ANTHIONS_PARTING_WORDS_HUNTER_H",
     level = 60,
     name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
     prereqs = { "THE_CHALLENGE" },
-    questId = 9017,
+    questId = 84188,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Östliche Pestländer", enUS = "Eastern Plaguelands" },
@@ -3862,23 +3864,25 @@ D.Quests = {
     verified = false,
   },
   AN_EARNEST_PROPOSITION_HUNTER_A = {
+    altQuestIds = { 8906 },
     giver = "DELIANA",
     groupSize = 1,
     key = "AN_EARNEST_PROPOSITION_HUNTER_A",
     level = 60,
     name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
-    questId = 8906,
+    questId = 84148,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   AN_EARNEST_PROPOSITION_HUNTER_H = {
+    altQuestIds = { 8914 },
     giver = "MOKVAR",
     groupSize = 1,
     key = "AN_EARNEST_PROPOSITION_HUNTER_H",
     level = 60,
     name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
-    questId = 8914,
+    questId = 84156,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
@@ -3921,6 +3925,36 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
   },
+  A_PORTABLE_POWER_SOURCE = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "A_PORTABLE_POWER_SOURCE",
+    level = 60,
+    name = { deDE = "Eine portable Energiequelle", enUS = "A Portable Power Source" },
+    note = {
+      deDE = "Magmakern von Magmafürst Bokk, Brennende Steppe.",
+      enUS = "Magma Core from Magma Lord Bokk, Burning Steppes.",
+    },
+    prereqs = { "HUNTING_FOR_ECTOPLASM" },
+    questId = 8925,
+    side = "BOTH",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
+  },
+  A_SHIFTY_MERCHANT = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "A_SHIFTY_MERCHANT",
+    level = 60,
+    name = { deDE = "Ein verschlagener Händler", enUS = "A Shifty Merchant" },
+    note = {
+      deDE = "Kauft einen Teufelselementarstab vom Wichtel in der Höhle bei der Flüsterschlucht, Winterquell.",
+      enUS = "Buy a Fel Elemental Rod from the imp in the cave at Darkwhisper Gorge, Winterspring.",
+    },
+    prereqs = { "A_PORTABLE_POWER_SOURCE" },
+    questId = 8928,
+    side = "BOTH",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
+  },
   A_SHRED_OF_HOPE = {
     giver = "MARSHAL_WINDSOR",
     groupSize = 5,
@@ -3942,6 +3976,34 @@ D.Quests = {
     questId = 8233,
     verified = false,
     zone = { deDE = "Sturmwind", enUS = "Stormwind City" },
+  },
+  A_SUPERNATURAL_DEVICE_ALLIANCE = {
+    giver = "DELIANA",
+    key = "A_SUPERNATURAL_DEVICE_ALLIANCE",
+    level = 60,
+    name = { deDE = "Ein übernatürlicher Apparat", enUS = "A Supernatural Device" },
+    note = {
+      deDE = "Bringt den versiegelten Blutbehälter zu Mux Manascrambler in Gadgetzan.",
+      enUS = "Bring the Sealed Blood Container to Mux Manascrambler in Gadgetzan.",
+    },
+    questId = 8922,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  A_SUPERNATURAL_DEVICE_HORDE = {
+    giver = "MOKVAR",
+    key = "A_SUPERNATURAL_DEVICE_HORDE",
+    level = 60,
+    name = { deDE = "Ein übernatürlicher Apparat", enUS = "A Supernatural Device" },
+    note = {
+      deDE = "Bringt den versiegelten Giftbehälter zu Mux Manascrambler in Gadgetzan.",
+      enUS = "Bring the Sealed Venom Container to Mux Manascrambler in Gadgetzan.",
+    },
+    questId = 8923,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
   },
   A_TROUBLED_SPIRIT = {
     giver = "WU_SHEN",
@@ -4089,6 +4151,19 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Azshara", enUS = "Azshara" },
   },
+  BODLEYS_UNFORTUNATE_FATE = {
+    altQuestIds = { 9032 },
+    giver = "ANTHION_HARMON",
+    key = "BODLEYS_UNFORTUNATE_FATE",
+    level = 60,
+    name = { deDE = "Bodleys trauriges Schicksal", enUS = "Bodley's Unfortunate Fate" },
+    note = {
+      deDE = "Benutzt den extradimensionalen Geisterdetektor beim Schwarzfelsspitze-Eingang im Schwarzfels.",
+      enUS = "Use the Extra-Dimensional Ghost Revealer near Blackrock Spire in Blackrock Mountain.",
+    },
+    questId = 8960,
+    verified = false,
+  },
   BREASTPLATE_OF_THE_CHROMATIC_FLIGHT = {
     key = "BREASTPLATE_OF_THE_CHROMATIC_FLIGHT",
     level = 60,
@@ -4186,6 +4261,46 @@ D.Quests = {
     side = "HORDE",
     verified = false,
     zone = { deDE = "Ödland", enUS = "Badlands" },
+  },
+  COMPONENTS_OF_IMPORTANCE_ISALIEN = {
+    giver = "BODLEY",
+    key = "COMPONENTS_OF_IMPORTANCE_ISALIEN",
+    level = 60,
+    name = { deDE = "Komponenten von großer Wichtigkeit", enUS = "Components of Importance" },
+    prereqs = { "THREE_KINGS_OF_FLAME" },
+    questId = 8963,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS = {
+    giver = "BODLEY",
+    key = "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+    level = 60,
+    name = { deDE = "Komponenten von großer Wichtigkeit", enUS = "Components of Importance" },
+    prereqs = { "THREE_KINGS_OF_FLAME" },
+    questId = 8964,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  COMPONENTS_OF_IMPORTANCE_KORMOK = {
+    giver = "BODLEY",
+    key = "COMPONENTS_OF_IMPORTANCE_KORMOK",
+    level = 60,
+    name = { deDE = "Komponenten von großer Wichtigkeit", enUS = "Components of Importance" },
+    prereqs = { "THREE_KINGS_OF_FLAME" },
+    questId = 8965,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF = {
+    giver = "BODLEY",
+    key = "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+    level = 60,
+    name = { deDE = "Komponenten von großer Wichtigkeit", enUS = "Components of Importance" },
+    prereqs = { "THREE_KINGS_OF_FLAME" },
+    questId = 8962,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   CORRUPTION_OF_EARTH_AND_SEED = {
     giver = "SELENDRA",
@@ -4453,6 +4568,7 @@ D.Quests = {
     key = "FINAL_PREPARATIONS",
     level = 60,
     name = { deDE = "Letzte Vorbereitungen", enUS = "Final Preparations" },
+    prereqs = { "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK" },
     questId = 8994,
     verified = false,
   },
@@ -4586,6 +4702,21 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Düsterbruch", enUS = "Dire Maul" },
   },
+  HUNTING_FOR_ECTOPLASM = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "HUNTING_FOR_ECTOPLASM",
+    level = 60,
+    name = { deDE = "Ektoplasmajagd", enUS = "Hunting for Ectoplasm" },
+    note = {
+      deDE = "Je 12 Ektoplasma in Silithus, Winterquell und den Östlichen Pestländern (Destillierer bei körperlosen Untoten benutzen).",
+      enUS = "12 ectoplasms each in Silithus, Winterspring and Eastern Plaguelands (use the distiller near incorporeal undead).",
+    },
+    prereqs = { "THE_ECTOPLASMIC_DISTILLER" },
+    questId = 8924,
+    side = "BOTH",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
+  },
   IN_DREAMS = {
     giver = "TAELAN_FORDRING",
     groupSize = 5,
@@ -4599,6 +4730,36 @@ D.Quests = {
     verified = false,
     zone = { deDE = "Westliche Pestländer", enUS = "Western Plaguelands" },
   },
+  IN_SEARCH_OF_ANTHION_ALLIANCE = {
+    giver = "DELIANA",
+    key = "IN_SEARCH_OF_ANTHION_ALLIANCE",
+    level = 60,
+    name = { deDE = "Suche nach Anthion", enUS = "In Search of Anthion" },
+    note = {
+      deDE = "Benutzt den extradimensionalen Geisterdetektor am Eingang von Stratholme.",
+      enUS = "Use the Extra-Dimensional Ghost Revealer at the Stratholme entrance.",
+    },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 8929,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  IN_SEARCH_OF_ANTHION_HORDE = {
+    giver = "MOKVAR",
+    key = "IN_SEARCH_OF_ANTHION_HORDE",
+    level = 60,
+    name = { deDE = "Suche nach Anthion", enUS = "In Search of Anthion" },
+    note = {
+      deDE = "Benutzt den extradimensionalen Geisterdetektor am Eingang von Stratholme.",
+      enUS = "Use the Extra-Dimensional Ghost Revealer at the Stratholme entrance.",
+    },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 8930,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
   ITS_DANGEROUS_TO_GO_ALONE = {
     giver = "LINKEN",
     key = "ITS_DANGEROUS_TO_GO_ALONE",
@@ -4610,6 +4771,17 @@ D.Quests = {
     side = "BOTH",
     verified = false,
     zone = { deDE = "Krater von Un'Goro", enUS = "Un'Goro Crater" },
+  },
+  I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE = {
+    giver = "BODLEY",
+    key = "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE",
+    level = 60,
+    name = { deDE = "Ich sehe die Insel Alcaz in Eurer Zukunft", enUS = "I See Alcaz Island In Your Future..." },
+    note = { deDE = "20 Blutseetang von den Naga der Strashaz.", enUS = "20 Bloodkelp from the Strashaz naga." },
+    prereqs = { "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF", "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN", "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS", "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK" },
+    questId = 8970,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   JAIL_BREAK = {
     giver = "MARSHAL_WINDSOR",
@@ -4651,88 +4823,104 @@ D.Quests = {
     verified = false,
   },
   JUST_COMPENSATION = {
+    altQuestIds = { 8931 },
     giver = "DELIANA",
     key = "JUST_COMPENSATION",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
     questId = 84164,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   JUST_COMPENSATION_ALLIANCE = {
+    altQuestIds = { 8935 },
     giver = "DELIANA",
     key = "JUST_COMPENSATION_ALLIANCE",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
     questId = 84168,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   JUST_COMPENSATION_ALLIANCE_84165 = {
+    altQuestIds = { 8932 },
     giver = "DELIANA",
     key = "JUST_COMPENSATION_ALLIANCE_84165",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
     questId = 84165,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   JUST_COMPENSATION_ALLIANCE_84169 = {
+    altQuestIds = { 8936 },
     giver = "DELIANA",
     key = "JUST_COMPENSATION_ALLIANCE_84169",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
     questId = 84169,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   JUST_COMPENSATION_HORDE = {
+    altQuestIds = { 8938 },
     giver = "MOKVAR",
     key = "JUST_COMPENSATION_HORDE",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
     questId = 84172,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
   },
   JUST_COMPENSATION_HORDE_84173 = {
+    altQuestIds = { 8939 },
     giver = "MOKVAR",
     key = "JUST_COMPENSATION_HORDE_84173",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
     questId = 84173,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
   },
   JUST_COMPENSATION_HORDE_84175 = {
+    altQuestIds = { 8941 },
     giver = "MOKVAR",
     key = "JUST_COMPENSATION_HORDE_84175",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
     questId = 84175,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
   },
   JUST_COMPENSATION_HORDE_84177 = {
+    altQuestIds = { 8943 },
     giver = "MOKVAR",
     key = "JUST_COMPENSATION_HORDE_84177",
     level = 60,
     minLevel = 58,
     name = { deDE = "[Just Compensation]", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
     questId = 84177,
     side = "HORDE",
     verified = false,
@@ -4782,6 +4970,74 @@ D.Quests = {
     questId = 5515,
     verified = false,
     zone = { deDE = "Westliche Pestländer", enUS = "Western Plaguelands" },
+  },
+  LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN = {
+    giver = "BODLEY",
+    key = "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+    level = 60,
+    name = {
+      deDE = "Das linke Stück von Lord Valthalaks Amulett",
+      enUS = "The Left Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört Isalien mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Isalien with the Brazier of Beckoning.",
+    },
+    prereqs = { "COMPONENTS_OF_IMPORTANCE_ISALIEN" },
+    questId = 8967,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS = {
+    giver = "BODLEY",
+    key = "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+    level = 60,
+    name = {
+      deDE = "Das linke Stück von Lord Valthalaks Amulett",
+      enUS = "The Left Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört Jarien und Sothos mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Jarien and Sothos with the Brazier of Beckoning.",
+    },
+    prereqs = { "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS" },
+    questId = 8968,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK = {
+    giver = "BODLEY",
+    key = "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK",
+    level = 60,
+    name = {
+      deDE = "Das linke Stück von Lord Valthalaks Amulett",
+      enUS = "The Left Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört Kormok mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Kormok with the Brazier of Beckoning.",
+    },
+    prereqs = { "COMPONENTS_OF_IMPORTANCE_KORMOK" },
+    questId = 8969,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF = {
+    giver = "BODLEY",
+    key = "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+    level = 60,
+    name = {
+      deDE = "Das linke Stück von Lord Valthalaks Amulett",
+      enUS = "The Left Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört Mor Grauhuf mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Mor Grayhoof with the Brazier of Beckoning.",
+    },
+    prereqs = { "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF" },
+    questId = 8966,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   LEGPLATES_OF_THE_CHROMATIC_DEFIER = {
     groupSize = 1,
@@ -4946,6 +5202,46 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Blackrockspitze", enUS = "Blackrock Spire" },
+  },
+  MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN = {
+    giver = "BODLEY",
+    key = "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN",
+    level = 60,
+    name = { deDE = "Mehr Komponenten von großer Wichtigkeit", enUS = "More Components of Importance" },
+    prereqs = { "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE" },
+    questId = 8985,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS = {
+    giver = "BODLEY",
+    key = "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS",
+    level = 60,
+    name = { deDE = "Mehr Komponenten von großer Wichtigkeit", enUS = "More Components of Importance" },
+    prereqs = { "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE" },
+    questId = 8987,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  MORE_COMPONENTS_OF_IMPORTANCE_KORMOK = {
+    giver = "BODLEY",
+    key = "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK",
+    level = 60,
+    name = { deDE = "Mehr Komponenten von großer Wichtigkeit", enUS = "More Components of Importance" },
+    prereqs = { "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE" },
+    questId = 8988,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF = {
+    giver = "BODLEY",
+    key = "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF",
+    level = 60,
+    name = { deDE = "Mehr Komponenten von großer Wichtigkeit", enUS = "More Components of Importance" },
+    prereqs = { "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE" },
+    questId = 8986,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   NEKRUMS_MEDALLION = {
     giver = "THADIUS_GRIMSHADE",
@@ -5218,6 +5514,17 @@ D.Quests = {
     questId = 5941,
     verified = false,
   },
+  RETURN_TO_DELIANA = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "RETURN_TO_DELIANA",
+    level = 60,
+    name = { deDE = "Rückkehr zu Deliana", enUS = "Return to Deliana" },
+    prereqs = { "A_SHIFTY_MERCHANT" },
+    questId = 8977,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
+  },
   RETURN_TO_JEREMAN = {
     giver = "TIALA_WHITEMANE",
     groupSize = 1,
@@ -5229,6 +5536,17 @@ D.Quests = {
     side = "BOTH",
     verified = false,
     zone = { deDE = "Hyjal", enUS = "Mount Hyjal" },
+  },
+  RETURN_TO_MOKVAR = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "RETURN_TO_MOKVAR",
+    level = 60,
+    name = { deDE = "Rückkehr zu Mokvar", enUS = "Return to Mokvar" },
+    prereqs = { "A_SHIFTY_MERCHANT" },
+    questId = 8978,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
   },
   RETURN_TO_RAGEROAR = {
     giver = "KORSA",
@@ -5251,6 +5569,74 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Verwüstete Lande", enUS = "Blasted Lands" },
+  },
+  RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN = {
+    giver = "BODLEY",
+    key = "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN",
+    level = 60,
+    name = {
+      deDE = "Das rechte Stück von Lord Valthalaks Amulett",
+      enUS = "The Right Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört erneut Isalien mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Isalien again with the Brazier of Beckoning.",
+    },
+    prereqs = { "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN" },
+    questId = 8990,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS = {
+    giver = "BODLEY",
+    key = "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS",
+    level = 60,
+    name = {
+      deDE = "Das rechte Stück von Lord Valthalaks Amulett",
+      enUS = "The Right Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört erneut Jarien und Sothos mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Jarien and Sothos again with the Brazier of Beckoning.",
+    },
+    prereqs = { "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS" },
+    questId = 8991,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK = {
+    giver = "BODLEY",
+    key = "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK",
+    level = 60,
+    name = {
+      deDE = "Das rechte Stück von Lord Valthalaks Amulett",
+      enUS = "The Right Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört erneut Kormok mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Kormok again with the Brazier of Beckoning.",
+    },
+    prereqs = { "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK" },
+    questId = 8992,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
+  },
+  RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF = {
+    giver = "BODLEY",
+    key = "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF",
+    level = 60,
+    name = {
+      deDE = "Das rechte Stück von Lord Valthalaks Amulett",
+      enUS = "The Right Piece of Lord Valthalak's Amulet",
+    },
+    note = {
+      deDE = "Beschwört erneut Mor Grauhuf mit der Kohlenpfanne der Beschwörung.",
+      enUS = "Summon Mor Grayhoof again with the Brazier of Beckoning.",
+    },
+    prereqs = { "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF" },
+    questId = 8989,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   SAVING_SHARPBEAK = {
     giver = "GRYPHON_MASTER_TALONAXE",
@@ -5276,25 +5662,27 @@ D.Quests = {
     verified = false,
   },
   SAVING_THE_BEST_FOR_LAST_HUNTER_A = {
+    altQuestIds = { 9000 },
     giver = "DELIANA",
     groupSize = 1,
     key = "SAVING_THE_BEST_FOR_LAST_HUNTER_A",
     level = 60,
     name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
     prereqs = { "BACK_TO_THE_BEGINNING" },
-    questId = 9000,
+    questId = 84196,
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
   },
   SAVING_THE_BEST_FOR_LAST_HUNTER_H = {
+    altQuestIds = { 9008 },
     giver = "MOKVAR",
     groupSize = 1,
     key = "SAVING_THE_BEST_FOR_LAST_HUNTER_H",
     level = 60,
     name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
     prereqs = { "BACK_TO_THE_BEGINNING_8998" },
-    questId = 9008,
+    questId = 84204,
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
@@ -5360,6 +5748,652 @@ D.Quests = {
     side = "ALLIANCE",
     verified = false,
     zone = { deDE = "Brennende Steppe", enUS = "Burning Steppes" },
+  },
+  T05_APW_DRUID_A = {
+    altQuestIds = { 8951 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_DRUID_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84179,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_DRUID_H = {
+    altQuestIds = { 9016 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_DRUID_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84187,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_MAGE_A = {
+    altQuestIds = { 8953 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_MAGE_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84181,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_MAGE_H = {
+    altQuestIds = { 9018 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_MAGE_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84189,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_PALADIN_A = {
+    altQuestIds = { 8954 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_PALADIN_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84182,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_PALADIN_H = {
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_PALADIN_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 97413,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_PRIEST_A = {
+    altQuestIds = { 8955 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_PRIEST_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84183,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_PRIEST_H = {
+    altQuestIds = { 9019 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_PRIEST_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84190,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_ROGUE_A = {
+    altQuestIds = { 8956 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_ROGUE_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84184,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_ROGUE_H = {
+    altQuestIds = { 9020 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_ROGUE_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84191,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_SHAMAN_A = {
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_SHAMAN_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 97449,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_SHAMAN_H = {
+    altQuestIds = { 8957 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_SHAMAN_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84192,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_WARLOCK_A = {
+    altQuestIds = { 8958 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_WARLOCK_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84185,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_WARLOCK_H = {
+    altQuestIds = { 9021 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_WARLOCK_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84193,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_APW_WARRIOR_A = {
+    altQuestIds = { 8959 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_WARRIOR_A",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84186,
+    side = "ALLIANCE",
+    verified = false,
+  },
+  T05_APW_WARRIOR_H = {
+    altQuestIds = { 9022 },
+    giver = "ANTHION_HARMON",
+    key = "T05_APW_WARRIOR_H",
+    level = 60,
+    name = { deDE = "Anthions Abschiedsworte", enUS = "Anthion's Parting Words" },
+    prereqs = { "THE_CHALLENGE" },
+    questId = 84194,
+    side = "HORDE",
+    verified = false,
+  },
+  T05_EP_DRUID_A = {
+    altQuestIds = { 8905 },
+    giver = "DELIANA",
+    key = "T05_EP_DRUID_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84147,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_DRUID_H = {
+    altQuestIds = { 8913 },
+    giver = "MOKVAR",
+    key = "T05_EP_DRUID_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84155,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_MAGE_A = {
+    altQuestIds = { 8907 },
+    giver = "DELIANA",
+    key = "T05_EP_MAGE_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84149,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_MAGE_H = {
+    altQuestIds = { 8915 },
+    giver = "MOKVAR",
+    key = "T05_EP_MAGE_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84157,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_PALADIN_A = {
+    altQuestIds = { 8908 },
+    giver = "DELIANA",
+    key = "T05_EP_PALADIN_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84150,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_PALADIN_H = {
+    giver = "MOKVAR",
+    key = "T05_EP_PALADIN_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 97411,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_PRIEST_A = {
+    altQuestIds = { 8909 },
+    giver = "DELIANA",
+    key = "T05_EP_PRIEST_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84151,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_PRIEST_H = {
+    altQuestIds = { 8916 },
+    giver = "MOKVAR",
+    key = "T05_EP_PRIEST_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84158,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_ROGUE_A = {
+    altQuestIds = { 8910 },
+    giver = "DELIANA",
+    key = "T05_EP_ROGUE_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84152,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_ROGUE_H = {
+    altQuestIds = { 8917 },
+    giver = "MOKVAR",
+    key = "T05_EP_ROGUE_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84159,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_SHAMAN_H = {
+    altQuestIds = { 8918 },
+    giver = "MOKVAR",
+    key = "T05_EP_SHAMAN_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84160,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_WARLOCK_A = {
+    altQuestIds = { 8911 },
+    giver = "DELIANA",
+    key = "T05_EP_WARLOCK_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84153,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_WARLOCK_H = {
+    altQuestIds = { 8919 },
+    giver = "MOKVAR",
+    key = "T05_EP_WARLOCK_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84161,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_EP_WARRIOR_A = {
+    altQuestIds = { 8912 },
+    giver = "DELIANA",
+    key = "T05_EP_WARRIOR_A",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84154,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_EP_WARRIOR_H = {
+    altQuestIds = { 8920 },
+    giver = "MOKVAR",
+    key = "T05_EP_WARRIOR_H",
+    level = 60,
+    name = { deDE = "Ein aufrichtiges Angebot", enUS = "An Earnest Proposition" },
+    questId = 84162,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_JC_DRUID_A = {
+    altQuestIds = { 8926 },
+    giver = "DELIANA",
+    key = "T05_JC_DRUID_A",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 84163,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_JC_DRUID_H = {
+    altQuestIds = { 8927 },
+    giver = "MOKVAR",
+    key = "T05_JC_DRUID_H",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 84171,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_JC_PALADIN_A = {
+    altQuestIds = { 8933 },
+    giver = "DELIANA",
+    key = "T05_JC_PALADIN_A",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 84166,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_JC_PALADIN_H = {
+    giver = "MOKVAR",
+    key = "T05_JC_PALADIN_H",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 97412,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_JC_PRIEST_A = {
+    altQuestIds = { 8934 },
+    giver = "DELIANA",
+    key = "T05_JC_PRIEST_A",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 84167,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_JC_PRIEST_H = {
+    altQuestIds = { 8940 },
+    giver = "MOKVAR",
+    key = "T05_JC_PRIEST_H",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 84174,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_JC_SHAMAN_A = {
+    giver = "DELIANA",
+    key = "T05_JC_SHAMAN_A",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 97448,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_JC_SHAMAN_H = {
+    altQuestIds = { 8942 },
+    giver = "MOKVAR",
+    key = "T05_JC_SHAMAN_H",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 84176,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_JC_WARRIOR_A = {
+    altQuestIds = { 8937 },
+    giver = "DELIANA",
+    key = "T05_JC_WARRIOR_A",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_DELIANA" },
+    questId = 84170,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_JC_WARRIOR_H = {
+    altQuestIds = { 8944 },
+    giver = "MOKVAR",
+    key = "T05_JC_WARRIOR_H",
+    level = 60,
+    name = { deDE = "Die angemessene Entlohnung", enUS = "Just Compensation" },
+    prereqs = { "RETURN_TO_MOKVAR" },
+    questId = 84178,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_DRUID_A = {
+    altQuestIds = { 8999 },
+    giver = "DELIANA",
+    key = "T05_STBFL_DRUID_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84195,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_DRUID_H = {
+    altQuestIds = { 9007 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_DRUID_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84203,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_MAGE_A = {
+    altQuestIds = { 9001 },
+    giver = "DELIANA",
+    key = "T05_STBFL_MAGE_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84197,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_MAGE_H = {
+    altQuestIds = { 9014 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_MAGE_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84205,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_PALADIN_A = {
+    altQuestIds = { 9002 },
+    giver = "DELIANA",
+    key = "T05_STBFL_PALADIN_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84198,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_PALADIN_H = {
+    giver = "MOKVAR",
+    key = "T05_STBFL_PALADIN_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 97414,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_PRIEST_A = {
+    altQuestIds = { 9003 },
+    giver = "DELIANA",
+    key = "T05_STBFL_PRIEST_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84199,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_PRIEST_H = {
+    altQuestIds = { 9009 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_PRIEST_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84206,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_ROGUE_A = {
+    altQuestIds = { 9004 },
+    giver = "DELIANA",
+    key = "T05_STBFL_ROGUE_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84200,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_ROGUE_H = {
+    altQuestIds = { 9010 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_ROGUE_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84207,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_SHAMAN_A = {
+    giver = "DELIANA",
+    key = "T05_STBFL_SHAMAN_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 97450,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_SHAMAN_H = {
+    altQuestIds = { 9011 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_SHAMAN_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84208,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_WARLOCK_A = {
+    altQuestIds = { 9005 },
+    giver = "DELIANA",
+    key = "T05_STBFL_WARLOCK_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84201,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_WARLOCK_H = {
+    altQuestIds = { 9012 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_WARLOCK_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84209,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  T05_STBFL_WARRIOR_A = {
+    altQuestIds = { 9006 },
+    giver = "DELIANA",
+    key = "T05_STBFL_WARRIOR_A",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING" },
+    questId = 84202,
+    side = "ALLIANCE",
+    verified = false,
+    zone = { deDE = "Eisenschmiede", enUS = "Ironforge" },
+  },
+  T05_STBFL_WARRIOR_H = {
+    altQuestIds = { 9013 },
+    giver = "MOKVAR",
+    key = "T05_STBFL_WARRIOR_H",
+    level = 60,
+    name = { deDE = "Das Beste gibt's zum Schluss", enUS = "Saving the Best for Last" },
+    prereqs = { "BACK_TO_THE_BEGINNING_8998" },
+    questId = 84210,
+    side = "HORDE",
+    verified = false,
+    zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
   },
   THADIUS_GRIMSHADE = {
     giver = "GRYPHON_MASTER_TALONAXE",
@@ -5538,6 +6572,21 @@ D.Quests = {
     side = "HORDE",
     verified = false,
     zone = { deDE = "Orgrimmar", enUS = "Orgrimmar" },
+  },
+  THE_ECTOPLASMIC_DISTILLER = {
+    giver = "MUX_MANASCRAMBLER",
+    key = "THE_ECTOPLASMIC_DISTILLER",
+    level = 60,
+    name = { deDE = "Der Ektoplasmadestillierer", enUS = "The Ectoplasmic Distiller" },
+    note = {
+      deDE = "1 filigraner Arkanitumwandler, 4 große ewige Essenzen, 10 Steinschuppenöl, 25 Vulkanasche und 40 Gold.",
+      enUS = "1 Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash and 40 gold.",
+    },
+    prereqs = { "A_SUPERNATURAL_DEVICE_ALLIANCE", "A_SUPERNATURAL_DEVICE_HORDE" },
+    questId = 8921,
+    side = "BOTH",
+    verified = false,
+    zone = { deDE = "Tanaris", enUS = "Tanaris" },
   },
   THE_ESSENCE_OF_ERANIKUS = {
     key = "THE_ESSENCE_OF_ERANIKUS",
@@ -5851,6 +6900,20 @@ D.Quests = {
     questId = 8421,
     verified = false,
     zone = { deDE = "Teufelswald", enUS = "Felwood" },
+  },
+  THREE_KINGS_OF_FLAME = {
+    giver = "BODLEY",
+    key = "THREE_KINGS_OF_FLAME",
+    level = 60,
+    name = { deDE = "Die drei Könige der Flammen", enUS = "Three Kings of Flame" },
+    note = {
+      deDE = "Inzendizit von Incendius (BRD), Glut des Glutsehers, Asche von Asharell und eine geweihte Kohlenpfanne.",
+      enUS = "Incendicite of Incendius (BRD), Ember of Emberseer (LBRS/UBRS), Ash of Asharell and a Hallowed Brazier.",
+    },
+    prereqs = { "BODLEYS_UNFORTUNATE_FATE" },
+    questId = 8961,
+    verified = false,
+    zone = { deDE = "Der Schwarzfels", enUS = "Blackrock Mountain" },
   },
   TIMBERMAW_REINFORCEMENTS = {
     giver = "GATEKEEPER_RAGEROAR",
@@ -6772,6 +7835,21 @@ D.Npcs = {
     npcId = 230317,
     verified = false,
   },
+  MUX_MANASCRAMBLER = {
+    key = "MUX_MANASCRAMBLER",
+    kind = "QUEST_GIVER",
+    location = {
+      zone = { deDE = "Gadgetzan, Tanaris", enUS = "Gadgetzan, Tanaris" },
+    },
+    name = { deDE = "Mux Manascrambler", enUS = "Mux Manascrambler" },
+    note = {
+      deDE = "Baut den extradimensionalen Geisterdetektor für die T0.5-Questreihe.",
+      enUS = "Builds the Extra-Dimensional Ghost Revealer for the Tier 0.5 questline.",
+    },
+    npcId = 16014,
+    side = "BOTH",
+    verified = false,
+  },
   MYRANDA_THE_HAG = {
     key = "MYRANDA_THE_HAG",
     kind = "QUEST_GIVER",
@@ -7351,6 +8429,1637 @@ D.Routes = {
         },
         type = "TASK",
       },
+    },
+  },
+}
+D.Sets = {
+  T05_DRUID = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Chance beim Wirken eines Zaubers, 200 Mana wiederherzustellen, beim Landen eines Nahkampfangriffs im Verlauf von 5 Sek. Sek. 20 Energie zu generieren, und beim Erleiden eines Nahkampftreffers, 10 Wut zu erzeugen.",
+          enUS = "Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Bei einem Treffer im Kampf besteht eine Chance von 5%, Eure Bewegungsgeschwindigkeit 8 Sek. lang um 10% zu erhöhen. Dieser Effekt kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "+40 Angriffskraft.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "+40 Angriffskraft.", enUS = "+40 Attack Power." },
+      },
+    },
+    class = "DRUID",
+    itemSetId = 1667,
+    key = "T05_DRUID",
+    name = { deDE = "Ungezähmtes Herz", enUS = "Feralheart Raiment" },
+    pieces = {
+      {
+        items = { 226773, 226786, 226792, 226801 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226778, 226785, 226790, 226798 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226776, 226783, 226795, 226804 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226775, 226782, 226788, 226796 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226777, 226784, 226793, 226802 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226772, 226780, 226789, 226797 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226779, 226787, 226791, 226799 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226774, 226781, 226794, 226803 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_DRUID_A", HORDE = "T05_EP_DRUID_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_JC_DRUID_A", HORDE = "T05_JC_DRUID_H" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_DRUID_A", HORDE = "T05_APW_DRUID_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_DRUID_A", HORDE = "T05_STBFL_DRUID_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_DRUID",
+    variants = { "CASTER", "HEALER", "MELEE", "TANK" },
+    verified = true,
+  },
+  T05_HUNTER = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Eure Nah- und Fernkampf-Autoangriffe haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 8%, einen Bewegungsunfähigkeitseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 8%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec. (Proc chance: 8%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "+40 Angriffskraft.", enUS = "+40 Attack Power." },
+      },
+    },
+    class = "HUNTER",
+    itemSetId = 1669,
+    key = "T05_HUNTER",
+    name = { deDE = "Rüstung der Tierherrschaft", enUS = "Beastmaster Armor" },
+    pieces = {
+      {
+        items = { 226887 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226884 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226886 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226885 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226883 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226888 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226882 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226881 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "AN_EARNEST_PROPOSITION_HUNTER_A", HORDE = "AN_EARNEST_PROPOSITION_HUNTER_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "JUST_COMPENSATION", HORDE = "JUST_COMPENSATION_HORDE" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "ANTHIONS_PARTING_WORDS_HUNTER_A", HORDE = "ANTHIONS_PARTING_WORDS_HUNTER_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "SAVING_THE_BEST_FOR_LAST_HUNTER_A", HORDE = "SAVING_THE_BEST_FOR_LAST_HUNTER_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_HUNTER",
+    verified = true,
+  },
+  T05_MAGE = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer für 3 Sek. an Ort und Stelle festfriert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+    },
+    class = "MAGE",
+    itemSetId = 1671,
+    key = "T05_MAGE",
+    name = { deDE = "Ornat der Zauberkünste", enUS = "Sorcerer's Regalia" },
+    pieces = {
+      {
+        items = { 226935 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226936 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226932 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226929 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226930 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226934 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226933 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226931 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_MAGE_A", HORDE = "T05_EP_MAGE_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "JUST_COMPENSATION_ALLIANCE_84165", HORDE = "JUST_COMPENSATION_HORDE_84173" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_MAGE_A", HORDE = "T05_APW_MAGE_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_MAGE_A", HORDE = "T05_STBFL_MAGE_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_MAGE",
+    verified = true,
+  },
+  T05_PALADIN = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen.",
+          enUS = "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Bei Erleiden eines Schadenszaubers besteht eine Chance von 7%, den Zaubernden für 3 Sek. zum Schweigen zu bringen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 7%, 1Min. Abklingzeit)",
+          enUS = "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec. (Proc chance: 7%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+    },
+    class = "PALADIN",
+    itemSetId = 1673,
+    key = "T05_PALADIN",
+    name = { deDE = "Rüstung der Seelenschmiede", enUS = "Soulforge Armor" },
+    pieces = {
+      {
+        items = { 226976, 226981, 226989 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226969, 226979, 226987 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226973, 226984, 226992 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226970, 226977, 226985 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226975, 226982, 226990 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226971, 226978, 226986 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226972, 226980, 226988 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226974, 226983, 226991 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_PALADIN_A", HORDE = "T05_EP_PALADIN_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_JC_PALADIN_A", HORDE = "T05_JC_PALADIN_H" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_PALADIN_A", HORDE = "T05_APW_PALADIN_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_PALADIN_A", HORDE = "T05_STBFL_PALADIN_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_PALADIN",
+    variants = { "MELEE", "HEALER", "TANK" },
+    verified = true,
+  },
+  T05_PRIEST = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass Ihr in einen schützenden Schild gehüllt werdet, welcher 488 Schaden absorbiert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+    },
+    class = "PRIEST",
+    itemSetId = 1675,
+    key = "T05_PRIEST",
+    name = { deDE = "Gewänder des Tugendhaften", enUS = "Vestments of the Virtuous" },
+    pieces = {
+      {
+        items = { 226947, 226957 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226951, 226955 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226945, 226960 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226949, 226953 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226950, 226958 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226948, 226954 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226946, 226956 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226952, 226959 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_PRIEST_A", HORDE = "T05_EP_PRIEST_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_JC_PRIEST_A", HORDE = "T05_JC_PRIEST_H" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_PRIEST_A", HORDE = "T05_APW_PRIEST_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_PRIEST_A", HORDE = "T05_STBFL_PRIEST_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_PRIEST",
+    variants = { "HEALER", "CASTER" },
+    verified = true,
+  },
+  T05_ROGUE = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 15 Gesundheit wieder her.", enUS = "Restores 15 health per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Chance, bei Nahkampfangriffen 20 Energie wiederherzustellen.",
+          enUS = "Chance on melee attack to restore 20 Energy.",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 5%, einen Verlangsamungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "+40 Angriffskraft.", enUS = "+40 Attack Power." },
+      },
+    },
+    class = "ROGUE",
+    itemSetId = 1676,
+    key = "T05_ROGUE",
+    name = { deDE = "Rüstung der Finsternis", enUS = "Darkmantle Armor" },
+    pieces = {
+      {
+        items = { 226829 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226826 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226825 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226830 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226828 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226832 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226827 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226831 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_ROGUE_A", HORDE = "T05_EP_ROGUE_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "JUST_COMPENSATION_ALLIANCE", HORDE = "JUST_COMPENSATION_HORDE_84175" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_ROGUE_A", HORDE = "T05_APW_ROGUE_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_ROGUE_A", HORDE = "T05_STBFL_ROGUE_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_ROGUE",
+    verified = true,
+  },
+  T05_SHAMAN = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen.",
+          enUS = "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Bei einem Nahkampftreffer im Kampf besteht eine Chance von 5%, den Angreifer für 4 Sek. zu entwaffnen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+    },
+    class = "SHAMAN",
+    itemSetId = 1679,
+    key = "T05_SHAMAN",
+    name = { deDE = "Die fünf Donner", enUS = "The Five Thunders" },
+    pieces = {
+      {
+        items = { 227002, 227013, 227021 },
+        slot = "HEAD",
+      },
+      {
+        items = { 227003, 227011, 227019 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 227004, 227016, 227024 },
+        slot = "CHEST",
+      },
+      {
+        items = { 227001, 227009, 227017 },
+        slot = "WRIST",
+      },
+      {
+        items = { 227006, 227014, 227022 },
+        slot = "HANDS",
+      },
+      {
+        items = { 227008, 227010, 227018 },
+        slot = "WAIST",
+      },
+      {
+        items = { 227005, 227012, 227020 },
+        slot = "LEGS",
+      },
+      {
+        items = { 227007, 227015, 227023 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "AN_EARNEST_PROPOSITION_SHAMAN_ALLIANCE", HORDE = "T05_EP_SHAMAN_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_JC_SHAMAN_A", HORDE = "T05_JC_SHAMAN_H" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_SHAMAN_A", HORDE = "T05_APW_SHAMAN_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_SHAMAN_A", HORDE = "T05_STBFL_SHAMAN_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_SHAMAN",
+    variants = { "CASTER", "HEALER", "MELEE" },
+    verified = true,
+  },
+  T05_WARLOCK = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch um 270 bis 330 Gesundheit zu heilen. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to heal you for 270 to 330. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer 2 Sek. lang voller Schrecken flüchtet. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 23.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 23.",
+        },
+      },
+    },
+    class = "WARLOCK",
+    itemSetId = 1681,
+    key = "T05_WARLOCK",
+    name = { deDE = "Roben des Todesnebels", enUS = "Deathmist Raiment" },
+    pieces = {
+      {
+        items = { 226909 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226912 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226906 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226907 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226911 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226905 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226910 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226908 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_WARLOCK_A", HORDE = "T05_EP_WARLOCK_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "JUST_COMPENSATION_ALLIANCE_84169", HORDE = "JUST_COMPENSATION_HORDE_84177" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_WARLOCK_A", HORDE = "T05_APW_WARLOCK_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_WARLOCK_A", HORDE = "T05_STBFL_WARLOCK_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_WARLOCK",
+    verified = true,
+  },
+  T05_WARRIOR = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "Stellt alle 5 Sek. 15 Gesundheit wieder her.", enUS = "Restores 15 health per 5 sec." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Bei einem Nahkampfangriff besteht eine Chance, dass Ihr um 88 bis 132 Gesundheit geheilt werdet und 10 Wut erzeugt.",
+          enUS = "Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 10%, einen Entwaffnungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 10%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec. (Proc chance: 10%, 1m cooldown)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "+20 Stärke.", enUS = "+20 Strength." },
+      },
+    },
+    class = "WARRIOR",
+    itemSetId = 1778,
+    key = "T05_WARRIOR",
+    name = { deDE = "Schlachtrüstung des Heldentums", enUS = "Battlegear of Heroism" },
+    pieces = {
+      {
+        items = { 226860, 226869 },
+        slot = "HEAD",
+      },
+      {
+        items = { 226858, 226867 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 226862, 226872 },
+        slot = "CHEST",
+      },
+      {
+        items = { 226863, 226865 },
+        slot = "WRIST",
+      },
+      {
+        items = { 226861, 226870 },
+        slot = "HANDS",
+      },
+      {
+        items = { 226864, 226866 },
+        slot = "WAIST",
+      },
+      {
+        items = { 226859, 226868 },
+        slot = "LEGS",
+      },
+      {
+        items = { 226857, 226871 },
+        slot = "FEET",
+      },
+    },
+    tier = "T05",
+    turnIns = {
+      {
+        quests = { ALLIANCE = "T05_EP_WARRIOR_A", HORDE = "T05_EP_WARRIOR_H" },
+        stage = "BRACERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_JC_WARRIOR_A", HORDE = "T05_JC_WARRIOR_H" },
+        stage = "BELT_GLOVES",
+      },
+      {
+        quests = { ALLIANCE = "T05_APW_WARRIOR_A", HORDE = "T05_APW_WARRIOR_H" },
+        stage = "BOOTS_LEGS_SHOULDERS",
+      },
+      {
+        quests = { ALLIANCE = "T05_STBFL_WARRIOR_A", HORDE = "T05_STBFL_WARRIOR_H" },
+        stage = "HEAD_CHEST",
+      },
+    },
+    upgradeOf = "T0_WARRIOR",
+    variants = { "MELEE", "TANK" },
+    verified = true,
+  },
+  T0_DRUID = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "+30 Angriffskraft.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 3,
+        text = { deDE = "+30 Angriffskraft.", enUS = "+30 Attack Power." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Bei einem Treffer im Kampf besteht eine Chance von 5%, Eure Bewegungsgeschwindigkeit 8 Sek. lang um 10% zu erhöhen. Dieser Effekt kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 5% chance to increase your movement speed by 10% for 8 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Chance beim Wirken eines Zaubers, 200 Mana wiederherzustellen, beim Landen eines Nahkampfangriffs im Verlauf von 5 Sek. Sek. 20 Energie zu generieren, und beim Erleiden eines Nahkampftreffers, 10 Wut zu erzeugen.",
+          enUS = "Chance on spellcast to restore 200 Mana, on melee attack to regenerate 20 Energy over 5 sec, and when struck by a melee attack to generate 10 Rage.",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "DRUID",
+    itemSetId = 185,
+    key = "T0_DRUID",
+    name = { deDE = "Herz der Wildnis", enUS = "Wildheart Raiment" },
+    pieces = {
+      {
+        items = { 16720 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16718 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16706 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16714 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16717 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16716 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16719 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16715 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_HUNTER = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "+30 Angriffskraft.", enUS = "+30 Attack Power." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 8%, einen Bewegungsunfähigkeitseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 8%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 8% chance to remove a Root effect from yourself. Can only occur once every 60 sec. (Proc chance: 8%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Eure Nah- und Fernkampf-Autoangriffe haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your melee and ranged autoattacks have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "HUNTER",
+    itemSetId = 186,
+    key = "T0_HUNTER",
+    name = { deDE = "Rüstung des Bestienjägers", enUS = "Beaststalker Armor" },
+    pieces = {
+      {
+        items = { 16677 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16679 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16674 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16681 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16676 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16680 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16678 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16675 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_MAGE = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer für 3 Sek. an Ort und Stelle festfriert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of freezing the attacker in place for 3 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "MAGE",
+    itemSetId = 181,
+    key = "T0_MAGE",
+    name = { deDE = "Ornat des Magisters", enUS = "Magister's Regalia" },
+    pieces = {
+      {
+        items = { 16686 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16689 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16688 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16683 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16684 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16685 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16687 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16682 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_PALADIN = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Bei Erleiden eines Schadenszaubers besteht eine Chance von 7%, den Zaubernden für 3 Sek. zum Schweigen zu bringen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 7%, 1Min. Abklingzeit)",
+          enUS = "When struck by a harmful spell, has a 7% chance of Silencing the caster for 3 sec. Can only occur once every 60 sec. (Proc chance: 7%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen.",
+          enUS = "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "PALADIN",
+    itemSetId = 188,
+    key = "T0_PALADIN",
+    name = { deDE = "Esse des Lichts", enUS = "Lightforge Armor" },
+    pieces = {
+      {
+        items = { 16727 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16729 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16726 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16722 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16724 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16723 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16728 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16725 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_PRIEST = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass Ihr in einen schützenden Schild gehüllt werdet, welcher 488 Schaden absorbiert. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of shielding the wearer in a protective shield which will absorb 488 damage. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch 200 Mana zu gewähren. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to energize you for 200 mana. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "PRIEST",
+    itemSetId = 182,
+    key = "T0_PRIEST",
+    name = { deDE = "Gewänder des Gläubigen", enUS = "Vestments of the Devout" },
+    pieces = {
+      {
+        items = { 16693 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16695 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16690 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16697 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16692 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16696 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16694 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16691 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_ROGUE = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "+30 Angriffskraft.", enUS = "+30 Attack Power." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 5%, einen Verlangsamungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 5% chance to remove a Snare effect from yourself. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Chance, bei Nahkampfangriffen 20 Energie wiederherzustellen.",
+          enUS = "Chance on melee attack to restore 20 Energy.",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 15 Gesundheit wieder her.", enUS = "Restores 15 health per 5 sec." },
+      },
+    },
+    class = "ROGUE",
+    itemSetId = 184,
+    key = "T0_ROGUE",
+    name = { deDE = "Rüstung der Schattenkunst", enUS = "Shadowcraft Armor" },
+    pieces = {
+      {
+        items = { 16707 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16708 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16721 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16710 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16712 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16713 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16709 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16711 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_SHAMAN = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Bei einem Nahkampftreffer im Kampf besteht eine Chance von 5%, den Angreifer für 4 Sek. zu entwaffnen. Kann nur ein Mal alle 60 Sek. auftreten. (Procchance: 5%, 1Min. Abklingzeit)",
+          enUS = "When struck in melee combat, has a 5% chance of Disarming the attacker for 4 sec. Can only occur once every 60 sec. (Proc chance: 5%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Chance beim autom. Nahkampfangriff und beim Zaubern, Euren Schaden und Eure Heilung durch magische Zauber und Effekte 10 Sek. lang um bis zu 65 zu erhöhen.",
+          enUS = "Chance on melee autoattack and spellcast to increase your damage and healing done by magical spells and effects by up to 65 for 10 sec.",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "SHAMAN",
+    itemSetId = 187,
+    key = "T0_SHAMAN",
+    name = { deDE = "Die Elemente", enUS = "The Elements" },
+    pieces = {
+      {
+        items = { 16667 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16669 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16666 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16671 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16672 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16673 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16668 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16670 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_WARLOCK = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = {
+          deDE = "Erhöht durch Zauber und magische Effekte zugefügten Schaden und Heilung um bis zu 18.",
+          enUS = "Increases damage and healing done by magical spells and effects by up to 18.",
+        },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 2%, dass der Angreifer 2 Sek. lang voller Schrecken flüchtet. Kann nur einmal alle 60 Sek. auftreten. (Procchance: 2%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat has a 2% chance of causing the attacker to flee in terror for 2 sec. Can only occur once every 60 sec. (Proc chance: 2%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Eure Zauber haben eine Chance von 5%, Euch um 270 bis 330 Gesundheit zu heilen. (Procchance: 5%)",
+          enUS = "Your spellcasts have a 5% chance to heal you for 270 to 330. (Proc chance: 5%)",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 8 Punkt(e) Mana wieder her.", enUS = "Restores 8 mana per 5 sec." },
+      },
+    },
+    class = "WARLOCK",
+    itemSetId = 183,
+    key = "T0_WARLOCK",
+    name = { deDE = "Nebel der Furcht", enUS = "Dreadmist Raiment" },
+    pieces = {
+      {
+        items = { 16698 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16701 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16700 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16703 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16705 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16702 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16699 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16704 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+  T0_WARRIOR = {
+    bonuses = {
+      {
+        count = 2,
+        text = { deDE = "+8 zu allen Widerstandsarten.", enUS = "+8 All Resistances." },
+      },
+      {
+        count = 3,
+        text = { deDE = "+15 Stärke.", enUS = "+15 Strength." },
+      },
+      {
+        count = 4,
+        text = {
+          deDE = "Beim Erleiden eines Treffers im Kampf besteht eine Chance von 10%, einen Entwaffnungseffekt von Euch zu entfernen. Dieser Effekt kann nur einmal alle 60 Sek. auftreten. (Procchance: 10%, 1Min. Abklingzeit)",
+          enUS = "When struck in combat, has a 10% chance to remove a Disarm effect from yourself. Can only occur once every 60 sec. (Proc chance: 10%, 1m cooldown)",
+        },
+      },
+      {
+        count = 5,
+        text = {
+          deDE = "Bei einem Nahkampfangriff besteht eine Chance, dass Ihr um 88 bis 132 Gesundheit geheilt werdet und 10 Wut erzeugt.",
+          enUS = "Chance on melee attack to heal for 88 to 132 and generate 10 Rage",
+        },
+      },
+      {
+        count = 6,
+        text = { deDE = "Stellt alle 5 Sek. 15 Gesundheit wieder her.", enUS = "Restores 15 health per 5 sec." },
+      },
+    },
+    class = "WARRIOR",
+    itemSetId = 189,
+    key = "T0_WARRIOR",
+    name = { deDE = "Schlachtrüstung der Ehre", enUS = "Battlegear of Valor" },
+    pieces = {
+      {
+        items = { 16731 },
+        slot = "HEAD",
+      },
+      {
+        items = { 16733 },
+        slot = "SHOULDER",
+      },
+      {
+        items = { 16730 },
+        slot = "CHEST",
+      },
+      {
+        items = { 16735 },
+        slot = "WRIST",
+      },
+      {
+        items = { 16737 },
+        slot = "HANDS",
+      },
+      {
+        items = { 16736 },
+        slot = "WAIST",
+      },
+      {
+        items = { 16732 },
+        slot = "LEGS",
+      },
+      {
+        items = { 16734 },
+        slot = "FEET",
+      },
+    },
+    tier = "T0",
+    verified = true,
+  },
+}
+D.SetOrder = {
+  "T0_DRUID",
+  "T0_HUNTER",
+  "T0_MAGE",
+  "T0_PALADIN",
+  "T0_PRIEST",
+  "T0_ROGUE",
+  "T0_SHAMAN",
+  "T0_WARLOCK",
+  "T0_WARRIOR",
+  "T05_DRUID",
+  "T05_HUNTER",
+  "T05_MAGE",
+  "T05_PALADIN",
+  "T05_PRIEST",
+  "T05_ROGUE",
+  "T05_SHAMAN",
+  "T05_WARLOCK",
+  "T05_WARRIOR",
+}
+D.SetChain = {
+  {
+    name = { deDE = "Armschienen", enUS = "Bracers" },
+    note = {
+      deDE = "15 Blutproben aus Winterquell (Allianz) bzw. Giftproben aus Silithus (Horde), 20 Gold und Eure T0-Armschienen.",
+      enUS = "15 Winterspring Blood Samples (Alliance) or Silithus Venom Samples (Horde), 20 gold and your Tier 0 bracers.",
+    },
+    slots = { "WRIST" },
+    stage = "BRACERS",
+    steps = {
+      { turnIn = true },
+    },
+  },
+  {
+    name = { deDE = "Gürtel und Handschuhe", enUS = "Belt and gloves" },
+    note = {
+      deDE = "Mux Manascrambler baut den extradimensionalen Geisterdetektor; danach T0-Gürtel und -Handschuhe abgeben.",
+      enUS = "Mux Manascrambler builds the Extra-Dimensional Ghost Revealer; then turn in your Tier 0 belt and gloves.",
+    },
+    slots = { "WAIST", "HANDS" },
+    stage = "BELT_GLOVES",
+    steps = {
+      {
+        quests = { "A_SUPERNATURAL_DEVICE_ALLIANCE", "A_SUPERNATURAL_DEVICE_HORDE" },
+      },
+      {
+        quests = { "THE_ECTOPLASMIC_DISTILLER" },
+      },
+      {
+        quests = { "HUNTING_FOR_ECTOPLASM" },
+      },
+      {
+        quests = { "A_PORTABLE_POWER_SOURCE" },
+      },
+      {
+        quests = { "A_SHIFTY_MERCHANT" },
+      },
+      {
+        quests = { "RETURN_TO_DELIANA", "RETURN_TO_MOKVAR" },
+      },
+      { turnIn = true },
+    },
+  },
+  {
+    name = { deDE = "Stiefel, Hose und Schultern", enUS = "Boots, legs and shoulders" },
+    note = {
+      deDE = "Anthion Harmon (Geist am Stratholme-Eingang) und Falrin Treeshaper (Düsterbruch): Ysida retten, Banner der Provokation herstellen und die Herausforderung in BRD bestehen.",
+      enUS = "Anthion Harmon (Stratholme entrance, ghost) and Falrin Treeshaper (Dire Maul): rescue Ysida, craft the Banner of Provocation and win The Challenge in BRD.",
+    },
+    slots = { "FEET", "LEGS", "SHOULDER" },
+    stage = "BOOTS_LEGS_SHOULDERS",
+    steps = {
+      {
+        quests = { "IN_SEARCH_OF_ANTHION_ALLIANCE", "IN_SEARCH_OF_ANTHION_HORDE" },
+      },
+      {
+        quests = { "DEAD_MANS_PLEA" },
+      },
+      {
+        quests = { "PROOF_OF_LIFE" },
+      },
+      {
+        quests = { "ANTHIONS_STRANGE_REQUEST" },
+      },
+      {
+        quests = { "ANTHIONS_OLD_FRIEND" },
+      },
+      {
+        quests = { "FALRINS_VENDETTA" },
+      },
+      {
+        quests = { "THE_INSTIGATORS_ENCHANTMENT" },
+      },
+      {
+        quests = { "THE_CHALLENGE" },
+      },
+      { turnIn = true },
+    },
+  },
+  {
+    name = { deDE = "Kopf und Brust", enUS = "Head and chest" },
+    note = {
+      deDE = "Bodley (Geist, Schwarzfels): Die drei Könige der Flammen, zwei Beschwörungsquests mit der Kohlenpfanne (das Questlog zeigt den Boss), dann Lord Valthalak in der oberen Schwarzfelsspitze.",
+      enUS = "Bodley (ghost, Blackrock Mountain): Three Kings of Flame, two summon quests with the Brazier of Beckoning (your quest log shows which boss), then Lord Valthalak in UBRS.",
+    },
+    slots = { "HEAD", "CHEST" },
+    stage = "HEAD_CHEST",
+    steps = {
+      {
+        quests = { "BODLEYS_UNFORTUNATE_FATE" },
+      },
+      {
+        quests = { "THREE_KINGS_OF_FLAME" },
+      },
+      {
+        anyOf = true,
+        quests = { "COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF", "COMPONENTS_OF_IMPORTANCE_ISALIEN", "COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS", "COMPONENTS_OF_IMPORTANCE_KORMOK" },
+      },
+      {
+        anyOf = true,
+        quests = { "LEFT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF", "LEFT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN", "LEFT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS", "LEFT_PIECE_OF_VALTHALAKS_AMULET_KORMOK" },
+      },
+      {
+        quests = { "I_SEE_ALCAZ_ISLAND_IN_YOUR_FUTURE" },
+      },
+      {
+        anyOf = true,
+        quests = { "MORE_COMPONENTS_OF_IMPORTANCE_MOR_GRAYHOOF", "MORE_COMPONENTS_OF_IMPORTANCE_ISALIEN", "MORE_COMPONENTS_OF_IMPORTANCE_JARIEN_SOTHOS", "MORE_COMPONENTS_OF_IMPORTANCE_KORMOK" },
+      },
+      {
+        anyOf = true,
+        quests = { "RIGHT_PIECE_OF_VALTHALAKS_AMULET_MOR_GRAYHOOF", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_ISALIEN", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_JARIEN_SOTHOS", "RIGHT_PIECE_OF_VALTHALAKS_AMULET_KORMOK" },
+      },
+      {
+        quests = { "FINAL_PREPARATIONS" },
+      },
+      {
+        quests = { "MEA_CULPA_LORD_VALTHALAK" },
+      },
+      {
+        quests = { "RETURN_TO_BODLEY" },
+      },
+      {
+        quests = { "BACK_TO_THE_BEGINNING", "BACK_TO_THE_BEGINNING_8998" },
+      },
+      { turnIn = true },
     },
   },
 }

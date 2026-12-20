@@ -159,13 +159,13 @@ describe("Journey route checklist tooltip and map pin", function()
     end)
 
     local function row(key)
-        for _, b in ipairs(V.rb.buttons) do
+        for _, b in ipairs(V.rb:Widgets()) do
             if b:IsShown() and b.bjRouteEntry and b.bjRouteEntry.key == key then return b end
         end
     end
 
     local function mapButtonFor(key)
-        for _, b in ipairs(V.rb.buttons) do
+        for _, b in ipairs(V.rb:Widgets()) do
             if b:IsShown() and b.bjMapFor and b.bjMapFor.key == key then return b end
         end
     end
@@ -275,7 +275,7 @@ describe("Journey pooled buttons", function()
         ns.Builds:Invalidate()
         ns.Routes:Invalidate()
         V:Refresh()
-        for _, b in ipairs(V.rb.buttons) do
+        for _, b in ipairs(V.rb:Widgets()) do
             if b:IsShown() then
                 assert.is_nil(b.bjMapFor)
                 assert.is_nil(b.bjSecondary)

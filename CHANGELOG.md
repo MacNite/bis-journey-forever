@@ -7,6 +7,37 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- **Journey reworked** so it says what to do next:
+  - Builds without a curated route (27 of 28) get **Gear goals**: the next upgrade for every slot that isn't
+    done, with its rank, one source and the first thing blocking it. Marking an item obtained there offers
+    **Undo**.
+  - Builds with a route show the Route by default, with Gear goals beside it. The Route has **Hide done /
+    Show all**, "Required steps" totals, done/total per group, a "set manually" marker with an **Auto**
+    button, the quest reward and a link from the Tier 0.5 group to the Sets tab.
+  - The left pane shows the next step, two upcoming steps (more on demand) and your pins (reorder / remove
+    under "Manage pins"). Easy wins, preparation and other builds are folded.
+- **Sets tab**: the current stage of the Tier 0.5 questline opens first, with the next quest, the Tier 0
+  pieces you still need (and where they drop) and your reward; the other stages stay one click away. Steps
+  whose completion can't be detected say "Completion unavailable" instead of asking you to tick them; "Next"
+  is shown separately. Click a step for its quest details. Sources follow the faction you preview.
+- **Background opacity** slider (Settings → General, 40–100 %): fades only the main window background,
+  live while dragging, with Reset.
+- Lists use a quieter row style with larger click / focus targets (32 px), wrapping titles and one line of
+  detail; the Alternatives tab shows one source line plus a count of further sources.
+
+- Paperdoll shows **BiS only** by default – alternatives are folded into the "+N" button, which opens the
+  new Alternatives tab at that slot. Settings → General → "Show alternatives on the character page"
+  restores the old full rows. The web preview does the same: build pages show BiS only, each slot has a
+  "+N alternatives" expander, and a "Show alternatives" switch (remembered in the browser) shows every row.
+- **Alternatives** tab: every ALT and EASY entry of the active build per slot, next to the slot's BiS, with
+  where to get it (sources of your faction, requirements still missing, effort), set membership and the
+  list note; filter All/ALT/EASY and "hide owned"; controller support.
+- **Sets** tab: Dungeon Set 1 (T0) and Dungeon Set 2 (T0.5) for every class – pieces with sources and
+  ownership, the T0.5 role variants (your build's role highlighted), set bonuses, and the T0.5 upgrade
+  questline per faction with progress, next step, quest tooltips and map pins.
+- Data: `data/world/sets.json` (18 sets, chain stages), 86 T0.5 quests with classic + re-issued quest IDs
+  (`altQuestIds`), 12 T0.5 role-variant items. Research report `docs/research/reports/2026-12-20-dungeon-sets.md`.
+
 - Window style setting (Settings → General → Window style; also in the Blizzard settings panel):
   **Classic** (new default) gives BiS Journey a fantasy look – stone/gold dialog frame, carved header strip,
   gold-rimmed icon, red buttons with gold rims, bronze tabs, gold-rimmed popups, quest-title font for
@@ -28,6 +59,12 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 - Entrance pins for the three launch raids, updated reputation and weekly quest data, and 33 Onyxia gear alternatives across 19 builds.
 
 ### Fixed
+
+- Right-click on a Journey row without a map pin no longer ticks the step or opens the loot browser.
+- Clicking a pinned or upcoming route step now shows it in the route (expanded, scrolled to, focused)
+  instead of doing nothing.
+- Reused list rows no longer keep actions, tooltips or layout from what they showed before; the controller
+  focus stays on the same row after a refresh, or moves to the nearest one.
 
 - Small / low-resolution screens (e.g. Steam Deck 1280×800, large UI scale): UI elements no longer draw
   outside their window or popup.

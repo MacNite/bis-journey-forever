@@ -140,3 +140,47 @@ def test_lua_omits_refs_without_changing_json_data():
     assert "refs" not in rendered and uri not in rendered
     assert "FIXTURE" in rendered
     assert payload["refs"] == payload["children"][0]["refs"] == [uri]
+
+
+def _set(doc, key):
+    return next(s for s in doc["sets"] if s["key"] == key)
+
+
+def test_set_item_in_wrong_slot_is_an_error(sandbox):
+    sets = sandbox / "world" / "sets.json"
+    edit_json(sets, lambda d: _set(d, "T0_SHAMAN")["pieces"][0].update(items=[16666]))  # Vest of Elements as HEAD
+    diag = run_checks()
+    assert any("T0_SHAMAN" in e and "does not fit slot HEAD" in e for e in diag.errors)
+
+
+def test_set_variant_count_must_match_items(sandbox):
+    sets = sandbox / "world" / "sets.json"
+    edit_json(sets, lambda d: _set(d, "T05_PALADIN")["pieces"][0]["items"].pop())
+    diag = run_checks()
+    assert any("T05_PALADIN" in e and "expected 3" in e for e in diag.errors)
+
+
+def test_set_turn_in_unknown_quest_is_an_error(sandbox):
+    sets = sandbox / "world" / "sets.json"
+    edit_json(sets, lambda d: _set(d, "T05_MAGE")["turnIns"][0]["quests"].update(HORDE="NOT_A_QUEST"))
+    diag = run_checks()
+    assert any("T05_MAGE" in e and "unknown quest 'NOT_A_QUEST'" in e for e in diag.errors)
+
+
+def test_duplicate_alt_quest_id_is_an_error(sandbox):
+    quests = sandbox / "world" / "quests.json"
+
+    def mutate(d):
+        q = next(q for q in d["quests"] if q["key"] == "T05_EP_DRUID_A")
+        q["altQuestIds"] = q.get("altQuestIds", []) + [84155]  # Horde druid quest
+    edit_json(quests, mutate)
+    diag = run_checks()
+    assert any("quest ID 84155 also used" in e for e in diag.errors)
+
+
+def test_sets_are_written_to_world_lua(sandbox):
+    diag = run_checks()
+    lib = bd.load_library(diag)
+    bd.index_records(lib, diag)
+    world = bd.render(lib)["World.lua"]
+    assert "D.Sets = " in world and "D.SetChain = " in world and "T05_SHAMAN" in world

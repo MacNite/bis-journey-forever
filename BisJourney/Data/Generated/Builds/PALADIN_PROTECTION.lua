@@ -1,7 +1,7 @@
 -- GENERATED FILE – DO NOT EDIT.
 -- Source: data/builds/paladin/protection.json
 -- Regenerate with: python tools/build_data.py
--- Data version: b40c7d30dc6e
+-- Data version: 7db5a16ae0ee
 local _, ns = ...
 ns.Data = ns.Data or {}
 local D = ns.Data

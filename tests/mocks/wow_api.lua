@@ -204,6 +204,9 @@ function FrameMethods:Disable() self.enabled = false end
 function FrameMethods:SetEnabled(v) self.enabled = v and true or false end
 function FrameMethods:IsEnabled() return self.enabled end
 function FrameMethods:SetTexture(t) self.texture = t end
+function FrameMethods:SetColorTexture(r, g, b, a) self.color = { r, g, b, a } end
+function FrameMethods:SetBackdrop(b) self.backdrop = b end
+function FrameMethods:SetBackdropColor(r, g, b, a) self.backdropColor = { r, g, b, a } end
 function FrameMethods:GetTexture() return self.texture end
 function FrameMethods:SetAtlas(a) self.atlas = a; return true end
 function FrameMethods:SetFrameStrata(s) self.strata = s end

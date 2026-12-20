@@ -32,6 +32,12 @@ ns.Data = {
   Weekly       = { WEEKLY_PIX_DUNGEON = { kind = "QUEST", quest = "PIX_WEEKLY_DUNGEON", ... } },
   WeeklyOrder  = { ... },
   Routes       = { ONYXIA_ATTUNEMENT = { steps = {...} }, TIER_05_QUESTLINE = {...} },
+  Sets         = { T05_DRUID = { class = "DRUID", tier = "T05", itemSetId = 1667, name = {...},
+                                 variants = {"CASTER","HEALER","MELEE","TANK"}, upgradeOf = "T0_DRUID",
+                                 pieces = { {slot="HEAD", items={...}}, ... }, bonuses = {...},
+                                 turnIns = { {stage="BRACERS", quests={ALLIANCE="T05_EP_DRUID_A", HORDE=...}} } } },
+  SetOrder     = { "T0_DRUID", "T05_DRUID", ... },
+  SetChain     = { {key="BRACERS", slots={"WRIST"}, steps={ {quests={...}, anyOf=false}, {turnIn=true} }}, ... },
   Items        = { [252561] = { equipLoc = "INVTYPE_HEAD", name = {...}, sources = {...}, verified = false } },
   Builds       = { SHAMAN_RESTORATION = { class = "SHAMAN", role = "HEALER", status = "DRAFT", talentTab = 3,
                                           phases = { PRERAID = { slots = { HEAD = { {item=252561, rank="BIS"}, ... } },
@@ -66,6 +72,10 @@ All other modules read data **only** through this API.
 | `GetItemsRequiringQuest(questKey)` | item ids whose source (or recipe source) has `requires.quest = questKey` |
 | `GetQuestFollowUps(questKey)` | quest keys listing `questKey` in `prereqs` (next quests of a chain), sorted |
 | `GetInstancesUnlockedBy(questKey)` | instance keys whose `attunement` is `questKey`, sorted |
+| `GetQuestIds(key)` | `{questId, altQuestIds...}` (either ID counts as completed) |
+| `GetSet(key)`, `GetSets(classKey?)`, `GetClassSet(classKey, tier)` | set record(s) (`tier` = `"T0"` / `"T05"`) |
+| `GetSetChain()` | the T0.5 chain stages |
+| `GetSetForItem(itemId)` | `setKey, slot, variantIndex` or nil (set pieces are tracked by the inventory scan) |
 | `GetBuildUsage(itemId)` | `{ {build=, phase=, slot=, rank=}, ... }` from **base data** (custom lists are added by `Builds`) |
 
 Indexes are built **once** in `DataAPI:OnInitialize` (single pass over items and builds), then
@@ -335,6 +345,24 @@ fires `BJ_PLAN_CHANGED`.
   unlocks (`attunement`), follow-up quests (`prereqs` of other quests), its own prerequisites with
   detected state, the quest and giver records, `questIdKnown`; INSTANCE: items left; REPUTATION: the
   faction record (how to farm); ITEM: the item's uses.
+
+### 9.1 Dungeon sets T0 / T0.5 (`Logic/Sets.lua`)
+
+Frameless; data from `D.Sets` / `D.SetChain` (`data/world/sets.json`).
+
+* `Sets:GetClassSets(classKey)` → `t0, t05` records.
+* `Sets:IsQuestDone(questKey)` → `true` if any of `questId`/`altQuestIds` is completed
+  (`Compat.IsQuestCompleted`), `false` if all known IDs are open, `nil` without an ID.
+* `Sets:ForSide(map, side)` picks the `ALLIANCE`/`HORDE` value (turn-in quests differ per faction).
+* `Sets:GetPieceState(itemId)` → `EQUIPPED | OWNED | MISSING` (Inventory); `Sets:GetSetProgress(set)` →
+  `{owned, total, pieces = { {slot, states...} }}` – a slot counts when any variant is owned.
+* `Sets:GetPreferredVariant(set)` – variant index for the build role (TANK→TANK, HEALER→HEALER,
+  DPS_MELEE→MELEE, DPS_CASTER→CASTER, DPS_RANGED→RANGED) of the active build if it is of that class, else
+  the first selected build of the class; `nil` when no variant fits.
+* `Sets:GetChain(classKey, side)` → stages in chain order, each with `steps` (quests with `done`
+  true/false/nil, `anyOf`), the class `turnIn` quest for the side, base T0 pieces with state, reward
+  piece states, `done`; a later done step marks the earlier steps/stages done (linear chain); `next` =
+  first open step, `preferred` = preferred variant.
 
 ---
 

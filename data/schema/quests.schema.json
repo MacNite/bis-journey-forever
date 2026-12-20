@@ -11,6 +11,10 @@
         "properties": {
           "key": { "$ref": "common.schema.json#/$defs/key" },
           "questId": { "description": "Game quest ID; enables auto-completion via C_QuestLog.IsQuestFlaggedCompleted.", "$ref": "common.schema.json#/$defs/nullableGameId" },
+          "altQuestIds": {
+            "description": "Further game quest IDs of the same step (e.g. the legacy and the re-issued Tier 0.5 quest); any of them completed counts as done.",
+            "type": "array", "items": { "type": "integer", "minimum": 1 }
+          },
           "name": { "$ref": "common.schema.json#/$defs/localizedString" },
           "zone": { "$ref": "common.schema.json#/$defs/localizedString" },
           "giver": { "description": "NPC key of the quest giver.", "$ref": "common.schema.json#/$defs/key" },

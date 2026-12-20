@@ -70,6 +70,15 @@ D.Quests = {
     ZONE_QUEST = { key = "ZONE_QUEST", name = L("Zone Quest"), giver = "ZONE_GIVER", level = 60, minLevel = 55, side = "HORDE",
                    note = L("Elite escort") }, -- giver with coordinates but no uiMapId
     BARE_QUEST = { key = "BARE_QUEST", name = L("Bare Quest"), zone = L("Fake Zone") }, -- no giver, no id
+    -- dungeon set questline (Sets logic / view)
+    SET_EP_A = { key = "SET_EP_A", questId = 990410, altQuestIds = { 990411 }, name = L("Set Bracers A"), side = "ALLIANCE", giver = "QUEST_GIVER" },
+    SET_EP_H = { key = "SET_EP_H", questId = 990412, name = L("Set Bracers H"), side = "HORDE" },
+    SET_SHARED_A = { key = "SET_SHARED_A", questId = 990413, name = L("Shared Step A"), side = "ALLIANCE" },
+    SET_SHARED_H = { key = "SET_SHARED_H", questId = 990415, name = L("Shared Step H"), side = "HORDE" },
+    SET_PICK_1 = { key = "SET_PICK_1", questId = 990416, name = L("Summon One") },
+    SET_PICK_2 = { key = "SET_PICK_2", questId = 990417, name = L("Summon Two") },
+    SET_HC_A = { key = "SET_HC_A", questId = 990414, name = L("Set Head A"), side = "ALLIANCE" },
+    SET_HC_H = { key = "SET_HC_H", name = L("Set Head H"), side = "HORDE" }, -- no questId
 }
 
 D.Npcs = {
@@ -146,11 +155,41 @@ D.Items = {
     [900042] = item(900042, "Coin Cloak", "INVTYPE_CLOAK", { { type = "vendor", npc = "VENDOR_TOKEN", cost = { { currency = "FAKE_COIN", amount = 3 } } } }),
     [900043] = item(900043, "Reals Cloak", "INVTYPE_CLOAK", { { type = "vendor", npc = "VENDOR_TOKEN", cost = { { currency = "FAKE_REALS", amount = 3 } } } }),
     [900050] = item(900050, "Trinket Easy", "INVTYPE_TRINKET", { { type = "quest", quest = "SOLO_QUEST" }, { type = "drop", instance = "FAKE_RAID", boss = "RAID_BOSS_2" } }),
+    -- dungeon sets (Sets logic / view)
+    [900100] = item(900100, "Base Helm", "INVTYPE_HEAD", { { type = "quest", quest = "SET_SHARED_A" } }),
+    [900101] = item(900101, "Base Bracers", "INVTYPE_WRIST", { { type = "quest", quest = "SET_SHARED_A" } }),
+    [900102] = item(900102, "Caster Crown", "INVTYPE_HEAD", { { type = "quest", quest = "SET_HC_A" } }, { quality = "EPIC" }),
+    [900103] = item(900103, "Healer Crown", "INVTYPE_HEAD", { { type = "quest", quest = "SET_HC_A" } }, { quality = "EPIC" }),
+    [900104] = item(900104, "Caster Bracers", "INVTYPE_WRIST", { { type = "quest", quest = "SET_EP_A" } }),
+    [900105] = item(900105, "Healer Bracers", "INVTYPE_WRIST", { { type = "quest", quest = "SET_EP_A" } }),
     -- reagents / currency items (not equippable)
     [900090] = item(900090, "Fake Bead", "", { { type = "drop", instance = "FAKE_DUNGEON", boss = nil } }),
     [900091] = item(900091, "Fake Coin", "", { { type = "other", text = L("Drops everywhere") } }),
     [900092] = item(900092, "Fake Leather", "", { { type = "world", auctionHouse = true } }),
     [900093] = item(900093, "Fake Thread", "", { { type = "vendor", npc = "VENDOR_GOLD", cost = { { currency = "GOLD", amount = 0.1 } } } }),
+}
+
+D.Sets = {
+    T0_SHAMAN = { key = "T0_SHAMAN", tier = "T0", class = "SHAMAN", itemSetId = 187, name = L("Base Set"),
+        pieces = { { slot = "HEAD", items = { 900100 } }, { slot = "WRIST", items = { 900101 } } },
+        bonuses = { { count = 2, text = L("+8 All Resistances.") } } },
+    T05_SHAMAN = { key = "T05_SHAMAN", tier = "T05", class = "SHAMAN", itemSetId = 1679, name = L("Upgraded Set"),
+        variants = { "CASTER", "HEALER" }, upgradeOf = "T0_SHAMAN",
+        pieces = { { slot = "HEAD", items = { 900102, 900103 } }, { slot = "WRIST", items = { 900104, 900105 } } },
+        bonuses = { { count = 2, text = L("+8 All Resistances.") } },
+        turnIns = {
+            { stage = "BRACERS", quests = { ALLIANCE = "SET_EP_A", HORDE = "SET_EP_H" } },
+            { stage = "HEAD_CHEST", quests = { ALLIANCE = "SET_HC_A", HORDE = "SET_HC_H" } },
+        } },
+}
+D.SetOrder = { "T0_SHAMAN", "T05_SHAMAN" }
+D.SetChain = {
+    { stage = "BRACERS", name = L("Bracers"), slots = { "WRIST" }, steps = { { turnIn = true } } },
+    { stage = "HEAD_CHEST", name = L("Head and chest"), slots = { "HEAD" }, note = L("Summon a boss"), steps = {
+        { quests = { "SET_SHARED_A", "SET_SHARED_H" } },
+        { quests = { "SET_PICK_1", "SET_PICK_2" }, anyOf = true },
+        { turnIn = true },
+    } },
 }
 
 local function e(itemId, rank, extra)

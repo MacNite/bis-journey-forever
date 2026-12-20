@@ -28,7 +28,9 @@ data/
 ├── world/factions.json     reputation factions (+ how to farm)
 ├── world/currencies.json   GOLD, REALS (Tarnished Undermine Real), …
 ├── world/weekly.json       weekly reset checklist entries
-├── items/*.json            item catalog: every referenced item exactly once (incl. reagents)
+├── world/sets.json         dungeon sets T0 / T0.5 per class (pieces, role variants, bonuses) + T0.5 quest chain
+├── items/*.json            item catalog: every referenced item exactly once (incl. reagents;
+│                           dungeon_sets.json = T0.5 role variants not used by any build)
 ├── routes/*.json           shared route fragments (attunements, T0.5 chain)
 ├── builds/<class>/<build>.json   one file per build: lists per phase/slot, route, enchants
 └── inbox/                  research bundles waiting for import (git-ignored)
@@ -123,13 +125,35 @@ Source types (each may carry `requires` with `level`, `side`, `quest`, `reputati
 `effortOverride` (1–5) replaces the computed effort tier (hybrid effort model) when the automatic
 estimate is misleading.
 
+## Dungeon sets (`world/sets.json`)
+
+```json
+{
+  "chain": [ { "key": "BRACERS", "slots": ["WRIST"], "name": {...},
+               "steps": [ { "quests": ["A_SUPERNATURAL_DEVICE_ALLIANCE", "A_SUPERNATURAL_DEVICE_HORDE"], "anyOf": true },
+                          { "turnIn": true } ] } ],
+  "sets": [ { "key": "T05_DRUID", "class": "DRUID", "tier": "T05", "itemSetId": 1667,
+              "variants": ["CASTER", "HEALER", "MELEE", "TANK"], "upgradeOf": "T0_DRUID",
+              "pieces": [ { "slot": "HEAD", "items": [226990, 227010, 227018, 226998] } ],
+              "bonuses": [ { "count": 2, "text": {...} } ],
+              "turnIns": [ { "stage": "BRACERS", "quests": { "ALLIANCE": "T05_EP_DRUID_A", "HORDE": "T05_EP_DRUID_H" } } ] } ]
+}
+```
+
+`items` per slot has one entry per variant (same order as `variants`; T0 and single-variant sets have one).
+Every set piece must exist in the item catalog. Quests may carry `altQuestIds` (WoW Forever has both the
+classic and re-issued quest IDs for the T0.5 chain); any of the IDs counts as completed.
+
 ## Checks the generator performs
 
 Schema validity of every file; duplicate keys/IDs; every build listed in `classes.json` and vice versa;
 build key prefix = class; `extends` target exists, same class, no cycles; phases exist; every referenced
 item exists; item `equipLoc` fits the slot; no duplicate item in a slot; rank count warnings; drop
 sources reference existing instances/bosses; quests, NPCs, currencies, factions, routes referenced
-anywhere exist; reagents exist in the catalog; route include cycles.
+anywhere exist; reagents exist in the catalog; route include cycles; quest IDs unique across `questId` and
+`altQuestIds`; sets: class exists, one item per variant and slot, items exist / fit the slot / class,
+`upgradeOf` exists, chain stages unique with exactly one turn-in, chain and turn-in quests exist, turn-ins
+cover the set's slots.
 
 ## Adding or correcting data
 

@@ -2204,6 +2204,34 @@
         "x": 0.857,
         "y": 0.69
       }
+    },
+    {
+      "key": "MUX_MANASCRAMBLER",
+      "npcId": 16014,
+      "name": {
+        "enUS": "Mux Manascrambler",
+        "deDE": "Mux Manascrambler"
+      },
+      "kind": "QUEST_GIVER",
+      "location": {
+        "uiMapId": null,
+        "x": null,
+        "y": null,
+        "zone": {
+          "enUS": "Gadgetzan, Tanaris",
+          "deDE": "Gadgetzan, Tanaris"
+        }
+      },
+      "side": "BOTH",
+      "note": {
+        "enUS": "Builds the Extra-Dimensional Ghost Revealer for the Tier 0.5 questline.",
+        "deDE": "Baut den extradimensionalen Geisterdetektor für die T0.5-Questreihe."
+      },
+      "verified": false,
+      "refs": [
+        "https://www.wowhead.com/forever/npc=16014",
+        "https://nether.wowhead.com/forever/tooltip/npc/16014"
+      ]
     }
   ]
 }

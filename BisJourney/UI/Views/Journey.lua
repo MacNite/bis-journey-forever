@@ -1,11 +1,14 @@
 --[[
     BiS Journey – UI/Views/Journey.lua
-    Left: next-step card (title, subtitle, item icons, actions), up next (Planner), easy wins (effort ≤ 2),
-    pinned goals (move up/down, unpin), preparation (enchants, consumables), progress of every selected build.
-    Right: route checklist of the active build (shared routes collapsible, ✓ / open / manual, manual tick,
-    route progress). Every row has a tooltip (mouse-over / controller focus) explaining why the step matters
-    (Routes:Explain) and where a quest starts; rows with a known location get a "Map" button (also
-    right-click / controller X) that sets a map pin via Waypoints.
+    Left: next-step card (title, level goal / pin priority, subtitle, item icons, actions), the next two planner
+    steps ("show more" for the rest), pinned goals (reorder / remove under "Manage pins") and folded sections
+    (easy wins, preparation, other selected builds); empty sections are omitted. The active build's
+    weighted percentage and BiS count are in the window header.
+    Right: Gear goals (next upgrade per slot of the active build and phase, from Progress:GetSlotState; Undo for
+    a manual ownership change) and – when the build has one – the Route checklist (default): authored order,
+    collapsible groups with required steps done/total, "Hide done" / "Show all", manual override marker with an
+    Auto button, reward icon, map pin for rows with valid coordinates, a link from the Tier 0.5 group to the
+    Sets tab. Every row has a tooltip (mouse-over / controller focus) explaining why the step matters.
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §5
 ]]
@@ -21,145 +24,7 @@ View.key = "JOURNEY"
 local collapsed = {}
 View.collapsed = collapsed
 
--- ---------------------------------------------------------------------------
--- Pooled content builder for a scroll panel
--- ---------------------------------------------------------------------------
-
-local function newBuilder(panel, width)
-    local b = { panel = panel, width = width, texts = {}, buttons = {}, items = {}, bars = {}, y = 0 }
-    function b:Reset()
-        for _, list in ipairs({ self.texts, self.buttons, self.bars }) do
-            for _, w in ipairs(list) do
-                w:Hide()
-            end
-        end
-        for _, w in ipairs(self.items) do
-            w:Clear()
-        end
-        self.nt, self.nb, self.ni, self.nbar = 0, 0, 0, 0
-        self.y = 6
-    end
-    function b:Text(text, font, indent, color)
-        self.nt = self.nt + 1
-        local fs = self.texts[self.nt]
-        if not fs then
-            fs = Theme.FontString(self.panel.child, "GameFontHighlight")
-            fs:SetWordWrap(true)
-            self.texts[self.nt] = fs
-        end
-        fs:SetFontObject(font or "GameFontHighlight")
-        fs:ClearAllPoints()
-        fs:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", 6 + (indent or 0), -self.y)
-        fs:SetWidth(self.width - 20 - (indent or 0))
-        fs:SetText(color and Theme.Color(text, color) or text or "")
-        fs:Show()
-        local h = math.max(fs:GetStringHeight() or 12, 12)
-        self.y = self.y + h + 4
-        return fs
-    end
-    function b:Header(text)
-        self.y = self.y + 4
-        return self:Text(text, "GameFontNormal", 0, "HEADER")
-    end
-    --- Button at the current line; `advance` = false keeps the line for more buttons.
-    function b:Button(text, action, x, w, advance)
-        self.nb = self.nb + 1
-        local btn = self.buttons[self.nb]
-        if not btn then
-            btn = Theme.CreateButton(self.panel.child, "", 120, 26)
-            btn.label:SetFontObject("GameFontHighlightSmall")
-            btn:SetScript("OnClick", function(s, button)
-                if button == "RightButton" and s.bjSecondary then
-                    s.bjSecondary(s)
-                elseif s.bjAction then
-                    s.bjAction(s)
-                end
-            end)
-            -- tooltip on mouse-over; the FocusManager calls OnEnter/OnLeave for controller focus too
-            btn:SetScript("OnEnter", function(s) if s.bjTooltip then s.bjTooltip(s) end end)
-            btn:SetScript("OnLeave", function(s)
-                local tip = _G.GameTooltip
-                if s.bjTooltip and tip and tip:GetOwner() == s then
-                    tip:Hide()
-                end
-            end)
-            ns.FocusManager:Register(btn, {
-                context = "MAIN", scrollList = self.panel,
-                onActivate = function(s) if s.bjAction then s.bjAction(s) end end,
-                onSecondary = function(s) if s.bjSecondary then s.bjSecondary(s) end end,
-                onTertiary = function(s) if s.bjPin then s.bjPin(s) end end,
-            })
-            self.buttons[self.nb] = btn
-        end
-        btn:ClearAllPoints()
-        btn:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", 6 + (x or 0), -self.y)
-        btn:SetSize(w or 120, 26)
-        btn:SetLabel(text)
-        btn:SetEnabledState(true)
-        btn.bjAction, btn.bjPin, btn.bjSecondary, btn.bjTooltip = action, nil, nil, nil
-        btn.bjRouteEntry, btn.bjMapFor = nil, nil
-        btn.bjScrollY = self.y
-        btn:Show()
-        if advance ~= false then
-            self.y = self.y + 30
-        end
-        return btn
-    end
-    --- Left-aligned text button (checklist / list row). `w` defaults to the full width; `advance` as in Button.
-    function b:Row(text, action, indent, w, advance)
-        local btn = self:Button(text, action, indent or 0, w or (self.width - 24 - (indent or 0)), advance)
-        btn.label:ClearAllPoints()
-        btn.label:SetPoint("LEFT", btn, "LEFT", 6, 0)
-        btn.label:SetPoint("RIGHT", btn, "RIGHT", -4, 0)
-        btn.label:SetJustifyH("LEFT")
-        return btn
-    end
-    function b:Items(ids, x)
-        local cx = 6 + (x or 0)
-        for i, id in ipairs(ids) do
-            if i > 10 then
-                break
-            end
-            self.ni = self.ni + 1
-            local it = self.items[self.ni]
-            if not it then
-                it = Widgets.CreateItemButton(self.panel.child, { size = 28, context = "MAIN", scrollList = self.panel })
-                self.items[self.ni] = it
-            end
-            it:ClearAllPoints()
-            it:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", cx, -self.y)
-            it.bjScrollY = self.y
-            local data = ns.DataAPI:GetItem(id)
-            it:SetItem(id, { status = ns.Inventory:IsObtained(id) and "OWNED" or nil, verified = data and data.verified,
-                effort = ns.Effort:ForItem(id).tier })
-            cx = cx + 32
-        end
-        if #ids > 0 then
-            self.y = self.y + 36
-        end
-    end
-    function b:Bar(p, label)
-        self.nbar = self.nbar + 1
-        local bar = self.bars[self.nbar]
-        if not bar then
-            bar = Widgets.CreateProgressBar(self.panel.child, self.width - 30, 16)
-            self.bars[self.nbar] = bar
-        end
-        bar:ClearAllPoints()
-        bar:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", 6, -self.y)
-        bar:SetProgress(p, label)
-        bar:Show()
-        self.y = self.y + 22
-    end
-    function b:Space(n)
-        self.y = self.y + (n or 6)
-    end
-    function b:Finish()
-        self.panel:SetContentHeight(self.y + 10)
-    end
-    return b
-end
-View.NewBuilder = newBuilder
+View.NewBuilder = Widgets.NewBuilder -- pooled builder (UI/Widgets/Builder.lua), shared by other views
 
 -- ---------------------------------------------------------------------------
 -- Actions
@@ -363,6 +228,10 @@ function View.FillRouteTooltip(tip, entry)
             add(L["ROUTE_TIP_ENTRANCE"]:format(coordsText(point.zone and Util.Loc(point.zone), point.x, point.y)))
         end
     end
+    if not entry.group and View.IsOverridden(entry.key) then
+        add(" ")
+        add(L["ROUTE_TIP_OVERRIDE"], "WARN")
+    end
     add(" ")
     add(entry.group and L["ROUTE_TIP_CLICK_GROUP"] or L["ROUTE_TIP_CLICK"], "EASY")
     if routeLocation(entry) then
@@ -392,6 +261,40 @@ local function routeEntry(key)
 end
 
 -- ---------------------------------------------------------------------------
+-- View state (session only)
+-- ---------------------------------------------------------------------------
+
+local state = {
+    showMore = false, -- up next: all planner steps instead of the next two
+    managePins = false, -- pinned goals: reorder / remove buttons
+    open = {}, -- folded sections: EASY, PREP, OTHER
+    rightMode = nil, -- nil = automatic (route if the build has one, else gear goals) | ROUTE | GOALS
+    hideDone = false, -- route: hide completed steps
+    revealKey = nil, -- route step kept visible after "show in route"
+    undo = nil, -- { item, prev, build } last manual ownership change from a gear goal
+}
+View.state = state
+
+local UP_NEXT_SHOWN = 2
+local SIDE_W = 60
+local TIER05_ROUTE = "TIER_05_QUESTLINE"
+
+local function sideButton(b, text, fn, x, w)
+    return b:Button(text, fn, x, w or SIDE_W, false)
+end
+
+local function sectionRow(b, id, title, count)
+    local open = state.open[id] == true
+    local text = (open and "- " or "+ ") .. title .. (count and Theme.Color(" (" .. count .. ")", "DIM") or "")
+    local row = b:ListRow({ title = text, titleFont = "GameFontNormal", key = "section:" .. id, action = function()
+        state.open[id] = not open
+        View:Refresh()
+    end })
+    row.bjExpand = true
+    return open
+end
+
+-- ---------------------------------------------------------------------------
 -- Frames
 -- ---------------------------------------------------------------------------
 
@@ -404,9 +307,13 @@ function View:Create(parent)
     self.left:SetPoint("TOPLEFT", parent, "TOPLEFT", 8, -4)
     self.right = Widgets.CreateScrollPanel(parent, rightW, h - 8)
     self.right:SetPoint("TOPRIGHT", parent, "TOPRIGHT", -8, -4)
-    self.lb = newBuilder(self.left, leftW)
-    self.rb = newBuilder(self.right, rightW)
+    self.lb = Widgets.NewBuilder(self.left, leftW)
+    self.rb = Widgets.NewBuilder(self.right, rightW)
 end
+
+-- ---------------------------------------------------------------------------
+-- Left: next step, up next, pins, folded extras
+-- ---------------------------------------------------------------------------
 
 function View:RenderCard(b, step)
     b:Header(L["JOURNEY_NEXT"])
@@ -414,7 +321,11 @@ function View:RenderCard(b, step)
         b:Text(L["NEXT_STEP_NONE"], "GameFontDisable", 6)
         return
     end
-    b:Text(step.title, "GameFontNormalLarge", 6)
+    local title = step.title
+    if step.pinned then
+        title = Theme.Color(L["JOURNEY_PIN_TAG"], "FOCUS") .. "  " .. title
+    end
+    b:Text(title, "GameFontNormalLarge", 6)
     b:Text(step.subtitle or "", "GameFontHighlightSmall", 6, "DIM")
     if step.routeStepKey then
         b:Text(L["STEP_ROUTE"], "GameFontDisableSmall", 6)
@@ -428,25 +339,49 @@ function View:RenderCard(b, step)
     end
     b:Items(step.items or {}, 6)
     local x = 6
-    local function action(text, fn)
-        b:Button(text, fn, x, 130, false)
+    local function action(text, fn, key)
+        local btn = b:Button(text, fn, x, 130, false)
+        btn.bjKey = "card:" .. key
         x = x + 136
+        return btn
     end
     if step.waypoint and ns.Waypoints then
-        action(L["BTN_WAYPOINT"], function() setWaypoint(step) end)
+        action(L["BTN_WAYPOINT"], function() setWaypoint(step) end, "map")
     end
     local pin = pinFor(step)
     if pin then
         local pinned = ns.Planner:IsPinned(pin)
-        action(pinned and L["BTN_UNPIN"] or L["BTN_PIN"], function() ns.Planner:TogglePin(pin) end)
+        action(pinned and L["BTN_UNPIN"] or L["BTN_PIN"], function() ns.Planner:TogglePin(pin) end, "pin")
     end
     if step.kind ~= "STEP" and step.kind ~= "LEVEL" then
-        action(L["BTN_LOOT_BROWSER"], function() showInLoot(step) end)
+        action(L["BTN_LOOT_BROWSER"], function() showInLoot(step) end, "loot")
     end
     if step.kind == "STEP" and step.routeStepKey then
-        action(L["BTN_MARK_DONE"], function() ns.Routes:SetManual(step.routeStepKey, true) end)
+        action(L["BTN_SHOW_IN_ROUTE"], function() View:ShowRouteStep(step.routeStepKey) end, "route")
+        action(L["BTN_MARK_DONE"], function() ns.Routes:SetManual(step.routeStepKey, true) end, "done")
     end
-    b:Space(30)
+    b:Advance(0)
+end
+
+local function stepRow(b, s, key, width, advance)
+    local title = s.title
+    if s.pinned then
+        title = Theme.Color(L["JOURNEY_PIN_TAG"], "FOCUS") .. "  " .. title
+    end
+    if s.done then
+        title = Theme.Color(title, "OWNED") .. " " .. Theme.StatusMarkup("OWNED")
+    end
+    local row = b:ListRow({ title = title, sub = s.subtitle, key = key, width = width, advance = advance,
+        action = function() View:FocusStep(s) end })
+    local pin = pinFor(s)
+    if pin then
+        row.bjPin = function() ns.Planner:TogglePin(pin) end
+    end
+    local entry = s.routeStepKey and routeEntry(s.routeStepKey)
+    if entry then
+        row.bjTooltip = function(owner) showRouteTooltip(owner, entry) end
+    end
+    return row
 end
 
 function View:RenderLeft()
@@ -461,58 +396,63 @@ function View:RenderLeft()
     local steps = ns.Planner:GetNextSteps(6)
     self:RenderCard(b, steps[1])
 
-    b:Header(L["JOURNEY_UP_NEXT"])
-    for i = 2, #steps do
-        local s = steps[i]
-        local btn = b:Row(("%s%s  %s"):format(s.pinned and "* " or "", s.title, Theme.Color(s.subtitle or "", "DIM")),
-            function() View:FocusStep(s) end)
-        local pin = pinFor(s)
-        if pin then
-            btn.bjPin = function() ns.Planner:TogglePin(pin) end
+    if #steps > 1 then
+        b:Header(L["JOURNEY_UP_NEXT"])
+        local last = state.showMore and #steps or math.min(#steps, 1 + UP_NEXT_SHOWN)
+        for i = 2, last do
+            stepRow(b, steps[i], "next:" .. tostring(steps[i].key))
         end
-        local entry = s.routeStepKey and routeEntry(s.routeStepKey)
-        if entry then
-            btn.bjTooltip = function(owner) showRouteTooltip(owner, entry) end
+        local hidden = #steps - 1 - UP_NEXT_SHOWN
+        if hidden > 0 then
+            local row = b:Row(Theme.Color(state.showMore and L["JOURNEY_SHOW_LESS"] or L["JOURNEY_SHOW_MORE"]:format(hidden), "DIM"),
+                function()
+                    state.showMore = not state.showMore
+                    View:Refresh()
+                end)
+            row.bjKey = "next:more"
+            row.bjExpand = true
         end
     end
 
-    b:Header(L["JOURNEY_EASY"])
-    local wins = ns.Planner:GetEasyWins(5)
-    if #wins == 0 then
-        b:Text(L["JOURNEY_NO_EASY"], "GameFontDisableSmall", 6)
-    end
-    local ids = {}
-    for _, c in ipairs(wins) do
-        ids[#ids + 1] = c.item
-    end
-    b:Items(ids, 6)
-
-    b:Header(L["JOURNEY_PINNED"])
     local pinned = ns.Planner:GetPinned()
-    if #pinned == 0 then
-        b:Text(L["JOURNEY_NO_PINS"], "GameFontDisableSmall", 6)
+    if #pinned > 0 then
+        b:Header(L["JOURNEY_PINNED"] .. Theme.Color(" (" .. #pinned .. ")", "DIM"))
+        for i, pin in ipairs(pinned) do
+            local s = ns.Planner:StepForPin(pin) or { title = ns.Planner.PinKey(pin), key = ns.Planner.PinKey(pin), pin = pin }
+            s.pinned = nil -- every row here is a pin; the tag would repeat
+            local key = "pin:" .. ns.Planner.PinKey(pin)
+            if state.managePins then
+                local rowW = b.width - 24 - 3 * (SIDE_W + 4)
+                local row = stepRow(b, s, key, rowW, false)
+                local x = rowW + 4
+                sideButton(b, L["BTN_UP"], function() ns.Planner:MovePin(i, -1) end, x).bjKey = key .. ":up"
+                sideButton(b, L["BTN_DOWN"], function() ns.Planner:MovePin(i, 1) end, x + SIDE_W + 4).bjKey = key .. ":down"
+                sideButton(b, L["BTN_REMOVE"], function() ns.Planner:TogglePin(pin) end, x + 2 * (SIDE_W + 4)).bjKey = key .. ":remove"
+                b:Advance(row.bjHeight)
+            else
+                stepRow(b, s, key)
+            end
+        end
+        local row = b:Row(Theme.Color(state.managePins and L["JOURNEY_MANAGE_DONE"] or L["JOURNEY_MANAGE_PINS"], "DIM"), function()
+            state.managePins = not state.managePins
+            View:Refresh()
+        end)
+        row.bjKey = "pins:manage"
     end
-    for i, pin in ipairs(pinned) do
-        local s = ns.Planner:StepForPin(pin)
-        local title = s and s.title or ns.Planner.PinKey(pin)
-        if s and s.done then
-            title = Theme.Color(title, "OWNED") .. " " .. Theme.StatusMarkup("OWNED")
+
+    b:Space(4)
+    local wins = ns.Planner:GetEasyWins(5)
+    if #wins > 0 and sectionRow(b, "EASY", L["JOURNEY_EASY"], #wins) then
+        local ids = {}
+        for _, c in ipairs(wins) do
+            ids[#ids + 1] = c.item
         end
-        local rowW = b.width - 24 - 3 * 64
-        local btn = b:Button(title, function() if s then View:FocusStep(s) end end, 0, rowW, false)
-        btn.label:SetJustifyH("LEFT")
-        local entry = s and s.routeStepKey and routeEntry(s.routeStepKey)
-        if entry then
-            btn.bjTooltip = function(owner) showRouteTooltip(owner, entry) end
-        end
-        b:Button(L["BTN_UP"], function() ns.Planner:MovePin(i, -1) end, rowW + 4, 60, false)
-        b:Button(L["BTN_DOWN"], function() ns.Planner:MovePin(i, 1) end, rowW + 68, 60, false)
-        b:Button("X", function() ns.Planner:TogglePin(pin) end, rowW + 132, 60)
+        b:Items(ids, 6)
     end
 
     local r = ns.Builds:Resolve(active)
-    if r and ((r.enchants and #r.enchants > 0) or (r.consumables and #r.consumables > 0)) then
-        b:Header(L["JOURNEY_PREP"])
+    local nPrep = r and ((r.enchants and #r.enchants or 0) + (r.consumables and #r.consumables or 0)) or 0
+    if nPrep > 0 and sectionRow(b, "PREP", L["JOURNEY_PREP"], nPrep) then
         for _, e in ipairs(r.enchants or {}) do
             b:Text(L["PREP_ENCHANT"]:format(ns.Format.SlotName(e.slot), Util.Loc(e.name) or "?"), "GameFontHighlightSmall", 6)
         end
@@ -524,98 +464,358 @@ function View:RenderLeft()
         end
     end
 
-    b:Header(L["JOURNEY_PROGRESS"])
-    local phase = ns.Builds:GetPhase()
+    -- the active build's progress is in the window header; this section lists the other selected builds
+    local others = {}
     for _, key in ipairs(ns.Builds:GetSelected()) do
-        local p = ns.Progress:GetBuildProgress(key, phase)
-        b:Text(ns.Format.BuildFullName(key), "GameFontHighlightSmall", 6)
-        b:Bar(p.percent, ("%d%% · BiS %d/%d"):format(math.floor(p.percent * 100 + 0.5), p.bisOwned, p.bisTotal))
+        if key ~= active then
+            others[#others + 1] = key
+        end
     end
-    b:Finish()
-end
-
-local STATUS_MARK = { DONE = "OWNED", OPEN = "MISSING", MANUAL = "DIM" }
-
-function View:RenderRight()
-    local b = self.rb
-    b:Reset()
-    local active = ns.Builds:GetActive()
-    b:Header(L["JOURNEY_ROUTE"])
-    local steps = active and ns.Routes:Expand(active) or {}
-    if #steps == 0 then
-        b:Text(L["JOURNEY_NO_ROUTE"], "GameFontDisableSmall", 6)
-        b:Finish()
-        return
-    end
-    local done, total, pct = ns.Routes:GetProgress(active)
-    b:Bar(pct, L["ROUTE_PROGRESS"]:format(done, total, math.floor(pct * 100 + 0.5)))
-    local hidden = {}
-    for _, e in ipairs(steps) do
-        if e.groupKey and (collapsed[e.groupKey] or hidden[e.groupKey]) then
-            if e.group then
-                hidden[e.key] = true
-            end
-        else
-            local status, info = ns.Routes:GetStatus(e)
-            local mark
-            if status == "DONE" then
-                mark = Theme.Color("[x]", "OWNED")
-            elseif status == "MANUAL" then
-                mark = Theme.Color("[?]", "DIM")
-            else
-                mark = "[ ]"
-            end
-            local text = ns.Planner.RouteStepText(e)
-            if e.group then
-                text = (collapsed[e.key] and "+ " or "- ") .. text
-            end
-            local extra = {}
-            if info and info.itemsLeft and info.itemsLeft > 0 then
-                extra[#extra + 1] = L["ROUTE_ITEMS_LEFT"]:format(info.itemsLeft)
-            end
-            if status == "MANUAL" then
-                extra[#extra + 1] = L["ROUTE_MANUAL"]
-            end
-            if e.optional then
-                extra[#extra + 1] = L["ROUTE_OPTIONAL"]
-            end
-            if #extra > 0 then
-                text = text .. " " .. Theme.Color("(" .. table.concat(extra, ", ") .. ")", STATUS_MARK[status] == "OWNED" and "DIM" or "DIM")
-            end
-            local function action()
-                if e.group then
-                    collapsed[e.key] = not collapsed[e.key]
-                    View:Refresh()
-                else
-                    ns.Routes:Toggle(e)
-                end
-            end
-            local indent = e.depth * 14
-            local loc = routeLocation(e)
-            local btn
-            if loc then
-                local rowW = b.width - 24 - indent - MAP_BUTTON_W - 4
-                btn = b:Row(mark .. " " .. text, action, indent, rowW, false)
-                local mapBtn = b:Button(L["BTN_MAP"], function() ns.Waypoints:Set(loc) end, indent + rowW + 4, MAP_BUTTON_W)
-                mapBtn.bjTooltip = function(owner) showRouteTooltip(owner, e) end
-                mapBtn.bjMapFor = e
-                btn.bjSecondary = function() ns.Waypoints:Set(loc) end
-            else
-                btn = b:Row(mark .. " " .. text, action, indent)
-            end
-            btn.bjRouteEntry = e
-            btn.bjTooltip = function(owner) showRouteTooltip(owner, e) end
-            btn.bjPin = not e.group and function() ns.Planner:TogglePin({ type = "STEP", key = e.key }) end or nil
+    if #others > 0 and sectionRow(b, "OTHER", L["JOURNEY_OTHER_BUILDS"], #others) then
+        local phase = ns.Builds:GetPhase()
+        for _, key in ipairs(others) do
+            local p = ns.Progress:GetBuildProgress(key, phase)
+            b:Text(ns.Format.BuildFullName(key), "GameFontHighlightSmall", 6)
+            b:Bar(p.percent, ("%d%% · BiS %d/%d"):format(math.floor(p.percent * 100 + 0.5), p.bisOwned, p.bisTotal))
         end
     end
     b:Finish()
 end
 
---- Show a step in the card position (temporary highlight: opens loot browser for activities).
+-- ---------------------------------------------------------------------------
+-- Right: gear goals / route
+-- ---------------------------------------------------------------------------
+
+function View:RightMode(hasRoute)
+    if not hasRoute then
+        return "GOALS"
+    end
+    return state.rightMode or "ROUTE"
+end
+
+local function itemLabel(id)
+    local name = itemName(id)
+    local _, _, _, hex = ns.Compat.GetItemQualityColor(ns.ItemCache:GetQuality(id))
+    return hex and ("|c" .. hex .. name .. "|r") or name
+end
+
+function View:RenderGoals(b, active, noRoute)
+    b:Header(L["JOURNEY_GOALS"])
+    if noRoute then
+        b:Text(L["JOURNEY_GOALS_NO_ROUTE"], "GameFontDisableSmall", 0)
+    end
+    local undo = state.undo
+    if undo and undo.build == active then
+        local now = ns.Inventory:IsObtained(undo.item)
+        b:Text(L[now and "JOURNEY_UNDO_OBTAINED" or "JOURNEY_UNDO_MISSING"]:format(itemLabel(undo.item)), "GameFontHighlightSmall", 0)
+        local btn = b:Button(L["BTN_UNDO"], function()
+            state.undo = nil
+            ns.Inventory:SetManual(undo.item, undo.prev)
+            View:Refresh()
+        end, 0, 120)
+        btn.bjKey = "goals:undo"
+    end
+    local phase = ns.Builds:GetPhase()
+    local anyList, shown = false, 0
+    local onToggled = function(id, prev)
+        state.undo = { item = id, prev = prev, build = active }
+    end
+    for _, slot in ipairs(ns.Compat.SLOT_ORDER) do
+        local s = ns.Progress:GetSlotState(active, phase, slot)
+        if not s.empty then
+            anyList = true
+        end
+        local e = s.nextUpgrade
+        if e and not s.done and not s.covered then
+            local data = ns.DataAPI:GetItem(e.item)
+            local text = ns.Format.SlotName(slot) .. ": " .. itemLabel(e.item) .. "  " .. Theme.RankLabel(e.rank) .. "\n" ..
+                Theme.Color(ns.AlternativesView.SourceSummary(e.item), "DIM")
+            local it = b:ItemLine(e.item, { rank = e.rank, status = e.status, verified = data and data.verified,
+                effort = ns.Effort:ForItem(e.item).tier, onToggled = onToggled }, text, 0)
+            it.bjKey = "goal:" .. slot
+            it.bjGoal = slot
+            shown = shown + 1
+        end
+    end
+    if not anyList then
+        b:Text(L["JOURNEY_GOALS_NO_PHASE"], "GameFontDisable", 6)
+    elseif shown == 0 then
+        b:Text(L["JOURNEY_GOALS_DONE"], "GameFontHighlight", 6, "OWNED")
+    end
+end
+
+--- Supporting line of a route row: reward, first unmet prerequisite or where it starts, state notes.
+function View.RouteSub(e, status, info)
+    local parts, reward = {}, nil
+    if e.type == "QUEST" then
+        local ex = ns.Routes:Explain(e)
+        local rec = ex.rewards and ex.rewards[1]
+        if rec then
+            reward = rec
+            local u = rec.uses and rec.uses[1]
+            local slot = u and u.slot and (" (" .. ns.Format.SlotName(u.slot) .. ")") or ""
+            parts[#parts + 1] = L["ROUTE_SUB_REWARD"]:format(itemName(rec.item) .. slot)
+        end
+        local missing
+        for _, pre in ipairs(ex.prereqs or {}) do
+            if pre.done ~= true then
+                missing = pre
+                break
+            end
+        end
+        if missing then
+            parts[#parts + 1] = L["ROUTE_SUB_REQUIRES"]:format(ns.Format.QuestName(missing.key))
+        elseif ex.giver then
+            local point = ex.giver.location or {}
+            local zone = (point.zone and Util.Loc(point.zone)) or (ex.quest and ex.quest.zone and Util.Loc(ex.quest.zone))
+            parts[#parts + 1] = L["ROUTE_SUB_START"]:format(Util.Loc(ex.giver.name) or "?") .. (zone and (" – " .. zone) or "")
+        elseif ex.quest and ex.quest.zone then
+            parts[#parts + 1] = Util.Loc(ex.quest.zone)
+        end
+    elseif e.step.note and not e.group then
+        parts[#parts + 1] = Util.Loc(e.step.note)
+    end
+    if info and info.itemsLeft and info.itemsLeft > 0 then
+        parts[#parts + 1] = L["ROUTE_ITEMS_LEFT"]:format(info.itemsLeft)
+    end
+    if status == "MANUAL" then
+        parts[#parts + 1] = L["ROUTE_MANUAL"]
+    end
+    if e.optional then
+        parts[#parts + 1] = L["ROUTE_OPTIONAL"]
+    end
+    return table.concat(parts, " · "), reward
+end
+
+local function overridden(key)
+    local c = ns.char
+    return c and c.routeDone and c.routeDone[key] ~= nil
+end
+View.IsOverridden = overridden
+
+function View:RenderRoute(b, active, steps)
+    b:Header(L["JOURNEY_ROUTE"])
+    local done, total, pct = ns.Routes:GetProgress(active)
+    b:Bar(pct, L["ROUTE_PROGRESS"]:format(done, total, math.floor(pct * 100 + 0.5)))
+    local filter = b:Button(state.hideDone and L["ROUTE_SHOW_ALL"] or L["ROUTE_HIDE_DONE"], function()
+        state.hideDone = not state.hideDone
+        state.revealKey = nil
+        View:Refresh()
+    end, 0, 150)
+    filter.bjKey = "route:filter"
+
+    local byKey, st = {}, {}
+    for _, e in ipairs(steps) do
+        byKey[e.key] = e
+        local status, info = ns.Routes:GetStatus(e)
+        st[e.key] = { status = status, info = info }
+    end
+    local function leafVisible(e)
+        return not state.hideDone or st[e.key].status ~= "DONE" or e.key == state.revealKey
+    end
+    local function groupVisible(g)
+        for _, c in ipairs(ns.Routes:ChildrenOf(g)) do
+            if not c.group and leafVisible(c) then
+                return true
+            end
+        end
+        return false
+    end
+    local function underCollapsed(e)
+        local gk = e.groupKey
+        while gk do
+            if collapsed[gk] then
+                return true
+            end
+            gk = byKey[gk] and byKey[gk].groupKey
+        end
+        return false
+    end
+
+    local shown = 0
+    for _, e in ipairs(steps) do
+        local visible = (e.group and groupVisible(e)) or (not e.group and leafVisible(e))
+        if visible and not underCollapsed(e) then
+            shown = shown + 1
+            self:RenderRouteRow(b, e, st[e.key])
+        end
+    end
+    if shown == 0 then
+        b:Text(L["ROUTE_ALL_DONE_HIDDEN"], "GameFontHighlightSmall", 6, "OWNED")
+    end
+end
+
+local function statusMark(status)
+    if status == "DONE" then
+        return Theme.Color("[x]", "OWNED")
+    elseif status == "MANUAL" then
+        return Theme.Color("[?]", "DIM")
+    end
+    return "[ ]"
+end
+
+function View:RenderRouteRow(b, e, s)
+    local indent = e.depth * 14
+    local key = "route:" .. e.key
+    if e.group then
+        local req, reqDone = 0, 0
+        for _, c in ipairs(ns.Routes:ChildrenOf(e)) do
+            if not c.group and not c.optional then
+                req = req + 1
+                if ns.Routes:GetStatus(c) == "DONE" then
+                    reqDone = reqDone + 1
+                end
+            end
+        end
+        local title = (collapsed[e.key] and "+ " or "- ") .. statusMark(s.status) .. " " .. ns.Planner.RouteStepText(e)
+        local sub = L["ROUTE_GROUP_PROGRESS"]:format(reqDone, req)
+        local isT05 = e.step.route == TIER05_ROUTE and ns.SetsView ~= nil
+        local rowW = b.width - 24 - indent - (isT05 and (SIDE_W + 4) or 0)
+        local row = b:ListRow({ title = title, sub = sub, indent = indent, width = rowW, key = key, advance = false,
+            action = function()
+                collapsed[e.key] = not collapsed[e.key]
+                View:Refresh()
+            end })
+        row.bjRouteEntry = e
+        row.bjExpand = true
+        row.bjTooltip = function(owner) showRouteTooltip(owner, e) end
+        if isT05 then
+            local btn = sideButton(b, L["BTN_OPEN_SETS"], function() View:OpenSets() end, indent + rowW + 4)
+            btn.bjKey = key .. ":sets"
+            btn.bjTooltip = function(owner)
+                local tip = _G.GameTooltip
+                tip:SetOwner(owner, "ANCHOR_LEFT")
+                tip:AddLine(L["TIP_OPEN_SETS"], 1, 1, 1, true)
+                tip:Show()
+            end
+        end
+        b:Advance(row.bjHeight)
+        return row
+    end
+
+    local text = statusMark(s.status) .. " " .. ns.Planner.RouteStepText(e)
+    local sub, reward = View.RouteSub(e, s.status, s.info)
+    local isOverride = overridden(e.key)
+    if isOverride then
+        sub = (sub ~= "" and (sub .. " · ") or "") .. Theme.Color(L["ROUTE_OVERRIDE"], "WARN")
+    end
+    local loc = routeLocation(e)
+    local sideW = (reward and reward.item and 36 or 0) + (isOverride and (SIDE_W + 4) or 0) + (loc and (MAP_BUTTON_W + 4) or 0)
+    local rowW = b.width - 24 - indent - sideW
+    local row = b:ListRow({ title = text, sub = sub, indent = indent, width = rowW, key = key, advance = false,
+        action = function() ns.Routes:Toggle(e) end })
+    row.bjRouteEntry = e
+    row.bjTooltip = function(owner) showRouteTooltip(owner, e) end
+    row.bjPin = function() ns.Planner:TogglePin({ type = "STEP", key = e.key }) end
+    local x = indent + rowW + 4
+    if reward and reward.item then
+        local data = ns.DataAPI:GetItem(reward.item)
+        local it = b:ItemAt(reward.item, { status = reward.owned and "OWNED" or nil, verified = data and data.verified }, x)
+        it.bjKey = key .. ":reward"
+        x = x + 36
+    end
+    if isOverride then
+        local auto = sideButton(b, L["BTN_AUTO"], function() ns.Routes:SetManual(e.key, nil) end, x)
+        auto.bjKey = key .. ":auto"
+        auto.bjTooltip = function(owner)
+            local tip = _G.GameTooltip
+            tip:SetOwner(owner, "ANCHOR_LEFT")
+            tip:AddLine(L["TIP_ROUTE_AUTO"], 1, 1, 1, true)
+            tip:Show()
+        end
+        x = x + SIDE_W + 4
+    end
+    if loc then
+        local mapBtn = sideButton(b, L["BTN_MAP"], function() ns.Waypoints:Set(loc) end, x, MAP_BUTTON_W)
+        mapBtn.bjKey = key .. ":map"
+        mapBtn.bjTooltip = function(owner) showRouteTooltip(owner, e) end
+        mapBtn.bjMapFor = e
+        row.bjSecondary = function() ns.Waypoints:Set(loc) end
+    end
+    b:Advance(row.bjHeight)
+    return row
+end
+
+function View:RenderRight()
+    local b = self.rb
+    b:Reset()
+    local active = ns.Builds:GetActive()
+    if not active then
+        b:Text(L["PAPERDOLL_NO_BUILD"], "GameFontDisable")
+        b:Finish()
+        return
+    end
+    local steps = ns.Routes:Expand(active)
+    local mode = self:RightMode(#steps > 0)
+    if #steps > 0 then
+        local half = math.floor((b.width - 30) / 2)
+        for i, m in ipairs({ "ROUTE", "GOALS" }) do
+            local label = L[m == "ROUTE" and "JOURNEY_ROUTE" or "JOURNEY_GOALS"]
+            local btn = b:Button(m == mode and Theme.Color(label, "HEADER") or Theme.Color(label, "DIM"), function()
+                state.rightMode = m
+                View:Refresh()
+            end, (i - 1) * (half + 4), half, false)
+            btn.bjKey = "mode:" .. m
+            btn.bjMode = m
+        end
+        b:Advance(0)
+    end
+    if mode == "ROUTE" then
+        self:RenderRoute(b, active, steps)
+    else
+        self:RenderGoals(b, active, #steps == 0)
+    end
+    b:Finish()
+end
+
+-- ---------------------------------------------------------------------------
+-- Navigation
+-- ---------------------------------------------------------------------------
+
+--- Select the route, reveal a step (expand its groups, keep it visible under "hide done"), scroll to it and
+--- focus it – without ticking it.
+function View:ShowRouteStep(key)
+    local entry = routeEntry(key)
+    if not entry then
+        return false
+    end
+    state.rightMode = "ROUTE"
+    state.revealKey = key
+    local byKey = {}
+    for _, e in ipairs(ns.Routes:Expand(ns.Builds:GetActive())) do
+        byKey[e.key] = e
+    end
+    local gk = entry.groupKey
+    while gk do
+        collapsed[gk] = nil
+        gk = byKey[gk] and byKey[gk].groupKey
+    end
+    if ns.UI:GetFrame() and ns.UI:GetFrame().currentTab ~= "JOURNEY" then
+        ns.UI:Show("JOURNEY")
+    end
+    self:Refresh()
+    local w = self.rb and self.rb:FindKey("route:" .. key)
+    if self.rb then
+        self.rb:Reveal(w)
+    end
+    return w ~= nil
+end
+
+--- Open the Sets tab at the current Tier 0.5 stage for the active build's class and the character's faction.
+function View:OpenSets()
+    local build = ns.DataAPI:GetBuild(ns.Builds:GetActive() or "")
+    if ns.SetsView then
+        ns.SetsView:ShowCurrent(build and build.class, ns.Compat.GetPlayerSide())
+    end
+end
+
+--- Primary action of an up-next / pinned row.
 function View:FocusStep(step)
-    if step.kind == "ITEM" and step.items[1] then
+    if step.kind == "ITEM" and step.items and step.items[1] then
         ns.UI:OpenDetail(step.items[1])
-    elseif step.kind == "STEP" or step.kind == "LEVEL" then
+    elseif step.kind == "STEP" and step.routeStepKey then
+        self:ShowRouteStep(step.routeStepKey)
+    elseif step.kind == "LEVEL" or not step.kind then
         return
     else
         showInLoot(step)
@@ -631,12 +831,13 @@ function View:Refresh()
 end
 
 function View:GetDefaultFocus()
-    for _, btn in ipairs(self.lb and self.lb.buttons or {}) do
-        if btn:IsShown() then
-            return btn
+    local best, bestY
+    for _, w in ipairs(self.lb and self.lb:Widgets() or {}) do
+        if ns.FocusManager:IsFocusable(w) and (not bestY or (w.bjScrollY or 0) < bestY) then
+            best, bestY = w, w.bjScrollY or 0
         end
     end
-    return nil
+    return best
 end
 
 function View:GetHints(focus)
@@ -646,17 +847,24 @@ function View:GetHints(focus)
             { button = "PAD3", label = L["HINT_OBTAINED"] },
             { button = "PAD4", label = L["HINT_PIN"] },
         }
-    elseif focus and focus.bjRouteEntry then
-        local hints = { { button = "PAD1", label = L["HINT_TICK"] } }
-        if focus.bjSecondary then
-            hints[#hints + 1] = { button = "PAD3", label = L["HINT_MAP_PIN"] }
-        end
-        hints[#hints + 1] = { button = "PAD4", label = L["HINT_PIN"] }
-        return hints
-    elseif focus and focus.bjMapFor then
-        return { { button = "PAD1", label = L["HINT_MAP_PIN"] } }
     end
-    return { { button = "PAD1", label = L["HINT_SELECT"] } }
+    local hints = {}
+    if focus and focus.bjExpand then
+        hints[1] = { button = "PAD1", label = L["HINT_EXPAND"] }
+    elseif focus and focus.bjRouteEntry then
+        hints[1] = { button = "PAD1", label = L["HINT_TICK"] }
+    elseif focus and focus.bjMapFor then
+        hints[1] = { button = "PAD1", label = L["HINT_MAP_PIN"] }
+    elseif focus and focus.bjAction then
+        hints[1] = { button = "PAD1", label = L["HINT_SELECT"] }
+    end
+    if focus and focus.bjSecondary then
+        hints[#hints + 1] = { button = "PAD3", label = L["HINT_MAP_PIN"] }
+    end
+    if focus and focus.bjPin then
+        hints[#hints + 1] = { button = "PAD4", label = L["HINT_PIN"] }
+    end
+    return hints
 end
 
 ns.UI:RegisterView("JOURNEY", View)
