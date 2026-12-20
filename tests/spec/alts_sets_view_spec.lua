@@ -82,46 +82,124 @@ describe("Dungeon sets view", function()
     local ns, v
     before_each(function()
         ns = H.Load({ char = { onboarded = true } })
+        ns.SetsView.classKey, ns.SetsView.side = nil, nil
+        ns.SetsView.expanded, ns.SetsView.lastNext, ns.SetsView.details = {}, {}, {}
+        ns.SetsView.allVersions, ns.SetsView.showBonuses = false, false
         ns.UI:Show("SETS")
         WoWMock.Advance(0.6)
         v = ns.UI:GetView("SETS")
     end)
 
-    it("shows the character's class sets, variants and the questline for its faction", function()
+    local function stepRows()
+        local out = {}
+        for _, r in ipairs(v.rb:Widgets()) do
+            if r.bjSetStep then out[#out + 1] = r end
+        end
+        return out
+    end
+    local function stepTitles()
+        local t = {}
+        for _, r in ipairs(stepRows()) do t[#t + 1] = r.title:GetText() .. " | " .. (r.sub:GetText() or "") end
+        return table.concat(t, "\n")
+    end
+    local function stage(key) return v.rb:FindKey("stage:" .. key) end
+
+    it("shows the class sets and opens only the current stage of the questline", function()
         assert.equal("SHAMAN", v:CurrentClass())
         assert.equal("ALLIANCE", v:CurrentSide())
         local left = shownTexts(v.lb)
         assert.truthy(left:find("Base Set", 1, true))
         assert.truthy(left:find("Upgraded Set", 1, true))
         assert.truthy(left:find("Caster", 1, true))
-        local ids = shownItems(v.lb)
-        assert.equal(6, #ids) -- 2 Tier 0 pieces + 2 slots × 2 variants
-        local right = shownTexts(v.rb)
-        assert.truthy(right:find("Stage 1/2", 1, true))
-        local rows = {}
-        for _, btn in ipairs(v.rb.buttons) do
-            if btn:IsShown() and btn.bjSetStep then rows[#rows + 1] = btn.label:GetText() end
-        end
-        local all = table.concat(rows, "\n")
-        assert.truthy(all:find("Set Bracers A", 1, true))
-        assert.truthy(all:find("Shared Step A", 1, true))
-        assert.is_nil(all:find("Shared Step H", 1, true))
+        assert.equal(6, #shownItems(v.lb)) -- 2 Tier 0 pieces + 2 slots × 2 variants
+        assert.is_nil(left:find("All Resistances", 1, true)) -- bonuses on demand
+        v.lb:FindKey("bonuses"):RunScript("OnClick", "LeftButton")
+        assert.truthy(shownTexts(v.lb):find("All Resistances", 1, true))
+        assert.truthy(stage("BRACERS").title:GetText():find("Stage 1/2", 1, true))
+        assert.is_table(stage("HEAD_CHEST")) -- reachable while collapsed
+        local titles = stepTitles()
+        assert.truthy(titles:find(ns.L["SETS_NEXT_TAG"] .. ".-Set Bracers A"))
+        assert.is_nil(titles:find("Shared Step A", 1, true)) -- stage 2 collapsed
+        assert.truthy(shownTexts(v.rb):find(ns.L["SETS_MISSING_HAND_IN"], 1, true))
+        assert.truthy(shownTexts(v.rb):find("Base Bracers", 1, true))
         assert.truthy(v.summary:GetText():find("Next:", 1, true))
+        stage("HEAD_CHEST"):RunScript("OnClick", "LeftButton")
+        titles = stepTitles()
+        assert.truthy(titles:find("Shared Step A", 1, true))
+        assert.is_nil(titles:find("Shared Step H", 1, true))
         assert.equal(0, #WoWMock.errors)
     end)
 
-    it("faction toggle switches the quests; ownership updates the progress", function()
+    it("keeps expansion choices across refreshes and opens the new stage when the chain advances", function()
+        stage("BRACERS"):RunScript("OnClick", "LeftButton") -- collapse the current stage
+        v:Refresh()
+        assert.is_false(v.expanded["SHAMAN|ALLIANCE|BRACERS"])
+        assert.equal("", stepTitles())
+        WoWMock.state.questsDone[990410] = true
+        v:Refresh()
+        assert.is_true(v.expanded["SHAMAN|ALLIANCE|HEAD_CHEST"])
+        assert.truthy(stepTitles():find(ns.L["SETS_NEXT_TAG"] .. ".-Shared Step A"))
+        assert.is_false(v.expanded["SHAMAN|ALLIANCE|BRACERS"]) -- user choice kept
+    end)
+
+    it("shows an undetectable next step as Next and Unknown, without telling the user to tick it", function()
+        v:ToggleSide()
+        WoWMock.state.questsDone[990415] = true -- Shared Step H
+        WoWMock.state.questsDone[990416] = true -- one of the summons
+        v:Refresh()
+        local rows = stepRows()
+        local nextRow
+        for _, r in ipairs(rows) do
+            if r.title:GetText():find(ns.L["SETS_NEXT_TAG"], 1, true) then nextRow = r end
+        end
+        assert.is_table(nextRow)
+        assert.truthy(nextRow.title:GetText():find("[?]", 1, true))
+        assert.truthy(nextRow.sub:GetText():find(ns.L["SETS_UNAVAILABLE"], 1, true))
+        nextRow:RunScript("OnEnter")
+        local tip = table.concat(GameTooltip.lines or {}, "\n")
+        assert.truthy(tip:find(ns.L["SETS_TIP_UNAVAILABLE"], 1, true))
+        assert.is_nil(tip:find(ns.L["ROUTE_TIP_NO_QUEST_ID"], 1, true))
+        assert.equal(ns.L["HINT_DETAIL"], v:GetHints(nextRow)[1].label)
+    end)
+
+    it("counts an alternate quest ID and a one-of choice; a finished chain says so", function()
+        WoWMock.state.questsDone[990411] = true -- alternate ID of the bracers turn-in
+        v:Refresh()
+        local chain = ns.Sets:GetChain("SHAMAN", "ALLIANCE")
+        assert.is_true(chain.stages[1].done)
+        WoWMock.state.questsDone[990417] = true -- the other summon of the one-of step
+        v:Refresh()
+        assert.truthy(stepTitles():find("[x]|r One of: Summon One", 1, true))
+        WoWMock.state.questsDone[990414] = true -- final turn-in
+        v:Refresh()
+        assert.truthy(shownTexts(v.rb):find(ns.L["SETS_CHAIN_COMPLETE"], 1, true))
+        assert.is_nil(stepTitles():find(ns.L["SETS_NEXT_TAG"], 1, true))
+    end)
+
+    it("faction toggle switches quests and filters sources once by the selected faction", function()
+        assert.truthy(shownTexts(v.lb):find("Shared Step A", 1, true)) -- T0 source for the Alliance
         v:ToggleSide()
         assert.equal("HORDE", v:CurrentSide())
-        local rows = {}
-        for _, btn in ipairs(v.rb.buttons) do
-            if btn:IsShown() and btn.bjSetStep then rows[#rows + 1] = btn.label:GetText() end
-        end
-        assert.truthy(table.concat(rows, "\n"):find("Shared Step H", 1, true))
+        assert.truthy(shownTexts(v.lb):find(ns.L["ALTS_OTHER_FACTION_ONLY"], 1, true))
+        stage("HEAD_CHEST"):RunScript("OnClick", "LeftButton")
+        assert.truthy(stepTitles():find("Shared Step H", 1, true))
         ns.SetsView.side = nil
         ns.Inventory:SetManual(900104, true)
         WoWMock.Advance(0.6)
         assert.truthy(v.summary:GetText():find("Tier 0.5: 1/2", 1, true))
+    end)
+
+    it("clicking a step shows its quest details; the Journey link opens the current stage", function()
+        local first = stepRows()[1]
+        first:RunScript("OnClick", "LeftButton")
+        assert.truthy(shownTexts(v.rb):find("Starts at: Quest Giver", 1, true))
+        ns.FocusManager.forceActive = true
+        ns.UI:Show("JOURNEY")
+        v:ShowCurrent("SHAMAN", "HORDE")
+        assert.equal("SETS", ns.UI:GetFrame().currentTab)
+        assert.equal("HORDE", v:CurrentSide())
+        assert.equal("stage:BRACERS", ns.FocusManager:GetFocus().bjKey)
+        ns.FocusManager.forceActive = nil
     end)
 
     it("class selector lists only classes with sets and shows an empty state otherwise", function()

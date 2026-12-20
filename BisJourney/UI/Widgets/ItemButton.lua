@@ -109,9 +109,15 @@ function ItemButtonMixin:OpenDetail()
     end
 end
 
+--- Flip the obtained state; `info.onToggled(itemId, previousManualValue)` lets a view offer Undo.
 function ItemButtonMixin:ToggleObtained()
     if self.itemId and ns.Inventory and ns.Inventory.ToggleManual then
-        ns.Inventory:ToggleManual(self.itemId)
+        local id, info = self.itemId, self.info
+        local prev = ns.char and ns.char.manual and ns.char.manual[id]
+        ns.Inventory:ToggleManual(id)
+        if info and info.onToggled then
+            info.onToggled(id, prev)
+        end
     end
 end
 

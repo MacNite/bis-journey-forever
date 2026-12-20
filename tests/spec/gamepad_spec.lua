@@ -141,6 +141,49 @@ describe("Gamepad", function()
     end)
 end)
 
+describe("Gamepad on the reworked views", function()
+    local ns, G
+    local function press(button) G:OnButtonDown(button); G:OnButtonUp(button) end
+    before_each(function()
+        ns = H.Load({ state = { gamepadEnabled = true, gamepadDevice = 0 }, char = { onboarded = true } })
+        G = ns.Gamepad
+        ns.SettingsView.Set("controller.mode", "NATIVE")
+        ns.Builds:SetSelection({ "SHAMAN_RESTORATION", "SHAMAN_ELEMENTAL" })
+        ns.Builds:SetActive("SHAMAN_RESTORATION")
+    end)
+
+    it("A expands a folded section, hints name what A does, X on a row without a map does nothing", function()
+        ns.UI:Show("JOURNEY")
+        WoWMock.Advance(0.5)
+        local V = ns.UI:GetView("JOURNEY")
+        local sec = V.lb:FindKey("section:OTHER")
+        ns.FocusManager:SetFocus(sec)
+        assert.equal(ns.L["HINT_EXPAND"], V:GetHints(sec)[1].label)
+        press("PAD1")
+        assert.is_true(V.state.open.OTHER)
+        assert.equal("section:OTHER", ns.FocusManager:GetFocus().bjKey) -- focus kept by key after refresh
+        local row = V.rb:FindKey("route:DO")
+        ns.FocusManager:SetFocus(row)
+        press("PAD3")
+        assert.is_nil(ns.char.routeDone and ns.char.routeDone.DO)
+        V.state.open = {}
+    end)
+
+    it("the opacity slider steps with the d-pad", function()
+        ns.UI:Show("SETTINGS")
+        local c
+        for _, ctl in ipairs(ns.UI:GetView("SETTINGS").controls) do
+            if ctl.def and ctl.def.type == "slider" then c = ctl end
+        end
+        ns.FocusManager:SetFocus(c.slider)
+        press("PADDLEFT")
+        assert.equal(95, ns.db.global.ui.backgroundOpacity)
+        press("PADDRIGHT")
+        assert.equal(100, ns.db.global.ui.backgroundOpacity)
+        assert.equal(0, #WoWMock.errors)
+    end)
+end)
+
 describe("ConsolePort bridge", function()
     it("registers frames and disables native focus handling when ConsolePort is present", function()
         local ns = H.Load({ state = { gamepadEnabled = true, gamepadDevice = 0 }, char = { onboarded = true } })

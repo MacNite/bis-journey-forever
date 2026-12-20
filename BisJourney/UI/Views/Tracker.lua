@@ -147,6 +147,7 @@ function View:RenderRight()
         end
         local btn = b:Row(text, function() ns.Weekly:Toggle(e.key) end)
         btn.bjWeekly = e.key
+        btn.bjKey = "weekly:" .. e.key
     end
     b:Finish()
 end

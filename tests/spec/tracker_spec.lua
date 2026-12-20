@@ -96,7 +96,7 @@ describe("Tracker view", function()
         WoWMock.Advance(0.5)
         local V = ns.UI:GetView("TRACKER")
         local task
-        for _, b in ipairs(V.rb.buttons) do if b:IsShown() and b.bjWeekly == "W_TASK" then task = b end end
+        for _, b in ipairs(V.rb:Widgets()) do if b:IsShown() and b.bjWeekly == "W_TASK" then task = b end end
         assert.is_table(task)
         task:RunScript("OnClick", "LeftButton")
         assert.is_true(ns.char.weekly.done.W_TASK)

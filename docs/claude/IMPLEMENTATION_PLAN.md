@@ -251,6 +251,23 @@ Regression specs in `tests/spec/paperdoll_spec.lua`, `tests/spec/sets_spec.lua`,
       Mux Manascrambler coordinates; verify the 12 new variant items in game.
 - [ ] *In game:* layout of the seven-tab bar and the Sets view at small window sizes.
 
+### PR #13 UI audit (2026-12-20) – next action first, quieter rows, opacity
+Specs: `tests/spec/journey_spec.lua`, `alts_sets_view_spec.lua`, `ui_spec.lua`, `gamepad_spec.lua`.
+- [x] Journey: gear goals for builds without a route (27 of 28), Route / Gear goals switch, Undo for manual
+      ownership, phase without a list vs. completed gear; left pane: next step, two up-next rows + show more,
+      pins with Manage pins, folded easy wins / preparation / other builds.
+- [x] Route: Hide done / Show all (ancestors kept, empty groups hidden, totals unchanged), "Required steps",
+      group done/total, manual override marker + Auto, reward icon, Tier 0.5 group links to Sets.
+- [x] Rows: quiet list style ≥ 32 px with a wrapping title and one supporting line (`UI/Widgets/Builder.lua`);
+      right-click never runs the primary action; pinned / up-next route steps reveal and focus the step;
+      pooled widgets reset all state; focus restored by key; hints match the actions.
+- [x] Sets: current stage open first, next quest → missing hand-ins → preferred reward; Next separate from
+      Unknown ("Completion unavailable"); expansion kept; chain complete; sources filtered once by faction.
+- [x] Alternatives: one-line source summary with a count of further sources.
+- [x] Background opacity slider (40–100 %, main window background only, live preview, Reset).
+- [ ] *In game:* both skins and languages at 70 / 100 / 140 % scale and 40 / 60 / 100 % opacity; long titles;
+      mouse, keyboard and controller; a real quest turn-in and item pickup updating gear goals and the Sets tab.
+
 ---
 
 ## 5. `tools/import_bundle.py` specification (M1)

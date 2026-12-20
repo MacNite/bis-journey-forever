@@ -71,12 +71,15 @@ local function scaleValues()
     return out
 end
 
--- type = header | toggle | choice | button | text
+-- type = header | toggle | choice | slider | button | text
 View.DEFINITIONS = {
     { type = "header", text = "SETTINGS_GENERAL" },
     { type = "toggle", path = "minimap.hide", invert = true, label = "OPT_MINIMAP" },
     { type = "choice", path = "ui.skin", label = "OPT_SKIN", tooltip = "TIP_SKIN", values = function() return choices("SKIN_", Theme.SKINS) end },
     { type = "choice", path = "ui.scale", label = "OPT_SCALE", values = scaleValues },
+    { type = "slider", path = "ui.backgroundOpacity", label = "OPT_BG_OPACITY", tooltip = "TIP_BG_OPACITY",
+      min = 40, max = 100, step = 5, default = 100, format = "%d %%",
+      preview = function(v) Theme.PreviewOpacity(v) end },
     { type = "toggle", path = "ui.showModel", label = "OPT_MODEL" },
     { type = "toggle", path = "ui.showAlternatives", label = "OPT_SHOW_ALTERNATIVES", tooltip = "TIP_SHOW_ALTERNATIVES" },
     { type = "toggle", path = "ui.showPending", label = "OPT_SHOW_PENDING" },
@@ -153,6 +156,8 @@ View.DEFINITIONS = {
 local function onSettingChanged(_, _, path)
     if path == "ui.scale" and ns.UI.ApplyScale then
         ns.UI:ApplyScale()
+    elseif path == "ui.backgroundOpacity" then
+        Theme.RefreshOpacity()
     elseif path == "controller.keyboardNav" and ns.UI.UpdateKeyboard then
         ns.UI.UpdateKeyboard()
         ns.FocusManager:RefreshVisual()
@@ -207,6 +212,19 @@ function View.BuildControls(parent, defs, context, panel, width)
             })
             c:SetPoint("TOPLEFT", parent, "TOPLEFT", 12, -y)
             c.value.bjScrollY = y
+            y = y + ROW
+        elseif def.type == "slider" then
+            c = Widgets.CreateSlider(parent, {
+                label = L[def.label], labelWidth = 300, width = 140, context = context, scrollList = panel,
+                tooltip = def.tooltip and L[def.tooltip] or nil,
+                min = def.min, max = def.max, step = def.step, default = def.default, format = def.format,
+                get = function() return getPath(def.path) end,
+                set = function(v) setPath(def.path, v) end,
+                preview = def.preview,
+            })
+            c:SetPoint("TOPLEFT", parent, "TOPLEFT", 12, -y)
+            c.value.bjScrollY = y
+            c.reset.bjScrollY = y
             y = y + ROW
         elseif def.type == "button" then
             c = Theme.CreateButton(parent, L[def.label], 300, 28)

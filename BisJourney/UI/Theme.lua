@@ -218,9 +218,39 @@ end
 -- Frames/regions styled by role, re-styled on a skin change (weak keys: no leaks).
 local skinned = setmetatable({}, { __mode = "k" })
 
-local function applyBackdropSpec(frame, spec, bg, border)
+-- ---------------------------------------------------------------------------
+-- Main window background opacity (ui.backgroundOpacity, 40–100 % in steps of 5). Only frames styled with
+-- Theme.ApplyWindowBackdrop follow it; their skin's background alpha is multiplied, nothing else changes.
+-- ---------------------------------------------------------------------------
+
+Theme.OPACITY_MIN, Theme.OPACITY_MAX, Theme.OPACITY_STEP, Theme.OPACITY_DEFAULT = 40, 100, 5, 100
+local opacityPreview = nil -- live value while the slider is dragged (not saved)
+
+--- Clamp and snap a percentage; anything that is not a number gives the default (100).
+function Theme.ClampOpacity(v)
+    if type(v) ~= "number" or v ~= v then
+        return Theme.OPACITY_DEFAULT
+    end
+    local min, max, step = Theme.OPACITY_MIN, Theme.OPACITY_MAX, Theme.OPACITY_STEP
+    v = math.floor((v - min) / step + 0.5) * step + min
+    return math.max(min, math.min(max, v))
+end
+
+--- Effective background opacity in percent (live preview, else the saved setting).
+function Theme.BackgroundOpacity()
+    if opacityPreview then
+        return opacityPreview
+    end
+    local ui = ns.db and ns.db.global and ns.db.global.ui
+    return Theme.ClampOpacity(ui and ui.backgroundOpacity)
+end
+
+local function applyBackdropSpec(frame, spec, bg, border, alpha)
     bg = bg or spec.bgColor
     border = border or spec.border
+    if alpha and alpha ~= 1 then
+        bg = { bg[1], bg[2], bg[3], (bg[4] or 1) * alpha } -- a copy: skin colours are shared
+    end
     if frame.SetBackdrop then
         local ok = pcall(frame.SetBackdrop, frame, {
             bgFile = spec.bgFile,
@@ -257,6 +287,37 @@ function Theme.ApplyBackdrop(frame, role, border)
     applyBackdropSpec(frame, Theme.RoleSpec(role))
 end
 
+local function opacityFactor(info)
+    return info and info.opacity and Theme.BackgroundOpacity() / 100 or 1
+end
+
+--- Main window backdrop: WINDOW role of the skin with the background opacity applied.
+function Theme.ApplyWindowBackdrop(frame)
+    local info = { kind = "backdrop", role = "WINDOW", opacity = true }
+    skinned[frame] = info
+    applyBackdropSpec(frame, Theme.RoleSpec("WINDOW"), nil, nil, opacityFactor(info))
+end
+
+local function reapplyOpacity()
+    for obj, info in pairs(skinned) do
+        if info.kind == "backdrop" and info.opacity then
+            applyBackdropSpec(obj, Theme.RoleSpec(info.role), nil, nil, opacityFactor(info))
+        end
+    end
+end
+
+--- Live preview while dragging (nil ends the preview); the setting itself is not written.
+function Theme.PreviewOpacity(percent)
+    opacityPreview = percent and Theme.ClampOpacity(percent) or nil
+    reapplyOpacity()
+end
+
+--- Apply the saved setting (after it changed); ends any preview.
+function Theme.RefreshOpacity()
+    opacityPreview = nil
+    reapplyOpacity()
+end
+
 --- Font object name for a text role (TITLE, HEADER) in the active skin; only names the client has,
 --- the last entry of the list is the safe default.
 function Theme.Font(role)
@@ -287,7 +348,7 @@ function Theme.RefreshSkin()
     local skin = Theme.Skin()
     for obj, info in pairs(skinned) do
         if info.kind == "backdrop" then
-            applyBackdropSpec(obj, Theme.RoleSpec(info.role))
+            applyBackdropSpec(obj, Theme.RoleSpec(info.role), nil, nil, opacityFactor(info))
         elseif info.kind == "font" then
             local font = _G[Theme.Font(info.role)]
             if font and obj.SetFontObject then

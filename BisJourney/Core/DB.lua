@@ -24,6 +24,7 @@ local GLOBAL_DEFAULTS = {
     minimap = { hide = false, minimapPos = 210 }, -- LibDBIcon storage format
     ui = {
         scale = 1.0,
+        backgroundOpacity = 100, -- main window background only, 40–100 % in steps of 5
         point = nil,
         lastTab = "PAPERDOLL",
         showModel = true,

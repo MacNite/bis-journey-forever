@@ -76,6 +76,9 @@ range scrolls and refocuses; right stick scrolls.
 ### 2.5 Selector (`UI/Widgets/Selector.lua`)
 `◀ value ▶`. Click arrows or the value (opens an own popup list frame – not UIDropDownMenu).
 Controller: left/right cycles when focused, A opens the list, B closes it.
+`Widgets.CreateSlider`: label · horizontal stepped slider (32 px focus target) · live value · Reset;
+dragging calls `preview`, release commits `set`; left/right (keyboard, controller) step and commit;
+programmatic refreshes never write.
 
 ### 2.6 Progress bar (`UI/Widgets/ProgressBar.lua`)
 Text overlay ("62 % · BiS 7/17"), colour by percent; reused for reputation (standing colours) and
@@ -156,15 +159,23 @@ Logic in `Logic/Sets.lua` (SPEC_LOGIC §9.1), data in `data/world/sets.json`.
 ```
 
 * Class selector (classes with sets; default = player class), faction toggle (default = player faction;
-  quests differ per faction for each class turn-in).
-* Left: T0 pieces with their first source, then the T0.5 variant table (one column per role variant,
-  the preferred role – from the active/selected build, `Sets:GetPreferredVariant` – highlighted), and the
-  set bonuses of both sets.
-* Right: the four chain stages in order; each shows the T0 pieces to hand in, the T0.5 reward (preferred
-  variant only when known, else all variants), the class turn-in quest, and the steps as
-  `[x]` done / ` > ` next / `[ ]` open / `[?]` unknown (no quest ID), "one of" steps marked. Quest
-  tooltip (giver, objectives); "Map" button pins the quest giver via `Waypoints:LocationForActivity`.
+  quests differ per faction for each class turn-in). Sources are filtered once, by the selected faction
+  ("Only obtainable by the other faction" when none is left).
+* Left: T0 pieces with their source summary, then the T0.5 variant table (one column per role variant,
+  the preferred role – from the active/selected build, `Sets:GetPreferredVariant` – highlighted); set
+  bonuses of both sets behind "Set bonuses".
+* Right: one header row per stage ("Stage i/4 · name", steps done/total, [x] / current). The stage of
+  `Sets:GetChain().next` is open, the others collapsed but reachable; choices are kept across refreshes
+  and the new stage opens when the chain advances. An open current stage shows the **next quest** first,
+  then the **T0 pieces still missing** for the hand-in (name + source), then the **reward** (preferred
+  version; "Show all versions" on demand), then the remaining steps. Step state `[x]` done / `[ ]` open /
+  `[?]` completion unavailable (no quest ID, or the client gave no answer) – the "Next" tag is separate.
+  "Questline complete" only when the chain exists and no step is left. A on a step shows its quest details
+  (giver, zone, objective); tooltip as well; "Map" pins the quest giver via
+  `Waypoints:LocationForActivity`. Completion stays automatic (alternate quest IDs, faction filter, one-of
+  choices, later steps imply earlier ones); free-text requirements are never turned into counters.
 * Summary line: owned T0 / T0.5 pieces and the next step of the chain.
+* `SetsView:ShowCurrent(class, side)` (Journey's Tier 0.5 link) opens the tab at the current stage.
 * Focus: selector, faction button, item buttons, Map buttons.
 
 ---
@@ -190,23 +201,60 @@ bar and items per standing. Instance view is the same data the toast uses (§9).
 
 ## 5. Journey view (`UI/Views/Journey.lua`)
 
-* **Next step card** (large): title ("Run Stratholme – Undead side"), subtitle ("3 items · Medium ·
-  ~4 runs"), item icons, reason, actions: Set waypoint · Pin · Show in loot browser · Mark done (TASK).
-* **Up next** (next 5 Planner steps), **Easy wins** (effort ≤ 2), **Pinned goals** (reorder with
-  Move up/down buttons; controller: Y on a pinned goal opens a small action list).
-* **Route checklist** (right column): curated route of the active build with included shared routes
-  collapsible, auto-detected states (✓ / open / manual), manual tick, route progress %.
-  Every row has a tooltip (mouse-over; controller focus shows it too) built from `Routes:Explain`:
+Goal on opening: what to do next, what it earns and where to go. Empty sections are omitted.
+
+**Left pane**
+* **Next step card** (large): `Planner:GetNextSteps(6)[1]` – the level goal below 60, else the highest
+  pin, else the best activity ("Pinned" tag for pins); subtitle ("3 items · Medium · ~4 runs"), item icons,
+  route reasons, actions: Waypoint · Pin · Show in loot browser · Show in route + Mark done (route steps).
+* **Up next**: the next two planner steps as list rows; "Show N more" reveals the rest.
+* **Pinned goals**: one row per pin (A = go to it); reorder (Up / Down) and Remove appear under
+  "Manage pins".
+* Folded sections (collapsed by default, header shows the count): **Easy wins** (effort ≤ 2),
+  **Preparation** (enchants, consumables), **Other builds** (progress bars of the other selected builds –
+  the active build's weighted % and BiS count are in the window header).
+
+**Right pane**
+* No route for the active build → **Gear goals** (with a one-line note). With a route → **Route** by
+  default and a **Gear goals** button beside it (session choice). No active build → the setup prompt.
+* **Gear goals**: for the active build and phase, `Compat.SLOT_ORDER`, `Progress:GetSlotState`; one row
+  per slot that is neither done nor covered and has a `nextUpgrade` (its real BIS / ALT / EASY rank, so the
+  two-hand and dual-slot rules of Progress apply). Row: item button (A = item detail, X = obtained,
+  Y = pin) + "Slot: item RANK" + one source summary with its first unmet requirement. A manual ownership
+  change from a row shows "Marked … as obtained/missing" with **Undo** (restores the previous manual value)
+  even though the row disappears. "No list for this phase yet" (no entries) is distinct from "Every slot
+  is done or covered". No completion flag of its own, no percentage.
+* **Route**: authored order, nested groups collapsible; bar "Required steps d/t · p %"
+  (`Routes:GetProgress`, independent of filters and collapse). **Hide done** / **Show all** filter: done
+  steps hidden, groups without visible steps hidden, ancestors of visible steps kept.
+  Rows (§5.1) show state, name and one supporting line; a manual override is marked "set manually" with an
+  **Auto** button (`Routes:SetManual(key, nil)`). The Tier 0.5 group has a **Sets** button that opens the
+  current stage of the questline in the Sets tab (class of the active build, character's faction).
+* Every row has a tooltip (mouse-over; controller focus shows it too) built from `Routes:Explain`:
   *Why this step* (note, rewards on your lists with rank/build/slot and ✓ when owned, "needed first for",
-  "unlocks access to", "leads to the quest", how to farm, "part of" the shared route; fallback "step of the
-  curated route … (no further reason in the data yet)"), *Quest* (level range, group size, faction-only,
-  quest note, prerequisites, whether completion is detected or must be ticked) and *Where it starts*
-  (quest giver, zone and coordinates – or which of them the data does not have yet). Rows whose quest
-  giver / instance entrance has coordinates get a **Map** button; right-click on the row and controller X
-  do the same (left-click / A still ticks). Up-next and pinned rows of route steps share the tooltip; the
-  next-step card of a pinned route step shows its first two reasons and a waypoint button.
-* **Preparation**: enchants and consumables of the build (if present in data).
-* Progress summary for every selected build (bars).
+  "unlocks access to", "leads to the quest", how to farm, "part of" the shared route), *Quest* (level range,
+  group size, faction-only, quest note, prerequisites, detection) and *Where it starts* (quest giver, zone,
+  coordinates – or which of them the data does not have yet).
+* **Up next / pinned route steps**: A selects the Route, expands the step's groups, keeps it visible under
+  "Hide done", scrolls to it and focuses it – without ticking it.
+
+### 5.1 List rows (`UI/Widgets/Builder.lua`)
+
+Quiet list style: no button chrome, ≥ 32 px high, faint hover, the FocusManager ring for focus, a
+wrapping title and one supporting line; action buttons (Map, Auto, Sets, Up/Down/Remove) keep the button
+style. Full details stay in the tooltip.
+
+| Row | At a glance | A / left-click | X / right-click | Y |
+| --- | --- | --- | --- | --- |
+| Route quest | state, quest, reward · first unmet prerequisite or giver – zone; reward item icon | tick / untick | map pin (only with valid coordinates) | pin |
+| Route group | ± indicator, name, required steps done/total | expand / collapse | – | – |
+| Gear goal | slot, item, rank, one source + first blocker | item detail | obtained | pin |
+| Set quest | state, quest, giver or objective; "Next" tag | quest details | map pin (valid coordinates) | – |
+
+Right-click never falls through to the primary action. The builder clears every row field, callback,
+label geometry and open tooltip when a pooled widget is reused, keeps the controller focus on the same
+logical key (`bjKey`) across a refresh and moves it to the nearest visible widget when that key is gone.
+Hints name the actual actions of the focused row.
 
 ---
 
@@ -338,7 +386,11 @@ entrance. A point with `x`/`y` but `uiMapId = null` is placed on the map whose l
 
 In-window tab (controller-navigable) with sections:
 
-* General: minimap button, window scale, 3D model, show pending entries, show "unverified" badges.
+* General: minimap button, window style, window scale, **background opacity** (slider 40–100 % in steps of
+  5, live value, Reset; only the main window background – text, borders, icons, focus ring, tooltips and
+  popups keep their opacity; the skin's alpha is multiplied: Classic 0.95, Modern 0.92 at 100 %; dragging
+  previews, release / left-right commits), 3D model, show alternatives, show pending entries, show
+  "unverified" badges.
 * Popups: mode, on instance entry, before each boss, include alts, duration, sound, show all bosses.
 * Tooltip & loot: tooltip lines, alts in tooltip, loot highlight, loot threshold, chat alerts.
 * Controller: mode (Auto / Native / ConsolePort / Off), glyph style, hint bar, vibration.

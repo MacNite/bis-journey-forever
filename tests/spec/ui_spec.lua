@@ -91,3 +91,100 @@ describe("Main window shell", function()
         assert.equal("PAPERDOLL", ns.db.global.ui.lastTab)
     end)
 end)
+
+describe("Background opacity", function()
+    local function near(a, b) return math.abs(a - b) < 1e-6 end
+    local function windowAlpha(ns)
+        local c = ns.UI:GetFrame().backdropColor
+        return c and c[4]
+    end
+    local function slider(ns)
+        for _, c in ipairs(ns.UI:GetView("SETTINGS").controls) do
+            if c.def and c.def.type == "slider" then return c end
+        end
+    end
+
+    it("defaults to 100 % and keeps the skins' own alpha", function()
+        local ns = H.Load({ char = { onboarded = true } })
+        ns.UI:Show("SETTINGS")
+        assert.equal(100, ns.db.global.ui.backgroundOpacity)
+        assert.is_true(near(0.95, windowAlpha(ns))) -- Classic
+        ns.Theme.SetSkin("MODERN")
+        assert.is_true(near(0.92, windowAlpha(ns)))
+        assert.equal(0, #WoWMock.errors)
+    end)
+
+    it("clamps and snaps; invalid values use 100 %", function()
+        local ns = H.Load({ char = { onboarded = true } })
+        local T = ns.Theme
+        assert.equal(40, T.ClampOpacity(10))
+        assert.equal(100, T.ClampOpacity(250))
+        assert.equal(60, T.ClampOpacity(62))
+        assert.equal(65, T.ClampOpacity(63))
+        assert.equal(100, T.ClampOpacity("x"))
+        assert.equal(100, T.ClampOpacity(0 / 0))
+        ns.db.global.ui.backgroundOpacity = "junk"
+        assert.equal(100, T.BackgroundOpacity())
+    end)
+
+    it("previews live while dragging and commits on release; reset returns to 100 %", function()
+        local ns = H.Load({ char = { onboarded = true } })
+        ns.UI:Show("SETTINGS")
+        local c = slider(ns)
+        assert.is_table(c)
+        c.slider:RunScript("OnValueChanged", 61, true)
+        assert.is_true(near(0.57, windowAlpha(ns))) -- 0.95 × 60 %
+        assert.equal(100, ns.db.global.ui.backgroundOpacity) -- not written yet
+        assert.equal("60 %", c.valueText:GetText())
+        c.slider:RunScript("OnMouseUp")
+        assert.equal(60, ns.db.global.ui.backgroundOpacity)
+        assert.is_true(near(0.57, windowAlpha(ns)))
+        ns.Theme.SetSkin("MODERN")
+        assert.is_true(near(0.552, windowAlpha(ns))) -- 0.92 × 60 %, no cumulative fading
+        ns.Theme.SetSkin("CLASSIC")
+        assert.is_true(near(0.57, windowAlpha(ns)))
+        assert.is_true(near(0.95, ns.Theme.RoleSpec("WINDOW").bgColor[4])) -- shared colour untouched
+        c.reset:RunScript("OnClick", "LeftButton")
+        assert.equal(100, ns.db.global.ui.backgroundOpacity)
+        assert.is_true(near(0.95, windowAlpha(ns)))
+    end)
+
+    it("keyboard / controller steps by 5 within the bounds and refresh never writes", function()
+        local ns = H.Load({ char = { onboarded = true } })
+        ns.UI:Show("SETTINGS")
+        local c = slider(ns)
+        local log = H.RecordMessages(ns, "BJ_SETTINGS_CHANGED")
+        ns.FocusManager:SetFocus(c.slider)
+        ns.FocusManager:LeftRight("left")
+        assert.equal(95, ns.db.global.ui.backgroundOpacity)
+        ns.FocusManager:LeftRight("right")
+        ns.FocusManager:LeftRight("right")
+        assert.equal(100, ns.db.global.ui.backgroundOpacity) -- clamped at the top
+        for _ = 1, 20 do ns.FocusManager:LeftRight("left") end
+        assert.equal(40, ns.db.global.ui.backgroundOpacity)
+        local writes = H.Count(log, "BJ_SETTINGS_CHANGED")
+        ns.UI:GetView("SETTINGS"):Refresh()
+        c:Refresh()
+        assert.equal(writes, H.Count(log, "BJ_SETTINGS_CHANGED"))
+        assert.equal("40 %", c.valueText:GetText())
+    end)
+
+    it("applies the saved value when the window is created (reload)", function()
+        local ns = H.Load({ char = { onboarded = true }, db = { global = { ui = { backgroundOpacity = 60 } } } })
+        ns.UI:Show("PAPERDOLL")
+        assert.is_true(near(0.57, windowAlpha(ns)))
+    end)
+end)
+
+describe("Alternatives source summary", function()
+    it("shows the easiest source with a count of the others, and says when none is usable", function()
+        local ns = H.Load({ char = { onboarded = true } })
+        ns.UI:Show("ALTS")
+        local V = ns.AlternativesView
+        local text = V.SourceSummary(900001)
+        assert.truthy(text:find("Fake Dungeon", 1, true) or text:find("Boss", 1, true))
+        assert.equal(ns.L["DETAIL_NO_SOURCES"], V.SourceSummary(999999))
+        assert.equal(ns.L["ALTS_OTHER_FACTION_ONLY"], V.SourceSummary(900100, "HORDE")) -- Alliance quest only
+        assert.is_true(#V.Sources(900100, false) > 0)
+    end)
+end)

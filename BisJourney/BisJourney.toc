@@ -62,6 +62,7 @@ UI\Widgets\ScrollList.lua
 UI\Widgets\Selector.lua
 UI\Widgets\ProgressBar.lua
 UI\Widgets\HintBar.lua
+UI\Widgets\Builder.lua
 UI\MainFrame.lua
 UI\Views\Paperdoll.lua
 UI\Views\LootBrowser.lua

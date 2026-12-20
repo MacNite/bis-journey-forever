@@ -277,7 +277,7 @@ function UI:Create()
         w:StopMovingOrSizing()
         savePosition(w)
     end)
-    Theme.ApplyBackdrop(f, "WINDOW")
+    Theme.ApplyWindowBackdrop(f) -- follows ui.backgroundOpacity
     f:Hide()
     tinsert(_G.UISpecialFrames, "BisJourneyMainFrame")
 

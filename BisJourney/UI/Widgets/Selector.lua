@@ -313,3 +313,133 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
     end
     return popup
 end
+
+-- ---------------------------------------------------------------------------
+-- Slider (horizontal, stepped): label · slider · live value · Reset
+-- ---------------------------------------------------------------------------
+
+--- opts = { label, labelWidth, width (slider), min, max, step, default, get() → value, set(v) (commit),
+---          preview(v) (live, while dragging), format = "%d %%", tooltip, context, scrollList }
+--- Dragging previews only; the value is committed on release. Left/right (keyboard, controller) step and commit.
+function Widgets.CreateSlider(parent, opts)
+    local L = ns.L
+    local min, max, step = opts.min or 0, opts.max or 100, opts.step or 1
+    local default = opts.default or max
+    local fmt = opts.format or "%d"
+    local function snap(v)
+        if type(v) ~= "number" or v ~= v then
+            return default
+        end
+        v = math.floor((v - min) / step + 0.5) * step + min
+        return math.max(min, math.min(max, v))
+    end
+    local labelWidth = opts.label and (opts.labelWidth or 150) or 0
+    local width = opts.width or 140
+    local f = CreateFrame("Frame", nil, parent)
+    f:SetSize(labelWidth + width + 56 + 84, FOCUS_SIZE)
+    f.opts = opts
+    if opts.label then
+        f.label = Theme.FontString(f, "GameFontNormal")
+        f.label:SetPoint("LEFT", f, "LEFT", 0, 0)
+        f.label:SetWidth(labelWidth - 6)
+        f.label:SetText(opts.label)
+    end
+    local s = CreateFrame("Slider", nil, f)
+    s:SetOrientation("HORIZONTAL")
+    s:SetSize(width, FOCUS_SIZE) -- full-height hit / focus target, thin track drawn inside
+    s:SetPoint("LEFT", f, "LEFT", labelWidth, 0)
+    s:SetMinMaxValues(min, max)
+    s:SetValueStep(step)
+    s:SetObeyStepOnDrag(true)
+    s:EnableMouse(true)
+    local track = s:CreateTexture(nil, "BACKGROUND")
+    track:SetPoint("LEFT", s, "LEFT", 4, 0)
+    track:SetPoint("RIGHT", s, "RIGHT", -4, 0)
+    track:SetHeight(6)
+    track:SetColorTexture(0.25, 0.25, 0.30, 0.95)
+    s:SetThumbTexture("Interface\\Buttons\\UI-SliderBar-Button-Horizontal")
+    f.slider = s
+    f.valueText = Theme.FontString(f, "GameFontHighlight")
+    f.valueText:SetPoint("LEFT", s, "RIGHT", 8, 0)
+    f.valueText:SetWidth(48)
+    f.valueText:SetJustifyH("LEFT")
+    f.reset = Theme.CreateButton(f, L["BTN_RESET"], 80, FOCUS_SIZE)
+    f.reset:SetPoint("LEFT", f.valueText, "RIGHT", 4, 0)
+
+    function f:Display(v)
+        self.updating = true -- programmatic SetValue fires OnValueChanged: no preview / write from it
+        self.slider:SetValue(v)
+        self.updating = false
+        self.valueText:SetText(fmt:format(v))
+    end
+    function f:Current()
+        return snap(self.pending or opts.get())
+    end
+    function f:Commit()
+        local v = self.pending
+        self.pending = nil
+        if v ~= nil then
+            opts.set(v)
+        end
+    end
+    function f:Step(dir)
+        local v = snap(self:Current() + dir * step)
+        self:Display(v)
+        if opts.preview then
+            opts.preview(v)
+        end
+        self.pending = v
+        self:Commit()
+    end
+    function f:Reset()
+        self.pending = nil
+        opts.set(default)
+        self:Refresh()
+    end
+    function f:Refresh()
+        if self.pending == nil then
+            self:Display(snap(opts.get()))
+        end
+    end
+
+    s:SetScript("OnValueChanged", function(_, value)
+        if f.updating then
+            return
+        end
+        local v = snap(value)
+        f.pending = v
+        f.valueText:SetText(fmt:format(v))
+        if opts.preview then
+            opts.preview(v)
+        end
+    end)
+    s:SetScript("OnMouseUp", function() f:Commit() end)
+    s:SetScript("OnHide", function() f:Commit() end)
+    f.reset:SetScript("OnClick", function() f:Reset() end)
+
+    if opts.tooltip then
+        local function tip(self)
+            local t = _G.GameTooltip
+            t:SetOwner(self, "ANCHOR_RIGHT")
+            t:SetText(opts.label or "", 1, 0.82, 0)
+            t:AddLine(opts.tooltip, 1, 1, 1, true)
+            t:Show()
+        end
+        s:SetScript("OnEnter", tip)
+        s:SetScript("OnLeave", function() _G.GameTooltip:Hide() end)
+    end
+    if opts.context and ns.FocusManager then
+        ns.FocusManager:Register(s, {
+            context = opts.context, scrollList = opts.scrollList,
+            onLeft = function() f:Step(-1) end,
+            onRight = function() f:Step(1) end,
+            onActivate = function() end,
+            tooltip = opts.tooltip and s:GetScript("OnEnter") or nil,
+        })
+        ns.FocusManager:Register(f.reset, { context = opts.context, scrollList = opts.scrollList,
+            onActivate = function() f:Reset() end })
+    end
+    f.value = s -- focus target (settings view: default focus, scroll position)
+    f:Refresh()
+    return f
+end

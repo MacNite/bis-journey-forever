@@ -19,7 +19,6 @@ View.filter = "ALL" -- ALL | ALT | EASY
 View.hideOwned = false
 
 local FILTERS = { "ALL", "ALT", "EASY" }
-local MAX_SOURCES = 3
 
 function View:Create(parent)
     local w = parent:GetWidth() or 880
@@ -36,20 +35,55 @@ local function itemName(id)
     return hex and ("|c" .. hex .. name .. "|r") or name
 end
 
---- Sources of an item, easiest first, without the other faction's when the setting hides them.
-function View.Sources(itemId)
+--- Sources of an item, easiest first, filtered once by faction:
+---   side = nil   → the character's faction, when the "hide other faction" setting is on
+---   side = false → no faction filter
+---   side = "ALLIANCE" | "HORDE" → that faction (Sets view preview of the other faction)
+function View.Sources(itemId, side)
     local sorted = ns.UI.detail and ns.UI.detail.SortedSources and ns.UI.detail.SortedSources(itemId) or {}
-    local hideOther = ns.db.global.ui.hideOtherFaction ~= false
-    local side = Compat.GetPlayerSide()
+    if side == nil then
+        side = ns.db.global.ui.hideOtherFaction ~= false and Compat.GetPlayerSide() or false
+    end
     local out = {}
     for _, s in ipairs(sorted) do
         local srcSide = s.src.side
-        local other = hideOther and side and srcSide and srcSide ~= "BOTH" and srcSide ~= side
-        if not other then
+        if not (side and srcSide and srcSide ~= "BOTH" and srcSide ~= side) then
             out[#out + 1] = s
         end
     end
     return out
+end
+
+--- One-line summary: the easiest source, its first unmet requirement and how many other sources exist.
+--- No source is said explicitly (none known / only the other faction). Details live in the item view.
+function View.SourceSummary(itemId, side)
+    local sources = View.Sources(itemId, side)
+    if #sources == 0 then
+        if side ~= false and #View.Sources(itemId, false) > 0 then
+            return L["ALTS_OTHER_FACTION_ONLY"]
+        end
+        return L["DETAIL_NO_SOURCES"]
+    end
+    local first = sources[1]
+    local line = ns.Format.SourceLine(first.src)
+    for _, r in ipairs(ns.Format.Requirements(first.src.requires)) do
+        if r.met == false then
+            line = line .. "  " .. ns.Format.RequirementMarkup(r)
+            break
+        end
+    end
+    local seen, more = { [ns.Format.SourceLine(first.src)] = true }, 0
+    for i = 2, #sources do
+        local l = ns.Format.SourceLine(sources[i].src)
+        if not seen[l] then -- faction variants of a quest read the same
+            seen[l] = true
+            more = more + 1
+        end
+    end
+    if more > 0 then
+        line = line .. "  " .. Theme.Color(L["ALTS_MORE_SOURCES"]:format(more), "DIM")
+    end
+    return line
 end
 
 local function wanted(entry)
@@ -65,7 +99,7 @@ local function wanted(entry)
     return true
 end
 
---- Text block of one alternative: name + rank + effort, up to three sources, requirements and the note.
+--- Text block of one alternative: name + rank + effort, set membership, the source summary and the note.
 function View.EntryText(e)
     local lines = {}
     local effort = ns.Effort and ns.Effort:ForItem(e.item)
@@ -79,29 +113,7 @@ function View.EntryText(e)
         lines[#lines + 1] = Theme.Color(L["ALTS_SET_PIECE"]:format(Util.Loc(set.name) or set.key,
             L[set.tier == "T05" and "SETS_T05" or "SETS_T0"]), "FOCUS")
     end
-    local sources = View.Sources(e.item)
-    if #sources == 0 and not set then
-        lines[#lines + 1] = Theme.Color(L["DETAIL_NO_SOURCES"], "DIM")
-    end
-    local seen, shown = {}, 0
-    for i, s in ipairs(sources) do
-        local line = "• " .. ns.Format.SourceLine(s.src)
-        local reqs = ns.Format.Requirements(s.src.requires)
-        for _, r in ipairs(reqs) do
-            if r.met ~= true then
-                line = line .. "  " .. ns.Format.RequirementMarkup(r)
-            end
-        end
-        if not seen[line] then -- faction variants of a quest read the same
-            seen[line] = true
-            if shown == MAX_SOURCES then
-                lines[#lines + 1] = Theme.Color(L["ALTS_MORE_SOURCES"]:format(#sources - i + 1), "DIM")
-                break
-            end
-            lines[#lines + 1] = line
-            shown = shown + 1
-        end
-    end
+    lines[#lines + 1] = View.SourceSummary(e.item)
     if e.note then
         lines[#lines + 1] = Theme.Color(Util.Loc(e.note), "DIM")
     end
@@ -135,11 +147,13 @@ function View:Refresh()
         "GameFontHighlightSmall", 0, "DIM")
     local fb = b:Button(L["ALTS_FILTER_" .. View.filter], function() View:CycleFilter() end, 0, 200, false)
     fb.bjFilter = true
+    fb.bjKey = "filter:rank"
     local ob = b:Button(View.hideOwned and L["ALTS_SHOW_OWNED"] or L["ALTS_HIDE_OWNED"], function()
         View.hideOwned = not View.hideOwned
         View:Refresh()
     end, 206, 200)
     ob.bjFilter = true
+    ob.bjKey = "filter:owned"
 
     local shown = 0
     for _, slot in ipairs(Compat.SLOT_ORDER) do
@@ -167,6 +181,7 @@ function View:Refresh()
             for _, e in ipairs(list) do
                 local it = b:ItemLine(e.item, entryInfo(e, s), View.EntryText(e), 6)
                 it.bjSlot = slot
+                it.bjKey = "alt:" .. slot .. ":" .. tostring(e.item)
                 shown = shown + 1
             end
         end
