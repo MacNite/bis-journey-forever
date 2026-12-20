@@ -6,6 +6,8 @@
   var app = document.getElementById("app");
   var lang = localStorage.getItem("bisj-lang") || ((navigator.language || "").slice(0, 2) === "de" ? "deDE" : "enUS");
   var REPO = "https://github.com/MacNite/bis-journey-forever";
+  // BiS only by default (like the addon's character page); "1" shows every alternative.
+  var showAlts = localStorage.getItem("bisj-alts") === "1";
 
   // ------------------------------------------------------------------ strings
   var L = {
@@ -22,6 +24,7 @@
       chooseBuild: "Choose your class and build", builds: "builds",
       statPrio: "Stat priority", route: "Route", enchants: "Enchants", sources: "Guides used",
       pending: "not identified yet", noItems: "No items listed for this phase yet.",
+      showAlts: "Show alternatives", altsOne: "alternative", altsMany: "alternatives",
       draftNote: "Draft list: compiled from community guides, not yet verified in game.",
       itemLevel: "ilvl", reqLevel: "req.", trash: "Trash / other drops", bosses: "bosses", loot: "items",
       dungeon: "Dungeon", raid: "Raid", players: "players", level: "Level", zone: "Zone", name: "Name", rewards: "Rewards",
@@ -44,6 +47,7 @@
       chooseBuild: "Wähle Klasse und Build", builds: "Builds",
       statPrio: "Wertepriorität", route: "Route", enchants: "Verzauberungen", sources: "Verwendete Guides",
       pending: "noch nicht identifiziert", noItems: "Für diese Phase sind noch keine Gegenstände eingetragen.",
+      showAlts: "Alternativen anzeigen", altsOne: "Alternative", altsMany: "Alternativen",
       draftNote: "Entwurf: aus Community-Guides zusammengestellt, noch nicht im Spiel geprüft.",
       itemLevel: "GS", reqLevel: "ab", trash: "Trash / sonstige Drops", bosses: "Bosse", loot: "Gegenstände",
       dungeon: "Dungeon", raid: "Schlachtzug", players: "Spieler", level: "Stufe", zone: "Gebiet", name: "Name", rewards: "Belohnungen",
@@ -242,6 +246,8 @@
       return '<a href="#/build/' + key + "/" + p.key + '"' + (p.key === ph ? ' class="active"' : "") + ">" + esc(loc(p.name)) + "</a>";
     }).join("") + "</div>";
     if (b.status === "DRAFT" || b.status === "STUB") h += '<div class="note">' + esc(t("draftNote")) + "</div>";
+    h += '<label class="switch"><input type="checkbox" id="altsToggle"' + (showAlts ? " checked" : "") +
+      '><span class="track" aria-hidden="true"></span>' + esc(t("showAlts")) + "</label>";
     var phase = ph ? b.phases[ph] : null;
     if (phase && phase.note) h += '<div class="note">' + esc(loc(phase.note)) + "</div>";
     var slots = (phase && phase.slots) || {};
@@ -254,12 +260,16 @@
       if (!entries.length && !pend.length) return;
       any = true;
       h += '<div class="slot"><div class="name">' + esc(map(SLOT_NAMES, s)) + '</div><div class="list">';
-      entries.forEach(function (e) { h += itemRow(e.item, e); });
-      pend.forEach(function (p) {
-        h += '<div class="item pending">' + iconHtml(null) + '<div><div class="title"><span class="badge ' + esc(p.rank) + '">' +
-          esc(p.rank) + "</span> " + esc(loc(p.name)) + ' <span class="muted">(' + t("pending") + ')</span></div><div class="sub">' +
-          esc(loc(p.sourceText)) + "</div></div></div>";
-      });
+      var rows = entries.map(function (e) { return { bis: e.rank === "BIS", html: itemRow(e.item, e) }; })
+        .concat(pend.map(function (p) { return { bis: p.rank === "BIS", html: pendingRow(p) }; }));
+      // Hidden mode keeps the BiS rows; a slot without any BiS row shows everything rather than nothing.
+      var hideAlts = !showAlts && rows.some(function (x) { return x.bis; });
+      var alts = hideAlts ? rows.filter(function (x) { return !x.bis; }) : [];
+      rows.forEach(function (x) { if (!hideAlts || x.bis) h += x.html; });
+      if (alts.length) {
+        h += '<details class="alts"><summary>+' + alts.length + " " + esc(t(alts.length === 1 ? "altsOne" : "altsMany")) +
+          '</summary><div class="list">' + alts.map(function (x) { return x.html; }).join("") + "</div></details>";
+      }
       h += "</div></div>";
     });
     h += "</div>";
@@ -278,6 +288,12 @@
       }).join("") + "</p>";
     }
     return h;
+  }
+
+  function pendingRow(p) {
+    return '<div class="item pending">' + iconHtml(null) + '<div><div class="title"><span class="badge ' + esc(p.rank) + '">' +
+      esc(p.rank) + "</span> " + esc(loc(p.name)) + ' <span class="muted">(' + t("pending") + ')</span></div><div class="sub">' +
+      esc(loc(p.sourceText)) + "</div></div></div>";
   }
 
   function stepHtml(s) {
@@ -454,6 +470,10 @@
     if (window.$WowheadPower && window.$WowheadPower.refreshLinks) window.$WowheadPower.refreshLinks();
   }
   function bindView(r) {
+    var at = document.getElementById("altsToggle");
+    if (at) at.addEventListener("change", function () {
+      showAlts = at.checked; localStorage.setItem("bisj-alts", showAlts ? "1" : "0"); render(true);
+    });
     var qf = document.getElementById("qf");
     if (qf) qf.addEventListener("input", function () { setQuery("quests", { q: qf.value }); });
     var iq = document.getElementById("iq"), is = document.getElementById("islot"), iqual = document.getElementById("iqual");

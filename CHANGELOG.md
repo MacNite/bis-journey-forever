@@ -9,7 +9,8 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 - Paperdoll shows **BiS only** by default – alternatives are folded into the "+N" button, which opens the
   new Alternatives tab at that slot. Settings → General → "Show alternatives on the character page"
-  restores the old full rows.
+  restores the old full rows. The web preview does the same: build pages show BiS only, each slot has a
+  "+N alternatives" expander, and a "Show alternatives" switch (remembered in the browser) shows every row.
 - **Alternatives** tab: every ALT and EASY entry of the active build per slot, next to the slot's BiS, with
   where to get it (sources of your faction, requirements still missing, effort), set membership and the
   list note; filter All/ALT/EASY and "hide owned"; controller support.
