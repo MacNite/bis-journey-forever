@@ -3,6 +3,8 @@
     Character-sheet layout: left column HEAD..WRIST, right column HANDS..TRINKET, bottom row weapons,
     optional 3D model in the middle. Each slot row: slot label (opens the slot panel) → equipped item(s) →
     list entries in rank order with status overlay, "next" marker, pending entries greyed at the end.
+    By default only BiS entries are shown (setting ui.showAlternatives); the "+N" button at the end of a
+    row then opens the Alternatives tab at that slot (with alternatives shown it opens the slot panel).
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §3
 ]]
@@ -129,8 +131,30 @@ local function createRow(parent, slot, maxEntries)
     end
     row.more = Theme.CreateButton(row, "+", MORE_W - 2, ICON)
     row.more:SetPoint("TOPLEFT", row, "TOPLEFT", x, -8)
-    row.more:SetScript("OnClick", function() View:OpenSlot(slot) end)
-    ns.FocusManager:Register(row.more, { context = "MAIN", onActivate = function() View:OpenSlot(slot) end })
+    row.more:SetScript("OnClick", function() View:OpenMore(slot) end)
+    ns.FocusManager:Register(row.more, {
+        context = "MAIN",
+        onActivate = function() View:OpenMore(slot) end,
+        tooltip = function(self)
+            local tip = _G.GameTooltip
+            if tip and self.bjTip then
+                tip:SetOwner(self, "ANCHOR_RIGHT")
+                tip:SetText(self.bjTip, 1, 1, 1, 1, true)
+                tip:Show()
+            end
+        end,
+    })
+    row.more:SetScript("OnEnter", function(self)
+        local fo = ns.FocusManager:GetOptions(self)
+        if fo and fo.tooltip then
+            fo.tooltip(self)
+        end
+    end)
+    row.more:SetScript("OnLeave", function()
+        if _G.GameTooltip then
+            _G.GameTooltip:Hide()
+        end
+    end)
     row.more:Hide()
     return row
 end
@@ -253,12 +277,22 @@ function View:RefreshRow(row, build, phase, pendingBySlot)
         end
     end
     local list = {}
+    local showAlts = View.ShowAlternatives()
+    local hidden = 0
     for _, e in ipairs(s.entries) do
-        list[#list + 1] = { kind = "entry", e = e }
+        if showAlts or e.rank == "BIS" then
+            list[#list + 1] = { kind = "entry", e = e }
+        else
+            hidden = hidden + 1
+        end
     end
     if ns.db.global.ui.showPending ~= false then
         for _, p in ipairs(pendingBySlot[slot] or {}) do
-            list[#list + 1] = { kind = "pending", p = p }
+            if showAlts or p.rank == "BIS" then
+                list[#list + 1] = { kind = "pending", p = p }
+            else
+                hidden = hidden + 1
+            end
         end
     end
     for i, b in ipairs(row.entries) do
@@ -275,9 +309,12 @@ function View:RefreshRow(row, build, phase, pendingBySlot)
             })
         end
     end
-    row.more:SetShown(#list > #row.entries)
-    if #list > #row.entries then
-        row.more:SetLabel("+" .. (#list - #row.entries))
+    local overflow = math.max(0, #list - #row.entries) + hidden
+    row.hiddenAlts = hidden
+    row.more:SetShown(overflow > 0)
+    if overflow > 0 then
+        row.more:SetLabel("+" .. overflow)
+        row.more.bjTip = hidden > 0 and L["PAPERDOLL_MORE_ALTS"]:format(hidden) or L["PAPERDOLL_MORE_SLOT"]
     end
     local status
     if s.empty then
@@ -341,6 +378,22 @@ end
 
 function View:OnShow()
     self:UpdateModel()
+end
+
+--- Alternatives (ALT / EASY) on the character page? Off by default – they live on the Alternatives tab.
+function View.ShowAlternatives()
+    return ns.db ~= nil and ns.db.global.ui.showAlternatives == true
+end
+
+--- "+N" button: hidden alternatives → Alternatives tab at the slot; otherwise the slot panel.
+function View:OpenMore(slot)
+    local row = self.rows and self.rows[slot]
+    if row and (row.hiddenAlts or 0) > 0 and ns.UI:GetView("ALTS") then
+        ns.UI:Show("ALTS")
+        ns.UI:GetView("ALTS"):ScrollToSlot(slot)
+        return
+    end
+    self:OpenSlot(slot)
 end
 
 function View:OpenSlot(slot)

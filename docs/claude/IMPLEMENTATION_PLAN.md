@@ -240,6 +240,17 @@ Regression specs in `tests/spec/route_explain_spec.lua` and `tests/spec/ui_spec.
       T0.5 chain) and dungeon entrances – run Prompt D and import; the tooltip says what is still missing.
 - [ ] *In game:* icon renders, zone-name lookup, map pin + super-track arrow (checklist §5 of the client notes).
 
+### Maintainer feedback (2026-12-20) – less cluttered UI, dungeon sets
+Regression specs in `tests/spec/paperdoll_spec.lua`, `tests/spec/sets_spec.lua`, `tests/spec/alts_sets_view_spec.lua`.
+- [x] Research: T0 / T0.5 pieces, role variants, set bonuses and the full T0.5 quest chain (9 classes ×
+      2 factions × 4 turn-ins) from Wowhead Forever tooltips (`docs/research/reports/2026-12-20-dungeon-sets.md`).
+- [x] Paperdoll shows BiS only by default; alternatives folded into "+N" (setting `ui.showAlternatives`).
+- [x] New Alternatives tab: ALT/EASY entries per slot with sources, requirements, effort, filters.
+- [x] New Sets tab: T0 / T0.5 per class with role variants, bonuses and the T0.5 questline with progress.
+- [ ] *Data:* which quest-ID family (classic 89xx or re-issued 84xxx/97xxx) the live client completes;
+      Mux Manascrambler coordinates; verify the 12 new variant items in game.
+- [ ] *In game:* layout of the seven-tab bar and the Sets view at small window sizes.
+
 ---
 
 ## 5. `tools/import_bundle.py` specification (M1)

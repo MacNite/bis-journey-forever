@@ -138,6 +138,63 @@ local function newBuilder(panel, width)
             self.y = self.y + 36
         end
     end
+    local function itemButton(self, x, y)
+        self.ni = self.ni + 1
+        local it = self.items[self.ni]
+        if not it then
+            it = Widgets.CreateItemButton(self.panel.child, { size = 28, context = "MAIN", scrollList = self.panel })
+            self.items[self.ni] = it
+        end
+        it:ClearAllPoints()
+        it:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", x, -y)
+        it.bjScrollY = y
+        return it
+    end
+    --- Item icon with a text block to its right (name, source lines …). `info` goes to ItemButton:SetItem.
+    function b:ItemLine(id, info, text, indent)
+        local y0 = self.y
+        local it = itemButton(self, 6 + (indent or 0), y0)
+        it:SetItem(id, info or {})
+        self:Text(text, "GameFontHighlightSmall", (indent or 0) + 34)
+        self.y = math.max(self.y, y0 + 34)
+        return it
+    end
+    --- One line of item icons with explicit infos: entries = { {item=, info=} }; `label` text in front.
+    function b:ItemRow(entries, label, labelW, x)
+        local y0 = self.y
+        local cx = 6 + (x or 0)
+        if label then
+            local fs = self:Text(label, "GameFontNormalSmall", x or 0)
+            fs:SetWidth(labelW or 80)
+            fs:ClearAllPoints()
+            fs:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", cx, -(y0 + 8))
+            cx = cx + (labelW or 80)
+        end
+        local buttons = {}
+        local startX, y = cx, y0
+        for _, e in ipairs(entries) do
+            if cx + 28 > self.width - 12 and cx > startX then
+                cx, y = startX, y + 34 -- wrap instead of running past the panel edge
+            end
+            local it = itemButton(self, cx, y)
+            it:SetItem(e.item, e.info or {})
+            buttons[#buttons + 1] = it
+            cx = cx + 36
+        end
+        self.y = y + 34
+        return buttons
+    end
+    --- Small labels at fixed x offsets on one line (column headings above an ItemRow).
+    function b:Labels(labels, x, step)
+        local y0 = self.y
+        for i, text in ipairs(labels) do
+            local fs = self:Text(text, "GameFontDisableSmall", (x or 0) + (i - 1) * (step or 36))
+            fs:SetWidth((step or 36) + 4)
+            fs:ClearAllPoints()
+            fs:SetPoint("TOPLEFT", self.panel.child, "TOPLEFT", 6 + (x or 0) + (i - 1) * (step or 36), -y0)
+        end
+        self.y = y0 + 14
+    end
     function b:Bar(p, label)
         self.nbar = self.nbar + 1
         local bar = self.bars[self.nbar]

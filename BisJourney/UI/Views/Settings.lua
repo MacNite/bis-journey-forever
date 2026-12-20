@@ -78,6 +78,7 @@ View.DEFINITIONS = {
     { type = "choice", path = "ui.skin", label = "OPT_SKIN", tooltip = "TIP_SKIN", values = function() return choices("SKIN_", Theme.SKINS) end },
     { type = "choice", path = "ui.scale", label = "OPT_SCALE", values = scaleValues },
     { type = "toggle", path = "ui.showModel", label = "OPT_MODEL" },
+    { type = "toggle", path = "ui.showAlternatives", label = "OPT_SHOW_ALTERNATIVES", tooltip = "TIP_SHOW_ALTERNATIVES" },
     { type = "toggle", path = "ui.showPending", label = "OPT_SHOW_PENDING" },
     { type = "toggle", path = "ui.showUnverified", label = "OPT_SHOW_UNVERIFIED" },
     { type = "choice", path = "ui.symbolStyle", label = "OPT_SYMBOLS", values = function() return choices("SYMBOLS_", { "ICONS", "TEXT" }) end },

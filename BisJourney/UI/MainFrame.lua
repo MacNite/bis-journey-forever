@@ -22,7 +22,7 @@ local Util = ns.Util
 local UI = ns:NewModule("UI")
 ns.UI = UI
 
-UI.TABS = { "PAPERDOLL", "LOOT", "JOURNEY", "TRACKER", "SETTINGS" }
+UI.TABS = { "PAPERDOLL", "ALTS", "SETS", "LOOT", "JOURNEY", "TRACKER", "SETTINGS" }
 UI.views = {}
 
 local frame
@@ -287,7 +287,10 @@ function UI:Create()
     for _, key in ipairs(UI.TABS) do
         tabs[#tabs + 1] = { key = key, text = L["TAB_" .. key] }
     end
-    f.tabs = Widgets.CreateTabBar(f, tabs, function(key) UI:SelectTab(key) end, { context = "MAIN", tabWidth = 130 })
+    -- tabs share the window width (at most 130 px each)
+    local inset = Theme.Skin().inset or 8
+    local tabWidth = math.min(130, math.floor((Theme.sizes.width - 2 * inset - 4 * (#tabs - 1)) / #tabs))
+    f.tabs = Widgets.CreateTabBar(f, tabs, function(key) UI:SelectTab(key) end, { context = "MAIN", tabWidth = tabWidth })
 
     local content = CreateFrame("Frame", nil, f)
     f.content = content

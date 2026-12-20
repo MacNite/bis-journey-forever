@@ -28,6 +28,7 @@ local GLOBAL_DEFAULTS = {
         lastTab = "PAPERDOLL",
         showModel = true,
         showPending = true,
+        showAlternatives = false, -- ALT / EASY entries on the character page (else: Alternatives tab only)
         showUnverified = true,
         symbolStyle = "ICONS", -- ICONS | TEXT
         skin = "CLASSIC", -- CLASSIC (fantasy frame) | MODERN (flat dark)

@@ -7,6 +7,18 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Paperdoll shows **BiS only** by default – alternatives are folded into the "+N" button, which opens the
+  new Alternatives tab at that slot. Settings → General → "Show alternatives on the character page"
+  restores the old full rows.
+- **Alternatives** tab: every ALT and EASY entry of the active build per slot, next to the slot's BiS, with
+  where to get it (sources of your faction, requirements still missing, effort), set membership and the
+  list note; filter All/ALT/EASY and "hide owned"; controller support.
+- **Sets** tab: Dungeon Set 1 (T0) and Dungeon Set 2 (T0.5) for every class – pieces with sources and
+  ownership, the T0.5 role variants (your build's role highlighted), set bonuses, and the T0.5 upgrade
+  questline per faction with progress, next step, quest tooltips and map pins.
+- Data: `data/world/sets.json` (18 sets, chain stages), 86 T0.5 quests with classic + re-issued quest IDs
+  (`altQuestIds`), 12 T0.5 role-variant items. Research report `docs/research/reports/2026-12-20-dungeon-sets.md`.
+
 - Window style setting (Settings → General → Window style; also in the Blizzard settings panel):
   **Classic** (new default) gives BiS Journey a fantasy look – stone/gold dialog frame, carved header strip,
   gold-rimmed icon, red buttons with gold rims, bronze tabs, gold-rimmed popups, quest-title font for

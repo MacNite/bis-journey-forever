@@ -12,7 +12,24 @@ describe("Paperdoll view and item detail", function()
 
     local function view() return ns.UI:GetView("PAPERDOLL") end
 
+    it("shows only BiS by default; '+N' opens the Alternatives tab at the slot", function()
+        local head = view().rows.HEAD
+        assert.equal(900001, head.entries[1].itemId)
+        assert.equal("BIS", head.entries[1].info.rank)
+        assert.is_nil(head.entries[2].itemId)
+        assert.is_true(head.more:IsShown())
+        assert.equal("+3", head.more.label:GetText())
+        assert.equal(3, head.hiddenAlts)
+        head.more:Click()
+        assert.equal("ALTS", ns.UI:GetFrame().currentTab)
+        local alts = ns.UI:GetView("ALTS")
+        assert.is_not_nil(alts.slotY.HEAD)
+        assert.equal(0, #WoWMock.errors)
+    end)
+
     it("shows slot rows with entries in rank order and a header line", function()
+        ns.SettingsView.Set("ui.showAlternatives", true)
+        WoWMock.Advance(0.6)
         local v = view()
         local head = v.rows.HEAD
         assert.equal(900001, head.entries[1].itemId)
@@ -32,6 +49,8 @@ describe("Paperdoll view and item detail", function()
     end)
 
     it("marks the recommended next entry and updates status after obtaining", function()
+        ns.SettingsView.Set("ui.showAlternatives", true)
+        WoWMock.Advance(0.6)
         local head = view().rows.HEAD
         -- best value per effort: ALT gold vendor hood (90 / tier 1) beats the BiS dungeon drop (100 / tier 3)
         assert.equal(900004, head.entries[2].itemId)

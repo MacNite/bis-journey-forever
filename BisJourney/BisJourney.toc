@@ -43,6 +43,7 @@ Logic\Progress.lua
 Logic\Effort.lua
 Logic\Planner.lua
 Logic\Routes.lua
+Logic\Sets.lua
 Logic\Weekly.lua
 Logic\InstanceTracker.lua
 Logic\ExportImport.lua
@@ -66,6 +67,8 @@ UI\Views\Paperdoll.lua
 UI\Views\LootBrowser.lua
 UI\Views\Journey.lua
 UI\Views\Tracker.lua
+UI\Views\Alternatives.lua
+UI\Views\Sets.lua
 UI\Views\ItemDetail.lua
 UI\Views\Settings.lua
 UI\Onboarding.lua

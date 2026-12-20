@@ -31,7 +31,7 @@ stub file headers in `BisJourney/UI/*` and `BisJourney/Input/*`.
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ [class icon] BiS Journey   Mockshaman · ◀ Restoration ▶ · ◀ Pre-Raid ▶ · ███░ 62 % [X]│
 ├──────────────────────────────────────────────────────────────────────────────┤
-│  Paperdoll │ Loot │ Journey │ Tracker │ Settings                (LB ◀ ▶ RB)    │
+│  Paperdoll │ Alternatives │ Sets │ Loot │ Journey │ Tracker │ Settings (LB◀ ▶RB) │
 ├──────────────────────────────────────────────────────────────────────────────┤
 │                                                                              │
 │                              active view                                     │
@@ -53,8 +53,9 @@ stub file headers in `BisJourney/UI/*` and `BisJourney/Input/*`.
 * First open on a character with `onboarded == false` shows Onboarding (§8) instead.
 
 ### 2.2 Tab bar (`UI/Widgets/TabBar.lua`)
-Tabs: Paperdoll, Loot, Journey, Tracker, Settings. Mouse click; LB/RB cycle; number keys 1–5 when the
-window has keyboard focus (optional).
+Tabs: Paperdoll, Alternatives, Sets, Loot, Journey, Tracker, Settings (`UI.TABS`). Tab width =
+`min(130, (width − 2·inset − 4·(n−1)) / n)` so all seven fit the default window. Mouse click; LB/RB cycle;
+number keys 1–7 when the window has keyboard focus (optional).
 
 ### 2.3 Item button (`UI/Widgets/ItemButton.lua`)
 * 37 px icon (`Compat.GetItemIcon`), quality-coloured border, rank badge (★ BIS gold / ◇ ALT silver /
@@ -97,12 +98,74 @@ currency goals.
 * Each slot row: currently equipped item → list entries in rank order with status overlay; a small
   "▶ next" marker on the Planner's recommended entry for that slot (best value/effort).
 * MAIN_HAND entry with a two-hander greys out OFF_HAND for that choice.
+* **Default: BiS only.** A row shows the BIS entries (and BIS pending entries) only; ALT/EASY entries are
+  counted and folded into the "+N" button, whose tooltip says "N alternatives – see the Alternatives tab".
+  "+N" (click / A) opens the Alternatives view scrolled to that slot. Setting
+  `ui.showAlternatives` (Settings → General, default `false`) restores the full row (every rank, "+N" for
+  overflow only, opening the slot panel).
 * Pending entries appear greyed at the end of their slot (setting to hide).
 * Slot click / A on slot label → slot panel (right side) listing every entry with sources, effort,
   requirements, actions.
 * Model (`DressUpModel`, toggle in Settings): "Show: BiS list | my gear".
 * Header line: "BiS 7/17 · 62 % · 51 entries pending research" for the active build/phase.
 * Items used by several selected builds show a "2 builds" badge.
+
+### 3.4 Alternatives view (`UI/Views/Alternatives.lua`, tab `ALTS`)
+
+One scroll panel for the active build + phase, slot by slot in paperdoll order:
+
+```
+ [All ▸ ALT ▸ EASY]  [Hide owned]                       intro: "Alternatives to your BiS, easiest first"
+ HEAD   BiS: [★] Crown of Something ✓
+   [◇] Helm of X           ALT 2   ●●●○○
+        T0.5 set piece: Feralheart Cowl (Feralheart)
+        Drop: Baron Rivendare (Stratholme)
+        Quest: Anthion's Parting Words · needs: Just Compensation
+        "Good until Molten Core"
+   [⚑] Easy Hat            EASY    ●○○○○
+        Vendor: … · 3 more sources (open item detail)
+ NECK   …
+```
+
+* Entries: every ALT and EASY entry of the slot (rank order), each as an item line (ItemButton + name +
+  rank + effort pips). Underneath: set membership (`DataAPI:GetSetForItem`), up to three sources
+  (other faction removed via `src.side`, sorted by `UI.detail.SortedSources`, duplicate lines merged)
+  with unmet requirements, "N more sources", and the list note.
+* Header per slot: the slot's BiS item(s) with status, so the comparison is on one line.
+* Filter cycle All → ALT → EASY; "Hide owned" toggle. Empty result → `ALTS_EMPTY`.
+* `View:ScrollToSlot(slot)` (from the paperdoll "+N"): resets filters, scrolls to the slot header and
+  focuses its first item when the controller is active.
+* Focus: filter buttons, then every item button in reading order. Hints: A details, X obtained, Y pin.
+
+### 3.5 Sets view (`UI/Views/Sets.lua`, tab `SETS`)
+
+T0 (Dungeon Set 1) and T0.5 (Dungeon Set 2) for one class, plus the T0.5 upgrade questline.
+Logic in `Logic/Sets.lua` (SPEC_LOGIC §9.1), data in `data/world/sets.json`.
+
+```
+ ◀ Druid ▶  [Alliance]   T0 5/8 · T0.5 2/8 · next: Just Compensation
+┌ Wildheart (T0) ──────────────────────┐┌ T0.5 questline ───────────────────────────┐
+│ HEAD  [■] Wildheart Cowl   Drop: …    ││ 1 Bracers                       [current] │
+│ …                                      ││   hand in: [■] Wildheart Bracers         │
+│ (2)…(8) set bonuses                    ││   reward:  [■] Feralheart Bracers (Healer)│
+│ Feralheart (T0.5)                      ││   [x] A Supernatural Device   [Map]      │
+│        Caster Healer Melee Tank        ││    >  The Ectoplasmic Distiller [Map]    │
+│ HEAD   [■]    [■]    [■]   [■]         ││   [ ] …                                  │
+│ …   bonuses                            ││ 2 Belt + Gloves …                        │
+└────────────────────────────────────────┘└───────────────────────────────────────────┘
+```
+
+* Class selector (classes with sets; default = player class), faction toggle (default = player faction;
+  quests differ per faction for each class turn-in).
+* Left: T0 pieces with their first source, then the T0.5 variant table (one column per role variant,
+  the preferred role – from the active/selected build, `Sets:GetPreferredVariant` – highlighted), and the
+  set bonuses of both sets.
+* Right: the four chain stages in order; each shows the T0 pieces to hand in, the T0.5 reward (preferred
+  variant only when known, else all variants), the class turn-in quest, and the steps as
+  `[x]` done / ` > ` next / `[ ]` open / `[?]` unknown (no quest ID), "one of" steps marked. Quest
+  tooltip (giver, objectives); "Map" button pins the quest giver via `Waypoints:LocationForActivity`.
+* Summary line: owned T0 / T0.5 pieces and the next step of the chain.
+* Focus: selector, faction button, item buttons, Map buttons.
 
 ---
 
