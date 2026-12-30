@@ -269,7 +269,7 @@ function Widgets.Confirm(text, onYes, yesText)
     local L = ns.L
     if not confirm then
         confirm = Theme.CreatePanel(_G.UIParent, "BisJourneyConfirm")
-        confirm:SetSize(380, 130)
+        confirm:SetSize(380, 156)
         confirm:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 120)
         confirm:SetFrameStrata("FULLSCREEN_DIALOG")
         confirm:SetClampedToScreen(true)
@@ -281,9 +281,9 @@ function Widgets.Confirm(text, onYes, yesText)
         confirm.text:SetWordWrap(true)
         confirm.text:SetJustifyH("CENTER")
         confirm.yes = Theme.CreateButton(confirm, L["YES"], 140, 28)
-        confirm.yes:SetPoint("BOTTOMLEFT", confirm, "BOTTOMLEFT", 30, 14)
+        confirm.yes:SetPoint("BOTTOMLEFT", confirm, "BOTTOMLEFT", 30, 40)
         confirm.no = Theme.CreateButton(confirm, L["CANCEL"], 140, 28)
-        confirm.no:SetPoint("BOTTOMRIGHT", confirm, "BOTTOMRIGHT", -30, 14)
+        confirm.no:SetPoint("BOTTOMRIGHT", confirm, "BOTTOMRIGHT", -30, 40)
         confirm.no:SetScript("OnClick", function() confirm:Hide() end)
         confirm.yes:SetScript("OnClick", function()
             local fn = confirm.onYes
@@ -292,6 +292,9 @@ function Widgets.Confirm(text, onYes, yesText)
                 fn()
             end
         end)
+        confirm.hint, confirm.refreshHints = Widgets.CreateDialogHints(confirm, {
+            { button = "PAD1", label = L["HINT_SELECT"] }, { button = "PAD2", label = L["CANCEL"] },
+        })
         confirm:SetScript("OnHide", function()
             ns.FocusManager:PopContext("CONFIRM")
             if ns.Gamepad then ns.Gamepad:DetachWindow(confirm) end
@@ -305,6 +308,7 @@ function Widgets.Confirm(text, onYes, yesText)
     confirm.onYes = onYes
     Theme.FitToScreen(confirm)
     confirm:Show()
+    confirm.refreshHints()
     ns.FocusManager:PushContext("CONFIRM", {
         onBack = function() confirm:Hide() end,
         defaultFocus = function() return confirm.no end,

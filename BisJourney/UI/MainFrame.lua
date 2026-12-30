@@ -390,23 +390,25 @@ function UI:UpdateHints()
         local ctx = fm:GetContext()
         if ctx == "DETAIL" and self.detail and self.detail.GetHints then
             hints = self.detail:GetHints(fm:GetFocus())
-        else
+        elseif ctx == "MAIN" then
             local view = currentView()
             hints = view and view.GetHints and view:GetHints(fm:GetFocus())
         end
         hints = hints or {}
-        local base = {
-            { button = "PADLSHOULDER", label = L["HINT_TABS"] },
-            { button = "PAD2", label = L["HINT_CLOSE"] },
-        }
-        local merged = {}
-        for _, h in ipairs(hints) do
-            if #merged < 4 then
-                merged[#merged + 1] = h
-            end
+        local base = {}
+        if ctx == "MAIN" then
+            base = {
+                { button = "PAD2", label = L["HINT_CLOSE"] },
+                { button = "PADLSHOULDER", label = L["HINT_TABS"] },
+            }
+        elseif ctx == "DETAIL" then
+            base = { { button = "PAD2", label = L["HINT_CLOSE"] } }
         end
-        for _, h in ipairs(base) do
-            merged[#merged + 1] = h
+        local merged = {}
+        -- Keep the back and tab shortcuts visible even if long labels must be clipped.
+        for _, h in ipairs(base) do merged[#merged + 1] = h end
+        for _, h in ipairs(hints) do
+            if #merged < 6 then merged[#merged + 1] = h end
         end
         frame.hints:SetHints(merged)
     else

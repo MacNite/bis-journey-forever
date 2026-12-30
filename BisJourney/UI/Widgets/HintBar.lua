@@ -95,3 +95,24 @@ function Widgets.CreateHintBar(parent)
 
     return f
 end
+
+
+--- Compact wrapping hints for dialogs rather than a clipped horizontal footer.
+function Widgets.CreateDialogHints(parent, hints)
+    local f = Theme.FontString(parent, "GameFontHighlightSmall")
+    f:SetPoint("BOTTOMLEFT", parent, "BOTTOMLEFT", 6, 4)
+    f:SetPoint("BOTTOMRIGHT", parent, "BOTTOMRIGHT", -6, 4)
+    f:SetJustifyH("CENTER")
+    f:SetWordWrap(true)
+    local function refresh()
+        local parts = {}
+        for _, h in ipairs(hints) do
+            parts[#parts + 1] = Theme.Color(glyph(h.button), "HEADER") .. " " .. h.label
+        end
+        f:SetText(table.concat(parts, "  "))
+        f:SetShown(ns.Gamepad ~= nil and ns.Gamepad:GetMode() ~= "OFF"
+            and ns.Gamepad:IsEnabled() and ns.db.global.controller.hints ~= false)
+    end
+    refresh()
+    return f, refresh
+end

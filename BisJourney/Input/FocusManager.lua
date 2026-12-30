@@ -104,6 +104,11 @@ function FocusManager:GetContext()
     return c and c.name or nil
 end
 
+function FocusManager:GetContextOptions()
+    local c = top()
+    return c and c.opts
+end
+
 function FocusManager:PushContext(name, opts)
     for i = #contexts, 1, -1 do
         if contexts[i].name == name then

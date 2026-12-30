@@ -193,3 +193,93 @@ describe("Forever native controller arbitration", function()
         assert.is_true(gp:IsAttached(ns.UI:GetFrame()))
     end)
 end)
+
+describe("Controller-only dungeon and dialog workflow", function()
+    local ns, gp, fm
+    before_each(function()
+        ns = H.Load({ state = { gamepadEnabled = true, gamepadDevice = 0 }, char = { onboarded = true } })
+        ns.Builds:SetSelection({ "SHAMAN_RESTORATION", "SHAMAN_ELEMENTAL" })
+        ns.Builds:SetActive("SHAMAN_RESTORATION")
+        gp, fm = ns.Gamepad, ns.FocusManager
+        ns.SettingsView.Set("controller.mode", "NATIVE")
+    end)
+
+    it("reopens the pinned boss summary, navigates items, steps bosses and returns to summary", function()
+        WoWMock.state.instance = { name = "x", instanceId = 990001 }
+        WoWMock.FireEvent("PLAYER_ENTERING_WORLD")
+        BisJourney_ShowInstanceLoot()
+        local f = _G.BisJourneyToast
+        assert.is_true(f.summaryPanel:IsShown())
+        assert.is_true(f.hint:IsShown())
+        assert.is_true(f.pinned)
+        assert.truthy(fm:GetFocus().itemId)
+        f:RunScript("OnGamePadButtonDown", "PADDRIGHT")
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        f:RunScript("OnGamePadButtonDown", "PADRSHOULDER")
+        assert.equal("BOSS", ns.Toast.current.kind)
+        assert.is_false(f.summaryPanel:IsShown())
+        f:RunScript("OnGamePadButtonDown", "PAD3")
+        assert.is_false(f.pinned)
+        f:RunScript("OnGamePadButtonDown", "PAD4")
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        assert.is_true(f.summaryPanel:IsShown())
+        assert.is_true(f.pinned)
+        fm:SetFocus(f.mine[1])
+        f:RunScript("OnGamePadButtonDown", "PAD1")
+        assert.is_false(f:IsShown())
+        assert.is_true(ns.UI.detail:IsOpen())
+        gp:OnButtonDown("PAD2")
+        assert.is_false(ns.UI.detail:IsOpen())
+    end)
+
+    it("scrolls continuously with the right stick and stops at neutral or close", function()
+        ns.UI:Show("SETTINGS")
+        fm:_Reset()
+        fm.forceActive = true
+        local f, scroll = CreateFrame("Button", nil, UIParent), 0
+        fm:Register(f, { context = "TEST", scrollList = { offset = 0,
+            ScrollBy = function(_, delta) scroll = scroll + delta end } })
+        fm:PushContext("TEST", { defaultFocus = f })
+        gp:OnStick("Right", 0, -1, 1)
+        assert.equal(1, scroll)
+        gp.scrollRepeater:RunScript("OnUpdate", 0.1)
+        assert.equal(2, scroll)
+        gp:OnStick("Right", 0, 0, 0)
+        gp.scrollRepeater:RunScript("OnUpdate", 0.1)
+        assert.equal(2, scroll)
+        gp:OnStick("Right", 0, -1, 1)
+        ns.UI:Hide()
+        assert.is_false(gp.scrollRepeater:IsShown())
+    end)
+
+    it("shows dialog hints and defaults confirmation to cancel", function()
+        ns.UI:Show("SETTINGS")
+        local modal = ns.Widgets.Confirm("test", function() error("must not confirm") end)
+        assert.is_true(modal.hint:IsShown())
+        assert.equal(modal.no, fm:GetFocus())
+        gp:OnButtonDown("PAD2")
+        assert.is_false(modal:IsShown())
+        assert.equal("MAIN", fm:GetContext())
+    end)
+
+    it("requires confirmation before disabling navigation from Settings", function()
+        ns.UI:Show("SETTINGS")
+        local selector
+        for _, control in ipairs(ns.UI:GetView("SETTINGS").controls) do
+            if control.def and control.def.path == "controller.mode" then selector = control end
+        end
+        assert.truthy(selector)
+        selector:Select("OFF")
+        assert.equal("NATIVE", ns.db.global.controller.mode)
+        assert.equal("CONFIRM", fm:GetContext())
+        gp:OnButtonDown("PAD2")
+        assert.equal("NATIVE", ns.db.global.controller.mode)
+        selector:Select("OFF")
+        local modal = _G.BisJourneyConfirm
+        fm:SetFocus(modal.yes)
+        gp:OnButtonDown("PAD1")
+        assert.equal("OFF", ns.db.global.controller.mode)
+        assert.is_false(gp:IsAttached(ns.UI:GetFrame()))
+    end)
+
+end)

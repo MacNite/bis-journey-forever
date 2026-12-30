@@ -598,3 +598,6 @@ L["CONTROLLER_UNKNOWN"] = "Unbekannt"
 L["CONTROLLER_STATUS"] = "Controller: %s | Hardware: %s | Native Beta-Oberfläche: %s | Blizzard-Fokus: %s | ConsolePort: %s | Addon-Eingabe: %s"
 L["CONTROLLER_ON"] = "An"
 L["CONTROLLER_OFF"] = "Aus"
+
+L["TOAST_CONTROLLER_HINTS"] = "%s/%s Bosse · %s Details · %s Schließen · %s Anheften · %s Übersicht · %s Scrollen"
+L["CONTROLLER_DISABLE_CONFIRM"] = "Controller-Navigation ausschalten? Zum erneuten Einschalten brauchst du Maus oder Tastatur."

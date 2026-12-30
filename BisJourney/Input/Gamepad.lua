@@ -84,6 +84,14 @@ end
 local repeater = CreateFrame("Frame")
 repeater:Hide()
 Gamepad.repeater = repeater
+local scrollRepeater = CreateFrame("Frame")
+scrollRepeater:Hide()
+Gamepad.scrollRepeater = scrollRepeater
+
+local function stopScroll()
+    scrollRepeater.y, scrollRepeater.context = nil, nil
+    scrollRepeater:Hide()
+end
 
 local function startRepeat(button)
     repeater.button = button
@@ -103,7 +111,7 @@ Gamepad.StopRepeat = stopRepeat
 local function resetInput()
     stopRepeat()
     stickDir = nil
-    Gamepad.lastScroll = nil
+    stopScroll()
 end
 
 repeater:SetScript("OnUpdate", function(self, elapsed)
@@ -150,6 +158,35 @@ function Gamepad:OnButtonUp(button)
     stopRepeat(button)
 end
 
+local function scrollStep(y, elapsed)
+    local fm = ns.FocusManager
+    local focus = fm:GetFocus()
+    local opts = fm:IsFocusable(focus) and fm:GetOptions(focus)
+    local context = fm:GetContextOptions()
+    local list = opts and opts.scrollList
+    if not list and context and context.scrollList then list = context.scrollList() end
+    if not list or not list.ScrollBy then return end
+    if list.offset ~= nil then
+        scrollRepeater.rows = (scrollRepeater.rows or 0) + math.abs(y) * elapsed * 10
+        local count = math.floor(scrollRepeater.rows)
+        if count > 0 then
+            scrollRepeater.rows = scrollRepeater.rows - count
+            list:ScrollBy(y > 0 and -count or count)
+        end
+    else
+        list:ScrollBy(-y * SCROLL_SPEED * elapsed)
+    end
+end
+
+scrollRepeater:SetScript("OnUpdate", function(self, elapsed)
+    if not self.y or not Gamepad:OwnsInput() or Compat.InCombat()
+        or self.context ~= ns.FocusManager:GetContext() then
+        stopScroll()
+        return
+    end
+    scrollStep(self.y, math.min(elapsed, 0.1))
+end)
+
 --- Stick input: left stick navigates (with repeat), right stick scrolls the focused list/panel.
 function Gamepad:OnStick(stick, x, y, len)
     if not self:OwnsInput() or Compat.InCombat() then
@@ -175,22 +212,24 @@ function Gamepad:OnStick(stick, x, y, len)
                 self:OnButtonDown(dir)
             end
         end
-    elseif (stick == "Right" or stick == "Camera") and len >= 0.25 and math.abs(y) >= 0.25 then
-        local focus = ns.FocusManager:GetFocus()
-        local opts = ns.FocusManager:IsFocusable(focus) and ns.FocusManager:GetOptions(focus)
-        local list = opts and opts.scrollList
-        if list and list.ScrollBy then
-            local now = Compat.GetTime() or 0
-            if list.offset ~= nil then
-                -- row-based list: one row per 0.1 s at full deflection
-                if not self.lastScroll or now - self.lastScroll > 0.1 / len then
-                    self.lastScroll = now
-                    list:ScrollBy(y > 0 and -1 or 1)
-                end
-            else
-                list:ScrollBy(-y * SCROLL_SPEED * 0.016)
-            end
+    elseif stick == "Right" or stick == "Camera" then
+        if len < 0.25 or math.abs(y) < 0.25 then
+            stopScroll()
+            return
         end
+        if not self.active then
+            self.active = true
+            ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "ACTIVE")
+        end
+        local wasActive = scrollRepeater.y ~= nil and scrollRepeater.context == ns.FocusManager:GetContext()
+        scrollRepeater.context = ns.FocusManager:GetContext()
+        local reversed = wasActive and scrollRepeater.y * y < 0
+        scrollRepeater.y = y
+        if not wasActive or reversed then
+            scrollRepeater.rows = 1
+            scrollStep(y, 0.016)
+        end
+        scrollRepeater:Show()
     end
 end
 

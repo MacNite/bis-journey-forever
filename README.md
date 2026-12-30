@@ -94,7 +94,7 @@ World of Warcraft is a trademark of Blizzard Entertainment; this is an unofficia
 
 ### Forever Beta controller interface
 
-Bind **BiS Journey öffnen / schließen** (Open / close BiS Journey) and **Show loot of current instance**
+Bind **Open / close BiS Journey** and **Show loot of current instance**
 in the game's key bindings. AUTO prefers BiS Journey's native navigation when the Forever Beta controller
 interface is enabled; explicit CONSOLEPORT mode uses the optional bridge. `/bis controller` reports
 hardware, Beta UI availability, Blizzard focus and actual addon capture independently.
@@ -102,3 +102,19 @@ When Blizzard owns a focused native window, BiS Journey yields input and resumes
 Captured addon windows close at combat start; manually requested loot is queued until safe.
 The implementation observes the native focus manager when available without modifying its secure
 binding stack. Live Forever Beta controller and taint verification still requires in-client testing.
+
+
+Dungeon controls after using the instance loot binding:
+
+| Control (Xbox notation) | Action |
+|---|---|
+| D-pad / left stick | Focus loot and controls |
+| LB / RB | Previous / next boss |
+| A | Open focused item or activate control |
+| X | Pin / unpin the window |
+| Y | Reopen the full instance summary |
+| B | Close |
+| Right stick | Scroll boss summary |
+
+The summary shows relevant item counts per boss without mouse hover. External copy/paste for
+import/export still depends on the client or an attached keyboard.

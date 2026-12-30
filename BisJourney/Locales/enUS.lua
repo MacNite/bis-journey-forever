@@ -620,3 +620,6 @@ L["CONTROLLER_UNKNOWN"] = "Unknown"
 L["CONTROLLER_STATUS"] = "Controller: %s | Hardware: %s | Native Beta UI: %s | Blizzard focus: %s | ConsolePort: %s | Addon capture: %s"
 L["CONTROLLER_ON"] = "On"
 L["CONTROLLER_OFF"] = "Off"
+
+L["TOAST_CONTROLLER_HINTS"] = "%s/%s Bosses · %s Details · %s Close · %s Pin · %s Summary · %s Scroll"
+L["CONTROLLER_DISABLE_CONFIRM"] = "Turn off addon controller navigation? You will need a mouse or keyboard to turn it on again."
