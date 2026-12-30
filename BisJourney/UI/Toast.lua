@@ -5,7 +5,7 @@
     alts (+ "n more"). Modes (popups.mode): TOAST (auto-hide after popups.duration unless pinned, hovered or
     focused), MODAL (larger, centre, stays), CHAT (item links in chat), OFF. Queued in combat and during an
     encounter, flushed on PLAYER_REGEN_ENABLED. Never steals gamepad input: the binding "Show loot of current
-    instance" focuses it (D-pad left/right = boss stepper, A = details, B = close).
+    instance" focuses it (LB/RB = boss stepper, D-pad = focus, A = details, B = close).
 
       Toast:ShowSummary(instanceKey)  Toast:ShowBoss(bossKey, reason)  Toast:FocusOrShowCurrent()  Toast:Hide()
 
@@ -95,8 +95,23 @@ local function create()
         f.alts[i] = b
     end
     f.altMore = Theme.FontString(f, "GameFontDisableSmall")
-    f.altMore:SetPoint("TOPLEFT", f, "TOPLEFT", 70 + MAX_ALTS * 86, -74)
+    f.altMore:SetPoint("TOPLEFT", f, "TOPLEFT", 70, -88)
 
+    -- Manual summaries show boss counts directly, without requiring a mouse hover.
+    f.summaryPanel = Widgets.CreateScrollPanel(f, 414, 100)
+    f.summaryPanel:SetPoint("TOPLEFT", f, "TOPLEFT", 10, -102)
+    f.summaryText = Theme.FontString(f.summaryPanel.child, "GameFontHighlightSmall")
+    f.summaryText:SetPoint("TOPLEFT", f.summaryPanel.child, "TOPLEFT", 0, 0)
+    f.summaryText:SetPoint("TOPRIGHT", f.summaryPanel.child, "TOPRIGHT", 0, 0)
+    f.summaryText:SetJustifyH("LEFT")
+    f.summaryText:SetWordWrap(true)
+    f.summaryPanel:Hide()
+    f.hint = Theme.FontString(f, "GameFontHighlightSmall")
+    f.hint:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 8, 6)
+    f.hint:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -8, 6)
+    f.hint:SetWordWrap(true)
+    f.hint:SetJustifyH("CENTER")
+    f.hint:Hide()
 
     f.prev = Theme.CreateButton(f, L["TOAST_PREV"], 120, 24)
     f.prev:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 8, 8)
@@ -153,6 +168,7 @@ end
 
 local function position(f, modal)
     f:ClearAllPoints()
+    f.modal = modal
     local p = settings().point
     if modal then
         f:SetSize(520, 190)
@@ -166,6 +182,34 @@ local function position(f, modal)
     end
     Theme.FitToScreen(f)
 end
+
+local function updateLayout(f)
+    local summary = Toast.current and Toast.current.kind == "SUMMARY" and f.summaryLines
+        and (Toast.current.reopen or f.focused)
+    local showSummary = summary and #f.summaryLines > 0
+    f.summaryPanel:SetShown(not not showSummary)
+    if showSummary then
+        f.summaryText:SetText(table.concat(f.summaryLines, "\n"))
+        f.summaryPanel:SetContentHeight(math.max(#f.summaryLines * 16, f.summaryText:GetStringHeight() or 0))
+        f.summaryPanel:ScrollTo(0)
+    end
+    local hints = f.focused and ns.Gamepad and ns.Gamepad:GetMode() ~= "OFF" and ns.db.global.controller.hints ~= false
+    f.hint:SetShown(not not hints)
+    if hints then
+        local function glyph(button) return ns.Gamepad:GetGlyph(button) end
+        f.hint:SetText(L["TOAST_CONTROLLER_HINTS"]:format(glyph("PADLSHOULDER"), glyph("PADRSHOULDER"),
+            glyph("PAD1"), glyph("PAD2"), glyph("PAD3"), glyph("PAD4"), glyph("PADRSTICK")))
+    end
+    local bottom = hints and 44 or 8
+    for _, b in ipairs({ f.prev, f.details, f.next }) do b:ClearAllPoints() end
+    f.prev:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 8, bottom)
+    f.details:SetPoint("BOTTOM", f, "BOTTOM", 0, bottom)
+    f.next:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -8, bottom)
+    local base = Toast.current and Toast.current.kind == "NOTHING" and 60 or (f.modal and 190 or 150)
+    f:SetHeight(base + (showSummary and 106 or 0) + (hints and 36 or 0))
+    Theme.FitToScreen(f)
+end
+
 
 -- ---------------------------------------------------------------------------
 -- Content
@@ -267,6 +311,10 @@ function Toast:Request(req)
         -- keep only the newest request of each kind
         for i = #queue, 1, -1 do
             if queue[i].kind == req.kind then
+                -- An automatic event must not replace a deliberate request.
+                if queue[i].reason == "manual" and req.reason ~= "manual" then
+                    return false
+                end
                 table.remove(queue, i)
             end
         end
@@ -279,7 +327,7 @@ end
 function Toast:Present(req)
     local mode = settings().mode or "TOAST"
     -- Explicit minimap requests always show a window, even with automatic popups off.
-    if req.reopen and (mode == "OFF" or mode == "CHAT") then
+    if req.reason == "manual" and (mode == "OFF" or mode == "CHAT") then
         mode = "TOAST"
     end
     local instKey = req.instanceKey or (ns.InstanceTracker:GetCurrent() or {}).instanceKey
@@ -333,7 +381,7 @@ function Toast:Present(req)
         setRows(rel)
     end
     f.summaryLines = req.lines
-    f.pinned = req.reopen == true
+    f.pinned = req.reopen == true or (req.reason == "manual" and f:IsShown() and f.pinned == true)
     f.pin:SetLabel(f.pinned and L["TOAST_UNPIN"] or L["TOAST_PIN"])
     local duration = settings().duration or 12
     if req.kind == "NOTHING" then
@@ -341,7 +389,12 @@ function Toast:Present(req)
     end
     f.hideAt = (mode ~= "MODAL" and duration > 0) and duration or nil
     f:Show()
-    if not req.reopen and settings().sound ~= false and rel.mine[1] and rel.mine[1].need.rank == "BIS" then
+    updateLayout(f)
+    if f.focused and ns.FocusManager:GetContext() == CONTEXT then ns.FocusManager:RefreshVisual() end
+    if req.focus then
+        self:FocusCurrent()
+    end
+    if req.reason ~= "manual" and settings().sound ~= false and rel.mine[1] and rel.mine[1].need.rank == "BIS" then
         Theme.PlaySound("RAID_WARNING")
     end
     return true
@@ -360,7 +413,7 @@ function Toast:Flush()
     end
     -- A deliberate minimap request takes priority over automatic popups queued in combat.
     for i = #pending, 1, -1 do
-        if pending[i].reopen and self:Present(pending[i]) then
+        if pending[i].reason == "manual" and self:Present(pending[i]) then
             return
         end
     end
@@ -375,12 +428,12 @@ end
 
 --- Reopen the current instance summary manually (pinned, and combat-safe).
 --- Returns true inside a known instance, even when the request is queued.
-function Toast:ReopenSummary()
+function Toast:ReopenSummary(focus)
     local cur = ns.InstanceTracker and ns.InstanceTracker:GetCurrent()
     if not cur then
         return false
     end
-    self:Request({ kind = "SUMMARY", instanceKey = cur.instanceKey, reason = "manual", reopen = true })
+    self:Request({ kind = "SUMMARY", instanceKey = cur.instanceKey, reason = "manual", reopen = true, focus = focus })
     return true
 end
 
@@ -412,10 +465,12 @@ end
 
 --- Boss stepper; BJ_NEXT_BOSS(manual) re-renders the toast via the message handler.
 function Toast:Step(delta)
+    if blocked() then return nil end
     return ns.InstanceTracker:Step(delta)
 end
 
 function Toast:OpenDetails()
+    self:Hide()
     local loot = ns.UI:GetView("LOOT")
     ns.UI:Show("LOOT")
     if loot and loot.ShowCurrentInstance then
@@ -430,26 +485,44 @@ function Toast:FocusOrShowCurrent()
     if not cur then
         return false
     end
-    if not self:IsShown() then
-        local _, nextKey = ns.InstanceTracker:GetNextBoss()
-        local ok
-        if nextKey then
-            ok = self:Present({ kind = "BOSS", instanceKey = cur.instanceKey, bossKey = nextKey, reason = "manual" })
-        else
-            ok = self:Present({ kind = "SUMMARY", instanceKey = cur.instanceKey })
-        end
-        if not ok or settings().mode == "CHAT" then
-            return ok
-        end
-    end
+    return self:ReopenSummary(true)
+end
+
+--- Focus an already presented toast, never while combat or an encounter is active.
+function Toast:FocusCurrent()
+    if blocked() or not self:IsShown() then return false end
     local f = frame
+    if f.focused and ns.FocusManager:GetContext() == CONTEXT then
+        updateLayout(f)
+        return true
+    end
     f.focused = true
+    updateLayout(f)
     ns.FocusManager:PushContext(CONTEXT, {
         onBack = function() Toast:Hide() end,
-        defaultFocus = function() return f.details end,
+        defaultFocus = function()
+            for _, row in ipairs({ f.mine, f.alts }) do
+                for _, item in ipairs(row) do if item:IsShown() then return item end end
+            end
+            return f.details:IsShown() and f.details or f.close
+        end,
+        scrollList = function() return f.summaryPanel:IsShown() and f.summaryPanel or nil end,
         buttons = {
-            PADDLEFT = function() Toast:Step(-1) end,
-            PADDRIGHT = function() Toast:Step(1) end,
+            PADLSHOULDER = function() Toast:Step(-1) end,
+            PADRSHOULDER = function() Toast:Step(1) end,
+            PAD3 = function() Toast:TogglePinned() end,
+            PAD4 = function() Toast:ReopenSummary(true) end,
+            PAD1 = function()
+                local focused = ns.FocusManager:GetFocus()
+                if ns.FocusManager:IsFocusable(focused) and focused.itemId then
+                    Toast:Hide()
+                    focused:OpenDetail()
+                elseif ns.FocusManager:IsFocusable(focused) then
+                    ns.FocusManager:Activate("primary")
+                else
+                    ns.FocusManager:FocusDefault()
+                end
+            end,
         },
     })
     if ns.Gamepad then
@@ -478,10 +551,6 @@ function Toast:OnEnable()
         if reason ~= "manual" and not settings().beforeBoss then
             return
         end
-        if reason == "manual" then
-            Toast:Present({ kind = "BOSS", bossKey = bossKey, reason = reason })
-            return
-        end
         Toast:ShowBoss(bossKey, reason)
     end)
     ns:On("BJ_ENCOUNTER_STARTED", self, function()
@@ -506,5 +575,6 @@ function Toast:OnEnable()
     end)
     ns:RegisterEvent("ENCOUNTER_END", self, function()
         inEncounter = false
+        Compat.After(1, function() Toast:Flush() end)
     end)
 end

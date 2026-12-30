@@ -208,7 +208,13 @@ function View.BuildControls(parent, defs, context, panel, width)
                 tooltip = def.tooltip and L[def.tooltip] or nil,
                 values = def.values,
                 get = function() return getPath(def.path) end,
-                set = function(v) setPath(def.path, v) end,
+                set = function(v)
+                    if def.path == "controller.mode" and v == "OFF" and ns.Gamepad and ns.Gamepad:IsVisualActive() then
+                        Widgets.Confirm(L["CONTROLLER_DISABLE_CONFIRM"], function() setPath(def.path, v) end)
+                    else
+                        setPath(def.path, v)
+                    end
+                end,
             })
             c:SetPoint("TOPLEFT", parent, "TOPLEFT", 12, -y)
             c.value.bjScrollY = y

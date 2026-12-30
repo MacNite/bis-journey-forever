@@ -14,6 +14,7 @@ local Helpers = {}
 --- opts.char – fields merged into ns.char after login
 function Helpers.Load(opts)
     opts = opts or {}
+    _G.InputUtil, _G.GamepadMode = nil, nil
     dofile("tests/mocks/wow_api.lua")
     WoWMock.quietErrors = opts.quietErrors
     for k, v in pairs(opts.state or {}) do

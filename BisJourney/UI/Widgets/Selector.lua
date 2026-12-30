@@ -190,10 +190,14 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
         popup:EnableMouse(true)
         Theme.ApplyBackdrop(popup, "POPUP")
         popup.rows = {}
+        popup.hint, popup.refreshHints = Widgets.CreateDialogHints(popup, {
+            { button = "PAD1", label = ns.L["HINT_SELECT"] }, { button = "PAD2", label = ns.L["HINT_BACK"] },
+        })
         popup:SetScript("OnHide", function(self)
             if ns.FocusManager then
                 ns.FocusManager:PopContext("POPUP")
             end
+            if ns.Gamepad then ns.Gamepad:DetachWindow(self) end
             self.onPick = nil
         end)
         tinsert(_G.UISpecialFrames, "BisJourneyPopupList")
@@ -212,8 +216,8 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
     local bottom, top = anchor:GetBottom(), anchor:GetTop()
     local below, above = math.huge, math.huge
     if screenH > 0 and bottom and top then
-        below = math.floor((bottom - 2 - 10 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
-        above = math.floor((screenH - top - 2 - 10 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
+        below = math.floor((bottom - 2 - 40 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
+        above = math.floor((screenH - top - 2 - 40 - Theme.SCREEN_MARGIN / 2) / FOCUS_SIZE)
     end
     local wanted = math.min(#values, MAX_ROWS)
     local openUp = wanted > below and above > below
@@ -223,7 +227,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
         openUp, count = false, wanted
     end
     popup.count = count
-    popup:SetSize(width, count * FOCUS_SIZE + 10)
+    popup:SetSize(width, count * FOCUS_SIZE + 40)
     popup:ClearAllPoints()
     if openUp then
         popup:SetPoint("BOTTOMLEFT", anchor, "TOPLEFT", 0, 2)
@@ -303,6 +307,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
         render()
     end)
     popup:Show()
+    popup.refreshHints()
     if ns.FocusManager then
         ns.FocusManager:PushContext("POPUP", {
             onBack = closePopup,
@@ -311,6 +316,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
             end,
         })
     end
+    if ns.Gamepad then ns.Gamepad:AttachWindow(popup) end
     return popup
 end
 

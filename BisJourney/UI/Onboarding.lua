@@ -328,7 +328,7 @@ end
 
 local function createFrame()
     local f = Theme.CreatePanel(_G.UIParent, "BisJourneyOnboarding")
-    f:SetSize(620, 470)
+    f:SetSize(620, 498)
     f:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 40)
     f:SetClampedToScreen(true)
     f:SetFrameStrata("DIALOG")
@@ -345,13 +345,13 @@ local function createFrame()
     f.stepText:SetPoint("TOPRIGHT", f, "TOPRIGHT", -16, -18)
     f.page = CreateFrame("Frame", nil, f)
     f.page:SetPoint("TOPLEFT", f, "TOPLEFT", 20, -50)
-    f.page:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -20, 60)
+    f.page:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -20, 88)
     f.page:SetSize(580, 360)
     f.skip = Theme.CreateButton(f, L["BTN_SKIP"], 120, 30)
-    f.skip:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 16, 16)
+    f.skip:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", 16, 44)
     f.skip:SetScript("OnClick", function() Onboarding:Skip() end)
     f.next = Theme.CreateButton(f, L["BTN_NEXT"], 140, 30)
-    f.next:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -16, 16)
+    f.next:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -16, 44)
     f.next:SetScript("OnClick", function() Onboarding:Next() end)
     f.back = Theme.CreateButton(f, L["BTN_BACK"], 120, 30)
     f.back:SetPoint("RIGHT", f.next, "LEFT", -8, 0)
@@ -365,6 +365,10 @@ local function createFrame()
             ns.Gamepad:DetachWindow(f)
         end
     end)
+    f.hint, f.refreshHints = Widgets.CreateDialogHints(f, {
+        { button = "PAD1", label = L["HINT_SELECT"] }, { button = "PAD2", label = L["BTN_BACK"] },
+        { button = "PADLSHOULDER", label = L["BTN_BACK"] }, { button = "PADRSHOULDER", label = L["BTN_NEXT"] },
+    })
     f.pageWidgets = {}
     f:Hide()
     tinsert(_G.UISpecialFrames, "BisJourneyOnboarding")
@@ -418,6 +422,7 @@ function Onboarding:Show(force)
     if ns.Gamepad and ns.Gamepad.AttachWindow then
         ns.Gamepad:AttachWindow(frame)
     end
+    frame.refreshHints()
     self:ShowStep(1)
 end
 

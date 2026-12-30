@@ -614,3 +614,12 @@ _G.BINDING_HEADER_BISJOURNEY = "BiS Journey"
 _G.BINDING_NAME_BISJOURNEY_TOGGLE = "Open / close BiS Journey"
 _G.BINDING_NAME_BISJOURNEY_NEXTSTEP = "Show next step"
 _G.BINDING_NAME_BISJOURNEY_INSTANCE = "Show loot of current instance"
+
+L["HELP_CONTROLLER"] = "/bis controller – Show controller diagnostics"
+L["CONTROLLER_UNKNOWN"] = "Unknown"
+L["CONTROLLER_STATUS"] = "Controller: %s | Hardware: %s | Native Beta UI: %s | Blizzard focus: %s | ConsolePort: %s | Addon capture: %s"
+L["CONTROLLER_ON"] = "On"
+L["CONTROLLER_OFF"] = "Off"
+
+L["TOAST_CONTROLLER_HINTS"] = "%s/%s Bosses · %s Details · %s Close · %s Pin · %s Summary · %s Scroll"
+L["CONTROLLER_DISABLE_CONFIRM"] = "Turn off addon controller navigation? You will need a mouse or keyboard to turn it on again."

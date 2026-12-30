@@ -104,6 +104,11 @@ function FocusManager:GetContext()
     return c and c.name or nil
 end
 
+function FocusManager:GetContextOptions()
+    local c = top()
+    return c and c.opts
+end
+
 function FocusManager:PushContext(name, opts)
     for i = #contexts, 1, -1 do
         if contexts[i].name == name then
@@ -123,14 +128,15 @@ end
 
 --- Pop the named context (or the top one). Restores the previous context's last focus.
 function FocusManager:PopContext(name)
-    local removed
+    local removed, wasTop
     for i = #contexts, 1, -1 do
         if not name or contexts[i].name == name then
+            wasTop = i == #contexts
             removed = table.remove(contexts, i)
             break
         end
     end
-    if not removed then
+    if not removed or not wasTop then
         return
     end
     self:ClearFocus()
@@ -277,8 +283,15 @@ end
 
 --- Called when the controller mode changes (mouse use in AUTO mode hides visuals).
 function FocusManager:RefreshVisual()
-    if current and self:IsActive() then
-        showVisual(current)
+    if current and not self:IsFocusable(current) then
+        self:ClearFocus()
+    end
+    if self:IsActive() then
+        if current then
+            showVisual(current)
+        elseif top() then
+            self:FocusDefault()
+        end
     else
         hideVisual(current)
     end
@@ -299,11 +312,12 @@ function FocusManager:ClearFocus()
 end
 
 function FocusManager:SetFocus(widget)
+    if not widget or not self:IsFocusable(widget) then
+        if current == widget then self:ClearFocus() end
+        return nil
+    end
     if widget == current then
         return current
-    end
-    if not widget or not self:IsFocusable(widget) then
-        return nil
     end
     local prev = current
     hideVisual(prev)
@@ -330,6 +344,9 @@ function FocusManager:FocusDefault()
     local c = top()
     if not c then
         return nil
+    end
+    if current and not self:IsFocusable(current) then
+        self:ClearFocus()
     end
     local def = c.opts.defaultFocus
     if type(def) == "function" then
@@ -422,8 +439,16 @@ FocusManager.BUTTON_ACTIONS = BUTTON_ACTIONS
 
 --- Left/right: a focused selector cycles its value (opts.onLeft/onRight), otherwise spatial move.
 function FocusManager:LeftRight(dir)
-    local opts = current and registry[current]
-    local fn = opts and (dir == "left" and opts.onLeft or opts.onRight)
+    if not self:IsFocusable(current) then
+        return self:FocusDefault() ~= nil
+    end
+    local opts = registry[current]
+    local fn
+    if dir == "left" then
+        fn = opts.onLeft
+    elseif dir == "right" then
+        fn = opts.onRight
+    end
     if fn then
         fn(current)
         return true
@@ -445,9 +470,11 @@ function FocusManager:HandleButton(button)
         handlers[button]()
         return true
     end
-    if not current and button ~= "PAD2" and BUTTON_ACTIONS[button] then
+    if button ~= "PAD2" and BUTTON_ACTIONS[button] and not self:IsFocusable(current) then
+        local stale = current ~= nil
         self:FocusDefault()
-        if button:find("^PADD") then
+        -- Recover a hidden/disabled focus without activating a different control by accident.
+        if stale or button:find("^PADD") then
             return true
         end
     end

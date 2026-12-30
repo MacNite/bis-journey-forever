@@ -7,6 +7,12 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Controller-first dungeon navigation: instance binding reopens a pinned summary with scrollable boss counts, shoulder buttons step bosses, D-pad selects loot, A opens details, X toggles the pin, Y restores the summary and B closes. Add dialog hints, held right-stick scrolling and confirmation before disabling controller navigation.
+
+- Native Forever Beta controller support: detect the native UI separately, defer to Blizzard focus, prefer native navigation in AUTO, transfer capture between visible addon windows, release on combat, and expose `/bis controller` diagnostics.
+
+- Controller reliability: repair stale/hidden focus, directional dispatch, stick scrolling, failed input capture, repeat cancellation and ConsolePort fallback; queue manual dungeon requests in combat and retain pinning when stepping bosses.
+
 - **Minimap right-click inside a known instance** reopens the dungeon/raid loot summary, pinned by default;
   outside an instance it still opens Next Step. Manual requests queue in combat and work even if automatic
   popups are disabled or chat-only.

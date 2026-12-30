@@ -25,7 +25,7 @@ ExportUI.state = state
 
 local function create()
     frame = Theme.CreatePanel(_G.UIParent, "BisJourneyExport")
-    frame:SetSize(540, 400)
+    frame:SetSize(540, 428)
     frame:SetPoint("CENTER", _G.UIParent, "CENTER", 0, 40)
     frame:SetClampedToScreen(true)
     frame:SetFrameStrata("DIALOG")
@@ -60,7 +60,7 @@ local function create()
 
     local scroll = CreateFrame("ScrollFrame", nil, frame)
     scroll:SetPoint("TOPLEFT", frame, "TOPLEFT", 14, -100)
-    scroll:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -14, 150)
+    scroll:SetPoint("BOTTOMRIGHT", frame, "BOTTOMRIGHT", -14, 178)
     scroll:EnableMouseWheel(true)
     frame.scroll = scroll
 
@@ -102,7 +102,7 @@ local function create()
 
     local function button(text, x, onClick)
         local b = Theme.CreateButton(frame, text, 160, 28)
-        b:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", x, 12)
+        b:SetPoint("BOTTOMLEFT", frame, "BOTTOMLEFT", x, 40)
         b:SetScript("OnClick", onClick)
         ns.FocusManager:Register(b, { context = CONTEXT })
         return b
@@ -115,6 +115,9 @@ local function create()
     frame.apply = button(L["BTN_DO_IMPORT"], 190, function() ExportUI:ConfirmApply() end)
     frame.close = button(L["BTN_CLOSE"], 366, function() ExportUI:Hide() end)
 
+    frame.hint, frame.refreshHints = ns.Widgets.CreateDialogHints(frame, {
+        { button = "PAD1", label = L["HINT_SELECT"] }, { button = "PAD2", label = L["BTN_CLOSE"] },
+    })
     frame:SetScript("OnHide", function()
         frame.box:ClearFocus()
         ns.FocusManager:PopContext(CONTEXT)
@@ -134,6 +137,7 @@ local function open(mode)
     state.preview = nil
     Theme.FitToScreen(frame)
     frame:Show()
+    frame.refreshHints()
     ns.FocusManager:PushContext(CONTEXT, {
         onBack = function() ExportUI:Hide() end,
         defaultFocus = function() return mode == "EXPORT" and frame.selectAll or frame.box end,

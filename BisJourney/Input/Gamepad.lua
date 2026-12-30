@@ -26,6 +26,12 @@ Gamepad.REPEAT_DELAY, Gamepad.REPEAT_RATE = REPEAT_DELAY, REPEAT_RATE
 
 local attached = {} -- [frame] = true (wanted), frame.bjPadEnabled = applied
 local pendingApply = false
+local order, owner, watch = {}, nil, nil
+local nativeBlocked, nativeBeta
+local function externalFocus()
+    return Compat.IsNativeGamepadUIEnabled() == true and Compat.GetNativeGamepadFocus() ~= nil
+end
+local stickDir
 Gamepad.active = false -- last input came from the gamepad
 
 local function settings()
@@ -53,7 +59,7 @@ end
 --- Focus visuals + hint bar shown?
 function Gamepad:IsVisualActive()
     local mode = self:GetMode()
-    if mode == "OFF" or consolePortHandles() then
+    if mode == "OFF" or consolePortHandles() or externalFocus() then
         return false
     end
     if mode == "NATIVE" or mode == "CONSOLEPORT" then
@@ -65,7 +71,7 @@ end
 --- Should our windows capture gamepad buttons?
 function Gamepad:OwnsInput()
     local mode = self:GetMode()
-    if mode == "OFF" or consolePortHandles() then
+    if mode == "OFF" or consolePortHandles() or externalFocus() then
         return false
     end
     return self:IsEnabled() or mode == "NATIVE"
@@ -78,6 +84,14 @@ end
 local repeater = CreateFrame("Frame")
 repeater:Hide()
 Gamepad.repeater = repeater
+local scrollRepeater = CreateFrame("Frame")
+scrollRepeater:Hide()
+Gamepad.scrollRepeater = scrollRepeater
+
+local function stopScroll()
+    scrollRepeater.y, scrollRepeater.context = nil, nil
+    scrollRepeater:Hide()
+end
 
 local function startRepeat(button)
     repeater.button = button
@@ -94,9 +108,15 @@ local function stopRepeat(button)
 end
 Gamepad.StopRepeat = stopRepeat
 
+local function resetInput()
+    stopRepeat()
+    stickDir = nil
+    stopScroll()
+end
+
 repeater:SetScript("OnUpdate", function(self, elapsed)
-    if not self.button then
-        self:Hide()
+    if not self.button or not Gamepad:OwnsInput() or Compat.InCombat() or not ns.FocusManager:GetContext() then
+        resetInput()
         return
     end
     self.elapsed = self.elapsed + elapsed
@@ -110,6 +130,10 @@ local REPEATABLE = { PADDUP = true, PADDDOWN = true, PADDLEFT = true, PADDRIGHT 
 
 --- Button down from any attached frame. Returns true if consumed.
 function Gamepad:OnButtonDown(button)
+    if not self:OwnsInput() or Compat.InCombat() then
+        resetInput()
+        return false
+    end
     if not self.active then
         self.active = true
         ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "ACTIVE")
@@ -125,7 +149,7 @@ end
 function Gamepad:OnMouseUsed()
     if self.active and self:GetMode() == "AUTO" then
         self.active = false
-        stopRepeat()
+        resetInput()
         ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "MOUSE")
     end
 end
@@ -134,10 +158,41 @@ function Gamepad:OnButtonUp(button)
     stopRepeat(button)
 end
 
-local stickDir = nil
+local function scrollStep(y, elapsed)
+    local fm = ns.FocusManager
+    local focus = fm:GetFocus()
+    local opts = fm:IsFocusable(focus) and fm:GetOptions(focus)
+    local context = fm:GetContextOptions()
+    local list = opts and opts.scrollList
+    if not list and context and context.scrollList then list = context.scrollList() end
+    if not list or not list.ScrollBy then return end
+    if list.offset ~= nil then
+        scrollRepeater.rows = (scrollRepeater.rows or 0) + math.abs(y) * elapsed * 10
+        local count = math.floor(scrollRepeater.rows)
+        if count > 0 then
+            scrollRepeater.rows = scrollRepeater.rows - count
+            list:ScrollBy(y > 0 and -count or count)
+        end
+    else
+        list:ScrollBy(-y * SCROLL_SPEED * elapsed)
+    end
+end
+
+scrollRepeater:SetScript("OnUpdate", function(self, elapsed)
+    if not self.y or not Gamepad:OwnsInput() or Compat.InCombat()
+        or self.context ~= ns.FocusManager:GetContext() then
+        stopScroll()
+        return
+    end
+    scrollStep(self.y, math.min(elapsed, 0.1))
+end)
 
 --- Stick input: left stick navigates (with repeat), right stick scrolls the focused list/panel.
 function Gamepad:OnStick(stick, x, y, len)
+    if not self:OwnsInput() or Compat.InCombat() then
+        resetInput()
+        return
+    end
     x, y, len = tonumber(x) or 0, tonumber(y) or 0, tonumber(len) or 0
     if stick == "Left" or stick == "Movement" then
         local dir
@@ -157,22 +212,24 @@ function Gamepad:OnStick(stick, x, y, len)
                 self:OnButtonDown(dir)
             end
         end
-    elseif (stick == "Right" or stick == "Camera") and len >= 0.25 then
-        local focus = ns.FocusManager:GetFocus()
-        local opts = focus and ns.FocusManager:GetOptions(focus)
-        local list = opts and opts.scrollList
-        if list and list.ScrollBy then
-            local now = Compat.GetTime() or 0
-            if list.offset ~= nil then
-                -- row-based list: one row per 0.1 s at full deflection
-                if not self.lastScroll or now - self.lastScroll > 0.1 / len then
-                    self.lastScroll = now
-                    list:ScrollBy(y > 0 and -1 or 1)
-                end
-            else
-                list:ScrollBy(-y * SCROLL_SPEED * 0.016)
-            end
+    elseif stick == "Right" or stick == "Camera" then
+        if len < 0.25 or math.abs(y) < 0.25 then
+            stopScroll()
+            return
         end
+        if not self.active then
+            self.active = true
+            ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "ACTIVE")
+        end
+        local wasActive = scrollRepeater.y ~= nil and scrollRepeater.context == ns.FocusManager:GetContext()
+        scrollRepeater.context = ns.FocusManager:GetContext()
+        local reversed = wasActive and scrollRepeater.y * y < 0
+        scrollRepeater.y = y
+        if not wasActive or reversed then
+            scrollRepeater.rows = 1
+            scrollStep(y, 0.016)
+        end
+        scrollRepeater:Show()
     end
 end
 
@@ -184,66 +241,124 @@ local function setEnabled(frame, on)
     if not Compat.FrameSupportsGamePad(frame) then
         return false
     end
-    pcall(frame.EnableGamePadButton, frame, on)
-    if type(frame.EnableGamePadStick) == "function" then
-        pcall(frame.EnableGamePadStick, frame, on)
+    local ok, result = pcall(frame.EnableGamePadButton, frame, on)
+    if not ok or result == false then
+        return false
     end
     frame.bjPadEnabled = on or nil
+    if type(frame.EnableGamePadStick) == "function" then
+        local stickOK, stickResult = pcall(frame.EnableGamePadStick, frame, on and frame.bjPadStickScript == true)
+        frame.bjPadStickEnabled = stickOK and stickResult ~= false and on and frame.bjPadStickScript == true or nil
+    end
     return true
 end
 
 local function installScripts(frame)
     if frame.bjPadScripts then
-        return
+        return true
     end
-    frame.bjPadScripts = true
-    pcall(frame.SetScript, frame, "OnGamePadButtonDown", function(_, button) Gamepad:OnButtonDown(button) end)
-    pcall(frame.SetScript, frame, "OnGamePadButtonUp", function(_, button) Gamepad:OnButtonUp(button) end)
-    pcall(frame.SetScript, frame, "OnGamePadStick", function(_, stick, x, y, len) Gamepad:OnStick(stick, x, y, len) end)
+    local down = pcall(frame.SetScript, frame, "OnGamePadButtonDown", function(f, button) if f == owner and f.bjPadEnabled then Gamepad:OnButtonDown(button) end end)
+    local up = pcall(frame.SetScript, frame, "OnGamePadButtonUp", function(f, button) if f == owner then Gamepad:OnButtonUp(button) end end)
+    local stick = pcall(frame.SetScript, frame, "OnGamePadStick", function(f, name, x, y, len) if f == owner and f.bjPadStickEnabled then Gamepad:OnStick(name, x, y, len) end end)
+    frame.bjPadScripts = down and up or nil
+    frame.bjPadStickScript = stick or nil
+    return frame.bjPadScripts == true
 end
 
---- Apply the wanted state to every attached frame (out of combat only).
+--- One visible root owns input. Never edit Blizzard binding groups or override bindings.
+local function visibleRoot()
+    for i = #order, 1, -1 do
+        if attached[order[i]] and order[i]:IsShown() then return order[i] end
+    end
+end
+
+local function removeFromOrder(frame)
+    for i = #order, 1, -1 do
+        if order[i] == frame then table.remove(order, i) end
+    end
+end
+
+function Gamepad:GetStatus()
+    return {
+        hardware = self:IsEnabled(), nativeUI = Compat.IsNativeGamepadUIEnabled(),
+        nativeFocus = externalFocus(), mode = self:GetMode(),
+        consolePort = consolePortHandles(), captured = owner ~= nil and owner.bjPadEnabled == true,
+        window = owner,
+    }
+end
+
 function Gamepad:Apply()
     if Compat.InCombat() then
         pendingApply = true
         return false
     end
     pendingApply = false
-    local own = self:OwnsInput()
+    local root = visibleRoot()
+    if root and ns.ConsolePort then ns.ConsolePort:RegisterFrame(root) end
+    local target = self:OwnsInput() and root or nil
+    if owner ~= target or not target then resetInput() end
+    owner = nil
+    local success = true
+    -- Release the old root before enabling another; a failed release must not create two captures.
     for frame, wanted in pairs(attached) do
-        local on = wanted and own and frame:IsShown()
-        if on then
-            installScripts(frame)
+        if frame ~= target and frame.bjPadEnabled then
+            if not setEnabled(frame, false) then
+                success = false
+                ns:Debug("Gamepad: input release rejected")
+            end
         end
-        if (frame.bjPadEnabled == true) ~= (on == true) then
-            setEnabled(frame, on)
+        if not wanted and not frame.bjPadEnabled then attached[frame] = nil end
+    end
+    if target and success then
+        if not installScripts(target) then
+            success = false
+            ns:Debug("Gamepad: button handler unavailable")
+        elseif not target.bjPadEnabled and not setEnabled(target, true) then
+            success = false
+            ns:Debug("Gamepad: input capture rejected")
+        else
+            owner = target
         end
     end
-    return true
+    nativeBlocked, nativeBeta = externalFocus(), Compat.IsNativeGamepadUIEnabled()
+    return success
+end
+
+local function updateWatch()
+    if #order > 0 and not watch then
+        watch = Compat.NewTicker(0.2, function()
+            if nativeBlocked ~= externalFocus() or nativeBeta ~= Compat.IsNativeGamepadUIEnabled() then
+                nativeBlocked, nativeBeta = externalFocus(), Compat.IsNativeGamepadUIEnabled()
+                Gamepad:Apply()
+                ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "NATIVE_UI")
+            end
+        end)
+    elseif #order == 0 and watch then
+        watch:Cancel()
+        watch = nil
+    end
 end
 
 function Gamepad:AttachWindow(frame)
-    if not frame then
-        return
-    end
+    if not frame then return end
     attached[frame] = true
-    if ns.ConsolePort then
-        ns.ConsolePort:RegisterFrame(frame)
-    end
+    removeFromOrder(frame)
+    order[#order + 1] = frame
     self:Apply()
+    updateWatch()
 end
 
 function Gamepad:DetachWindow(frame)
-    if not frame then
-        return
-    end
-    stopRepeat()
+    if not frame then return end
+    resetInput()
     attached[frame] = false
+    removeFromOrder(frame)
     self:Apply()
+    updateWatch()
 end
 
 function Gamepad:IsAttached(frame)
-    return attached[frame] == true and frame.bjPadEnabled == true
+    return frame == owner and attached[frame] == true and frame.bjPadEnabled == true
 end
 
 -- ---------------------------------------------------------------------------
@@ -355,14 +470,14 @@ function Gamepad:OnEnable()
     ns:RegisterEvent("GAME_PAD_ACTIVE_CHANGED", self, function(_, _, isActive)
         Gamepad.active = isActive == true
         if not Gamepad.active then
-            stopRepeat()
+            resetInput()
         end
         changed("ACTIVE")
     end)
     ns:RegisterEvent("GAME_PAD_CONNECTED", self, function() changed("CONNECTED") end)
     ns:RegisterEvent("GAME_PAD_DISCONNECTED", self, function()
         Gamepad.active = false
-        stopRepeat()
+        resetInput()
         changed("DISCONNECTED")
     end)
     ns:RegisterEvent("PLAYER_REGEN_ENABLED", self, function()
@@ -370,7 +485,24 @@ function Gamepad:OnEnable()
             Gamepad:Apply()
         end
     end)
-    ns:RegisterEvent("PLAYER_REGEN_DISABLED", self, function() stopRepeat() end)
+    ns:RegisterEvent("PLAYER_REGEN_DISABLED", self, function()
+        resetInput()
+        -- EnableGamePadButton can be restricted in combat. Hiding our own unprotected
+        -- windows releases delivery without mutating secure bindings in combat.
+        if owner and owner.bjPadEnabled then
+            local closing = {}
+            for i = #order, 1, -1 do closing[#closing + 1] = order[i] end
+            for _, frame in ipairs(closing) do
+                if frame:IsShown() then Compat.Try(frame.Hide, frame) end
+            end
+        end
+        owner = nil
+        pendingApply = true
+    end)
+    ns:RegisterEvent("GAME_PAD_CONFIGS_CHANGED", self, function() changed("CONFIG") end)
+    ns:RegisterEvent("ADDON_LOADED", self, function(_, _, name)
+        if name == "ConsolePort" then changed("CONSOLEPORT") end
+    end)
     ns:On("BJ_SETTINGS_CHANGED", self, function(_, _, path)
         if type(path) == "string" and path:find("^controller") then
             changed("SETTINGS")

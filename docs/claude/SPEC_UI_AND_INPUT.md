@@ -324,7 +324,9 @@ in combat or inside an instance (then a one-line chat hint + minimap button puls
 * Combat: queue while `InCombatLockdown()` / after `BJ_ENCOUNTER_STARTED`, flush on `PLAYER_REGEN_ENABLED`.
 * Modes: TOAST (default), MODAL (larger centre window until closed), CHAT (item links in chat), OFF.
 * Controller: the toast never steals gamepad input. The binding "Show loot of current instance" focuses
-  it: D-pad left/right = boss stepper, A = details, B = close.
+  and reopens the pinned summary: D-pad = spatial loot focus, LB/RB = boss stepper,
+  A = details, B = close, X = pin/unpin, Y = summary, right stick = scroll boss counts.
+  The manual summary displays per-boss counts without hover.
 * "Nothing on your lists here" small toast once per run (setting).
 * Optional "Post my needs to party" button (never automatic, out of combat).
 
@@ -413,12 +415,17 @@ Also register a category in the Blizzard Settings panel (`Compat.RegisterSetting
   (last input device was the gamepad); connection events `GAME_PAD_CONNECTED/DISCONNECTED`.
 * `controller.mode`: AUTO (focus visuals + hint bar while `active`), NATIVE (always), CONSOLEPORT
   (bridge §18 if ConsolePort is loaded, else NATIVE), OFF. Fire `BJ_CONTROLLER_MODE_CHANGED`.
-* When a BiS Journey window that owns input is shown (main window, onboarding, popup list, focused
-  toast) and the mode is active: `frame:EnableGamePadButton(true)` (+ `EnableGamePadStick` if present),
+* Detect the native Forever Beta UI separately via InputUtil.IsGamepadUIEnabled. Observe the active
+  Blizzard FrameControlsManager frame read-only and yield capture while it is visible; never mutate
+  the native secure binding stack. AUTO prefers the native route when the Beta is enabled.
+* Only the foremost attached BiS Journey root (main window, onboarding, selector, confirmation, export
+  or focused toast) can own raw input. While that mode is active: `frame:EnableGamePadButton(true)` (+ `EnableGamePadStick` if present),
   `OnGamePadButtonDown` → `FocusManager:HandleButton(button)`, `OnGamePadStick` → navigation/scroll.
   All calls existence-checked and pcall-guarded; change input/propagation settings only out of combat
   (fallback: `SetPropagateKeyboardInput`). While our window is open it behaves like a Blizzard menu
-  and consumes navigation buttons; `PADSYSTEM`/`PADSOCIAL` are never consumed.
+  and consumes navigation buttons; `PADSYSTEM`/`PADSOCIAL` are never handled by addon navigation.
+  Hide captured addon windows on combat start; release capture on close, restore the previous root on
+  modal close. Right-stick scrolling repeats while held and stops on neutral, context change or release.
 * Default mapping:
 
 | Button | Action |
@@ -470,10 +477,10 @@ Also register a category in the Blizzard Settings panel (`Compat.RegisterSetting
 
 ## 18. ConsolePort integration (`Input/ConsolePort.lua`)
 
-* If ConsolePort is loaded and mode is AUTO or CONSOLEPORT: register our top-level frames with its
+* If ConsolePort is loaded and mode is CONSOLEPORT or AUTO with no native Beta interface: register our top-level frames with its
   interface cursor (check the available API at runtime, e.g. `ConsolePort.AddInterfaceCursorFrame`;
   versions differ – existence checks only, never hard errors) and disable native focus handling while
-  ConsolePort's cursor is active to avoid double input.
+  ConsolePort's cursor is active to avoid double input; rejected registration falls back to native capture.
 * Our buttons are standard `Button`s with `OnClick` and `OnEnter` tooltips, so ConsolePort can click
   and hover them.
 
