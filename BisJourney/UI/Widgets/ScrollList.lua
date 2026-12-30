@@ -294,6 +294,7 @@ function Widgets.Confirm(text, onYes, yesText)
         end)
         confirm:SetScript("OnHide", function()
             ns.FocusManager:PopContext("CONFIRM")
+            if ns.Gamepad then ns.Gamepad:DetachWindow(confirm) end
         end)
         ns.FocusManager:Register(confirm.yes, { context = "CONFIRM" })
         ns.FocusManager:Register(confirm.no, { context = "CONFIRM" })
@@ -308,5 +309,6 @@ function Widgets.Confirm(text, onYes, yesText)
         onBack = function() confirm:Hide() end,
         defaultFocus = function() return confirm.no end,
     })
+    if ns.Gamepad then ns.Gamepad:AttachWindow(confirm) end
     return confirm
 end

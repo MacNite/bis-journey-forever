@@ -34,6 +34,7 @@ function CP:IsActive()
     if mode ~= "AUTO" and mode ~= "CONSOLEPORT" then
         return false
     end
+    if mode == "AUTO" and Compat.IsNativeGamepadUIEnabled() == true then return false end
     return self:IsAvailable() and not self.failed
 end
 

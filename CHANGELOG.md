@@ -7,6 +7,8 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Native Forever Beta controller support: detect the native UI separately, defer to Blizzard focus, prefer native navigation in AUTO, transfer capture between visible addon windows, release on combat, and expose `/bis controller` diagnostics.
+
 - Controller reliability: repair stale/hidden focus, directional dispatch, stick scrolling, failed input capture, repeat cancellation and ConsolePort fallback; queue manual dungeon requests in combat and retain pinning when stepping bosses.
 
 - **Minimap right-click inside a known instance** reopens the dungeon/raid loot summary, pinned by default;

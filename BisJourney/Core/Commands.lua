@@ -22,6 +22,7 @@ local function printHelp()
     print("  " .. L["HELP_EXPORT"])
     print("  " .. L["HELP_VERSION"])
     print("  " .. L["HELP_DEBUG"])
+    print("  " .. L["HELP_CONTROLLER"])
 end
 
 --- Open/close the main window.
@@ -47,6 +48,15 @@ local commands = {
     [""] = function() ns:Toggle() end,
     next = function() ns:ShowNextStep() end,
     version = printStatus,
+    controller = function()
+        local status = ns.Gamepad:GetStatus()
+        local function flag(value)
+            if value == nil then return L["CONTROLLER_UNKNOWN"] end
+            return value and L["CONTROLLER_ON"] or L["CONTROLLER_OFF"]
+        end
+        ns:Print(L["CONTROLLER_STATUS"]:format(status.mode, flag(status.hardware), flag(status.nativeUI),
+            flag(status.nativeFocus), flag(status.consolePort or false), flag(status.captured)))
+    end,
     settings = function() ns.UI:OpenSettings() end,
     config = function() ns.UI:OpenSettings() end,
     instance = function() ns:ShowInstanceLoot() end,

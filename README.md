@@ -25,7 +25,7 @@ just entered.
   then best upgrade per effort)
 * **Dungeon popups**: on entering an instance and before each boss – what can drop for you and your alts
 * Simple **onboarding** per character (one or several builds, class pre-selected), dual-spec aware
-* **Mouse & keyboard** by default, fully usable with the **WoW Forever gamepad** (ConsolePort supported)
+* **Mouse & keyboard** by default, controller navigation via the **WoW Forever gamepad** (optional ConsolePort bridge)
 * **Minimap button** / Addon Compartment / DataBroker, item **tooltip lines**, **loot highlight**,
   **waypoints** (TomTom or built-in)
 * **Custom lists**: set any item as *your* BiS / alternative / easy pick, reorder, remove, reset
@@ -90,3 +90,15 @@ and are kept in `web/icons.json`; refresh them with `python tools/build_site.py 
 
 [GPL-3.0](LICENSE). Bundled libraries in `BisJourney/Libs/` keep their own licenses.
 World of Warcraft is a trademark of Blizzard Entertainment; this is an unofficial fan project.
+
+
+### Forever Beta controller interface
+
+Bind **BiS Journey öffnen / schließen** (Open / close BiS Journey) and **Show loot of current instance**
+in the game's key bindings. AUTO prefers BiS Journey's native navigation when the Forever Beta controller
+interface is enabled; explicit CONSOLEPORT mode uses the optional bridge. `/bis controller` reports
+hardware, Beta UI availability, Blizzard focus and actual addon capture independently.
+When Blizzard owns a focused native window, BiS Journey yields input and resumes once it closes.
+Captured addon windows close at combat start; manually requested loot is queued until safe.
+The implementation observes the native focus manager when available without modifying its secure
+binding stack. Live Forever Beta controller and taint verification still requires in-client testing.

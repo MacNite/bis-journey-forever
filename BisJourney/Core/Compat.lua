@@ -1019,6 +1019,25 @@ function Compat.IsGamePadActive()
     return type(id) == "number" and id >= 0
 end
 
+--- Native Forever Beta interface is distinct from the hardware setting.
+--- nil means the client does not expose a readable capability.
+function Compat.IsNativeGamepadUIEnabled()
+    local value = try(api("InputUtil", "IsGamepadUIEnabled", nil))
+    if type(value) == "boolean" then return value end
+end
+
+--- Observe native UI focus without touching Blizzard's secure input/binding stack.
+function Compat.GetNativeGamepadFocus()
+    local mode = Safe(G.GamepadMode)
+    if not Compat.CanAccessTable(mode) then return nil end
+    local manager = Safe(mode.FrameControlsManager)
+    if not Compat.CanAccessTable(manager) then return nil end
+    local frame = try(manager.GetActiveFrame, manager)
+    if not Compat.CanAccessTable(frame) then return nil end
+    local shown = try(frame.IsShown, frame)
+    if shown == true then return frame end
+end
+
 function Compat.SetVibration(kind, intensity)
     local fn = api("C_GamePad", "SetVibration", nil)
     if fn then

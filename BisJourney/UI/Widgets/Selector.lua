@@ -194,6 +194,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
             if ns.FocusManager then
                 ns.FocusManager:PopContext("POPUP")
             end
+            if ns.Gamepad then ns.Gamepad:DetachWindow(self) end
             self.onPick = nil
         end)
         tinsert(_G.UISpecialFrames, "BisJourneyPopupList")
@@ -311,6 +312,7 @@ function Widgets.OpenPopupList(anchor, values, current, onPick)
             end,
         })
     end
+    if ns.Gamepad then ns.Gamepad:AttachWindow(popup) end
     return popup
 end
 

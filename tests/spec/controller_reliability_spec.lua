@@ -118,3 +118,78 @@ describe("Controller reliability", function()
         assert.equal(boss, ns.Toast.current.bossKey)
     end)
 end)
+
+describe("Forever native controller arbitration", function()
+    local ns, gp, active, beta
+    before_each(function()
+        ns = H.Load({ state = { gamepadEnabled = true, gamepadDevice = 0 }, char = { onboarded = true } })
+        gp, active, beta = ns.Gamepad, nil, true
+        _G.InputUtil = { IsGamepadUIEnabled = function() return beta end }
+        _G.GamepadMode = { FrameControlsManager = { GetActiveFrame = function() return active end } }
+    end)
+
+    it("distinguishes the native Beta UI from raw hardware and yields to Blizzard focus", function()
+        ns.UI:Show("SETTINGS")
+        local f = ns.UI:GetFrame()
+        assert.is_true(gp:GetStatus().hardware)
+        assert.is_true(gp:GetStatus().nativeUI)
+        assert.is_true(gp:IsAttached(f))
+        active = CreateFrame("Frame", nil, UIParent)
+        WoWMock.Advance(0.25)
+        assert.is_false(gp:IsAttached(f))
+        assert.is_false(gp:OnButtonDown("PAD1"))
+        active:Hide()
+        WoWMock.Advance(0.25)
+        assert.is_true(gp:IsAttached(f))
+        beta = false
+        WoWMock.Advance(0.25)
+        assert.is_false(gp:GetStatus().nativeUI)
+        assert.is_true(gp:IsAttached(f))
+    end)
+
+    it("uses only one root and restores the previous root on dialog closure", function()
+        ns.UI:Show("SETTINGS")
+        local f = ns.UI:GetFrame()
+        local modal = ns.Widgets.Confirm("test", function() end)
+        assert.is_false(gp:IsAttached(f))
+        assert.is_true(gp:IsAttached(modal))
+        f:RunScript("OnGamePadButtonDown", "PAD2")
+        assert.is_true(modal:IsShown())
+        modal:RunScript("OnGamePadButtonDown", "PAD2")
+        assert.is_false(modal:IsShown())
+        assert.is_true(gp:IsAttached(f))
+    end)
+
+    it("hides captured windows on entering combat and does not reopen them", function()
+        ns.UI:Show("SETTINGS")
+        local f = ns.UI:GetFrame()
+        local modal = ns.Widgets.Confirm("test", function() end)
+        WoWMock.state.inCombat = true
+        WoWMock.FireEvent("PLAYER_REGEN_DISABLED")
+        assert.is_false(modal:IsShown())
+        assert.is_false(f:IsShown())
+        WoWMock.state.inCombat = false
+        WoWMock.FireEvent("PLAYER_REGEN_ENABLED")
+        assert.is_false(f:IsShown())
+        assert.is_false(gp:IsAttached(modal))
+    end)
+
+    it("prefers native Beta over ConsolePort in AUTO but respects explicit ConsolePort", function()
+        _G.ConsolePort = { AddInterfaceCursorFrame = function() return true end }
+        ns.UI:Show("SETTINGS")
+        assert.is_true(gp:IsAttached(ns.UI:GetFrame()))
+        ns.SettingsView.Set("controller.mode", "CONSOLEPORT")
+        assert.is_false(gp:IsAttached(ns.UI:GetFrame()))
+        assert.is_true(ns.ConsolePort:IsActive())
+        _G.ConsolePort = nil
+    end)
+
+    it("tolerates missing or restricted native-focus APIs", function()
+        _G.InputUtil = { IsGamepadUIEnabled = function() error("restricted") end }
+        assert.is_nil(ns.Compat.IsNativeGamepadUIEnabled())
+        _G.GamepadMode.FrameControlsManager.GetActiveFrame = function() return WoWMock.Secret() end
+        assert.is_nil(ns.Compat.GetNativeGamepadFocus())
+        ns.UI:Show("SETTINGS")
+        assert.is_true(gp:IsAttached(ns.UI:GetFrame()))
+    end)
+end)
