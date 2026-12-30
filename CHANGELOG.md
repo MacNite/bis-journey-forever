@@ -7,6 +7,10 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- **Minimap right-click inside a known instance** reopens the dungeon/raid loot summary, pinned by default;
+  outside an instance it still opens Next Step. Manual requests queue in combat and work even if automatic
+  popups are disabled or chat-only.
+
 - **Journey reworked** so it says what to do next:
   - Builds without a curated route (27 of 28) get **Gear goals**: the next upgrade for every slot that isn't
     done, with its rank, one source and the first thing blocking it. Marking an item obtained there offers

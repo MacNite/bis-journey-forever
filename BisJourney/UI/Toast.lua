@@ -278,17 +278,24 @@ end
 
 function Toast:Present(req)
     local mode = settings().mode or "TOAST"
+    -- Explicit minimap requests always show a window, even with automatic popups off.
+    if req.reopen and (mode == "OFF" or mode == "CHAT") then
+        mode = "TOAST"
+    end
     local instKey = req.instanceKey or (ns.InstanceTracker:GetCurrent() or {}).instanceKey
     if not instKey then
         return false
     end
     local instName = ns.Format.InstanceName(instKey)
     local title, rel
-    if req.kind == "SUMMARY" then
-        local summary = ns.InstanceTracker:GetSummary(instKey)
-        if #summary == 0 then
+    local summary = req.kind == "SUMMARY" and ns.InstanceTracker:GetSummary(instKey)
+    if summary and #summary == 0 then
+        if not req.reopen then
             return false
         end
+        req.kind = "NOTHING"
+    end
+    if req.kind == "SUMMARY" then
         local _, nextKey = ns.InstanceTracker:GetNextBoss()
         title = nextKey and L["TOAST_TITLE_NEXT"]:format(instName, ns.Format.BossName(instKey, nextKey)) or instName
         rel = ns.InstanceTracker:GetRelevant(instKey)
@@ -326,15 +333,15 @@ function Toast:Present(req)
         setRows(rel)
     end
     f.summaryLines = req.lines
-    f.pinned = false
-    f.pin:SetLabel(L["TOAST_PIN"])
+    f.pinned = req.reopen == true
+    f.pin:SetLabel(f.pinned and L["TOAST_UNPIN"] or L["TOAST_PIN"])
     local duration = settings().duration or 12
     if req.kind == "NOTHING" then
         duration = math.min(duration > 0 and duration or 6, 6)
     end
     f.hideAt = (mode ~= "MODAL" and duration > 0) and duration or nil
     f:Show()
-    if settings().sound ~= false and rel.mine[1] and rel.mine[1].need.rank == "BIS" then
+    if not req.reopen and settings().sound ~= false and rel.mine[1] and rel.mine[1].need.rank == "BIS" then
         Theme.PlaySound("RAID_WARNING")
     end
     return true
@@ -351,6 +358,12 @@ function Toast:Flush()
     for i = #queue, 1, -1 do
         queue[i] = nil
     end
+    -- A deliberate minimap request takes priority over automatic popups queued in combat.
+    for i = #pending, 1, -1 do
+        if pending[i].reopen and self:Present(pending[i]) then
+            return
+        end
+    end
     -- the newest boss popup wins over an older summary; requests the settings no longer allow are dropped
     for i = #pending, 1, -1 do
         if self:Allows(pending[i]) then
@@ -358,6 +371,17 @@ function Toast:Flush()
             return
         end
     end
+end
+
+--- Reopen the current instance summary manually (pinned, and combat-safe).
+--- Returns true inside a known instance, even when the request is queued.
+function Toast:ReopenSummary()
+    local cur = ns.InstanceTracker and ns.InstanceTracker:GetCurrent()
+    if not cur then
+        return false
+    end
+    self:Request({ kind = "SUMMARY", instanceKey = cur.instanceKey, reason = "manual", reopen = true })
+    return true
 end
 
 function Toast:ShowSummary(instanceKey)

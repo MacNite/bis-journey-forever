@@ -5,7 +5,7 @@
         source "BisJourney" is created (text = Planner:GetBrokerText(), OnClick, OnTooltipShow).
       * If LibDBIcon-1.0 is also available it renders the minimap button (button bags supported);
         otherwise a built-in draggable minimap button is used (position: db.global.minimap.minimapPos).
-    Clicks: left = toggle window, right = Journey / next step, shift-left = settings.
+    Clicks: left = toggle window, right = instance summary (or next step outside), shift-left = settings.
     The Addon Compartment entry (TOC AddonCompartmentFunc*) is always available (Core/Commands.lua).
 
     Spec: docs/claude/SPEC_UI_AND_INPUT.md §10
@@ -22,6 +22,9 @@ local ICON = Theme.textures.ICON
 
 local function onClick(_, button)
     if button == "RightButton" then
+        if ns.Toast and ns.Toast:ReopenSummary() then
+            return
+        end
         ns.UI:ShowNextStep()
     elseif _G.IsShiftKeyDown and _G.IsShiftKeyDown() then
         ns.UI:OpenSettings()

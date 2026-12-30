@@ -318,6 +318,9 @@ in combat or inside an instance (then a one-line chat hint + minimap button puls
 * Triggers: `BJ_INSTANCE_ENTERED` (instance summary: bosses with relevant items) and `BJ_NEXT_BOSS`.
 * ≤ 6 item icons for the current character, ≤ 4 for alts (+ "n more"), alt names class-coloured.
 * Auto-hide after `popups.duration` (0 = stay) unless pinned, hovered or focused. Movable; position saved.
+* Right-clicking the minimap inside a known instance manually reopens the summary (or the no-loot toast),
+  pinned by default, silent, and queued during combat. Manual reopening uses a window even in CHAT/OFF;
+  an explicit reopen takes priority over queued automatic popups.
 * Combat: queue while `InCombatLockdown()` / after `BJ_ENCOUNTER_STARTED`, flush on `PLAYER_REGEN_ENABLED`.
 * Modes: TOAST (default), MODAL (larger centre window until closed), CHAT (item links in chat), OFF.
 * Controller: the toast never steals gamepad input. The binding "Show loot of current instance" focuses
@@ -332,7 +335,8 @@ in combat or inside an instance (then a one-line chat hint + minimap button puls
 * Icon: `Theme.textures.ICON` = `Interface\Icons\INV_Misc_Map_01` (a parchment map – "journey"), the same
   in the TOC `IconTexture`, the window title and the onboarding macro (maintainer feedback 2026-12-10).
 * LibDataBroker object `"BisJourney"` (type `data source`): icon, `text = Planner:GetBrokerText()`,
-  `OnClick` (left: toggle window, right: Journey/next step, shift-left: settings), `OnTooltipShow`
+  `OnClick` (left: toggle window, right: reopen instance summary inside a known instance or Journey/next
+  step elsewhere, shift-left: settings), `OnTooltipShow`
   (progress per selected build + next 3 steps).
 * `LibDBIcon:Register("BisJourney", obj, ns.db.global.minimap)`; hide/show from Settings.
 * Fallback if the libraries are missing: built-in draggable minimap button.
