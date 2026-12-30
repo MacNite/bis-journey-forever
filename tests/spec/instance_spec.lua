@@ -168,6 +168,63 @@ describe("Toast", function()
         assert.is_false(f:IsShown())
     end)
 
+    it("right-click reopens the expired instance summary, pinned until unpinned", function()
+        enter({ name = "x", instanceId = 990001 })
+        local f = _G.BisJourneyToast
+        f:RunScript("OnUpdate", 30)
+        assert.is_false(f:IsShown())
+
+        _G.BisJourneyMinimapButton:RunScript("OnClick", "RightButton")
+        assert.is_true(f:IsShown())
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        assert.is_true(f.pinned)
+        f:RunScript("OnUpdate", 30)
+        assert.is_true(f:IsShown())
+
+        ns.Toast:TogglePinned()
+        f:RunScript("OnUpdate", 30)
+        assert.is_false(f:IsShown())
+        assert.equal(0, #WoWMock.errors)
+    end)
+
+    it("right-click can manually show the instance summary when automatic popups are off", function()
+        ns.db.global.popups.mode = "OFF"
+        enter({ name = "x", instanceId = 990001 })
+        assert.is_false(ns.Toast:IsShown())
+        _G.BisJourneyMinimapButton:RunScript("OnClick", "RightButton")
+        assert.is_true(ns.Toast:IsShown())
+        assert.is_true(_G.BisJourneyToast.pinned)
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        assert.equal(0, #WoWMock.errors)
+    end)
+
+    it("queues a combat right-click and prioritizes it over automatic boss popups", function()
+        enter({ name = "x", instanceId = 990001 })
+        ns.Toast:Hide()
+        WoWMock.state.inCombat = true
+        _G.BisJourneyMinimapButton:RunScript("OnClick", "RightButton")
+        assert.is_false(ns.Toast:IsShown())
+        assert.equal(1, #ns.Toast.queue)
+        WoWMock.FireEvent("BOSS_KILL", 990101, "Boss Alpha")
+        assert.equal(2, #ns.Toast.queue)
+
+        WoWMock.state.inCombat = false
+        WoWMock.FireEvent("PLAYER_REGEN_ENABLED")
+        WoWMock.Advance(1.1)
+        assert.is_true(ns.Toast:IsShown())
+        assert.is_true(_G.BisJourneyToast.pinned)
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        assert.equal(0, #WoWMock.errors)
+    end)
+
+    it("right-click outside a known instance still opens Next Step", function()
+        local called = false
+        ns.UI.ShowNextStep = function() called = true end
+        _G.BisJourneyMinimapButton:RunScript("OnClick", "RightButton")
+        assert.is_true(called)
+        assert.is_false(ns.Toast:IsShown())
+    end)
+
     it("chat mode prints links; off mode shows nothing", function()
         ns.db.global.popups.mode = "CHAT"
         enter({ name = "x", instanceId = 990001 })
