@@ -1,0 +1,120 @@
+local H = require("tests.spec.helpers")
+
+describe("Controller reliability", function()
+    local ns, fm, gp
+    before_each(function()
+        ns = H.Load({ state = { gamepadEnabled = true, gamepadDevice = 0 }, char = { onboarded = true } })
+        ns.Builds:SetSelection({ "SHAMAN_RESTORATION", "SHAMAN_ELEMENTAL" })
+        ns.Builds:SetActive("SHAMAN_RESTORATION")
+        fm, gp = ns.FocusManager, ns.Gamepad
+    end)
+
+    it("restores a registered focus when entering Sets from Alternatives", function()
+        ns.UI:Show("PAPERDOLL")
+        for _, tab in ipairs({ "ALTS", "SETS" }) do
+            ns.UI:Show(tab)
+            WoWMock.Advance(0.3)
+            assert.is_true(fm:IsFocusable(fm:GetFocus()))
+        end
+        assert.equal(ns.UI:GetView("SETS").classSel.value, fm:GetFocus())
+    end)
+
+    it("recovers hidden focus and never runs the opposite direction handler", function()
+        fm:_Reset()
+        fm.forceActive = true
+        local first = CreateFrame("Button", nil, UIParent)
+        local second = CreateFrame("Button", nil, UIParent)
+        local right = 0
+        fm:Register(first, { context = "TEST", onRight = function() right = right + 1 end })
+        fm:Register(second, { context = "TEST" })
+        fm:PushContext("TEST", { defaultFocus = first })
+        fm:HandleButton("PADDLEFT")
+        assert.equal(0, right)
+        first:Hide()
+        fm:HandleButton("PADDRIGHT")
+        assert.equal(0, right)
+        assert.equal(second, fm:GetFocus())
+    end)
+
+    it("keeps top dialog focus when a background context disappears", function()
+        fm:_Reset()
+        fm.forceActive = true
+        local first, second = CreateFrame("Button", nil, UIParent), CreateFrame("Button", nil, UIParent)
+        fm:Register(first, { context = "ROOT" })
+        fm:Register(second, { context = "TOP" })
+        fm:PushContext("ROOT", { defaultFocus = first })
+        fm:PushContext("TOP", { defaultFocus = second })
+        fm:PopContext("ROOT")
+        assert.equal(second, fm:GetFocus())
+        assert.equal("TOP", fm:GetContext())
+    end)
+
+    it("does not claim capture after rejected APIs", function()
+        local f = CreateFrame("Frame", nil, UIParent)
+        f.EnableGamePadButton = function() error("unsupported") end
+        f.SetScript = function() error("unsupported") end
+        gp:AttachWindow(f)
+        assert.is_false(gp:IsAttached(f))
+        assert.is_nil(f.gamepadButton)
+    end)
+
+    it("cancels repeats when mode is disabled", function()
+        ns.UI:Show("SETTINGS")
+        gp:OnButtonDown("PADDDOWN")
+        assert.is_true(gp.repeater:IsShown())
+        ns.SettingsView.Set("controller.mode", "OFF")
+        assert.is_false(gp.repeater:IsShown())
+        gp.repeater:RunScript("OnUpdate", 1)
+        assert.is_false(gp.repeater:IsShown())
+        assert.is_false(gp:OnButtonDown("PADDDOWN"))
+    end)
+
+    it("ignores purely horizontal right-stick motion", function()
+        fm:_Reset()
+        fm.forceActive = true
+        local f, scroll = CreateFrame("Button", nil, UIParent), 0
+        fm:Register(f, { context = "TEST", scrollList = { offset = 0,
+            ScrollBy = function(_, delta) scroll = scroll + delta end } })
+        fm:PushContext("TEST", { defaultFocus = f })
+        gp:OnStick("Right", 1, 0, 1)
+        assert.equal(0, scroll)
+        gp:OnStick("Right", 0, -1, 1)
+        assert.equal(1, scroll)
+    end)
+
+    it("falls back to native capture when ConsolePort registration fails", function()
+        _G.ConsolePort = { AddInterfaceCursorFrame = function() error("rejected") end }
+        ns.UI:Show("PAPERDOLL")
+        assert.is_false(ns.ConsolePort:IsActive())
+        assert.is_true(gp:IsAttached(ns.UI:GetFrame()))
+        _G.ConsolePort = nil
+    end)
+
+    it("queues the instance binding in combat, then focuses the complete pinned summary", function()
+        WoWMock.state.inCombat = true
+        WoWMock.state.instance = { name = "x", instanceId = 990001 }
+        WoWMock.FireEvent("PLAYER_ENTERING_WORLD")
+        BisJourney_ShowInstanceLoot()
+        assert.is_false(ns.Toast:IsShown())
+        assert.equal(1, #ns.Toast.queue)
+        WoWMock.state.inCombat = false
+        WoWMock.FireEvent("PLAYER_REGEN_ENABLED")
+        WoWMock.Advance(1.1)
+        assert.is_true(ns.Toast:IsShown())
+        assert.equal("SUMMARY", ns.Toast.current.kind)
+        assert.is_true(_G.BisJourneyToast.pinned)
+        assert.equal("TOAST", fm:GetContext())
+    end)
+
+    it("preserves the manual pin across boss steps and refuses steps during encounters", function()
+        WoWMock.state.instance = { name = "x", instanceId = 990001 }
+        WoWMock.FireEvent("PLAYER_ENTERING_WORLD")
+        ns.Toast:ReopenSummary()
+        ns.Toast:Step(1)
+        assert.is_true(_G.BisJourneyToast.pinned)
+        local boss = ns.Toast.current.bossKey
+        WoWMock.FireEvent("ENCOUNTER_START", 990101, "Boss Alpha", 1, 5)
+        assert.is_nil(ns.Toast:Step(1))
+        assert.equal(boss, ns.Toast.current.bossKey)
+    end)
+end)

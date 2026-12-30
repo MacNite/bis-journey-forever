@@ -7,6 +7,8 @@ versioning: [SemVer](https://semver.org/) (`v0.x` until feature-complete).
 
 ### Added
 
+- Controller reliability: repair stale/hidden focus, directional dispatch, stick scrolling, failed input capture, repeat cancellation and ConsolePort fallback; queue manual dungeon requests in combat and retain pinning when stepping bosses.
+
 - **Minimap right-click inside a known instance** reopens the dungeon/raid loot summary, pinned by default;
   outside an instance it still opens Next Step. Manual requests queue in combat and work even if automatic
   popups are disabled or chat-only.

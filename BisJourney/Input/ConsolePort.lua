@@ -34,7 +34,7 @@ function CP:IsActive()
     if mode ~= "AUTO" and mode ~= "CONSOLEPORT" then
         return false
     end
-    return self:IsAvailable()
+    return self:IsAvailable() and not self.failed
 end
 
 --- Register a top-level frame with ConsolePort's cursor (once per frame).
@@ -44,13 +44,21 @@ function CP:RegisterFrame(frame)
     end
     local cp = api()
     local fn = cp.AddInterfaceCursorFrame or cp.AddFrame
-    local ok = pcall(fn, cp, frame)
+    local ok, result = pcall(fn, cp, frame)
+    ok = ok and result ~= false
     if not ok then
         -- some versions expect the frame name instead of the frame
         local name = frame.GetName and frame:GetName()
-        ok = name ~= nil and pcall(fn, cp, name) or false
+        if name then
+            ok, result = pcall(fn, cp, name)
+            ok = ok and result ~= false
+        end
     end
     registered[frame] = ok or nil
+    if not ok then
+        self.failed = true
+        ns:Debug("ConsolePort: registration rejected; using native navigation")
+    end
     return ok
 end
 

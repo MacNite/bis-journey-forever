@@ -516,7 +516,7 @@ function View:Refresh()
 end
 
 function View:GetDefaultFocus()
-    return self.classSel
+    return self.classSel and self.classSel.value
 end
 
 function View:GetHints(focus)
@@ -534,7 +534,7 @@ function View:GetHints(focus)
         hints[1] = { button = "PAD1", label = L["HINT_DETAIL"] }
     elseif focus and focus.bjMapFor then
         hints[1] = { button = "PAD1", label = L["HINT_MAP_PIN"] }
-    elseif focus and (focus.bjAction or focus == self.classSel or focus == self.sideBtn) then
+    elseif focus and (focus.bjAction or focus == self.classSel.value or focus == self.sideBtn) then
         hints[1] = { button = "PAD1", label = L["HINT_SELECT"] }
     end
     if focus and focus.bjSecondary then

@@ -26,6 +26,7 @@ Gamepad.REPEAT_DELAY, Gamepad.REPEAT_RATE = REPEAT_DELAY, REPEAT_RATE
 
 local attached = {} -- [frame] = true (wanted), frame.bjPadEnabled = applied
 local pendingApply = false
+local stickDir
 Gamepad.active = false -- last input came from the gamepad
 
 local function settings()
@@ -94,9 +95,15 @@ local function stopRepeat(button)
 end
 Gamepad.StopRepeat = stopRepeat
 
+local function resetInput()
+    stopRepeat()
+    stickDir = nil
+    Gamepad.lastScroll = nil
+end
+
 repeater:SetScript("OnUpdate", function(self, elapsed)
-    if not self.button then
-        self:Hide()
+    if not self.button or not Gamepad:OwnsInput() or Compat.InCombat() or not ns.FocusManager:GetContext() then
+        resetInput()
         return
     end
     self.elapsed = self.elapsed + elapsed
@@ -110,6 +117,10 @@ local REPEATABLE = { PADDUP = true, PADDDOWN = true, PADDLEFT = true, PADDRIGHT 
 
 --- Button down from any attached frame. Returns true if consumed.
 function Gamepad:OnButtonDown(button)
+    if not self:OwnsInput() or Compat.InCombat() then
+        resetInput()
+        return false
+    end
     if not self.active then
         self.active = true
         ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "ACTIVE")
@@ -125,7 +136,7 @@ end
 function Gamepad:OnMouseUsed()
     if self.active and self:GetMode() == "AUTO" then
         self.active = false
-        stopRepeat()
+        resetInput()
         ns:Fire("BJ_CONTROLLER_MODE_CHANGED", "MOUSE")
     end
 end
@@ -134,10 +145,12 @@ function Gamepad:OnButtonUp(button)
     stopRepeat(button)
 end
 
-local stickDir = nil
-
 --- Stick input: left stick navigates (with repeat), right stick scrolls the focused list/panel.
 function Gamepad:OnStick(stick, x, y, len)
+    if not self:OwnsInput() or Compat.InCombat() then
+        resetInput()
+        return
+    end
     x, y, len = tonumber(x) or 0, tonumber(y) or 0, tonumber(len) or 0
     if stick == "Left" or stick == "Movement" then
         local dir
@@ -157,9 +170,9 @@ function Gamepad:OnStick(stick, x, y, len)
                 self:OnButtonDown(dir)
             end
         end
-    elseif (stick == "Right" or stick == "Camera") and len >= 0.25 then
+    elseif (stick == "Right" or stick == "Camera") and len >= 0.25 and math.abs(y) >= 0.25 then
         local focus = ns.FocusManager:GetFocus()
-        local opts = focus and ns.FocusManager:GetOptions(focus)
+        local opts = ns.FocusManager:IsFocusable(focus) and ns.FocusManager:GetOptions(focus)
         local list = opts and opts.scrollList
         if list and list.ScrollBy then
             local now = Compat.GetTime() or 0
@@ -184,22 +197,28 @@ local function setEnabled(frame, on)
     if not Compat.FrameSupportsGamePad(frame) then
         return false
     end
-    pcall(frame.EnableGamePadButton, frame, on)
-    if type(frame.EnableGamePadStick) == "function" then
-        pcall(frame.EnableGamePadStick, frame, on)
+    local ok, result = pcall(frame.EnableGamePadButton, frame, on)
+    if not ok or result == false then
+        return false
     end
     frame.bjPadEnabled = on or nil
+    if type(frame.EnableGamePadStick) == "function" then
+        local stickOK, stickResult = pcall(frame.EnableGamePadStick, frame, on and frame.bjPadStickScript == true)
+        frame.bjPadStickEnabled = stickOK and stickResult ~= false and on or nil
+    end
     return true
 end
 
 local function installScripts(frame)
     if frame.bjPadScripts then
-        return
+        return true
     end
-    frame.bjPadScripts = true
-    pcall(frame.SetScript, frame, "OnGamePadButtonDown", function(_, button) Gamepad:OnButtonDown(button) end)
-    pcall(frame.SetScript, frame, "OnGamePadButtonUp", function(_, button) Gamepad:OnButtonUp(button) end)
-    pcall(frame.SetScript, frame, "OnGamePadStick", function(_, stick, x, y, len) Gamepad:OnStick(stick, x, y, len) end)
+    local down = pcall(frame.SetScript, frame, "OnGamePadButtonDown", function(_, button) Gamepad:OnButtonDown(button) end)
+    local up = pcall(frame.SetScript, frame, "OnGamePadButtonUp", function(_, button) Gamepad:OnButtonUp(button) end)
+    local stick = pcall(frame.SetScript, frame, "OnGamePadStick", function(_, name, x, y, len) Gamepad:OnStick(name, x, y, len) end)
+    frame.bjPadScripts = down and up or nil
+    frame.bjPadStickScript = stick or nil
+    return frame.bjPadScripts == true
 end
 
 --- Apply the wanted state to every attached frame (out of combat only).
@@ -210,16 +229,23 @@ function Gamepad:Apply()
     end
     pendingApply = false
     local own = self:OwnsInput()
+    if not own then resetInput() end
+    local success = true
     for frame, wanted in pairs(attached) do
         local on = wanted and own and frame:IsShown()
-        if on then
-            installScripts(frame)
+        if on and not installScripts(frame) then
+            on, success = false, false
+            ns:Debug("Gamepad: button handler unavailable")
         end
         if (frame.bjPadEnabled == true) ~= (on == true) then
-            setEnabled(frame, on)
+            if not setEnabled(frame, on) then
+                success = false
+                ns:Debug("Gamepad: input capture change rejected")
+            end
         end
+        if not wanted and not frame.bjPadEnabled then attached[frame] = nil end
     end
-    return true
+    return success
 end
 
 function Gamepad:AttachWindow(frame)
@@ -237,7 +263,7 @@ function Gamepad:DetachWindow(frame)
     if not frame then
         return
     end
-    stopRepeat()
+    resetInput()
     attached[frame] = false
     self:Apply()
 end
@@ -355,14 +381,14 @@ function Gamepad:OnEnable()
     ns:RegisterEvent("GAME_PAD_ACTIVE_CHANGED", self, function(_, _, isActive)
         Gamepad.active = isActive == true
         if not Gamepad.active then
-            stopRepeat()
+            resetInput()
         end
         changed("ACTIVE")
     end)
     ns:RegisterEvent("GAME_PAD_CONNECTED", self, function() changed("CONNECTED") end)
     ns:RegisterEvent("GAME_PAD_DISCONNECTED", self, function()
         Gamepad.active = false
-        stopRepeat()
+        resetInput()
         changed("DISCONNECTED")
     end)
     ns:RegisterEvent("PLAYER_REGEN_ENABLED", self, function()
@@ -370,7 +396,7 @@ function Gamepad:OnEnable()
             Gamepad:Apply()
         end
     end)
-    ns:RegisterEvent("PLAYER_REGEN_DISABLED", self, function() stopRepeat() end)
+    ns:RegisterEvent("PLAYER_REGEN_DISABLED", self, function() resetInput() end)
     ns:On("BJ_SETTINGS_CHANGED", self, function(_, _, path)
         if type(path) == "string" and path:find("^controller") then
             changed("SETTINGS")
